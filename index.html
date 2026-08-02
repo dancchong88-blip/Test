@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro's Tire Shop — New &amp; Used Tires | Llantas Nuevas y Usadas | Houston, TX</title>
+  <meta name="description" content="Pedro's Tire Shop — family-owned tire shop on N Main St, Houston, since 2006. New & used tires, flat repair, brakes, oil changes and mobile tire service. Se habla español. Open 7 days.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%231B1D21'/><circle cx='50' cy='50' r='20' fill='%23FFC529'/></svg>">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TireShop",
+    "name": "Pedro's Tire Shop",
+    "description": "Family-owned tire shop in Houston's Near Northside since 2006. New and used tires, flat repair, balancing, brakes, oil changes and mobile tire service.",
+    "telephone": "+1-832-876-3728",
+    "foundingDate": "2006",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1802 N Main St",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77009",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "18:00" }
+    ],
+    "priceRange": "$",
+    "knowsLanguage": ["en", "es"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ======= TOP BAR ======= -->
+  <div class="topbar">
+    <p class="topbar__note" data-i18n="topbar.note">Open 7 days a week · Se habla español</p>
+    <a class="topbar__phone" href="tel:+18328763728">(832) 876-3728</a>
+  </div>
+
+  <!-- ======= HEADER ======= -->
+  <header class="header">
+    <a class="header__brand" href="#top" aria-label="Pedro's Tire Shop — home">
+      <span class="brand__tire" aria-hidden="true"></span>
+      <span class="brand__word">PEDRO'S<em>TIRE&nbsp;SHOP</em></span>
+    </a>
+    <nav class="header__nav" aria-label="Main">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#drivers" data-i18n="nav.drivers">Who we serve</a>
+      <a href="#story" data-i18n="nav.story">Our story</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" data-i18n="nav.visit">Visit us</a>
+    </nav>
+    <div class="header__actions">
+      <button class="lang-flip" id="langToggle" type="button" aria-live="polite"
+              aria-label="Cambiar el sitio a español">
+        <span class="lang-flip__face lang-flip__face--front">
+          <strong>ES</strong><small>Español</small>
+        </span>
+        <span class="lang-flip__face lang-flip__face--back">
+          <strong>EN</strong><small>English</small>
+        </span>
+      </button>
+      <a class="btn btn--solid header__call" href="tel:+18328763728" data-i18n="nav.call">Call now</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ======= HERO ======= -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">
+          <span class="chip chip--yellow" data-i18n="hero.family">Family-owned since 2006</span>
+          <span class="chip chip--line" data-i18n="hero.hood">Near Northside · Houston, TX</span>
+        </p>
+        <h1 class="hero__title">
+          <span class="hero__line" data-i18n="hero.line1">New &amp; used tires.</span>
+          <span class="hero__line hero__line--accent" data-i18n="hero.line2">In fast. Out fast.</span>
+          <span class="hero__line hero__line--small" data-i18n="hero.line3">Done right, every time.</span>
+        </h1>
+        <p class="hero__sub" data-i18n="hero.sub">
+          Pedro's Tire Shop has kept Houston rolling from the same corner of N&nbsp;Main&nbsp;St
+          for almost twenty years — honest prices, straight answers and a crew that shows
+          you the work while they do it.
+        </p>
+        <div class="hero__ctas">
+          <a class="btn btn--yellow" href="tel:+18328763728" data-i18n="hero.ctaCall">Call (832) 876-3728</a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Pedro's+Tire+Shop,+1802+N+Main+St,+Houston,+TX+77009"
+             target="_blank" rel="noopener" data-i18n="hero.ctaMap">Get directions</a>
+        </div>
+        <p class="hero__rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span data-i18n="hero.rating">4.8 out of 5 · 500+ reviews on Google &amp; Birdeye</span>
+        </p>
+      </div>
+      <div class="hero__sign" aria-hidden="true">
+        <div class="shopsign">
+          <span class="shopsign__ring"></span>
+          <span class="shopsign__hub"></span>
+          <span class="shopsign__text" data-i18n="hero.signOpen">OPEN · 7 DAYS</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <!-- ======= TRUST STRIP ======= -->
+    <section class="trust" aria-label="Why drivers choose Pedro's">
+      <ul class="trust__list">
+        <li>
+          <strong data-i18n="trust.1t">Since 2006</strong>
+          <span data-i18n="trust.1s">Same family, same corner of N Main St</span>
+        </li>
+        <li>
+          <strong data-i18n="trust.2t">4.8-star rated</strong>
+          <span data-i18n="trust.2s">500+ reviews across Google, Yelp &amp; Birdeye</span>
+        </li>
+        <li>
+          <strong data-i18n="trust.3t">Open 7 days</strong>
+          <span data-i18n="trust.3s">Weekends too — because flats don't wait</span>
+        </li>
+        <li>
+          <strong data-i18n="trust.4t">Fully bilingual</strong>
+          <span data-i18n="trust.4s">English and Spanish, in the shop and on the phone</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======= SERVICES ======= -->
+    <section class="section section--dark" id="services">
+      <div class="section__head">
+        <p class="eyebrow" data-i18n="services.eyebrow">The service board</p>
+        <h2 data-i18n="services.title">Everything your wheels need, under one roof</h2>
+        <p class="section__lede" data-i18n="services.lede">
+          From a five-minute plug to a full set of name-brand tires — most jobs are
+          done while you wait, and many in under twenty minutes.
+        </p>
+      </div>
+      <div class="services__grid">
+        <article class="svc">
+          <h3 data-i18n="svc.new.t">New name-brand tires</h3>
+          <p data-i18n="svc.new.d">Major brands in stock for cars, trucks and SUVs, mounted and balanced the same visit.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.used.t">Quality used tires</h3>
+          <p data-i18n="svc.used.d">Inspected, safe used tires with plenty of tread — the budget-friendly way to get rolling again.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.flat.t">Flat &amp; puncture repair</h3>
+          <p data-i18n="svc.flat.d">Nails, screws, slow leaks. Fast, proper repairs so one bad morning doesn't cost you a tire.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.balance.t">Mounting &amp; balancing</h3>
+          <p data-i18n="svc.balance.d">Precision computer balancing to kill vibration and make every set of tires last longer.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.align.t">Rotation &amp; alignment</h3>
+          <p data-i18n="svc.align.d">Regular rotations and alignment checks that keep wear even and steering straight.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.brakes.t">Brake service</h3>
+          <p data-i18n="svc.brakes.d">Pads, rotors and inspections — we show you the parts and explain the why before any work.</p>
+        </article>
+        <article class="svc">
+          <h3 data-i18n="svc.oil.t">Oil changes</h3>
+          <p data-i18n="svc.oil.d">Quick, clean oil changes while you're here for tires — one stop instead of two.</p>
+        </article>
+        <article class="svc svc--feature">
+          <p class="svc__flag" data-i18n="svc.mobile.flag">We come to you</p>
+          <h3 data-i18n="svc.mobile.t">Mobile tire service</h3>
+          <p data-i18n="svc.mobile.d">Stuck at home, at work or on the roadside? If you can't get to the shop, our truck brings the shop to you.</p>
+          <a class="btn btn--yellow svc__cta" href="tel:+18328763728" data-i18n="svc.mobile.cta">Call for mobile service</a>
+        </article>
+      </div>
+    </section>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <!-- ======= WHO WE SERVE ======= -->
+    <section class="section" id="drivers">
+      <div class="section__head">
+        <p class="eyebrow" data-i18n="drivers.eyebrow">Who rolls through</p>
+        <h2 data-i18n="drivers.title">Built for every driver on N Main</h2>
+        <p class="section__lede" data-i18n="drivers.lede">
+          Nearly twenty years on one of Houston's busiest corridors means we've seen —
+          and serviced — a little bit of everything.
+        </p>
+      </div>
+      <div class="drivers__grid">
+        <article class="driver">
+          <h3 data-i18n="drv.daily.t">Daily drivers &amp; commuters</h3>
+          <p data-i18n="drv.daily.d">Sedans, compacts and hybrids. Honest advice on new vs. used so you only pay for what your car actually needs.</p>
+        </article>
+        <article class="driver">
+          <h3 data-i18n="drv.truck.t">Trucks &amp; SUVs</h3>
+          <p data-i18n="drv.truck.d">Highway, all-terrain and heavier load ranges for Texas-sized vehicles — mounted, balanced and torqued right.</p>
+        </article>
+        <article class="driver">
+          <h3 data-i18n="drv.work.t">Work trucks &amp; vans</h3>
+          <p data-i18n="drv.work.d">Contractors and small businesses can't afford downtime. Fast turnarounds and early Saturday hours keep you on the job.</p>
+        </article>
+        <article class="driver">
+          <h3 data-i18n="drv.gig.t">Rideshare &amp; delivery drivers</h3>
+          <p data-i18n="drv.gig.d">Your car is your paycheck. In-and-out service, seven days a week, so a flat never eats a full day of fares.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======= STORY ======= -->
+    <section class="section section--story" id="story">
+      <div class="story__grid">
+        <div class="story__copy">
+          <p class="eyebrow" data-i18n="story.eyebrow">Our story</p>
+          <h2 data-i18n="story.title">Fifteen years learning the trade. Twenty years perfecting it.</h2>
+          <p data-i18n="story.p1">
+            Before he ever hung his own sign, Pedro spent more than fifteen years working
+            the bays at Firestone and Pep Boys — learning tires, brakes and, above all,
+            how customers deserve to be treated.
+          </p>
+          <p data-i18n="story.p2">
+            In 2006 he opened Pedro's Tire Shop at 1802 N Main St, in Houston's Near
+            Northside. It's been family-owned and family-run ever since: the same
+            corner, the same standards, and a crew — ask for Victor — that neighbors
+            mention by name in their reviews.
+          </p>
+          <p data-i18n="story.p3">
+            No franchise playbook, no upsells. Just the shop your neighbors already trust,
+            in whichever language you prefer.
+          </p>
+        </div>
+        <aside class="story__card" aria-label="Shop facts">
+          <p class="ticket__head" data-i18n="story.ticketHead">SHOP TICKET · EST. 2006</p>
+          <dl class="ticket">
+            <div><dt data-i18n="story.f1t">Founded</dt><dd data-i18n="story.f1d">2006 · family-owned</dd></div>
+            <div><dt data-i18n="story.f2t">Experience</dt><dd data-i18n="story.f2d">15+ yrs at Firestone &amp; Pep Boys</dd></div>
+            <div><dt data-i18n="story.f3t">Neighborhood</dt><dd data-i18n="story.f3d">Near Northside, Houston</dd></div>
+            <div><dt data-i18n="story.f4t">Languages</dt><dd data-i18n="story.f4d">English · Español</dd></div>
+            <div><dt data-i18n="story.f5t">Rating</dt><dd data-i18n="story.f5d">4.8 ★ · 500+ reviews</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <!-- ======= REVIEWS ======= -->
+    <section class="section section--dark" id="reviews">
+      <div class="section__head">
+        <p class="eyebrow" data-i18n="reviews.eyebrow">Word on the street</p>
+        <h2 data-i18n="reviews.title">What Houston says about Pedro's</h2>
+        <p class="section__lede" data-i18n="reviews.lede">
+          A 4.8-star average across more than 500 public reviews. Here's the kind of
+          thing drivers keep writing.
+        </p>
+      </div>
+      <div class="reviews__grid">
+        <blockquote class="review">
+          <p data-i18n="rev.1q">“Victor with a V was amazing and professional. Made our trip here seamless and inviting. Will come back because of him!”</p>
+          <footer><cite data-i18n="rev.1a">Google review</cite></footer>
+        </blockquote>
+        <blockquote class="review">
+          <p data-i18n="rev.2q">“Crazy fast and precise — they replaced my studs in less than twenty minutes and showed me the work as they went.”</p>
+          <footer><cite data-i18n="rev.2a">Google review</cite></footer>
+        </blockquote>
+        <blockquote class="review">
+          <p data-i18n="rev.3q">“Better prices than the big franchise shops and no hidden fees. This is the neighborhood spot for a reason.”</p>
+          <footer><cite data-i18n="rev.3a">Google review</cite></footer>
+        </blockquote>
+      </div>
+      <p class="reviews__note" data-i18n="reviews.note">
+        Quotes drawn from public customer reviews on Google, Yelp and Birdeye.
+      </p>
+    </section>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <!-- ======= VISIT ======= -->
+    <section class="section" id="visit">
+      <div class="section__head">
+        <p class="eyebrow" data-i18n="visit.eyebrow">Find the shop</p>
+        <h2 data-i18n="visit.title">On N Main, just north of Downtown</h2>
+      </div>
+      <div class="visit__grid">
+        <div class="visit__info">
+          <address class="visit__address">
+            <strong>Pedro's Tire Shop</strong><br>
+            1802 N Main St<br>
+            Houston, TX 77009
+          </address>
+          <p class="visit__phone">
+            <a href="tel:+18328763728">(832) 876-3728</a>
+          </p>
+          <table class="hours">
+            <caption class="ticket__head" data-i18n="visit.hoursHead">HOURS · HORARIO</caption>
+            <tbody>
+              <tr><th data-i18n="visit.monfri">Mon–Fri</th><td>8:30 AM – 6:00 PM</td></tr>
+              <tr><th data-i18n="visit.sat">Saturday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr><th data-i18n="visit.sun">Sunday</th><td>11:00 AM – 6:00 PM</td></tr>
+            </tbody>
+          </table>
+          <a class="btn btn--solid" href="https://www.google.com/maps/dir/?api=1&destination=Pedro's+Tire+Shop,+1802+N+Main+St,+Houston,+TX+77009"
+             target="_blank" rel="noopener" data-i18n="visit.cta">Open in Google Maps</a>
+        </div>
+        <div class="visit__map">
+          <iframe
+            title="Map: Pedro's Tire Shop, 1802 N Main St, Houston, TX 77009"
+            src="https://www.google.com/maps?q=Pedro%27s%20Tire%20Shop%2C%201802%20N%20Main%20St%2C%20Houston%2C%20TX%2077009&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= FINAL CTA ======= -->
+    <section class="cta-band">
+      <h2 data-i18n="cta.title">Flat tire? Worn tread? Weird vibration?</h2>
+      <p data-i18n="cta.sub">Call ahead or just pull in — most jobs are done while you wait.</p>
+      <a class="btn btn--yellow btn--big" href="tel:+18328763728" data-i18n="cta.btn">Call (832) 876-3728</a>
+    </section>
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">PEDRO'S TIRE SHOP</p>
+        <p data-i18n="footer.tag">Family-owned in Houston's Near Northside since 2006.</p>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.visit">Visit</p>
+        <p>1802 N Main St<br>Houston, TX 77009<br><a href="tel:+18328763728">(832) 876-3728</a></p>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.hours">Hours</p>
+        <p data-i18n="footer.hoursBody">Mon–Fri 8:30–6 · Sat 7:30–6 · Sun 11–6</p>
+      </div>
+    </div>
+    <p class="footer__fine" data-i18n="footer.fine">
+      Independent, family-owned business. Not affiliated with any national franchise.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
