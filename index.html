@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProXpress Plumbing Atlanta &amp; Drain Cleaning — Honest Work, Around the Clock</title>
+<meta name="description" content="ProXpress Plumbing Atlanta & Drain Cleaning. Licensed plumbers serving Atlanta's south side 24/7. Drain cleaning, emergency plumbing, water heaters. 4.7 stars on Google. Call (470) 300-4122.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep:#0D1B2E;
+    --navy:#152A45;
+    --navy-soft:#22385A;
+    --red:#B22234;
+    --red-bright:#CE3B4D;
+    --porcelain:#F4F6F8;
+    --white:#FFFFFF;
+    --brass:#C9962E;
+    --brass-soft:#E3B84F;
+    --ink:#1B2A44;
+    --muted:#5A6B84;
+    --line:#D8DEE7;
+    --glory-blue:#3C3B6E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Public Sans',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--porcelain);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .display{
+    font-family:'Archivo',sans-serif;
+    font-variation-settings:'wdth' 118;
+    font-weight:880;
+    line-height:1.02;
+    letter-spacing:-0.015em;
+    text-transform:uppercase;
+  }
+  .mono{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    font-weight:500;
+  }
+  a{color:inherit;}
+  img,svg{max-width:100%;display:block;}
+  :focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:2px;}
+
+  /* ---------- service ribbon divider ---------- */
+  .ribbon{display:flex;flex-direction:column;gap:0;width:100%;}
+  .ribbon span{height:3px;display:block;}
+  .ribbon span:nth-child(1){background:var(--red);}
+  .ribbon span:nth-child(2){background:var(--white);}
+  .ribbon span:nth-child(3){background:var(--glory-blue);}
+  .ribbon--short{width:72px;}
+  .ribbon--short span{height:4px;}
+
+  /* ---------- emergency strip ---------- */
+  .strip{
+    background:var(--red);
+    color:var(--white);
+    text-align:center;
+    padding:0.55rem 1rem;
+  }
+  .strip a{font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55);}
+  .strip .mono{font-size:0.7rem;}
+
+  /* ---------- header ---------- */
+  header.site{
+    background:var(--deep);
+    color:var(--white);
+    position:sticky;top:0;z-index:50;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .site-inner{
+    max-width:1160px;margin:0 auto;
+    display:flex;align-items:center;gap:1.5rem;
+    padding:0.85rem 1.5rem;
+  }
+  .wordmark{display:flex;align-items:center;gap:0.7rem;text-decoration:none;}
+  .wordmark svg{width:38px;height:38px;flex:none;}
+  .wordmark .name{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 115;font-weight:850;font-size:1.02rem;line-height:1.05;text-transform:uppercase;letter-spacing:0.01em;}
+  .wordmark .name small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:0.58rem;letter-spacing:0.22em;color:var(--brass-soft);margin-top:2px;}
+  nav.main{margin-left:auto;display:flex;gap:1.6rem;align-items:center;}
+  nav.main a{text-decoration:none;font-size:0.85rem;font-weight:600;color:#C6D2E2;transition:color .15s;}
+  nav.main a:hover{color:var(--white);}
+  .btn{
+    display:inline-flex;align-items:center;gap:0.55rem;
+    background:var(--red);color:var(--white);
+    font-weight:700;text-decoration:none;
+    padding:0.72rem 1.3rem;border-radius:4px;
+    border:none;cursor:pointer;font-size:0.92rem;
+    transition:background .15s, transform .15s;
+  }
+  .btn:hover{background:var(--red-bright);transform:translateY(-1px);}
+  .btn--brass{background:transparent;border:2px solid var(--brass);color:var(--brass-soft);}
+  .btn--brass:hover{background:rgba(201,150,46,.12);}
+  .btn svg{width:16px;height:16px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--deep);
+    color:var(--white);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size:44px 44px;
+    mask-image:radial-gradient(ellipse 90% 80% at 30% 40%, black 30%, transparent 75%);
+  }
+  .hero-inner{
+    position:relative;
+    max-width:1160px;margin:0 auto;
+    display:grid;grid-template-columns:1.15fr 0.85fr;gap:3rem;
+    padding:4.5rem 1.5rem 5rem;
+    align-items:center;
+  }
+  .eyebrow{color:var(--brass-soft);display:flex;align-items:center;gap:0.6rem;margin-bottom:1.2rem;}
+  .eyebrow .star{color:var(--red-bright);}
+  .hero h1{font-size:clamp(2.5rem,6vw,4.3rem);margin-bottom:1.4rem;}
+  .hero h1 .flag-red{color:var(--red-bright);}
+  .hero h1 .flag-brass{color:var(--brass-soft);}
+  .hero p.lede{font-size:1.08rem;color:#B9C6D8;max-width:34rem;margin-bottom:2rem;}
+  .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;}
+  .hero-proof{margin-top:2.4rem;display:flex;gap:2.2rem;flex-wrap:wrap;}
+  .proof-item{border-left:3px solid var(--navy-soft);padding-left:0.9rem;}
+  .proof-item b{display:block;font-family:'Archivo',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:0.01em;}
+  .proof-item span{font-size:0.78rem;color:#8FA1B8;}
+
+  /* gauge */
+  .gauge-wrap{display:flex;flex-direction:column;align-items:center;gap:1rem;}
+  .gauge-wrap figcaption{text-align:center;}
+  .gauge-wrap figcaption .mono{color:var(--brass-soft);}
+  .gauge-wrap figcaption p{font-size:0.85rem;color:#8FA1B8;max-width:16rem;margin-top:0.3rem;}
+  .gauge-needle{transform-origin:150px 150px;transform:rotate(-120deg);}
+  @keyframes sweep{
+    0%{transform:rotate(-120deg);}
+    70%{transform:rotate(112deg);}
+    85%{transform:rotate(101deg);}
+    100%{transform:rotate(105.6deg);}
+  }
+  .gauge-live .gauge-needle{animation:sweep 2.2s cubic-bezier(.3,.9,.4,1) .4s forwards;}
+  @media (prefers-reduced-motion: reduce){
+    .gauge-live .gauge-needle{animation:none;transform:rotate(105.6deg);}
+    html{scroll-behavior:auto;}
+    .btn:hover{transform:none;}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:4.5rem 1.5rem;}
+  .wrap{max-width:1160px;margin:0 auto;}
+  .sec-head{max-width:44rem;margin-bottom:2.8rem;}
+  .sec-head .eyebrow{color:var(--red);margin-bottom:0.8rem;}
+  .sec-head .eyebrow .star{color:var(--glory-blue);}
+  .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:0.8rem;color:var(--navy);}
+  .sec-head p{color:var(--muted);font-size:1.02rem;}
+  .sec-head .ribbon--short{margin-bottom:1.1rem;}
+
+  /* trust strip */
+  .trust{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0;}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);}
+  .trust-item{padding:1.6rem 1.2rem;display:flex;gap:0.9rem;align-items:flex-start;border-left:1px solid var(--line);}
+  .trust-item:first-child{border-left:none;}
+  .trust-item svg{width:30px;height:30px;flex:none;margin-top:2px;}
+  .trust-item b{display:block;font-size:0.95rem;color:var(--navy);}
+  .trust-item span{font-size:0.8rem;color:var(--muted);}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .svc{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:1.7rem 1.5rem 1.5rem;
+    position:relative;
+    transition:border-color .15s, box-shadow .15s;
+  }
+  .svc:hover{border-color:var(--brass);box-shadow:0 6px 24px rgba(13,27,46,.08);}
+  .svc::before{content:"";position:absolute;top:0;left:1.5rem;right:1.5rem;height:3px;background:var(--red);opacity:0;transition:opacity .15s;}
+  .svc:hover::before{opacity:1;}
+  .svc svg{width:40px;height:40px;margin-bottom:1rem;}
+  .svc h3{font-size:1.06rem;color:var(--navy);margin-bottom:0.45rem;}
+  .svc p{font-size:0.88rem;color:var(--muted);}
+  .svc .tag{position:absolute;top:1.5rem;right:1.3rem;color:#A6B2C4;font-size:0.62rem;}
+
+  /* creed */
+  .creed{background:var(--navy);color:var(--white);position:relative;overflow:hidden;}
+  .creed::after{
+    content:"★";position:absolute;right:-2rem;bottom:-5rem;
+    font-size:22rem;color:rgba(255,255,255,.035);line-height:1;
+  }
+  .creed .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;position:relative;}
+  .creed .sec-head{margin-bottom:0;}
+  .creed .sec-head h2{color:var(--white);}
+  .creed .sec-head p{color:#B9C6D8;}
+  .creed .sec-head .eyebrow{color:var(--brass-soft);}
+  .creed .sec-head .eyebrow .star{color:var(--red-bright);}
+  .creed-list{display:flex;flex-direction:column;gap:0;counter-reset:none;}
+  .creed-item{padding:1.35rem 0;border-bottom:1px solid rgba(255,255,255,.12);display:flex;gap:1.1rem;}
+  .creed-item:first-child{padding-top:0.4rem;}
+  .creed-item .mark{color:var(--brass-soft);font-family:'IBM Plex Mono',monospace;font-size:0.8rem;padding-top:0.2rem;flex:none;}
+  .creed-item b{display:block;font-size:1rem;margin-bottom:0.2rem;}
+  .creed-item p{font-size:0.88rem;color:#B9C6D8;}
+
+  /* reviews */
+  .rev-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem;}
+  .rev-score{display:flex;align-items:center;gap:1.1rem;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:1rem 1.4rem;}
+  .rev-score .num{font-family:'Archivo',sans-serif;font-weight:880;font-size:2.6rem;line-height:1;color:var(--navy);}
+  .rev-score .stars{color:var(--brass);font-size:1.05rem;letter-spacing:2px;}
+  .rev-score small{display:block;color:var(--muted);font-size:0.78rem;margin-top:2px;}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .rev{
+    background:var(--white);border:1px solid var(--line);border-radius:6px;
+    padding:1.6rem 1.5rem;position:relative;
+  }
+  .rev::before{content:"";position:absolute;left:0;top:1.6rem;bottom:1.6rem;width:3px;background:var(--glory-blue);}
+  .rev .mono{color:var(--red);display:block;margin-bottom:0.7rem;}
+  .rev p{font-size:0.93rem;color:var(--ink);}
+  .rev-note{margin-top:1.4rem;font-size:0.78rem;color:var(--muted);}
+
+  /* service area */
+  .area .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;}
+  .area-tags{display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1.4rem;}
+  .area-tags span{
+    background:var(--white);border:1px solid var(--line);border-radius:999px;
+    padding:0.42rem 0.95rem;font-size:0.82rem;font-weight:600;color:var(--navy);
+  }
+  .area-tags span.home{background:var(--navy);color:var(--white);border-color:var(--navy);}
+  .area-card{
+    background:var(--deep);color:var(--white);border-radius:8px;
+    padding:2.2rem;position:relative;overflow:hidden;
+  }
+  .area-card .ribbon{position:absolute;top:0;left:0;right:0;}
+  .area-card h3{font-family:'Archivo',sans-serif;font-weight:850;text-transform:uppercase;font-size:1.15rem;margin-bottom:1.3rem;letter-spacing:0.02em;}
+  .area-card dl{display:grid;gap:1rem;}
+  .area-card dt{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--brass-soft);}
+  .area-card dd{font-size:0.98rem;color:#DCE5F0;}
+  .area-card dd a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);}
+  .area-card dd a:hover{border-bottom-color:var(--brass-soft);}
+
+  /* cta */
+  .cta-final{background:var(--red);color:var(--white);text-align:center;position:relative;}
+  .cta-final h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:0.9rem;}
+  .cta-final p{max-width:32rem;margin:0 auto 1.8rem;color:#FBE3E6;}
+  .cta-final .btn{background:var(--white);color:var(--red);font-size:1.05rem;padding:0.95rem 1.9rem;}
+  .cta-final .btn:hover{background:var(--porcelain);}
+  .cta-final .mono{display:block;margin-top:1.2rem;color:#F3C9CE;}
+
+  /* footer */
+  footer{background:var(--deep);color:#8FA1B8;padding:2.8rem 1.5rem 2.2rem;}
+  footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:flex-start;}
+  footer .wordmark .name{color:var(--white);}
+  footer .cols{display:flex;gap:3.5rem;flex-wrap:wrap;}
+  footer h4{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--brass-soft);margin-bottom:0.7rem;font-weight:600;}
+  footer p, footer a{font-size:0.85rem;color:#AEBCCE;text-decoration:none;}
+  footer a:hover{color:var(--white);}
+  footer .legal{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);font-size:0.75rem;color:#5F7188;max-width:1160px;margin-left:auto;margin-right:auto;}
+
+  /* responsive */
+  @media (max-width: 920px){
+    .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.5rem 3.6rem;}
+    .gauge-wrap{order:-1;}
+    .gauge-wrap svg{width:220px;height:auto;}
+    .trust .wrap{grid-template-columns:1fr 1fr;}
+    .trust-item:nth-child(3){border-left:none;}
+    .trust-item{border-top:1px solid var(--line);}
+    .trust-item:nth-child(-n+2){border-top:none;}
+    .svc-grid,.rev-grid{grid-template-columns:1fr 1fr;}
+    .creed .wrap,.area .wrap{grid-template-columns:1fr;gap:2.4rem;}
+    nav.main a:not(.btn){display:none;}
+  }
+  @media (max-width: 600px){
+    .svc-grid,.rev-grid{grid-template-columns:1fr;}
+    .trust .wrap{grid-template-columns:1fr;}
+    .trust-item{border-left:none;}
+    .trust-item:nth-child(-n+2){border-top:1px solid var(--line);}
+    .trust-item:first-child{border-top:none;}
+    section{padding:3.2rem 1.2rem;}
+  }
+</style>
+</head>
+<body>
+
+<!-- emergency strip -->
+<div class="strip">
+  <span class="mono">24-hour emergency line&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+  <a href="tel:+14703004122">(470) 300-4122</a>
+  <span class="mono">&nbsp;&nbsp;·&nbsp;&nbsp;Open now — nights, weekends, holidays</span>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="site-inner">
+    <a class="wordmark" href="#top" aria-label="ProXpress Plumbing Atlanta home">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 2 L44 10 V24 C44 36 35 43 24 46 C13 43 4 36 4 24 V10 Z" fill="#B22234"/>
+        <path d="M24 5 L41 12 V24 C41 34.5 33.2 40.6 24 43.4 C14.8 40.6 7 34.5 7 24 V12 Z" fill="#152A45"/>
+        <path d="M24 10 l2.47 5.01 5.53.8-4 3.9.94 5.5L24 22.6l-4.94 2.6.94-5.5-4-3.9 5.53-.8Z" fill="#E3B84F"/>
+        <rect x="14" y="30" width="20" height="4" rx="2" fill="#E3B84F"/>
+        <rect x="12" y="28.5" width="4" height="7" rx="1.6" fill="#C9962E"/>
+        <rect x="32" y="28.5" width="4" height="7" rx="1.6" fill="#C9962E"/>
+      </svg>
+      <span class="name">ProXpress Plumbing<small>Atlanta &amp; Drain Cleaning</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#creed">Our Creed</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+      <a class="btn" href="tel:+14703004122">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+        Call now
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- hero -->
+<main id="top">
+<section class="hero" style="padding:0;">
+  <div class="hero-inner">
+    <div>
+      <p class="eyebrow mono"><span class="star">★</span> Licensed plumbers · Atlanta, Georgia · Crew you can call by name</p>
+      <h1 class="display">Honest work.<br><span class="flag-red">Done right.</span><br><span class="flag-brass">Around the clock.</span></h1>
+      <p class="lede">ProXpress Plumbing Atlanta &amp; Drain Cleaning is a working crew on Atlanta's south side — the kind that answers the phone at 2 a.m., shows up when we say we will, quotes the price before the wrench comes out, and stands behind every joint we solder.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="tel:+14703004122">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+          (470) 300-4122
+        </a>
+        <a class="btn btn--brass" href="#services">See what we fix</a>
+      </div>
+      <div class="hero-proof">
+        <div class="proof-item"><b>4.7 ★</b><span>62 Google reviews</span></div>
+        <div class="proof-item"><b>24 / 7</b><span>Open every day, all day</span></div>
+        <div class="proof-item"><b>Licensed</b><span>Georgia plumbing pros</span></div>
+      </div>
+    </div>
+
+    <figure class="gauge-wrap gauge-live">
+      <svg width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Pressure-style gauge showing a 4.7 out of 5 customer rating">
+        <circle cx="150" cy="150" r="144" fill="#122340"/>
+        <circle cx="150" cy="150" r="144" fill="none" stroke="#C9962E" stroke-width="7"/>
+        <circle cx="150" cy="150" r="132" fill="none" stroke="#E3B84F" stroke-width="1.5" opacity="0.55"/>
+        <!-- tick marks: scale 0..5 across 240deg starting at -120deg from top -->
+        <g stroke="#8FA1B8" stroke-width="2">
+          <line x1="150" y1="34" x2="150" y2="48" transform="rotate(-120 150 150)"/>
+          <line x1="150" y1="34" x2="150" y2="48" transform="rotate(-72 150 150)"/>
+          <line x1="150" y1="34" x2="150" y2="48" transform="rotate(-24 150 150)"/>
+          <line x1="150" y1="34" x2="150" y2="48" transform="rotate(24 150 150)"/>
+          <line x1="150" y1="34" x2="150" y2="48" transform="rotate(72 150 150)"/>
+          <line x1="150" y1="34" x2="150" y2="48" stroke="#E3B84F" stroke-width="3" transform="rotate(120 150 150)"/>
+        </g>
+        <g fill="#8FA1B8" font-family="'IBM Plex Mono',monospace" font-size="13" text-anchor="middle">
+          <text x="76"  y="222">0</text>
+          <text x="56"  y="130">1</text>
+          <text x="112" y="66">2</text>
+          <text x="192" y="66">3</text>
+          <text x="246" y="130">4</text>
+          <text x="226" y="222" fill="#E3B84F">5</text>
+        </g>
+        <text x="150" y="120" text-anchor="middle" fill="#E3B84F" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="3">GOOGLE RATING</text>
+        <text x="150" y="210" text-anchor="middle" fill="#FFFFFF" font-family="'Archivo',sans-serif" font-weight="880" font-size="44">4.7</text>
+        <text x="150" y="232" text-anchor="middle" fill="#8FA1B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="2">62 REVIEWS</text>
+        <!-- needle at 4.7/5 of 240deg => rotate(105.6 - offset) handled by CSS to 102deg approx -->
+        <g class="gauge-needle">
+          <polygon points="150,44 145,158 155,158" fill="#CE3B4D"/>
+        </g>
+        <circle cx="150" cy="150" r="12" fill="#C9962E"/>
+        <circle cx="150" cy="150" r="5" fill="#122340"/>
+      </svg>
+      <figcaption>
+        <span class="mono">Pressure-tested by our neighbors</span>
+        <p>4.7 out of 5 stars across 62 Google reviews — earned one job at a time.</p>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="ribbon" aria-hidden="true"><span></span><span></span><span></span></div>
+</section>
+
+<!-- trust strip -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-item">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 7v9c0 8-6 12.7-13 14C9 28.7 3 24 3 16V7Z" fill="none" stroke="#152A45" stroke-width="2"/><path d="m10.5 16 3.6 3.6 7.4-7.4" fill="none" stroke="#B22234" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>Licensed professionals</b><span>Georgia-licensed plumbing crew on every job</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#152A45" stroke-width="2"/><path d="M16 8v8l5.5 3.5" fill="none" stroke="#B22234" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div><b>Open 24 hours, 7 days</b><span>Real people answer — nights, weekends, holidays</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20h18l6-7h-8l-2-5H8l-4 12Z" fill="none" stroke="#152A45" stroke-width="2" stroke-linejoin="round"/><circle cx="10" cy="24" r="3" fill="none" stroke="#B22234" stroke-width="2"/><circle cx="22" cy="24" r="3" fill="none" stroke="#B22234" stroke-width="2"/></svg>
+      <div><b>Fast, same-day response</b><span>Based in 30349 — minutes from the south side</span></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="18" rx="2" fill="none" stroke="#152A45" stroke-width="2"/><path d="M5 13h22" stroke="#152A45" stroke-width="2"/><path d="M10 19h6" stroke="#B22234" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div><b>Upfront pricing</b><span>The quote comes before the work — no surprises</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- services -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ribbon ribbon--short" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="eyebrow mono"><span class="star">★</span> What we fix</p>
+      <h2 class="display">If water runs through it, we work on it</h2>
+      <p>Drains are our specialty and our name — but the truck carries everything a working plumbing crew needs, from auger cables to torch kits.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <span class="tag mono">SVC-01</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32c8 0 6-18 16-18h8" fill="none" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/><path d="M28 10v8" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/><circle cx="8" cy="32" r="4" fill="none" stroke="#B22234" stroke-width="2.5"/></svg>
+        <h3>Drain cleaning</h3>
+        <p>Slow sinks, backed-up tubs, gurgling toilets. We cable, clear, and test the line before we pack up — not just poke a hole in the clog.</p>
+      </article>
+      <article class="svc">
+        <span class="tag mono">SVC-02</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 20h10l3-8 4 16 3-8h8" fill="none" stroke="#B22234" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="20" r="16" fill="none" stroke="#152A45" stroke-width="2"/></svg>
+        <h3>Emergency plumbing</h3>
+        <p>Burst pipe at midnight or a flooded floor on Sunday — the emergency line rings a plumber, not a machine. Open 24/7, every day of the year.</p>
+      </article>
+      <article class="svc">
+        <span class="tag mono">SVC-03</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="4" width="16" height="26" rx="4" fill="none" stroke="#152A45" stroke-width="2.5"/><path d="M17 34v3M23 34v3" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/><path d="M20 10c-2.5 3.5-4 5.6-4 7.6a4 4 0 0 0 8 0c0-2-1.5-4.1-4-7.6Z" fill="#B22234"/></svg>
+        <h3>Water heaters</h3>
+        <p>Repair or replacement, tank or tankless. We size the unit to the household, set it to code, and haul the old one off your property.</p>
+      </article>
+      <article class="svc">
+        <span class="tag mono">SVC-04</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 26h32M4 26c0-4 4-4 4-8s-4-4-4-8" fill="none" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/><path d="M12 32h16" stroke="#B22234" stroke-width="2.5" stroke-linecap="round"/><path d="M28 26v-6c0-3 2-4 4-4" fill="none" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Sewer &amp; main lines</h3>
+        <p>Camera inspection to find the real problem — roots, bellies, breaks — then a straight answer about whether it needs a clearing or a repair.</p>
+      </article>
+      <article class="svc">
+        <span class="tag mono">SVC-05</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c-5 7-9 11.4-9 16a9 9 0 0 0 18 0c0-4.6-4-9-9-16Z" fill="none" stroke="#152A45" stroke-width="2.5"/><path d="M15 22a5 5 0 0 0 5 5" fill="none" stroke="#B22234" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Leak detection &amp; repair</h3>
+        <p>Mystery water bill, warm spot on the slab, stain spreading on the ceiling. We find it, show it to you, and fix it at the source.</p>
+      </article>
+      <article class="svc">
+        <span class="tag mono">SVC-06</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 6v10a6 6 0 0 0 12 0V6" fill="none" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/><path d="M20 22v12" stroke="#B22234" stroke-width="2.5" stroke-linecap="round"/><path d="M14 34h12" stroke="#152A45" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Fixtures &amp; repiping</h3>
+        <p>Faucets, toilets, garbage disposals, shutoff valves, and whole-line repipes — installed clean, tested under pressure, left tidy.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- creed -->
+<section class="creed" id="creed">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ribbon ribbon--short" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="eyebrow mono"><span class="star">★</span> The crew's creed</p>
+      <h2 class="display">Our word is our warranty</h2>
+      <p>This is a working American trade shop, not a call center with subcontractors. The values are old-fashioned on purpose: show up, tell the truth, do the job like it's your own house, and answer for the work afterward.</p>
+    </div>
+    <div class="creed-list">
+      <div class="creed-item">
+        <span class="mark">★ I.</span>
+        <div><b>We show up when we say we will</b><p>Your time is worth the same as ours. If the schedule slips, you hear it from us first — not from an empty driveway.</p></div>
+      </div>
+      <div class="creed-item">
+        <span class="mark">★ II.</span>
+        <div><b>The price comes before the work</b><p>You approve the number before a single fitting is cut. No mystery line items, no "while we were in there" surprises.</p></div>
+      </div>
+      <div class="creed-item">
+        <span class="mark">★ III.</span>
+        <div><b>We fix causes, not symptoms</b><p>Clearing a clog is easy. Telling you why it keeps happening — and what it honestly costs to end it — is the job.</p></div>
+      </div>
+      <div class="creed-item">
+        <span class="mark">★ IV.</span>
+        <div><b>We leave it cleaner than we found it</b><p>Boot covers on the carpet, drop cloths under the work, and the old parts shown to you before they go on the truck.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="ribbon ribbon--short" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="eyebrow mono"><span class="star">★</span> Word of mouth</p>
+        <h2 class="display">What the neighbors keep saying</h2>
+        <p>Reputation in this trade travels house to house. These are the themes that come up again and again across our Google reviews.</p>
+      </div>
+      <div class="rev-score" role="img" aria-label="4.7 out of 5 stars from 62 Google reviews">
+        <span class="num">4.7</span>
+        <div>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <small>62 reviews on Google</small>
+        </div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev">
+        <span class="mono">On speed</span>
+        <p>Same-day calls answered and crews dispatched within the hour — reviewers consistently note how fast help arrived, even for late-night water leaks.</p>
+      </article>
+      <article class="rev">
+        <span class="mono">On workmanship</span>
+        <p>"Showed up on time, did the task, and finished quickly" is the recurring story — jobs done right the first time, with the work area left clean.</p>
+      </article>
+      <article class="rev">
+        <span class="mono">On trust</span>
+        <p>"Would recommend this business to anyone." Fair, upfront pricing and straight answers earn the recommendations that keep this crew booked.</p>
+      </article>
+    </div>
+    <p class="rev-note">Rating and review count from the business's public Google Business Profile. Read the full reviews by searching <em>ProXpress Plumbing Atlanta &amp; Drain Cleaning</em> on Google Maps.</p>
+  </div>
+</section>
+
+<!-- service area -->
+<section class="area" id="area">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="ribbon ribbon--short" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="eyebrow mono"><span class="star">★</span> Where we roll</p>
+        <h2 class="display">Proudly serving Atlanta's south side</h2>
+        <p>Home base is ZIP 30349, so the communities around the airport aren't a service area on a map to us — they're where the crew lives, worships, and shops. When you call, you're calling neighbors.</p>
+      </div>
+      <div class="area-tags">
+        <span class="home">★ South Fulton / 30349</span>
+        <span>College Park</span>
+        <span>East Point</span>
+        <span>Hapeville</span>
+        <span>Union City</span>
+        <span>Fairburn</span>
+        <span>Riverdale</span>
+        <span>Forest Park</span>
+        <span>Downtown Atlanta</span>
+        <span>Greater Metro Atlanta</span>
+      </div>
+    </div>
+    <div class="area-card">
+      <div class="ribbon" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h3>Dispatch details</h3>
+      <dl>
+        <div><dt>Shop</dt><dd>458 85th Cir #101, Atlanta, GA 30349</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+14703004122">(470) 300-4122</a></dd></div>
+        <div><dt>Hours</dt><dd>Open 24 hours · 7 days a week · 365 days a year</dd></div>
+        <div><dt>Credentials</dt><dd>Licensed Georgia plumbing professionals</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- final cta -->
+<section class="cta-final">
+  <div class="wrap">
+    <h2 class="display">Water doesn't wait.<br>Neither do we.</h2>
+    <p>One call reaches a licensed Atlanta plumber — right now, whatever the hour. Tell us what's leaking, backing up, or gone cold, and we'll tell you exactly what happens next.</p>
+    <a class="btn" href="tel:+14703004122">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+      Call (470) 300-4122
+    </a>
+    <span class="mono">★ American workmanship · Atlanta proud · Since day one ★</span>
+  </div>
+</section>
+</main>
+
+<!-- footer -->
+<footer>
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 2 L44 10 V24 C44 36 35 43 24 46 C13 43 4 36 4 24 V10 Z" fill="#B22234"/>
+        <path d="M24 5 L41 12 V24 C41 34.5 33.2 40.6 24 43.4 C14.8 40.6 7 34.5 7 24 V12 Z" fill="#152A45"/>
+        <path d="M24 10 l2.47 5.01 5.53.8-4 3.9.94 5.5L24 22.6l-4.94 2.6.94-5.5-4-3.9 5.53-.8Z" fill="#E3B84F"/>
+        <rect x="14" y="30" width="20" height="4" rx="2" fill="#E3B84F"/>
+        <rect x="12" y="28.5" width="4" height="7" rx="1.6" fill="#C9962E"/>
+        <rect x="32" y="28.5" width="4" height="7" rx="1.6" fill="#C9962E"/>
+      </svg>
+      <span class="name">ProXpress Plumbing<small>Atlanta &amp; Drain Cleaning</small></span>
+    </a>
+    <div class="cols">
+      <div>
+        <h4>Visit</h4>
+        <p>458 85th Cir #101<br>Atlanta, GA 30349</p>
+      </div>
+      <div>
+        <h4>Call</h4>
+        <p><a href="tel:+14703004122">(470) 300-4122</a><br>Open 24 / 7</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <p><a href="#services">Services</a><br><a href="#creed">Our creed</a><br><a href="#reviews">Reviews</a><br><a href="#area">Service area</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="legal">© 2026 ProXpress Plumbing Atlanta &amp; Drain Cleaning · Licensed Georgia plumbing professionals · Rating and review figures reflect the business's public Google Business Profile at time of publication.</p>
+</footer>
+
+</body>
+</html>
