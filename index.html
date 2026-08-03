@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude's Auto Services — Honest Auto Repair on Big Bend | St. Louis, MO</title>
+<meta name="description" content="Claude's Auto Services, 2930 S Big Bend Blvd, St. Louis, MO 63143. Brakes, engine work, exhaust, Missouri safety &amp; emissions inspections. 4.8 stars on Google. Mon–Fri 8–5. Call (314) 647-6701.">
+<meta property="og:title" content="Claude's Auto Services — St. Louis, MO">
+<meta property="og:description" content="An honest shop on Big Bend. Brakes, engines, exhaust, and Missouri state inspections. 4.8★ from your neighbors. Mon–Fri 8–5.">
+<meta property="og:type" content="business.business">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E7A614'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23191510' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-weight='bold' font-size='30' text-anchor='middle' fill='%23191510'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Claude's Auto Services",
+  "alternateName": "Claude's Auto Service",
+  "telephone": "+1-314-647-6701",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2930 S Big Bend Blvd",
+    "addressLocality": "St. Louis",
+    "addressRegion": "MO",
+    "postalCode": "63143",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "bestRating": "5",
+    "ratingCount": "200"
+  },
+  "priceRange": "$$",
+  "sameAs": [
+    "https://www.yelp.com/biz/claudes-auto-service-saint-louis",
+    "https://nextdoor.com/pages/claudes-auto-service-saint-louis-mo/",
+    "https://www.bbb.org/us/mo/saint-louis/profile/auto-repair/claudes-auto-service-0734-110201294"
+  ]
+}
+</script>
+<style>
+  :root {
+    --oil: #191510;        /* motor-oil black — primary ink */
+    --paper: #F7F4EC;      /* invoice paper */
+    --manila: #EDE6D3;     /* folder stock — alternate panels */
+    --gold: #E7A614;       /* inspection-sign gold */
+    --work: #4A5860;       /* work-shirt blue-grey — secondary text */
+    --stamp: #BF3B2B;      /* stamp-pad red — used for the stamp only */
+    --line: #C9BFA9;       /* pencil rule on paper */
+    --font-sign: "Alfa Slab One", "Georgia", serif;
+    --font-head: "Oswald", "Arial Narrow", sans-serif;
+    --font-body: "Public Sans", "Helvetica Neue", sans-serif;
+    --font-form: "Courier Prime", "Courier New", monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--paper);
+    color: var(--oil);
+    line-height: 1.6;
+    font-size: 1.0625rem;
+  }
+
+  ::selection { background: var(--gold); color: var(--oil); }
+
+  a { color: inherit; }
+
+  :focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--oil);
+    color: var(--paper);
+    padding: 0.75rem 1.25rem;
+    font-family: var(--font-form);
+    z-index: 100;
+  }
+  .skip-link:focus { left: 0; }
+
+  .wrap {
+    max-width: 68rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--oil);
+    color: var(--paper);
+    border-bottom: 3px solid var(--gold);
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 1.5rem;
+    max-width: 68rem;
+    margin: 0 auto;
+  }
+  .topbar-name {
+    font-family: var(--font-sign);
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+  .topbar-name span { color: var(--gold); }
+  .status {
+    font-family: var(--font-form);
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #CFC8BA;
+  }
+  .status-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: #8a8a8a;
+    flex: none;
+  }
+  .status.open .status-dot { background: #4CAF50; }
+  .status.closed .status-dot { background: var(--stamp); }
+  .topbar-call {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--oil);
+    background: var(--gold);
+    padding: 0.45rem 1rem;
+    border-radius: 3px;
+    white-space: nowrap;
+    transition: transform 120ms ease, box-shadow 120ms ease;
+  }
+  .topbar-call:hover { transform: translateY(-1px); box-shadow: 0 3px 0 rgba(0,0,0,0.4); }
+
+  /* ---------- Hero: the painted sign ---------- */
+  .hero {
+    background: var(--oil);
+    color: var(--paper);
+    padding: 1.25rem;
+  }
+  .hero-board {
+    max-width: 72rem;
+    margin: 0 auto;
+    border: 3px solid var(--gold);
+    outline: 1px solid rgba(231, 166, 20, 0.35);
+    outline-offset: 6px;
+    padding: clamp(2.5rem, 7vw, 5.5rem) clamp(1.25rem, 5vw, 4rem);
+    text-align: center;
+  }
+  .hero-eyebrow {
+    font-family: var(--font-form);
+    font-size: clamp(0.7rem, 1.6vw, 0.85rem);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #B8AF9E;
+    margin-bottom: 1.75rem;
+  }
+  .hero-title {
+    font-family: var(--font-sign);
+    font-weight: 400;
+    font-size: clamp(2.9rem, 10.5vw, 7rem);
+    line-height: 0.98;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  .hero-title .row2 { color: var(--gold); font-size: 0.62em; letter-spacing: 0.06em; display: block; margin-top: 0.18em; }
+  .hero-title .ltr { display: inline-block; }
+  .hero-rule {
+    width: 7rem;
+    height: 3px;
+    background: var(--gold);
+    margin: 2rem auto 1.5rem;
+    border: none;
+  }
+  .hero-sub {
+    font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+    max-width: 34em;
+    margin: 0 auto;
+    color: #E4DFD3;
+  }
+  .hero-actions {
+    margin-top: 2.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+  }
+  .btn {
+    font-family: var(--font-head);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 0.85rem 1.6rem;
+    border-radius: 3px;
+    display: inline-block;
+    transition: transform 120ms ease, box-shadow 120ms ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-gold { background: var(--gold); color: var(--oil); box-shadow: 0 4px 0 rgba(0,0,0,0.45); }
+  .btn-line { border: 2px solid var(--paper); color: var(--paper); }
+  .btn-line:hover { background: var(--paper); color: var(--oil); }
+  .hero-proof {
+    margin-top: 2.5rem;
+    font-family: var(--font-form);
+    font-size: 0.9rem;
+    color: #CFC8BA;
+  }
+  .hero-proof .stars { color: var(--gold); letter-spacing: 0.15em; }
+
+  /* ---------- Section scaffolding ---------- */
+  .section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .section-alt { background: var(--manila); }
+  .sec-label {
+    font-family: var(--font-form);
+    font-size: 0.8rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--work);
+    margin-bottom: 0.75rem;
+  }
+  .sec-title {
+    font-family: var(--font-head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .sec-intro { max-width: 38em; color: var(--work); margin-bottom: 2.5rem; }
+
+  /* ---------- Services: the inspection checklist ---------- */
+  .svc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+    gap: 0 3rem;
+    border-top: 2px solid var(--oil);
+  }
+  .svc {
+    display: flex;
+    gap: 1rem;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .svc-box {
+    font-family: var(--font-form);
+    font-weight: 700;
+    flex: none;
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 2px solid var(--oil);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    margin-top: 0.15rem;
+    background: var(--paper);
+    color: var(--stamp);
+  }
+  .svc h3 {
+    font-family: var(--font-head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .svc p { font-size: 0.95rem; color: var(--work); }
+  .svc-note {
+    margin-top: 2rem;
+    font-family: var(--font-form);
+    font-size: 0.9rem;
+    color: var(--work);
+  }
+
+  /* ---------- The receipt ---------- */
+  .receipt-band { background: var(--oil); color: var(--paper); }
+  .receipt-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: center;
+  }
+  .receipt-copy .sec-label { color: var(--gold); }
+  .receipt-copy .sec-title { color: var(--paper); }
+  .receipt-copy p { color: #D8D2C4; max-width: 32em; margin-bottom: 1.15rem; }
+  .receipt-copy p strong { color: var(--paper); }
+  .receipt-copy .attrib { font-family: var(--font-form); font-size: 0.85rem; color: #A79E8C; }
+
+  .receipt {
+    background: var(--paper);
+    color: var(--oil);
+    font-family: var(--font-form);
+    padding: 2rem 1.75rem 2.5rem;
+    max-width: 26rem;
+    margin: 0 auto;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    transform: rotate(-1.2deg);
+    position: relative;
+    overflow: hidden;
+    /* torn bottom edge */
+    clip-path: polygon(0 0, 100% 0, 100% 97%, 96% 99%, 91% 97.5%, 85% 99.5%, 79% 97.5%, 72% 99%, 65% 97.5%, 58% 99.5%, 51% 98%, 44% 99.5%, 37% 97.5%, 30% 99%, 23% 97.5%, 16% 99.5%, 9% 98%, 4% 99.5%, 0 97.5%);
+  }
+  .receipt-head {
+    text-align: center;
+    border-bottom: 2px dashed var(--oil);
+    padding-bottom: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  .receipt-head .r-name { font-weight: 700; font-size: 1.05rem; letter-spacing: 0.04em; }
+  .receipt-head .r-meta { font-size: 0.78rem; color: var(--work); margin-top: 0.3rem; }
+  .receipt table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  .receipt td { padding: 0.42rem 0; vertical-align: bottom; }
+  .receipt td:first-child { white-space: nowrap; }
+  .receipt td:last-child { text-align: right; white-space: nowrap; }
+  .receipt .dots {
+    background-image: radial-gradient(circle, var(--work) 1px, transparent 1.5px);
+    background-size: 7px 2px;
+    background-repeat: repeat-x;
+    background-position: bottom 0.5rem left;
+    padding: 0 0.4rem;
+    width: 100%;
+  }
+  .receipt .total td {
+    border-top: 2px solid var(--oil);
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding-top: 0.75rem;
+  }
+  .receipt .r-foot {
+    margin-top: 1.4rem;
+    font-size: 0.78rem;
+    color: var(--work);
+    text-align: center;
+  }
+  .stamp {
+    position: absolute;
+    right: 1rem;
+    bottom: 5.6rem;
+    font-family: var(--font-head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 1rem;
+    color: var(--stamp);
+    border: 3px solid var(--stamp);
+    border-radius: 6px;
+    padding: 0.35rem 0.8rem;
+    transform: rotate(-12deg);
+    opacity: 0.9;
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' /%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9 0.1'/%3E%3C/filter%3E%3Crect width='120' height='60' fill='white' filter='url(%23n)'/%3E%3C/svg%3E");
+    mask-size: cover;
+  }
+
+  /* ---------- Reviews ---------- */
+  .rating-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+  .rating-big {
+    font-family: var(--font-sign);
+    font-size: clamp(3rem, 8vw, 4.5rem);
+    line-height: 1;
+  }
+  .rating-detail { font-family: var(--font-form); font-size: 0.9rem; color: var(--work); }
+  .rating-detail .stars { color: var(--gold); font-size: 1.3rem; letter-spacing: 0.12em; display: block; }
+
+  .quotes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.25rem;
+  }
+  .quote {
+    background: var(--paper);
+    border: 2px solid var(--oil);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: 4px 4px 0 var(--line);
+  }
+  .quote blockquote {
+    font-size: 1rem;
+    flex: 1;
+  }
+  .quote blockquote::before { content: "\201C"; font-family: var(--font-sign); color: var(--gold); font-size: 1.6rem; line-height: 0; margin-right: 0.15rem; vertical-align: -0.35em; }
+  .quote cite {
+    font-family: var(--font-form);
+    font-style: normal;
+    font-size: 0.8rem;
+    color: var(--work);
+  }
+
+  /* windshield stickers */
+  .stickers { margin-top: 3.5rem; }
+  .stickers-label {
+    font-family: var(--font-form);
+    font-size: 0.85rem;
+    color: var(--work);
+    margin-bottom: 1.25rem;
+    max-width: 40em;
+  }
+  .sticker-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+  }
+  .sticker {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--oil);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 3px solid var(--oil);
+    box-shadow: inset 0 0 0 3px var(--gold), inset 0 0 0 4px rgba(25,21,16,0.35);
+    transform: rotate(var(--tilt, 0deg));
+  }
+  .sticker .yr {
+    font-family: var(--font-sign);
+    font-size: 1.45rem;
+    line-height: 1;
+  }
+  .sticker .lbl {
+    font-family: var(--font-form);
+    font-size: 0.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 0.25rem;
+    max-width: 4.5rem;
+  }
+
+  /* ---------- The shop ---------- */
+  .shop-cols {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: start;
+  }
+  .shop-copy p { margin-bottom: 1.15rem; max-width: 36em; }
+  .plate {
+    border: 2px solid var(--oil);
+    background: var(--paper);
+    padding: 1.75rem;
+    font-family: var(--font-form);
+    box-shadow: 6px 6px 0 var(--gold);
+  }
+  .plate h3 {
+    font-family: var(--font-head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 1rem;
+    border-bottom: 2px solid var(--oil);
+    padding-bottom: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .plate ul { list-style: none; font-size: 0.9rem; }
+  .plate li { padding: 0.45rem 0; border-bottom: 1px dashed var(--line); display: flex; gap: 0.6rem; }
+  .plate li:last-child { border-bottom: none; }
+  .plate li .tick { color: var(--stamp); font-weight: 700; flex: none; }
+
+  /* ---------- Visit ---------- */
+  .visit-cols {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: stretch;
+  }
+  .map-frame {
+    border: 3px solid var(--oil);
+    box-shadow: 8px 8px 0 var(--gold);
+    min-height: 24rem;
+    display: flex;
+  }
+  .map-frame iframe {
+    border: 0;
+    width: 100%;
+    min-height: 24rem;
+    flex: 1;
+    filter: grayscale(0.35) contrast(1.02);
+  }
+  .visit-card { display: flex; flex-direction: column; gap: 1.5rem; }
+  .visit-block h3 {
+    font-family: var(--font-head);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.9rem;
+    color: var(--work);
+    margin-bottom: 0.4rem;
+  }
+  .visit-phone {
+    font-family: var(--font-sign);
+    font-size: clamp(1.6rem, 4vw, 2.1rem);
+    text-decoration: none;
+    display: inline-block;
+    line-height: 1.1;
+  }
+  .visit-phone:hover { color: var(--stamp); }
+  .visit-addr { font-style: normal; }
+  .hours { width: 100%; border-collapse: collapse; font-family: var(--font-form); font-size: 0.95rem; max-width: 20rem; }
+  .hours td { padding: 0.35rem 0; border-bottom: 1px dashed var(--line); }
+  .hours td:last-child { text-align: right; }
+  .hours .closed-day td { color: var(--work); }
+  .visit-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .visit-links .btn { font-size: 0.8rem; padding: 0.6rem 1.1rem; }
+  .btn-ink { background: var(--oil); color: var(--paper); box-shadow: 0 3px 0 var(--gold); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--oil);
+    color: #B8AF9E;
+    padding: 2.5rem 0 3rem;
+    font-size: 0.85rem;
+  }
+  .foot-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: baseline;
+  }
+  .foot-name { font-family: var(--font-sign); font-size: 1.1rem; color: var(--paper); }
+  .foot-name span { color: var(--gold); }
+  footer a { color: #D8D2C4; }
+  footer a:hover { color: var(--gold); }
+  .foot-fine { margin-top: 1.25rem; font-family: var(--font-form); font-size: 0.75rem; }
+
+  /* ---------- Motion (hidden states only apply once JS marks the page) ---------- */
+  html.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms ease; }
+  html.js .reveal.in { opacity: 1; transform: none; }
+
+  html.js .hero-title .ltr { opacity: 0; transform: translateY(0.35em); }
+  html.js .sign-on .ltr { opacity: 1; transform: none; transition: opacity 500ms ease, transform 500ms cubic-bezier(0.2, 0.9, 0.3, 1); transition-delay: var(--d, 0ms); }
+
+  html.js .stamp { transform: rotate(-12deg) scale(2.2); opacity: 0; }
+  html.js .stamp.stamped { transform: rotate(-12deg) scale(1); opacity: 0.9; transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 200ms ease; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    html.js .reveal, html.js .hero-title .ltr { opacity: 1; transform: none; transition: none; }
+    html.js .stamp { transform: rotate(-12deg) scale(1); opacity: 0.9; transition: none; }
+    .btn, .topbar-call { transition: none; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .receipt-cols, .shop-cols, .visit-cols { grid-template-columns: 1fr; }
+    .receipt { transform: rotate(0deg); margin-top: 1rem; }
+    .topbar .status { display: none; }
+  }
+  @media (max-width: 480px) {
+    .hero-actions .btn { width: 100%; text-align: center; }
+    .sticker { width: 5.2rem; height: 5.2rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#services">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-name" href="#top">CLAUDE'S<span>.</span></a>
+    <p class="status" id="open-status" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">Mon–Fri 8–5</span>
+    </p>
+    <a class="topbar-call" href="tel:+13146476701">Call (314) 647-6701</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- The painted sign -->
+  <section class="hero" aria-label="Claude's Auto Services">
+    <div class="hero-board">
+      <p class="hero-eyebrow">2930 S Big Bend Blvd &nbsp;&middot;&nbsp; St. Louis, MO 63143</p>
+      <h1 class="hero-title" id="sign">
+        <span class="row1">Claude's</span>
+        <span class="row2">Auto Services</span>
+      </h1>
+      <hr class="hero-rule">
+      <p class="hero-sub">We fix what's broken and leave what isn't. That's been the whole business plan for a long time, and your neighbors seem to like it.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:+13146476701">Call the shop</a>
+        <a class="btn btn-line" href="#visit">Get directions</a>
+      </div>
+      <p class="hero-proof"><span class="stars" aria-hidden="true">★★★★★</span>&ensp;4.8 on Google, from about 200 of your neighbors</p>
+    </div>
+  </section>
+
+  <!-- Services: the checklist -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <p class="sec-label reveal">Work performed</p>
+      <h2 class="sec-title reveal" id="services-title">Everything on the checklist,<br>nothing off it</h2>
+      <p class="sec-intro reveal">Bring the car in, tell us what it's doing, and we'll tell you what it needs — and just as importantly, what it doesn't. Here's what goes on the work order.</p>
+
+      <div class="svc-grid">
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Brakes</h3>
+            <p>Pads, rotors, lines, and the grinding noise you've been turning the radio up over.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Engine repair &amp; replacement</h3>
+            <p>From a rough idle to a full engine swap. If it's worth fixing, we'll fix it. If it isn't, we'll say so.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Missouri safety inspections</h3>
+            <p>Official state safety inspections for cars — and motorcycles too. In and out, sticker on the glass.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Emissions testing</h3>
+            <p>Plate renewal coming up? We handle the emissions test right here on Big Bend.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Exhaust — stock &amp; custom</h3>
+            <p>Mufflers, pipes, and custom exhaust work. Quiet it down or wake it up, your call.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Oil changes &amp; maintenance</h3>
+            <p>Oil, filters, fluids, belts — the boring stuff that keeps you out of the expensive stuff.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>Diagnostics</h3>
+            <p>Check-engine lights, strange noises, mystery drips. We find the actual problem before we quote you.</p>
+          </div>
+        </div>
+        <div class="svc reveal">
+          <span class="svc-box" aria-hidden="true">✓</span>
+          <div>
+            <h3>General mechanical repair</h3>
+            <p>Steering, suspension, cooling, electrical — if it bolts to the car, odds are we've fixed one.</p>
+          </div>
+        </div>
+      </div>
+      <p class="svc-note reveal">Not sure it's on the list? Call <a href="tel:+13146476701">(314) 647-6701</a> and ask. Worst case, we'll point you to someone good.</p>
+    </div>
+  </section>
+
+  <!-- The receipt -->
+  <section class="section receipt-band" aria-labelledby="receipt-title">
+    <div class="wrap">
+      <div class="receipt-cols">
+        <div class="receipt-copy">
+          <p class="sec-label reveal">The paperwork</p>
+          <h2 class="sec-title reveal" id="receipt-title">The estimate is the price</h2>
+          <p class="reveal">One customer came in for an oil change, a safety &amp; emissions inspection, and rear brakes. The bill was <strong>$214</strong> — well under what they'd been quoted elsewhere. They wrote a review about it, which is the only reason we're bragging.</p>
+          <p class="reveal">Another came in for a new headlight. It was just loose. <strong>We pushed it back in and didn't charge them.</strong> You don't build thirty-year customers by inventing work.</p>
+          <p class="attrib reveal">Both stories from public customer reviews.</p>
+        </div>
+        <div class="receipt reveal" role="img" aria-label="A shop receipt itemizing an oil change, safety and emissions inspection, and rear brakes for a total of 214 dollars, stamped 'no surprises'.">
+          <div class="receipt-head">
+            <p class="r-name">CLAUDE'S AUTO SERVICES</p>
+            <p class="r-meta">2930 S BIG BEND BLVD &middot; ST. LOUIS MO<br>TEL (314) 647-6701</p>
+          </div>
+          <table aria-hidden="true">
+            <tr><td>OIL CHANGE</td><td class="dots"></td><td>✓</td></tr>
+            <tr><td>SAFETY + EMISSIONS</td><td class="dots"></td><td>✓</td></tr>
+            <tr><td>REAR BRAKES</td><td class="dots"></td><td>✓</td></tr>
+            <tr class="total"><td>TOTAL</td><td></td><td>$214.00</td></tr>
+          </table>
+          <p class="r-foot">THANK YOU — SEE YOU NEXT TIME<br>* CUSTOMER COPY *</p>
+          <span class="stamp" id="stamp" aria-hidden="true">No surprises</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section section-alt" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <p class="sec-label reveal">Word of mouth, in writing</p>
+      <h2 class="sec-title reveal" id="reviews-title">Ask the neighborhood</h2>
+      <div class="rating-line reveal">
+        <span class="rating-big">4.8</span>
+        <span class="rating-detail"><span class="stars" aria-hidden="true">★★★★★</span>from roughly 200 Google reviews — plus more on Yelp, Nextdoor, and the BBB</span>
+      </div>
+
+      <div class="quotes">
+        <figure class="quote reveal">
+          <blockquote>They've always been fair in their pricing, honest in their evaluations, and do only what needs to be done.</blockquote>
+          <cite>— Customer review, Yelp</cite>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>A long-time customer — over 30 years — and I wouldn't take my cars anywhere else.</blockquote>
+          <cite>— Customer review, Google</cite>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>My headlight was just loose and didn't need a new one. They pushed it back in place and didn't charge me.</blockquote>
+          <cite>— Customer review, Google</cite>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>An honest mechanic who doesn't overcharge. He'll try to save you the money.</blockquote>
+          <cite>— Customer review, Google</cite>
+        </figure>
+      </div>
+
+      <div class="stickers reveal">
+        <p class="stickers-label">When neighbors on Nextdoor ask for an honest mechanic, this shop keeps coming up. Named a <strong>Nextdoor Neighborhood Favorite</strong> five times:</p>
+        <ul class="sticker-row">
+          <li class="sticker" style="--tilt:-3deg"><span class="yr">'17</span><span class="lbl">Neighborhood Favorite</span></li>
+          <li class="sticker" style="--tilt:2deg"><span class="yr">'19</span><span class="lbl">Neighborhood Favorite</span></li>
+          <li class="sticker" style="--tilt:-2deg"><span class="yr">'20</span><span class="lbl">Neighborhood Favorite</span></li>
+          <li class="sticker" style="--tilt:3deg"><span class="yr">'22</span><span class="lbl">Neighborhood Favorite</span></li>
+          <li class="sticker" style="--tilt:-1deg"><span class="yr">'23</span><span class="lbl">Neighborhood Favorite</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- The shop -->
+  <section class="section" id="shop" aria-labelledby="shop-title">
+    <div class="wrap">
+      <div class="shop-cols">
+        <div class="shop-copy">
+          <p class="sec-label reveal">The shop</p>
+          <h2 class="sec-title reveal" id="shop-title">A one-owner shop on Big Bend</h2>
+          <p class="reveal">Claude's sits on South Big Bend Boulevard where Maplewood meets St. Louis — the kind of shop people find because a neighbor told them to. Claude Davis runs it, answers for the work, and has customers who've been handing him their keys for three decades.</p>
+          <p class="reveal">There's no service advisor working a commission and no menu of things your car "really should have." You get a straight diagnosis, a fair number, and the work done right. If something doesn't need fixing, you'll hear that too — it's the cheaper kind of honesty, and it's why people keep coming back.</p>
+        </div>
+        <div class="plate reveal">
+          <h3>Good to know</h3>
+          <ul>
+            <li><span class="tick">✓</span> Independent, owner-run shop — you talk to the person responsible</li>
+            <li><span class="tick">✓</span> Official Missouri safety &amp; emissions inspection work</li>
+            <li><span class="tick">✓</span> Motorcycle safety inspections too</li>
+            <li><span class="tick">✓</span> Estimates before work, not after</li>
+            <li><span class="tick">✓</span> Weekdays 8–5 — call ahead and we'll have a bay ready</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit -->
+  <section class="section section-alt" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <p class="sec-label reveal">Find the shop</p>
+      <h2 class="sec-title reveal" id="visit-title">Come by, or call first</h2>
+      <p class="sec-intro reveal">We're on the west side of South Big Bend Boulevard, a few blocks south of Manchester Road — minutes from Maplewood, Richmond Heights, Clayton, and the Hill.</p>
+
+      <div class="visit-cols">
+        <div class="map-frame reveal">
+          <iframe
+            src="https://maps.google.com/maps?q=Claude%27s%20Auto%20Services%2C%202930%20S%20Big%20Bend%20Blvd%2C%20St.%20Louis%2C%20MO%2063143&z=15&output=embed"
+            title="Map showing Claude's Auto Services at 2930 S Big Bend Blvd, St. Louis, MO 63143"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-block reveal">
+            <h3>Phone</h3>
+            <a class="visit-phone" href="tel:+13146476701">(314) 647-6701</a>
+          </div>
+          <div class="visit-block reveal">
+            <h3>Address</h3>
+            <address class="visit-addr">2930 S Big Bend Blvd<br>St. Louis, MO 63143</address>
+          </div>
+          <div class="visit-block reveal">
+            <h3>Hours</h3>
+            <table class="hours">
+              <tr><td>Monday – Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr class="closed-day"><td>Saturday</td><td>Closed</td></tr>
+              <tr class="closed-day"><td>Sunday</td><td>Closed</td></tr>
+            </table>
+          </div>
+          <div class="visit-links reveal">
+            <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&query=Claude%27s+Auto+Services%2C+2930+S+Big+Bend+Blvd%2C+St.+Louis%2C+MO+63143" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn btn-ink" href="https://www.waze.com/live-map/directions/us/mo/st.-louis/claudes-auto-services?to=place.ChIJvaYPtFjK2IcRTeQrC-SrxZk" target="_blank" rel="noopener">Open in Waze</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-inner">
+      <p class="foot-name">CLAUDE'S<span>.</span></p>
+      <p>2930 S Big Bend Blvd, St. Louis, MO 63143 &nbsp;&middot;&nbsp; <a href="tel:+13146476701">(314) 647-6701</a></p>
+    </div>
+    <p class="foot-fine">© 2026 Claude's Auto Services (also listed as Claude's Auto Service). Independent auto repair, St. Louis, Missouri. Review excerpts quoted from public customer reviews on Google, Yelp, and Nextdoor.</p>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+
+  // Open/closed status, computed in the shop's timezone (America/Chicago). Mon–Fri 8:00–17:00.
+  (function () {
+    var el = document.getElementById('open-status');
+    if (!el) return;
+    try {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+      }).formatToParts(new Date());
+      var get = function (t) { var p = parts.find(function (x) { return x.type === t; }); return p ? p.value : ''; };
+      var day = get('weekday');
+      var mins = parseInt(get('hour'), 10) % 24 * 60 + parseInt(get('minute'), 10);
+      var weekday = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(day) !== -1;
+      var text;
+      if (weekday && mins >= 480 && mins < 1020) {
+        el.classList.add('open');
+        text = 'Open now · closes 5 PM';
+      } else {
+        el.classList.add('closed');
+        if (weekday && mins < 480) text = 'Closed · opens 8 AM today';
+        else if (day === 'Fri' || day === 'Sat' || day === 'Sun') text = 'Closed · opens Mon 8 AM';
+        else text = 'Closed · opens 8 AM tomorrow';
+      }
+      el.querySelector('.status-text').textContent = text;
+    } catch (e) { /* leave the static hours text in place */ }
+  })();
+
+  // Sign paint-in: split the wordmark into letters and stagger them on load.
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sign = document.getElementById('sign');
+    if (!sign || reduce) return;
+    ['row1', 'row2'].forEach(function (cls, rowIdx) {
+      var row = sign.querySelector('.' + cls);
+      if (!row) return;
+      var text = row.textContent;
+      row.textContent = '';
+      row.setAttribute('aria-label', text);
+      Array.prototype.forEach.call(text, function (ch, i) {
+        var s = document.createElement('span');
+        s.className = 'ltr';
+        s.setAttribute('aria-hidden', 'true');
+        s.textContent = ch === ' ' ? ' ' : ch;
+        s.style.setProperty('--d', (rowIdx * 350 + i * 45) + 'ms');
+        row.appendChild(s);
+      });
+    });
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { sign.classList.add('sign-on'); });
+    });
+  })();
+
+  // Scroll reveals + the stamp.
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var reveals = document.querySelectorAll('.reveal');
+    var stamp = document.getElementById('stamp');
+    if (reduce || !('IntersectionObserver' in window)) {
+      reveals.forEach(function (n) { n.classList.add('in'); });
+      if (stamp) stamp.classList.add('stamped');
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+        if (stamp && e.target.contains(stamp)) {
+          setTimeout(function () { stamp.classList.add('stamped'); }, 500);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (n) { io.observe(n); });
+  })();
+</script>
+</body>
+</html>
