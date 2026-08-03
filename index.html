@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billy's Foreign Auto Repair — Honest Import Repair in Alief, Houston TX</title>
+<meta name="description" content="Billy's Foreign Auto Repair, 11611 Bissonnet St, Houston, TX 77099. ASE-certified import repair — engine, brakes, suspension, radiator, tires — with same-day turnaround and a 5.0-star Google rating. Call (281) 498-3997.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Billy's Foreign Auto Repair",
+  "telephone": "+1-281-498-3997",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "11611 Bissonnet St",
+    "addressLocality": "Houston",
+    "addressRegion": "TX",
+    "postalCode": "77099",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "11:00" }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "60" },
+  "priceRange": "$$"
+}
+</script>
+<style>
+:root {
+  --ink: #20242b;
+  --ink-soft: #343a44;
+  --steel: #5d6672;
+  --concrete: #edebe4;
+  --concrete-deep: #e2dfd5;
+  --paper: #f8f6ee;
+  --paper-line: #d8d3c2;
+  --red: #b0271f;
+  --red-deep: #8e1f19;
+  --yellow: #e3a320;
+  --white: #fdfcf9;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sign: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --mono: "IBM Plex Mono", "Courier New", monospace;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--serif);
+  color: var(--ink);
+  background: var(--concrete);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  background: var(--ink);
+  color: var(--concrete);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+.topbar .wrap {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px; padding-top: 8px; padding-bottom: 8px;
+}
+.topbar a { text-decoration: none; }
+.topbar a:hover { color: var(--yellow); }
+.status-dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--steel); margin-right: 6px; vertical-align: 1px;
+}
+.status-dot.open { background: #4caf50; }
+.status-dot.closed { background: var(--red); }
+.topbar .addr { display: none; }
+@media (min-width: 720px) { .topbar .addr { display: inline; } }
+
+/* ---------- header ---------- */
+header.site {
+  background: var(--white);
+  border-bottom: 4px solid var(--red);
+}
+header.site .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap;
+}
+.logo { text-decoration: none; line-height: 1; }
+.logo .logo-top {
+  font-family: var(--sign); font-weight: 700; font-size: 30px;
+  text-transform: uppercase; letter-spacing: 0.015em; color: var(--red);
+  display: block;
+}
+.logo .logo-sub {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.24em;
+  text-transform: uppercase; color: var(--steel); display: block; margin-top: 4px;
+}
+nav.main { display: flex; gap: 4px; flex-wrap: wrap; }
+nav.main a {
+  font-family: var(--sign); font-weight: 600; font-size: 17px;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  text-decoration: none; color: var(--ink-soft);
+  padding: 8px 12px;
+}
+nav.main a:hover { color: var(--red); }
+.call-btn {
+  font-family: var(--sign); font-weight: 700; font-size: 18px;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  background: var(--red); color: var(--white) !important;
+  padding: 10px 18px 11px; text-decoration: none;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  display: inline-block;
+}
+.call-btn:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--ink); color: var(--white); }
+.call-btn.ghost {
+  background: transparent; color: var(--ink) !important;
+  border: 2px solid var(--ink); box-shadow: none;
+}
+.call-btn.ghost:hover { background: var(--ink); color: var(--concrete) !important; transform: none; }
+
+/* ---------- hero ---------- */
+.hero {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 118px, rgba(32,36,43,0.028) 118px 120px),
+    linear-gradient(180deg, var(--concrete) 0%, var(--concrete-deep) 100%);
+  overflow: hidden;
+}
+.hero .wrap {
+  display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px;
+  padding-top: 72px; padding-bottom: 80px; align-items: center;
+}
+@media (max-width: 880px) {
+  .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 56px; }
+}
+.eyebrow {
+  font-family: var(--mono); font-size: 13px; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--red); font-weight: 600;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: var(--sign); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(52px, 8vw, 96px); line-height: 0.92; letter-spacing: 0.005em;
+  color: var(--ink);
+}
+.hero h1 .accent { color: var(--red); }
+.hero .lede {
+  margin-top: 24px; max-width: 54ch; font-size: 18px; color: var(--ink-soft);
+}
+.hero .lede strong { font-weight: 600; }
+.hero-ctas { margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+/* the work-order ticket — signature element */
+.ticket {
+  background: var(--paper);
+  border: 1px solid var(--paper-line);
+  box-shadow: 0 14px 34px rgba(32,36,43,0.18);
+  transform: rotate(1.6deg);
+  position: relative;
+  font-family: var(--mono);
+  max-width: 400px;
+  justify-self: end;
+  width: 100%;
+}
+@media (max-width: 880px) { .ticket { justify-self: start; transform: rotate(1deg); } }
+.ticket::before {
+  /* perforated top edge */
+  content: ""; position: absolute; top: -7px; left: 0; right: 0; height: 7px;
+  background-image: radial-gradient(circle at 7px 0, transparent 5px, var(--paper) 5.5px);
+  background-size: 16px 7px; background-repeat: repeat-x;
+}
+.ticket-head {
+  border-bottom: 2px solid var(--ink);
+  padding: 18px 22px 12px;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+}
+.ticket-head .t-name {
+  font-family: var(--sign); font-weight: 700; font-size: 21px;
+  text-transform: uppercase; letter-spacing: 0.02em;
+}
+.ticket-head .t-no { font-size: 11px; color: var(--steel); }
+.ticket-body { padding: 16px 22px 72px; font-size: 13px; }
+.ticket-row {
+  display: flex; justify-content: space-between; gap: 12px;
+  padding: 7px 0; border-bottom: 1px dashed var(--paper-line);
+}
+.ticket-row:last-child { border-bottom: 0; }
+.ticket-row .k { color: var(--steel); }
+.ticket-row .v { font-weight: 600; text-align: right; }
+.stamp {
+  position: absolute; right: 18px; bottom: 12px;
+  font-family: var(--sign); font-weight: 700; text-transform: uppercase;
+  font-size: 22px; letter-spacing: 0.08em; line-height: 1.1;
+  color: var(--red); border: 3px solid var(--red);
+  padding: 6px 12px; transform: rotate(-9deg);
+  opacity: 0.85; text-align: center;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9 0.1'/%3E%3C/filter%3E%3Crect width='120' height='120' fill='white' filter='url(%23n)'/%3E%3C/svg%3E");
+  mask-size: 120px 120px;
+}
+.stamp small { display: block; font-size: 11px; letter-spacing: 0.2em; }
+
+/* ---------- trust band ---------- */
+.trust { background: var(--ink); color: var(--concrete); }
+.trust .wrap {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px;
+  padding-top: 26px; padding-bottom: 26px;
+}
+.trust .item { display: flex; flex-direction: column; min-width: 120px; }
+.trust .big {
+  font-family: var(--sign); font-weight: 700; font-size: 34px; line-height: 1;
+  text-transform: uppercase; color: var(--white);
+}
+.trust .big .star { color: var(--yellow); }
+.trust .small {
+  font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #9aa3ae; margin-top: 6px;
+}
+
+/* ---------- shared section chrome ---------- */
+section { padding: 84px 0; }
+@media (max-width: 720px) { section { padding: 60px 0; } }
+.sec-head { margin-bottom: 44px; max-width: 720px; }
+.sec-head h2 {
+  font-family: var(--sign); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(36px, 5vw, 56px); line-height: 0.95; color: var(--ink);
+}
+.sec-head p { margin-top: 14px; color: var(--ink-soft); font-size: 17.5px; }
+
+/* ---------- service board ---------- */
+#services { background: var(--white); border-top: 1px solid var(--concrete-deep); }
+.board { border-top: 2px solid var(--ink); }
+.board-row {
+  display: grid; grid-template-columns: 56px 1fr 1.15fr; gap: 20px;
+  padding: 20px 4px; border-bottom: 1px solid var(--concrete-deep);
+  align-items: baseline;
+}
+@media (max-width: 720px) {
+  .board-row { grid-template-columns: 40px 1fr; }
+  .board-row .desc { grid-column: 2; }
+}
+.board-row .tick {
+  font-family: var(--mono); font-size: 15px; color: var(--red); font-weight: 600;
+}
+.board-row h3 {
+  font-family: var(--sign); font-weight: 600; font-size: 24px;
+  text-transform: uppercase; letter-spacing: 0.03em;
+}
+.board-row .desc { color: var(--steel); font-size: 15.5px; }
+.board-note {
+  margin-top: 26px; font-family: var(--mono); font-size: 13px; color: var(--steel);
+  border-left: 3px solid var(--yellow); padding: 6px 0 6px 16px;
+}
+.board-note strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- makes ---------- */
+#makes { background: var(--concrete); padding-top: 60px; padding-bottom: 60px; }
+.makes-label {
+  font-family: var(--mono); font-size: 12px; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--steel); margin-bottom: 20px;
+}
+.makes-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.make {
+  font-family: var(--sign); font-weight: 600; font-size: 19px;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  border: 1.5px solid var(--ink-soft); color: var(--ink-soft);
+  padding: 6px 16px 7px; background: transparent;
+}
+.make.hot { border-color: var(--red); color: var(--red); }
+
+/* ---------- about billy ---------- */
+#billy { background: var(--white); }
+#billy .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+@media (max-width: 880px) { #billy .wrap { grid-template-columns: 1fr; } }
+#billy .sec-head { margin-bottom: 24px; }
+#billy .story p + p { margin-top: 18px; }
+#billy .story { color: var(--ink-soft); }
+.pull {
+  border-top: 2px solid var(--ink); padding-top: 28px;
+}
+.pull blockquote {
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(24px, 3vw, 32px); line-height: 1.3; color: var(--ink);
+}
+.pull blockquote::before { content: "\201C"; color: var(--red); }
+.pull blockquote::after { content: "\201D"; color: var(--red); }
+.pull cite {
+  display: block; margin-top: 18px; font-family: var(--mono); font-style: normal;
+  font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--steel);
+}
+.bay-strip {
+  margin-top: 36px; display: flex; gap: 6px; height: 88px;
+}
+.bay-strip span {
+  flex: 1; background: repeating-linear-gradient(180deg, var(--concrete-deep) 0 10px, var(--concrete) 10px 14px);
+  border: 1px solid var(--paper-line); border-bottom: 4px solid var(--ink);
+}
+
+/* ---------- reviews as tickets ---------- */
+#reviews { background: var(--concrete); }
+.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+@media (max-width: 880px) { .review-grid { grid-template-columns: 1fr; max-width: 480px; } }
+.review-ticket {
+  background: var(--paper); border: 1px solid var(--paper-line);
+  box-shadow: 0 8px 20px rgba(32,36,43,0.1);
+  padding: 26px 26px 22px; position: relative;
+}
+.review-ticket:nth-child(1) { transform: rotate(-0.7deg); }
+.review-ticket:nth-child(2) { transform: rotate(0.5deg); }
+.review-ticket:nth-child(3) { transform: rotate(-0.4deg); }
+.review-ticket .stars {
+  font-family: var(--mono); color: var(--yellow); letter-spacing: 0.18em;
+  font-size: 15px; margin-bottom: 14px;
+}
+.review-ticket p { font-size: 16px; line-height: 1.55; color: var(--ink-soft); }
+.review-ticket footer {
+  margin-top: 18px; padding-top: 12px; border-top: 1px dashed var(--paper-line);
+  font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--steel);
+}
+.reviews-more {
+  margin-top: 34px; font-family: var(--mono); font-size: 13.5px; color: var(--steel);
+}
+.reviews-more a { color: var(--red); font-weight: 600; }
+
+/* ---------- visit ---------- */
+#visit { background: var(--ink); color: var(--concrete); }
+#visit .sec-head h2 { color: var(--white); }
+#visit .sec-head p { color: #aeb6c0; }
+#visit .wrap-grid {
+  display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: start;
+}
+@media (max-width: 880px) { #visit .wrap-grid { grid-template-columns: 1fr; } }
+.hours-table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 14px; }
+.hours-table td {
+  padding: 11px 4px; border-bottom: 1px solid #39404b;
+}
+.hours-table td:last-child { text-align: right; font-weight: 600; color: var(--white); }
+.hours-table tr.today td { color: var(--yellow); }
+.hours-table tr.today td:last-child { color: var(--yellow); }
+.hours-table tr.closed-day td:last-child { color: var(--red); font-weight: 600; }
+.visit-meta { margin-top: 30px; font-family: var(--mono); font-size: 13.5px; line-height: 2; }
+.visit-meta a { color: var(--yellow); }
+.visit-ctas { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+.visit-ctas .call-btn.ghost { border-color: var(--concrete); color: var(--concrete) !important; }
+.visit-ctas .call-btn.ghost:hover { background: var(--concrete); color: var(--ink) !important; }
+.map-frame {
+  border: 4px solid var(--white); width: 100%; height: 420px; display: block;
+  filter: grayscale(0.25) contrast(1.02);
+}
+.map-caption {
+  font-family: var(--mono); font-size: 12px; color: #9aa3ae; margin-top: 12px;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- footer ---------- */
+footer.site {
+  background: var(--ink); color: #8b939e; border-top: 1px solid #39404b;
+  font-family: var(--mono); font-size: 12px; letter-spacing: 0.03em;
+}
+footer.site .wrap {
+  padding-top: 28px; padding-bottom: 34px;
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+footer.site a { color: #aeb6c0; }
+
+/* ---------- reveal motion (hidden state only when JS is running) ---------- */
+html.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+html.js .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html.js .reveal { opacity: 1; transform: none; transition: none; }
+  .call-btn { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="status-dot" id="statusDot"></span><span id="statusText">Mon–Fri 8–5 · Sat 8–11</span></span>
+    <span class="addr">11611 Bissonnet St, Houston, TX 77099</span>
+    <a href="tel:+12814983997">(281) 498-3997</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Billy's Foreign Auto Repair — home">
+      <span class="logo-top">Billy's Foreign Auto Repair</span>
+      <span class="logo-sub">Alief · Southwest Houston · Est. shop on Bissonnet</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#billy">The Shop</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="call-btn" href="tel:+12814983997">Call Billy</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Import &amp; foreign car specialists — 15+ years on Bissonnet</p>
+        <h1>Honest work.<br>Fair price.<br><span class="accent">Same day.</span></h1>
+        <p class="lede">
+          Billy's is the kind of shop Houston runs on: one owner, one promise.
+          <strong>Guillermo "Billy" Urquiza</strong> looks at your car himself, tells you
+          exactly what's wrong in plain language, and only takes the job if he knows he
+          can fix it right. Most repairs roll out the same day they roll in.
+        </p>
+        <div class="hero-ctas">
+          <a class="call-btn" href="tel:+12814983997">(281) 498-3997</a>
+          <a class="call-btn ghost" href="#visit">Get directions</a>
+        </div>
+      </div>
+
+      <aside class="ticket" aria-label="Sample service ticket">
+        <div class="ticket-head">
+          <span class="t-name">Service Order</span>
+          <span class="t-no">Nº 77099-B</span>
+        </div>
+        <div class="ticket-body">
+          <div class="ticket-row"><span class="k">Shop</span><span class="v">Billy's Foreign Auto</span></div>
+          <div class="ticket-row"><span class="k">Location</span><span class="v">11611 Bissonnet St</span></div>
+          <div class="ticket-row"><span class="k">Google rating</span><span class="v">5.0 ★ · 60+ reviews</span></div>
+          <div class="ticket-row"><span class="k">Certification</span><span class="v">ASE Certified</span></div>
+          <div class="ticket-row"><span class="k">Estimate</span><span class="v">Explained up front</span></div>
+          <div class="ticket-row"><span class="k">Turnaround</span><span class="v">Usually same day</span></div>
+          <div class="ticket-row"><span class="k">Surprises</span><span class="v">None</span></div>
+        </div>
+        <div class="stamp" aria-hidden="true">Approved<small>by Billy</small></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="trust" role="region" aria-label="Shop credentials">
+    <div class="wrap">
+      <div class="item"><span class="big">5.0 <span class="star">★</span></span><span class="small">Google rating</span></div>
+      <div class="item"><span class="big">60+</span><span class="small">Google reviews</span></div>
+      <div class="item"><span class="big">ASE</span><span class="small">Certified shop</span></div>
+      <div class="item"><span class="big">15+ yrs</span><span class="small">On Bissonnet St</span></div>
+      <div class="item"><span class="big">Same day</span><span class="small">Typical turnaround</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>The service board</h2>
+        <p>From an oil change to a full engine job — if it's on the board, Billy's crew
+        does it in-house, explains it before the work starts, and prices it fair.</p>
+      </div>
+      <div class="board reveal">
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Engine diagnostics &amp; repair</h3>
+          <p class="desc">Check-engine lights, rough idle, no-starts — traced to the actual cause, from sensors to full engine work.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Brakes</h3>
+          <p class="desc">Pads, rotors, calipers, and lines. Done the day you drop it off, in almost every case.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Steering &amp; suspension</h3>
+          <p class="desc">Struts, shocks, tie rods, alignments-prep — the fix for Houston potholes and that pull to one side.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Radiator &amp; cooling system</h3>
+          <p class="desc">Radiators, hoses, water pumps, thermostats. Overheating is not optional to fix in a Houston summer.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Tune-ups, oil &amp; scheduled maintenance</h3>
+          <p class="desc">Factory-schedule maintenance that keeps your import out of the dealership — at a neighborhood price.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Tires</h3>
+          <p class="desc">A wide selection of tires, mounted and ready, matched to your car and your budget.</p>
+        </div>
+        <div class="board-row">
+          <span class="tick" aria-hidden="true">[x]</span>
+          <h3>Flood &amp; storm recovery</h3>
+          <p class="desc">This is Houston — water happens. Billy has brought flooded cars, including a customer's Mercedes, back to life.</p>
+        </div>
+      </div>
+      <p class="board-note"><strong>Stuck somewhere?</strong> Customers regularly credit Billy's with
+      tow-in help and pick-up &amp; delivery when a car can't make it in on its own. Call the shop and ask.</p>
+    </div>
+  </section>
+
+  <div id="makes">
+    <div class="wrap reveal">
+      <p class="makes-label">Imports we see every week on the lot</p>
+      <div class="makes-row">
+        <span class="make hot">Toyota</span>
+        <span class="make hot">Honda</span>
+        <span class="make hot">Lexus</span>
+        <span class="make hot">Mercedes-Benz</span>
+        <span class="make">Nissan</span>
+        <span class="make">Acura</span>
+        <span class="make">Hyundai</span>
+        <span class="make">Kia</span>
+        <span class="make">Mazda</span>
+        <span class="make">BMW</span>
+        <span class="make">Volkswagen</span>
+        <span class="make">Subaru</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="billy">
+    <div class="wrap">
+      <div>
+        <div class="sec-head reveal">
+          <h2>The man behind the counter</h2>
+        </div>
+        <div class="story reveal">
+          <p>
+            Everybody on this stretch of Bissonnet calls him <strong>Mr. Billy</strong>.
+            Guillermo Urquiza has run this shop in Alief for more than fifteen years,
+            long enough that the customers who first came in with a rattling Corolla now
+            bring in their kids' cars too.
+          </p>
+          <p>
+            The way he works hasn't changed: he looks at the car, finds the real problem,
+            and walks you through it before a wrench is lifted. If it's a job he can't do
+            right, he says so — reviewers point out that he only takes on work he knows he
+            can fix. And because the shop is small and focused, most cars are diagnosed,
+            repaired, and back on the road the same day.
+          </p>
+          <p>
+            No service-writer upsell, no mystery line items. Just a mechanic, his bays,
+            and a sign out front that means what it says.
+          </p>
+        </div>
+        <div class="bay-strip" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div class="pull reveal">
+        <blockquote>Mr. Billy is without question one of the most decent men I have met in my lifetime.</blockquote>
+        <cite>— Longtime customer, Google review</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Signed off by the neighborhood</h2>
+        <p>A 5.0-star average doesn't happen by accident. Here's what drivers across
+        southwest Houston keep writing about the shop.</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-ticket reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"He's professional, kind &amp; honest about the work he provides. To top it
+          off, he's not greedy — very reasonable!"</p>
+          <footer>Google review · Houston, TX</footer>
+        </article>
+        <article class="review-ticket reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"I have been coming to Billy for years already. I stand by his work. He is
+          honest and only works on things he knows he can fix."</p>
+          <footer>Yelp review · Repeat customer</footer>
+        </article>
+        <article class="review-ticket reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Superior workmanship with fast turnaround — they even helped with pick-up
+          and delivery when my car couldn't get there on its own."</p>
+          <footer>Customer review · Alief</footer>
+        </article>
+      </div>
+      <p class="reviews-more reveal">Read all 60+ reviews on
+        <a href="https://www.google.com/maps/search/Billy's+Foreign+Auto+Repair+11611+Bissonnet+St+Houston+TX+77099" rel="noopener">Google Maps</a> ·
+        <a href="https://www.yelp.com/biz/billys-auto-repair-houston" rel="noopener">Yelp</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Come by the shop</h2>
+        <p>On Bissonnet Street in Alief, southwest Houston — pull straight into the lot.
+        No appointment needed for an estimate; mornings are the quietest.</p>
+      </div>
+      <div class="wrap-grid">
+        <div class="reveal">
+          <table class="hours-table" id="hoursTable">
+            <tbody>
+              <tr data-day="1"><td>Monday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td>8:00 AM – 11:00 AM</td></tr>
+              <tr data-day="0" class="closed-day"><td>Sunday</td><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <div class="visit-meta">
+            <div>11611 Bissonnet St<br>Houston, TX 77099</div>
+            <div><a href="tel:+12814983997">(281) 498-3997</a></div>
+          </div>
+          <div class="visit-ctas">
+            <a class="call-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Billy's+Foreign+Auto+Repair,+11611+Bissonnet+St,+Houston,+TX+77099" rel="noopener">Directions</a>
+            <a class="call-btn ghost" href="tel:+12814983997">Call first</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Map to Billy's Foreign Auto Repair, 11611 Bissonnet St, Houston TX"
+            src="https://maps.google.com/maps?q=Billy%27s%20Foreign%20Auto%20Repair%2C%2011611%20Bissonnet%20St%2C%20Houston%2C%20TX%2077099&amp;z=15&amp;output=embed">
+          </iframe>
+          <p class="map-caption">In the commercial strip at 11611–11619 Bissonnet, between Wilcrest Dr and Kirkwood Rd.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>Billy's Foreign Auto Repair · 11611 Bissonnet St, Houston, TX 77099</span>
+    <span><a href="tel:+12814983997">(281) 498-3997</a> · Mon–Fri 8–5 · Sat 8–11</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add("js");
+
+  /* Open/closed status on Houston time */
+  var now = new Date();
+  var houston;
+  try {
+    houston = new Date(now.toLocaleString("en-US", { timeZone: "America/Chicago" }));
+  } catch (e) {
+    houston = now;
+  }
+  var day = houston.getDay();
+  var mins = houston.getHours() * 60 + houston.getMinutes();
+  var open = false;
+  if (day >= 1 && day <= 5) open = mins >= 480 && mins < 1020;   /* 8:00–17:00 */
+  else if (day === 6) open = mins >= 480 && mins < 660;          /* 8:00–11:00 */
+
+  var dot = document.getElementById("statusDot");
+  var text = document.getElementById("statusText");
+  if (dot && text) {
+    dot.classList.add(open ? "open" : "closed");
+    text.textContent = open ? "Open now — closes " + (day === 6 ? "11:00 AM" : "5:00 PM")
+                            : "Closed now — Mon–Fri 8–5, Sat 8–11";
+  }
+
+  /* Highlight today's row in the hours table */
+  var row = document.querySelector('#hoursTable tr[data-day="' + day + '"]');
+  if (row) row.classList.add("today");
+
+  /* Scroll reveal, skipped for reduced motion */
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var targets = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    targets.forEach(function (t) { t.classList.add("in"); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach(function (t) { io.observe(t); });
+})();
+</script>
+
+</body>
+</html>
