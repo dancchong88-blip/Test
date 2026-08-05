@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Automatic Gate Systems, Inc.",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 267-7778",
+    "phone_norm": "6022677778",
+    "owner": null
+  },
+  "digital": {
+    "domain": "automaticgatesystems.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 64,
+      "overall": 77.6,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 36,
+    "employees": 15,
+    "source_url": "https://automaticgatesystems.com",
+    "notes": "Own site (family-owned since 1990); Procore (10-50 employees, 58 projects); BBB accredited"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 738,
+    "source_rank": 734,
+    "list": "curated-trades"
+  },
+  "slug": "automatic-gate-systems-inc-phoenix",
+  "id": "4eb72e49c222",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

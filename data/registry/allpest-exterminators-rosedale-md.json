@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "AllPest Exterminators",
+    "trade_label": "Pest Control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Rosedale, MD",
+    "phone": "(443) 271-0073",
+    "phone_norm": "4432710073",
+    "owner": null
+  },
+  "digital": {
+    "domain": "allpest.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Very basic dated template site; no online quote/booking",
+    "activity": "Site live with current service pages (opened 2025)",
+    "cash_flow": "45",
+    "verification": "NOT VERIFIED (MD SDAT not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed MD pest control License No. 26036 (MD)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://allpest.com/index.html",
+    "notes": "50+ years team experience; veteran-owned"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 485,
+    "source_rank": 481,
+    "list": "contractor-leads"
+  },
+  "slug": "allpest-exterminators-rosedale-md",
+  "id": "832d58eb45a9",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

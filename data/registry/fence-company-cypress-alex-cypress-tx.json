@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Fence Company Cypress (Alex)",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Cypress, TX",
+    "phone": "(832) 843-1558",
+    "phone_norm": "8328431558",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 90.2,
+      "outreach_priority": 94.6
+    }
+  },
+  "evidence": {
+    "need": "Houzz-only presence",
+    "activity": "5.0 Houzz profile with current review (\"Mr. Alex and the crew\")",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no fence license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.houzz.com/pro/alex-b68",
+    "notes": "Small crew, perfect rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 77,
+    "source_rank": 73,
+    "list": "contractor-leads"
+  },
+  "slug": "fence-company-cypress-alex-cypress-tx",
+  "id": "69e0c844aa3b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

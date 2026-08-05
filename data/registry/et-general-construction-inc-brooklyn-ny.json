@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "ET General Construction Inc.",
+    "trade_label": "General Contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn, NY",
+    "phone": "(718) 360-5053",
+    "phone_norm": "7183605053",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.1,
+      "outreach_priority": 94.9
+    }
+  },
+  "evidence": {
+    "need": "Houzz-only presence, no website shown on profile",
+    "activity": "Houzz profile active with 4.8 rating (26 reviews)",
+    "cash_flow": "100",
+    "verification": "Inc.; NY DOS status not independently verified",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NYC DCWP # NOT FOUND (Growcycle profile says \"licensed contractors\"; no number)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.houzz.com/professionals/general-contractors/et-general-construction-inc-pfvwus-pf~564962783",
+    "notes": "26 Houzz reviews, 4.8 rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 38,
+    "source_rank": 34,
+    "list": "contractor-leads"
+  },
+  "slug": "et-general-construction-inc-brooklyn-ny",
+  "id": "e82b93c95eb0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

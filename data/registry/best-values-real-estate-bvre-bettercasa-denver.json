@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Best Values Real Estate (BVRE/BetterCasa)",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": "720-568-9831",
+    "phone_norm": "7205689831",
+    "owner": "Boris Klein"
+  },
+  "digital": {
+    "domain": "bettercasa.propertyware.com (placeholder; migrating)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 43,
+      "overall": 90.8,
+      "outreach_priority": 89.3
+    }
+  },
+  "evidence": {
+    "need": "bettercasa.propertyware.com: 'Family owned since 1979... Real Estate & Property Management'; BBB profile (Denver) confirms",
+    "activity": "ACTIVE: live Propertyware tenant portal; current rental listings",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1979",
+    "years": 46,
+    "employees": 10,
+    "source_url": "https://bettercasa.propertyware.com",
+    "notes": "Operating; placeholder/under-maintenance web presence; excellent digital-weak fit"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 90,
+    "source_rank": 86,
+    "list": "curated-trades"
+  },
+  "slug": "best-values-real-estate-bvre-bettercasa-denver",
+  "id": "7d15497d45aa",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

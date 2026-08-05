@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "AAA Heating & Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Kent",
+    "phone": "253-854-9222",
+    "phone_norm": "2538549222",
+    "owner": "Shaun Carwright (President)"
+  },
+  "digital": {
+    "domain": "aaaheatingandair.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 84,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Dated website; phone quote focus",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 37,
+    "employees": 8,
+    "source_url": "https://aaaheatingandair.com",
+    "notes": "BBB business profile (President Shaun Carwright); aaaheatingandair.com (since 1989); Yelp"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 574,
+    "source_rank": 570,
+    "list": "curated-trades"
+  },
+  "slug": "aaa-heating-air-conditioning-kent",
+  "id": "c66db506c6f8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

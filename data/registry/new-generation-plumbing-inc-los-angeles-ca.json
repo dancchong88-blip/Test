@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "New Generation Plumbing Inc.",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Los Angeles, CA",
+    "phone": "(323) 274-4863",
+    "phone_norm": "3232744863",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.6,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "No website surfaced; found via Nextdoor word-of-mouth only",
+    "activity": "Recommended in Nextdoor Burbank thread dated Apr 17, 2025 for sewer repair",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1024284 CA (C-36)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://nextdoor.com/p/jkZZsQ5rB4TM/",
+    "notes": "Handles hydro-jetting, camera inspection, hand-dig sewer repair"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 50,
+    "source_rank": 46,
+    "list": "contractor-leads"
+  },
+  "slug": "new-generation-plumbing-inc-los-angeles-ca",
+  "id": "b473f3dc4de6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

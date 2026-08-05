@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Zodiac Heating & Air Conditioning Inc",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Van Nuys",
+    "phone": "(818) 465-8943",
+    "phone_norm": "8184658943",
+    "owner": "Vic (owner)"
+  },
+  "digital": {
+    "domain": "zodiacheatingandair.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 64,
+      "overall": 84.1,
+      "outreach_priority": 92.4
+    }
+  },
+  "evidence": {
+    "need": "Dated template site; BBB + Yelp listings",
+    "activity": "ACTIVE: official site updated Dec 2025; ongoing verified reviews",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1986",
+    "years": 39,
+    "employees": 12,
+    "source_url": "https://zodiacheatingandair.com",
+    "notes": "CSLB lic #722952 (since 1986); BBB profile; Expertise SFV HVAC list"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 133,
+    "source_rank": 129,
+    "list": "curated-trades"
+  },
+  "slug": "zodiac-heating-air-conditioning-inc-van-nuys",
+  "id": "c6efa45597d9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

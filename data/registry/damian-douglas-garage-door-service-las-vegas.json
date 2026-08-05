@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Damian Douglas Garage Door Service",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas",
+    "phone": "(702) 526-3667",
+    "phone_norm": "7025263667",
+    "owner": "Damian Douglas"
+  },
+  "digital": {
+    "domain": "damiandouglasgaragedoor.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 91.6,
+      "outreach_priority": 85.1
+    }
+  },
+  "evidence": {
+    "need": "Dated template site (placeholder content), family-owned since 2007",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 27,
+    "employees": 6,
+    "source_url": "https://damiandouglasgaragedoor.com",
+    "notes": "Site fetch: placeholder-flagged template; 2011 PRLog release; YP: 27 yrs"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 175,
+    "source_rank": 171,
+    "list": "curated-trades"
+  },
+  "slug": "damian-douglas-garage-door-service-las-vegas",
+  "id": "d20147a6b83e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

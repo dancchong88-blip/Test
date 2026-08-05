@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Green Electric Inc",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Woburn",
+    "phone": "781-460-2181",
+    "phone_norm": "7814602181",
+    "owner": "Jim Green"
+  },
+  "digital": {
+    "domain": "greenelectricinc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 87.7,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Dated template site; old CMS styling, no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://greenelectricinc.com",
+    "notes": "Official site checked (greenelectricinc.com) - Jim Green 40+ yrs, Woburn"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 294,
+    "source_rank": 290,
+    "list": "curated-trades"
+  },
+  "slug": "green-electric-inc-woburn",
+  "id": "59ff9b8454c9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

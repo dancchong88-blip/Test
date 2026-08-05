@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "J&L Pool Service & Repair LLC",
+    "trade_label": "Pool services",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 717-4943",
+    "phone_norm": "6027174943",
+    "owner": "Joseph (Joe) Luchenta"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 66,
+      "need": 88,
+      "receptivity": 76,
+      "contactability": 70,
+      "capacity": 32,
+      "overall": 72.3,
+      "outreach_priority": 88.3
+    }
+  },
+  "evidence": {
+    "need": "No website; print ads only",
+    "activity": "ACTIVE: Nextdoor page live '38 years'; HomeAdvisor/Indeed reviews",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "n/a (operating since at least 2019)",
+    "years": 7,
+    "employees": 3,
+    "source_url": null,
+    "notes": "Bizapedia LLC record (agent Joseph Luchenta, 5131 N 18th St Phoenix); North Central News ads (2019)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 260,
+    "source_rank": 256,
+    "list": "curated-trades"
+  },
+  "slug": "j-l-pool-service-repair-llc-phoenix",
+  "id": "95c1c04d2af9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

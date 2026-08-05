@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "A-1 Stump Removal Service LLC",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Arvada",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Corey & Terry"
+  },
+  "digital": {
+    "domain": "a1stumpremovalservice.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 62,
+      "overall": 72.8,
+      "outreach_priority": 78.5
+    }
+  },
+  "evidence": {
+    "need": "Nextdoor business page: family-owned, third-generation stump grinding business, 40+ yrs, Denver Metro; HomeAdvisor rated (Arvada CO); HomeGuide 45+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1980",
+    "years": 46,
+    "employees": 3,
+    "source_url": "https://a1stumpremovalservice.com",
+    "notes": "Operating per Nextdoor + HomeAdvisor + own basic site; family 3rd-gen"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 460,
+    "source_rank": 456,
+    "list": "curated-trades"
+  },
+  "slug": "a-1-stump-removal-service-llc-arvada",
+  "id": "e77424721da6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

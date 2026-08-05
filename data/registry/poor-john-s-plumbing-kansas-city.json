@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Poor John's Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "816-455-5420",
+    "phone_norm": "8164555420",
+    "owner": "Daryl Welker (founder); son & nephew now run it"
+  },
+  "digital": {
+    "domain": "poorjohns.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 78,
+      "outreach_priority": 80.3
+    }
+  },
+  "evidence": {
+    "need": "Site modern but small family shop; transparent flat-rate pricing; KCMO 64119",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1988",
+    "years": 37,
+    "employees": 10,
+    "source_url": "https://poorjohns.com",
+    "notes": "Own site about page (founded 1988 by Daryl Welker); localprobook profile (family succession)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1061,
+    "source_rank": 1057,
+    "list": "curated-trades"
+  },
+  "slug": "poor-john-s-plumbing-kansas-city",
+  "id": "007a4b8e6a9a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

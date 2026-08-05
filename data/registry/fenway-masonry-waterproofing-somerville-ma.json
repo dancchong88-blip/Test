@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Fenway Masonry & Waterproofing",
+    "trade_label": "Foundation/Masonry",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Somerville, MA",
+    "phone": "(617) 333-8433",
+    "phone_norm": "6173338433",
+    "owner": "3rd-generation family"
+  },
+  "digital": {
+    "domain": "fenwaymasonry.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic template site",
+    "activity": "Site page dated 2026-02-02",
+    "cash_flow": "45",
+    "verification": "LLC per BBB",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA LICENSED claimed (\"licensed Massachusetts contractors\" per Nextdoor story); # not shown",
+    "established": null,
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://www.fenwaymasonry.com/structural-foundation-repairs",
+    "notes": "30+ years experience; voted Boston's Best Mason"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 498,
+    "source_rank": 494,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 480,
+      "name_as_listed": "Fenway Masonry & Waterproofing",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "fenway-masonry-waterproofing-somerville-ma",
+  "id": "4d32094b03ed",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

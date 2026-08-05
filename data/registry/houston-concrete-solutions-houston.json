@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Houston Concrete Solutions",
+    "trade_label": "Masonry/Concrete",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "houstonconcretesolutionstx.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 69,
+      "need": 82,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 57,
+      "overall": 66.1,
+      "outreach_priority": 76.1
+    }
+  },
+  "evidence": {
+    "need": "Dated 'Home Page' title template site; no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2009",
+    "years": 16,
+    "employees": 6,
+    "source_url": "https://houstonconcretesolutionstx.com",
+    "notes": "Official site (checked); 15 yrs family-owned stated on About"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 346,
+    "source_rank": 342,
+    "list": "curated-trades"
+  },
+  "slug": "houston-concrete-solutions-houston",
+  "id": "efeea73aa93f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

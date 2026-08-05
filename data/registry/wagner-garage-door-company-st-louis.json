@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Wagner Garage Door Company",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "636-332-8984",
+    "phone_norm": "6363328984",
+    "owner": null
+  },
+  "digital": {
+    "domain": "wagnergaragedoor.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 58,
+      "overall": 71.5,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Family-owned",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://wagnergaragedoor.com",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1113,
+    "source_rank": 1109,
+    "list": "curated-trades"
+  },
+  "slug": "wagner-garage-door-company-st-louis",
+  "id": "1acc608f746d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Morrissey Family Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Glendale",
+    "phone": "(818) 915-6630",
+    "phone_norm": "8189156630",
+    "owner": "Morrissey family"
+  },
+  "digital": {
+    "domain": "morrisseyfamilyplumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 76,
+      "contactability": 100,
+      "capacity": 55,
+      "overall": 80.8,
+      "outreach_priority": 81.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site; Yelp listing",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2016",
+    "years": 9,
+    "employees": 3,
+    "source_url": "https://morrisseyfamilyplumbing.com",
+    "notes": "CSLB lic #1054571; Glendale family plumber; Yelp reviews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 890,
+    "source_rank": 886,
+    "list": "curated-trades"
+  },
+  "slug": "morrissey-family-plumbing-glendale",
+  "id": "a91543dcde5c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

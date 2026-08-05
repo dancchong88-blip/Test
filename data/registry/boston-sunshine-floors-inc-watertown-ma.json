@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Boston Sunshine Floors Inc",
+    "trade_label": "Flooring",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Watertown, MA",
+    "phone": "(857) 302-3677",
+    "phone_norm": "8573023677",
+    "owner": null
+  },
+  "digital": {
+    "domain": "bostonsunshinefloors.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site, no online booking",
+    "activity": "Own site active with FAQ/blog",
+    "cash_flow": "100",
+    "verification": "Inc.",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "MA HIC # NOT FOUND (\"Fully insured\" per own site)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.bostonsunshinefloors.com/",
+    "notes": "Expanded team serving greater Boston"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 316,
+    "source_rank": 312,
+    "list": "contractor-leads"
+  },
+  "slug": "boston-sunshine-floors-inc-watertown-ma",
+  "id": "c63a6827ca4e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

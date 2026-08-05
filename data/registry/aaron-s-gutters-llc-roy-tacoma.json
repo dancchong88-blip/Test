@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Aaron's Gutters LLC",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Roy/Tacoma",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Ron Baker & Aaron Carver (owners)"
+  },
+  "digital": {
+    "domain": "aaronsguttersllc.com (basic wix)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 57,
+      "overall": 72.5,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "aaronsguttersllc.com: family-owned, owners Ron Baker & Aaron Carver have 20+ yrs gutter/leaf-guard experience, Graham/Tacoma/Olympia",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 21,
+    "employees": 3,
+    "source_url": "https://aaronsguttersllc.com",
+    "notes": "Family-owned, 20+ yrs experience per own basic Wix site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 463,
+    "source_rank": 459,
+    "list": "curated-trades"
+  },
+  "slug": "aaron-s-gutters-llc-roy-tacoma",
+  "id": "648a8cecc867",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

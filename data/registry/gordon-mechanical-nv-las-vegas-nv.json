@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gordon Mechanical NV",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 888-2550",
+    "phone_norm": "7028882550",
+    "owner": "Richard Gordon"
+  },
+  "digital": {
+    "domain": "gordonmechanicalnv.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; AI receptionist; lead-gen"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 86,
+      "need": 72,
+      "receptivity": 76,
+      "contactability": 100,
+      "capacity": 56,
+      "overall": 81.6,
+      "outreach_priority": 91.6
+    }
+  },
+  "evidence": {
+    "need": "Basic contractor site; commercial/light commercial focus; may lack lead capture",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ FIX",
+    "license_status": null,
+    "license_number": null,
+    "established": "2018",
+    "years": 8,
+    "employees": 8,
+    "source_url": "https://gordonmechanicalnv.com",
+    "notes": "Real small contractor; corrections: established 2018 and focus is commercial refrigeration/AC, not residential HVAC."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 153,
+    "source_rank": 149,
+    "list": "curated-trades"
+  },
+  "slug": "gordon-mechanical-nv-las-vegas-nv",
+  "id": "aec195134fb0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

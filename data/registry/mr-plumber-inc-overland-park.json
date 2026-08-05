@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Mr. Plumber Inc.",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-238-1498",
+    "phone_norm": "9132381498",
+    "owner": null
+  },
+  "digital": {
+    "domain": "mrplumberkc.net (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 60,
+      "overall": 78.8,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site; founded 1999; locally owned family-operated",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 26,
+    "employees": 8,
+    "source_url": "https://mrplumberkc.net",
+    "notes": "Own site (mrplumberkc.net — 'Founded in 1999', Overland Park KS base)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 730,
+    "source_rank": 726,
+    "list": "curated-trades"
+  },
+  "slug": "mr-plumber-inc-overland-park",
+  "id": "36b01c09ce1f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

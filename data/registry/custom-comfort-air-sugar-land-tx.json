@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Custom Comfort Air",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Sugar Land, TX",
+    "phone": "(281) 342-2512",
+    "phone_norm": "2813422512",
+    "owner": null
+  },
+  "digital": {
+    "domain": "customcomfortair.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic presence",
+    "activity": "4.9 across 79 reviews; hours posted April 2026",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (TDLR not searched)",
+    "established": "1969",
+    "years": 56,
+    "employees": 15,
+    "source_url": "https://hvac-usa.nears.me/hvac-contractor/united-states/texas/sugar-land/highly-rated-custom-comfort-air-ac-contractor-in-sugar-land-tx/",
+    "notes": "79 reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 394,
+    "source_rank": 390,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 347,
+      "name_as_listed": "Custom Comfort Air",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "custom-comfort-air-sugar-land-tx",
+  "id": "93d0c2aeedb5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

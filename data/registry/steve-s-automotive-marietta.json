@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Steve's Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Marietta",
+    "phone": "(770) 973-4678",
+    "phone_norm": "7709734678",
+    "owner": "Greg (owner, Steve's son)"
+  },
+  "digital": {
+    "domain": "stevesautomotive.net (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 84.9,
+      "outreach_priority": 91.5
+    }
+  },
+  "evidence": {
+    "need": "Basic site; 'in business since 1985, family-owned'",
+    "activity": "ACTIVE: Birdeye 4.8/166 reviews, current profile",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 41,
+    "employees": 6,
+    "source_url": "https://stevesautomotive.net",
+    "notes": "stevesautomotive.net; Nextdoor"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 127,
+    "source_rank": 123,
+    "list": "curated-trades"
+  },
+  "slug": "steve-s-automotive-marietta",
+  "id": "7cf0a2b9da2c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

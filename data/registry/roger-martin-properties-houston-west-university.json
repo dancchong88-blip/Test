@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Roger Martin Properties",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston (West University)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Roger Martin"
+  },
+  "digital": {
+    "domain": "rogermartinproperties.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 64,
+      "overall": 67.1,
+      "outreach_priority": 71
+    }
+  },
+  "evidence": {
+    "need": "Site + HAR profile + Houston Chronicle Realtor of the Week (est. 1989)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 37,
+    "employees": 15,
+    "source_url": "https://rogermartinproperties.com",
+    "notes": "Boutique independent firm; Realtor since 1974"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1039,
+    "source_rank": 1035,
+    "list": "curated-trades"
+  },
+  "slug": "roger-martin-properties-houston-west-university",
+  "id": "c8f488f9c097",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

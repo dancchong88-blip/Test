@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Curry Real Estate Services",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Curry family"
+  },
+  "digital": {
+    "domain": "curryre.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 76,
+      "overall": 71.7,
+      "outreach_priority": 72.6
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site; family-owned Northland firm since 1924",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1924",
+    "years": 101,
+    "employees": 17,
+    "source_url": "https://curryre.com",
+    "notes": "curryre.com about page"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 514,
+    "source_rank": 510,
+    "list": "curated-trades"
+  },
+  "slug": "curry-real-estate-services-kansas-city",
+  "id": "fe4f3cffd644",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

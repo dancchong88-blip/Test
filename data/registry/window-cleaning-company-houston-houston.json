@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Window Cleaning Company Houston",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "832-639-3434",
+    "phone_norm": "8326393434",
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "windowcleaningcompanyhouston.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 39,
+      "overall": 86.6,
+      "outreach_priority": 80.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site: established 1997; family owned & operated",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1997",
+    "years": 29,
+    "employees": 10,
+    "source_url": "https://windowcleaningcompanyhouston.com",
+    "notes": "Residential/commercial storefront & high-rise"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 415,
+    "source_rank": 411,
+    "list": "curated-trades"
+  },
+  "slug": "window-cleaning-company-houston-houston",
+  "id": "e27bb06d5d72",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

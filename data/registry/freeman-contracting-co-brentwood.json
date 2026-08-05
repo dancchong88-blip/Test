@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Freeman Contracting Co.",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Brentwood",
+    "phone": "314-429-5233",
+    "phone_norm": "3144295233",
+    "owner": null
+  },
+  "digital": {
+    "domain": "freemancontracting.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 73,
+      "overall": 72.3,
+      "outreach_priority": 78.3
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 1941",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1941",
+    "years": 84,
+    "employees": 12,
+    "source_url": "https://freemancontracting.com",
+    "notes": "105.7 The Point radiothon listing (checked); BBB"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1107,
+    "source_rank": 1103,
+    "list": "curated-trades"
+  },
+  "slug": "freeman-contracting-co-brentwood",
+  "id": "56c886bbf2d5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

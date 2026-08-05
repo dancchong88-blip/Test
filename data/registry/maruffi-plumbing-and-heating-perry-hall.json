@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Maruffi Plumbing and Heating",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Perry Hall",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Greg Maruffi"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 64,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 45,
+      "overall": 65.9,
+      "outreach_priority": 86.1
+    }
+  },
+  "evidence": {
+    "need": "caleffi.com case study: grandfather started 1964, 3rd-gen plumber",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1964",
+    "years": 62,
+    "employees": 8,
+    "source_url": "https://www.caleffi.com/en-us/projects/baltimore-area-contractor-protects-tenants",
+    "notes": "Trade-manufacturer case study corroborates a third-generation operating contractor."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 242,
+    "source_rank": 238,
+    "list": "curated-trades"
+  },
+  "slug": "maruffi-plumbing-and-heating-perry-hall",
+  "id": "a4bcc5217f01",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

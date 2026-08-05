@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Smart Cleaning WA",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Seattle",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "smartcleaningwa.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 73,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 40,
+      "overall": 64.5,
+      "outreach_priority": 73.1
+    }
+  },
+  "evidence": {
+    "need": "smartcleaningwa.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2001",
+    "years": 24,
+    "employees": 15,
+    "source_url": "https://smartcleaningwa.com",
+    "notes": "'Family-owned and operated business since 2001'; BBB-accredited"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1037,
+    "source_rank": 1033,
+    "list": "curated-trades"
+  },
+  "slug": "smart-cleaning-wa-seattle",
+  "id": "62248bd7243f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

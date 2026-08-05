@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Clearview Window Cleaning & Power Washing",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "South Bay (serving Gardena-Torrance-PV)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Ryan Armstrong (owner/operator)"
+  },
+  "digital": {
+    "domain": "clearviewsouthbay.com (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 36,
+      "overall": 71.5,
+      "outreach_priority": 75.5
+    }
+  },
+  "evidence": {
+    "need": "Dated site; locally owned 15+ years; owner-operated, clearviewsouthbay.com (15+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2008",
+    "years": 17,
+    "employees": 7,
+    "source_url": "https://clearviewsouthbay.com",
+    "notes": "owner Ryan Armstrong) + housecleaning page"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 504,
+    "source_rank": 500,
+    "list": "curated-trades"
+  },
+  "slug": "clearview-window-cleaning-power-washing-south-bay-serving-gardena-torr",
+  "id": "22c8e475b1e2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

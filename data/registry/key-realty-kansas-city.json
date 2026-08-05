@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Key Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "John Wheeler"
+  },
+  "digital": {
+    "domain": "keyrealtykc.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 59,
+      "overall": 70.9,
+      "outreach_priority": 72.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site; independent brokerage/PM since 2007",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2007",
+    "years": 18,
+    "employees": 10,
+    "source_url": "https://keyrealtykc.com",
+    "notes": "expertise.com KC PM list; keyrealtykc.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 516,
+    "source_rank": 512,
+    "list": "curated-trades"
+  },
+  "slug": "key-realty-kansas-city",
+  "id": "d22b850dd1be",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

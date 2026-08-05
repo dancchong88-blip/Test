@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Natarelli & Son Roofing and Gutters",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Natick",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Natarelli family"
+  },
+  "digital": {
+    "domain": "natarelliandsonroofing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 71.2,
+      "outreach_priority": 77.9
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; dated design",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://natarelliandsonroofing.com",
+    "notes": "Official site checked - family owned 30+ yrs, Natick (serves Boston metro west)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 473,
+    "source_rank": 469,
+    "list": "curated-trades"
+  },
+  "slug": "natarelli-son-roofing-and-gutters-natick",
+  "id": "c680ee97d363",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

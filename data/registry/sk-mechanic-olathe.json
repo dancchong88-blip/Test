@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "SK Mechanic",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Olathe",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "skmechanic.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 64,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 39,
+      "overall": 61,
+      "outreach_priority": 73.1
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site; family-owned Olathe shop 30+ years",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1990",
+    "years": 35,
+    "employees": 7,
+    "source_url": "https://skmechanic.com",
+    "notes": "skmechanic.com about page"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 934,
+    "source_rank": 930,
+    "list": "curated-trades"
+  },
+  "slug": "sk-mechanic-olathe",
+  "id": "44f2092d9025",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

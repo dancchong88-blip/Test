@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "FloodDry Water Damage Restoration",
+    "trade_label": "Water damage restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 404-4000",
+    "phone_norm": "4084044000",
+    "owner": null
+  },
+  "digital": {
+    "domain": "flooddrywdr.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "No online claim/booking intake",
+    "activity": "Page dated 2026-04-29; 24/7 dispatch advertised",
+    "cash_flow": "100",
+    "verification": "CA SOS: FLOODDRY WATER DAMAGE RESTORATION corp #6017693 filed 12/18/2023, status ACTIVE (agent Aleksandr Konoplianko)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND under business name",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://flooddrywdr.com/water-damage-restoration-san-jose/",
+    "notes": "Bay Area wide 24/7 restoration service"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 389,
+    "source_rank": 385,
+    "list": "contractor-leads"
+  },
+  "slug": "flooddry-water-damage-restoration-san-jose-ca",
+  "id": "d6dc4e3fcae3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

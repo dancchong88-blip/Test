@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "B&L Plumbing Service Inc.",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Raytown",
+    "phone": "816-347-2610",
+    "phone_norm": "8163472610",
+    "owner": null
+  },
+  "digital": {
+    "domain": "blplumbingserviceinc.com (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 60,
+      "overall": 78.8,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "Dated marketing site; 'family-owned... over 20 years'; phones answered by staff",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1998",
+    "years": 27,
+    "employees": 8,
+    "source_url": "https://blplumbingserviceinc.com",
+    "notes": "Own site (since 1998, Raytown MO); longstanding local listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 722,
+    "source_rank": 718,
+    "list": "curated-trades"
+  },
+  "slug": "b-l-plumbing-service-inc-raytown",
+  "id": "c5f96e038902",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

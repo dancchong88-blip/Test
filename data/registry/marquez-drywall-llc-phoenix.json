@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Marquez Drywall, LLC",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 486-0578",
+    "phone_norm": "6024860578",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 62,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 34,
+      "overall": 68.3,
+      "outreach_priority": 76.9
+    }
+  },
+  "evidence": {
+    "need": "No official site; Networx/HomeAdvisor profiles",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2013",
+    "years": 13,
+    "employees": 5,
+    "source_url": null,
+    "notes": "Networx (family-owned, 11+ yrs); HomeAdvisor; BBB; BuildZoom active AZ ROC license"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 235,
+    "source_rank": 231,
+    "list": "curated-trades"
+  },
+  "slug": "marquez-drywall-llc-phoenix",
+  "id": "477c30a65ae6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Martinez Cleaning Company Inc.",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Queens (East Elmhurst)",
+    "phone": "(718) 429-0842",
+    "phone_norm": "7184290842",
+    "owner": "Martinez family (2nd generation)"
+  },
+  "digital": {
+    "domain": "martinezcleaning.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 100,
+      "capacity": 50,
+      "overall": 82.2,
+      "outreach_priority": 79.3
+    }
+  },
+  "evidence": {
+    "need": "Official site: 'family owned and operated... celebrating our 50th year'; Blue Book profile East Elmhurst",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1975",
+    "years": 50,
+    "employees": 50,
+    "source_url": "https://martinezcleaning.com",
+    "notes": "Operating; dated website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 819,
+    "source_rank": 815,
+    "list": "curated-trades"
+  },
+  "slug": "martinez-cleaning-company-inc-queens-east-elmhurst",
+  "id": "7efcfc9c0991",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

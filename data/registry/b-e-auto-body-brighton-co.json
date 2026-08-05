@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "B & E Auto Body",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Brighton, CO",
+    "phone": "(303) 659-4788",
+    "phone_norm": "3036594788",
+    "owner": null
+  },
+  "digital": {
+    "domain": "bandeautobody.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 80,
+      "need": 62,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 64,
+      "overall": 74,
+      "outreach_priority": 77.6
+    }
+  },
+  "evidence": {
+    "need": "Family owned since 1975 but footer lacks copyright year; no online scheduling or web estimate intake — walk-in/phone only; mid-2000s design patterns",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1975",
+    "years": null,
+    "employees": null,
+    "source_url": "https://bandeautobody.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 977,
+    "source_rank": 973,
+    "list": "curated-trades"
+  },
+  "slug": "b-e-auto-body-brighton-co",
+  "id": "a1a874b713ba",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

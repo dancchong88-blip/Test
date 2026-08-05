@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "A & J Reliable, Inc.",
+    "trade_label": "Roofing/Gutters",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Bergen County, NJ",
+    "phone": "(877) 492-9014",
+    "phone_norm": "8774929014",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ajreliable.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88.4,
+      "outreach_priority": 93.9
+    }
+  },
+  "evidence": {
+    "need": "Template site, no online quote engine",
+    "activity": "Own site active with current testimonials",
+    "cash_flow": "100",
+    "verification": "Inc.; operates in NJ (Bergen County) and NY (Nanuet)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NJ/NY license # NOT FOUND in opened sources; BBB A+ profile (A&J Reliable Inc., Nanuet NY)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://ajreliable.com/roofers-bergen-county-nj/",
+    "notes": "160+ online reviews, 4.8 rating, A+ BBB"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 173,
+    "source_rank": 169,
+    "list": "contractor-leads"
+  },
+  "slug": "a-j-reliable-inc-bergen-county-nj",
+  "id": "562b82dbe6ae",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

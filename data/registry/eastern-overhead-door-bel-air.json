@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Eastern Overhead Door",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Bel Air",
+    "phone": "(410) 679-9539",
+    "phone_norm": "4106799539",
+    "owner": "Jack Merryweather (founder); sons Charles, Kris, Scott"
+  },
+  "digital": {
+    "domain": "easternoverheaddoor.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 80.3,
+      "outreach_priority": 81.1
+    }
+  },
+  "evidence": {
+    "need": "issuewire.com: founded 1983, family-owned, 38+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1983",
+    "years": 43,
+    "employees": 8,
+    "source_url": "https://easternoverheaddoor.com",
+    "notes": "IssueWire release checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 998,
+    "source_rank": 994,
+    "list": "curated-trades"
+  },
+  "slug": "eastern-overhead-door-bel-air",
+  "id": "6a268a46a115",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

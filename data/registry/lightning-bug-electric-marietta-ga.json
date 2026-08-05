@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Lightning Bug Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Marietta, GA",
+    "phone": "(770) 792-9790",
+    "phone_norm": "7707929790",
+    "owner": null
+  },
+  "digital": {
+    "domain": "lightningbugelectric.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Flat-rate shop; no online quote engine",
+    "activity": "TrustDALE profile with 2026 reviews; Cobb Chamber listing current (Mar 2026)",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (GA SOS not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE GA Electrical license #EN213246, expires 06/30/2028 (GA)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://web.cobbchamber.org/Electrical-Installation-Repair/Lightning-Bug-Electric-10612",
+    "notes": "1,500+ Porch reviews; 25+ years; TrustDALE 5.0"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 201,
+    "source_rank": 197,
+    "list": "contractor-leads"
+  },
+  "slug": "lightning-bug-electric-marietta-ga",
+  "id": "cd2540c9ac56",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

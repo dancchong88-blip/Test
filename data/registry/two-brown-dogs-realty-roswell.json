@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Two Brown Dogs Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Roswell",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "John McKernan II"
+  },
+  "digital": {
+    "domain": "twobrowndogsrealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 57,
+      "overall": 70.8,
+      "outreach_priority": 72.3
+    }
+  },
+  "evidence": {
+    "need": "Small independent brokerage (founded 2013); basic site; 16 yrs agent experience",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2013",
+    "years": 13,
+    "employees": 7,
+    "source_url": "https://twobrowndogsrealty.com",
+    "notes": "realtor.com agent profile + brokerage site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 517,
+    "source_rank": 513,
+    "list": "curated-trades"
+  },
+  "slug": "two-brown-dogs-realty-roswell",
+  "id": "450b7fe3b82f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

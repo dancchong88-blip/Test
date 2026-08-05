@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Nuzzo Plumbing",
+    "trade_label": "Plumbing/Sewer",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Berwyn, IL",
+    "phone": "(708) 456-7300",
+    "phone_norm": "7084567300",
+    "owner": "Len Nuzzo (3rd generation)"
+  },
+  "digital": {
+    "domain": "nuzzoplumbing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site",
+    "activity": "Active Berwyn page with recent testimonial quoted",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (IL IDPH not searched)",
+    "established": "since 1948",
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.nuzzoplumbing.com/berwyn",
+    "notes": "Long-running Berwyn plumber"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 295,
+    "source_rank": 291,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 105,
+      "name_as_listed": "Nuzzo Sewer & Plumbing",
+      "package_usd": 10000,
+      "wave": 1
+    }
+  ],
+  "slug": "nuzzo-plumbing-berwyn-il",
+  "id": "1b5cd1939a2b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

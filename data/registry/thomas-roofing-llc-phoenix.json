@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Thomas Roofing LLC",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(623) 434-3900",
+    "phone_norm": "6234343900",
+    "owner": null
+  },
+  "digital": {
+    "domain": "thomasroofingaz.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 77.5,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1986",
+    "years": 40,
+    "employees": 8,
+    "source_url": "https://thomasroofingaz.com",
+    "notes": "Own site thomasroofingaz.com (40+ yrs, ROC 296174); ZoomInfo (family-owned 35+ yrs)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 748,
+    "source_rank": 744,
+    "list": "curated-trades"
+  },
+  "slug": "thomas-roofing-llc-phoenix",
+  "id": "2ecda0616f65",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

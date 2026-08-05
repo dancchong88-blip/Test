@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Chris Craftsman Development",
+    "trade_label": "General Contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Westchester County, NY",
+    "phone": "(914) 636-5950",
+    "phone_norm": "9146365950",
+    "owner": null
+  },
+  "digital": {
+    "domain": "chriscraftsman.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic site, no online booking",
+    "activity": "Own site active with recent 5-star Google review quotes",
+    "cash_flow": "45",
+    "verification": "Entity status not verified",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NY LICENSED claimed (\"fully licensed and insured across NY\"); # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.chriscraftsman.com/",
+    "notes": "Since 1991; Houzz award for client satisfaction"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 499,
+    "source_rank": 495,
+    "list": "contractor-leads"
+  },
+  "slug": "chris-craftsman-development-westchester-county-ny",
+  "id": "6e53f25b6215",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

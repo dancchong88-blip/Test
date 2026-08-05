@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "W.F. Smith",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia, PA",
+    "phone": "(215) 624-1313",
+    "phone_norm": "2156241313",
+    "owner": null
+  },
+  "digital": {
+    "domain": "wfsmith.net",
+    "platform_only": false,
+    "website_status": "Dead or broken site",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 82,
+      "contactability": 88,
+      "capacity": 85,
+      "overall": 92.4,
+      "outreach_priority": 95.3
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling; call-based",
+    "activity": "Customer review Jan 2026 quoted on profile; 24/7 emergency line",
+    "cash_flow": "100",
+    "verification": "PA entity WF Smith, Inc. operating since 1946 (per company site); SOS not directly searched",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE-claimed PA HIC #PA003700 (PA)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localhvacheroes.com/montgomery-county",
+    "notes": "80 years; own fleet/shop on State Rd; 8.9/10 local rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 107,
+    "source_rank": 103,
+    "list": "contractor-leads"
+  },
+  "slug": "w-f-smith-philadelphia-pa",
+  "id": "e97d243b8cde",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

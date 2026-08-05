@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Your Family Realty Center",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Fremont, CA",
+    "phone": "(510) 745-9050",
+    "phone_norm": "5107459050",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; lead-gen funnel; AI receptionist"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 52,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 82,
+      "overall": 67.2,
+      "outreach_priority": 81
+    }
+  },
+  "evidence": {
+    "need": "YP lists 38 years in business at 37217 Fremont Blvd; only web presence is a Thryv directory stub with no independent domain; no IDX/MLS search or lead capture anywhere",
+    "activity": "ACTIVE: magicpin review Jun 2026; realtor.com profile live",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "38 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": null,
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 230,
+    "source_rank": 226,
+    "list": "curated-trades"
+  },
+  "slug": "your-family-realty-center-fremont-ca",
+  "id": "288d3eddf87c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

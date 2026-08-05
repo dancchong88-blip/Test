@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "EDMAR Corporation",
+    "trade_label": "Masonry/Tuckpointing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago, IL",
+    "phone": "(847) 724-5600",
+    "phone_norm": "8477245600",
+    "owner": null
+  },
+  "digital": {
+    "domain": "masonrytuckpointing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Dated site design",
+    "activity": "Site updated 2024-07-31 with current reviews section",
+    "cash_flow": "100",
+    "verification": "Corporation per name; IL SOS not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (City of Chicago registry not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://masonrytuckpointing.com/",
+    "notes": "Long-running Chicago masonry firm"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 391,
+    "source_rank": 387,
+    "list": "contractor-leads"
+  },
+  "slug": "edmar-corporation-chicago-il",
+  "id": "1e48f1ff5e6f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

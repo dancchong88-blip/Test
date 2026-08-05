@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Salmon Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Staten Island (Castleton Corners)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Salmon family (founded by Egon Salmon)"
+  },
+  "digital": {
+    "domain": "salmonrealestate.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 69,
+      "overall": 71.4,
+      "outreach_priority": 72.5
+    }
+  },
+  "evidence": {
+    "need": "Egon Salmon obituary (MJH/SI Advance): founded 1956, 'borough's oldest independent real estate firm', still operating in Castleton Corners",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1956",
+    "years": 69,
+    "employees": 10,
+    "source_url": "https://salmonrealestate.com",
+    "notes": "Operating; dated website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 515,
+    "source_rank": 511,
+    "list": "curated-trades"
+  },
+  "slug": "salmon-real-estate-staten-island-castleton-corners",
+  "id": "24114e394e36",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "In The Gutter",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "(832) 620-7053",
+    "phone_norm": "8326207053",
+    "owner": null
+  },
+  "digital": {
+    "domain": "inthegutterhouston.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 57,
+      "overall": 72.9,
+      "outreach_priority": 78.5
+    }
+  },
+  "evidence": {
+    "need": "Minimal 3KB challenge page — nearly no content",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 4,
+    "source_url": "https://inthegutterhouston.com",
+    "notes": "Official site (checked); family-owned copy in search snippet"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1106,
+    "source_rank": 1102,
+    "list": "curated-trades"
+  },
+  "slug": "in-the-gutter-houston",
+  "id": "2970f8f139cd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

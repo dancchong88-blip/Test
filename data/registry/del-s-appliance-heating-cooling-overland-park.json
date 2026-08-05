@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Del's Appliance Heating & Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-648-3216",
+    "phone_norm": "9136483216",
+    "owner": null
+  },
+  "digital": {
+    "domain": "delsapplianceheatingandcooling.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 68,
+      "overall": 77.8,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Basic site; locally/family-owned since 1964",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1964",
+    "years": 61,
+    "employees": 10,
+    "source_url": "https://delsapplianceheatingandcooling.com",
+    "notes": "Own site (delsapplianceheatingandcooling.com — 'Since 1964', Overland Park KS)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 735,
+    "source_rank": 731,
+    "list": "curated-trades"
+  },
+  "slug": "del-s-appliance-heating-cooling-overland-park",
+  "id": "ec7895b8673b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

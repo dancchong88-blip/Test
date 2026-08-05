@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ballard Tree Service",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Seattle",
+    "phone": "(206) 782-4847",
+    "phone_norm": "2067824847",
+    "owner": "Dan Zatz (arborist); retired Seattle firefighter owner"
+  },
+  "digital": {
+    "domain": "ballardtree.com (basic wp)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 85.5,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "ballardtree.com: small family-run business since 1990, owned by retired Seattle firefighter, ISA certified arborists, 30+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 36,
+    "employees": 10,
+    "source_url": "https://ballardtree.com",
+    "notes": "Family-run since 1990 per own basic site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 533,
+    "source_rank": 529,
+    "list": "curated-trades"
+  },
+  "slug": "ballard-tree-service-seattle",
+  "id": "a117566cd1ff",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Neptune Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 778-0733",
+    "phone_norm": "7027780733",
+    "owner": "Jose"
+  },
+  "digital": {
+    "domain": "neptuneelectriclv.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 94,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 84.6,
+      "outreach_priority": 92.6
+    }
+  },
+  "evidence": {
+    "need": "Veteran-owned; 125 Yelp reviews; basic contractor site",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ FIX",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 8,
+    "source_url": "https://neptuneelectriclv.com",
+    "notes": "Real electrician (since 1993); list phone wrong - site lists (702) 778-0733."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 131,
+    "source_rank": 127,
+    "list": "curated-trades"
+  },
+  "slug": "neptune-electric-las-vegas-nv",
+  "id": "9a0199ac261b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

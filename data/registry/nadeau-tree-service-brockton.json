@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Nadeau Tree Service",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Brockton",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Nadeau family"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 38,
+      "overall": 61,
+      "outreach_priority": 84.4
+    }
+  },
+  "evidence": {
+    "need": "Minimal web presence; Expertise.com listing only",
+    "activity": "ACTIVE: site updated Apr 2026, 4.8/182; Expertise Jun 2026",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1997",
+    "years": 29,
+    "employees": 6,
+    "source_url": "https://expertise.com",
+    "notes": "Expertise.com listing checked - serving Brockton since 1997"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 245,
+    "source_rank": 241,
+    "list": "curated-trades"
+  },
+  "slug": "nadeau-tree-service-brockton",
+  "id": "f36d5cd115fe",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

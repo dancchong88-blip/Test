@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Trek's Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Joliet",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "trekspest.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 65,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 59,
+      "overall": 62.3,
+      "outreach_priority": 74.8
+    }
+  },
+  "evidence": {
+    "need": "trekspest.com; pestcrews.com Joliet",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 8,
+    "source_url": "https://trekspest.com",
+    "notes": "Family-owned Joliet exterminator; cited as deep local roots by pestcrews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 918,
+    "source_rank": 914,
+    "list": "curated-trades"
+  },
+  "slug": "trek-s-pest-control-joliet",
+  "id": "f6046f94628c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

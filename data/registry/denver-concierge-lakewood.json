@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Denver Concierge",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Lakewood",
+    "phone": "303-975-2808",
+    "phone_norm": "3039752808",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 71,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 62,
+      "capacity": 39,
+      "overall": 73.7,
+      "outreach_priority": 86.3
+    }
+  },
+  "evidence": {
+    "need": "Minimal web presence; BBB profile is primary listing; locally owned since 1999; BBB Gold Star",
+    "activity": "ACTIVE: Expertise.com Best Denver Cleaning Jul 2026",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 27,
+    "employees": 10,
+    "source_url": "https://expertise.com",
+    "notes": "BBB Business Profile (business started 9/10/1999); Expertise.com listing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 224,
+    "source_rank": 220,
+    "list": "curated-trades"
+  },
+  "slug": "denver-concierge-lakewood",
+  "id": "16a2507e4cf0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

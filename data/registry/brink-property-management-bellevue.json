@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Brink Property Management",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Bellevue",
+    "phone": "425-455-2080",
+    "phone_norm": "4254552080",
+    "owner": "Brink family"
+  },
+  "digital": {
+    "domain": "brinkpm.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 80.2,
+      "outreach_priority": 75.6
+    }
+  },
+  "evidence": {
+    "need": "Older site; PDF forms; no owner portal prominence",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1996",
+    "years": 30,
+    "employees": 7,
+    "source_url": "https://brinkpm.com",
+    "notes": "brinkpm.com (family-owned Bellevue PM since 1996, NARPM member); BBB"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1018,
+    "source_rank": 1014,
+    "list": "curated-trades"
+  },
+  "slug": "brink-property-management-bellevue",
+  "id": "9d3f1551483c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

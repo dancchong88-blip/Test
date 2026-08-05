@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Hawkins-Poe Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Fircrest (Tacoma), WA",
+    "phone": "(253) 274-8981",
+    "phone_norm": "2532748981",
+    "owner": null
+  },
+  "digital": {
+    "domain": "hawkinspoe.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "video walkthrough/demo; GEO/AI-search optimization; local SEO"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 80,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 70,
+      "overall": 77.5,
+      "outreach_priority": 74.6
+    }
+  },
+  "evidence": {
+    "need": "Est. 1946 (80-yr independent brokerage); generic real-estate template with auto-updating footer; no video content, mid-2010s design conventions",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "est. 1946",
+    "years": null,
+    "employees": null,
+    "source_url": "https://hawkinspoe.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 812,
+    "source_rank": 808,
+    "list": "curated-trades"
+  },
+  "slug": "hawkins-poe-real-estate-fircrest-tacoma-wa",
+  "id": "340fba1efa50",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

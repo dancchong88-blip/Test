@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Beven & Brock Property Management Co. Inc.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": "(626) 795-3282",
+    "phone_norm": "6267953282",
+    "owner": "Finley Beven & Dave Brock"
+  },
+  "digital": {
+    "domain": "bevenandbrock.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 64,
+      "overall": 85.5,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Dated WordPress site; newsletters as PDF uploads",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1979",
+    "years": 47,
+    "employees": 7,
+    "source_url": "https://bevenandbrock.com",
+    "notes": "Official About page (founded 1979) + Pasadena Chamber directory"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 681,
+    "source_rank": 677,
+    "list": "curated-trades"
+  },
+  "slug": "beven-brock-property-management-co-inc-pasadena",
+  "id": "23e926f3ab2c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

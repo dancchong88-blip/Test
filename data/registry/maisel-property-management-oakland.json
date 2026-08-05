@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Maisel Property Management",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Oakland",
+    "phone": "510-568-4444",
+    "phone_norm": "5105684444",
+    "owner": "Erich Harris"
+  },
+  "digital": {
+    "domain": "maiselpropertymanagement.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 64,
+      "overall": 82.4,
+      "outreach_priority": 76.3
+    }
+  },
+  "evidence": {
+    "need": "Dated template site (©2023); gmail contact",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1980",
+    "years": 46,
+    "employees": 7,
+    "source_url": "https://maiselpropertymanagement.com",
+    "notes": "Own site (40+ yrs East Bay); Oakland City Attorney Sept 2025 release (active operator); SF Bay Black Biz directory"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 703,
+    "source_rank": 699,
+    "list": "curated-trades"
+  },
+  "slug": "maisel-property-management-oakland",
+  "id": "b5eaf7f33938",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

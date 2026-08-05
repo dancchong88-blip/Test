@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Craig's Auto Service Center",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Lisle",
+    "phone": "630-852-7510",
+    "phone_norm": "6308527510",
+    "owner": "Craig (family owned)"
+  },
+  "digital": {
+    "domain": "craigsautoservice-bp.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 39,
+      "overall": 84.3,
+      "outreach_priority": 81.3
+    }
+  },
+  "evidence": {
+    "need": "Old NAPA/BP template shop site rendering with broken locale; 33+ years",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 36,
+    "employees": 6,
+    "source_url": "https://craigsautoservice-bp.com",
+    "notes": "Nextdoor business page (serving Lisle/Naperville 33+ years); Lisle Chamber"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 628,
+    "source_rank": 624,
+    "list": "curated-trades"
+  },
+  "slug": "craig-s-auto-service-center-lisle",
+  "id": "4e7250ed5094",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

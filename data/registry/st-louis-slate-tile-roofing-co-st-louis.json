@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "St. Louis Slate & Tile Roofing Co",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-739-4040",
+    "phone_norm": "3147394040",
+    "owner": "3-generation family company"
+  },
+  "digital": {
+    "domain": "slatetile.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 84.1,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Small dated site; phone/email only contact",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 41,
+    "employees": 8,
+    "source_url": "https://slatetile.com",
+    "notes": "Official site about page (\"Established in 1985...small,  three-generation,  family-run company\"); BBB A+; Nextdoor"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 562,
+    "source_rank": 558,
+    "list": "curated-trades"
+  },
+  "slug": "st-louis-slate-tile-roofing-co-st-louis",
+  "id": "5eac26166772",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

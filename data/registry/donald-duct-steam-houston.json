@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Donald Duct & Steam",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Mor Ron Izhaki"
+  },
+  "digital": {
+    "domain": "donaldductandsteam.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 37,
+      "overall": 71.5,
+      "outreach_priority": 75.5
+    }
+  },
+  "evidence": {
+    "need": "Family-owned duct/carpet cleaner 14+ years; BBB A+ accredited since 2014; template site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2010",
+    "years": 16,
+    "employees": 10,
+    "source_url": "https://donaldductandsteam.com",
+    "notes": "Official site; getlocalverified.com NADCA directory profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 506,
+    "source_rank": 502,
+    "list": "curated-trades"
+  },
+  "slug": "donald-duct-steam-houston",
+  "id": "2c0008ca300f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

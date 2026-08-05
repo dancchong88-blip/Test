@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Cy-Fair Heating & Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Cypress, TX",
+    "phone": "(281) 469-3121",
+    "phone_norm": "2814693121",
+    "owner": null
+  },
+  "digital": {
+    "domain": "cyfairheatingandac.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 77,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": "Active reviews page with Nextdoor-sourced reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (TDLR not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.cyfairheatingandac.com/",
+    "notes": "45+ years; multi-generation customers"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 123,
+    "source_rank": 119,
+    "list": "contractor-leads"
+  },
+  "slug": "cy-fair-heating-air-conditioning-cypress-tx",
+  "id": "216ff81dbd04",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

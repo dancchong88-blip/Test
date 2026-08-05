@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Monty Malloy Masonry",
+    "trade_label": "Masonry/Concrete",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas",
+    "phone": "(702) 438-1004",
+    "phone_norm": "7024381004",
+    "owner": "Monty Malloy"
+  },
+  "digital": {
+    "domain": "montymalloymasonry.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 61,
+      "overall": 85.4,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "Dated basic non-responsive site (plain HTML, founded 1990)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 36,
+    "employees": 6,
+    "source_url": "https://montymalloymasonry.com",
+    "notes": "Site fetch: non-responsive static page; YP listing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 536,
+    "source_rank": 532,
+    "list": "curated-trades"
+  },
+  "slug": "monty-malloy-masonry-las-vegas",
+  "id": "6377440d5887",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

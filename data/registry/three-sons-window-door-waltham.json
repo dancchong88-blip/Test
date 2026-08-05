@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Three Sons Window & Door",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Waltham",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Paul & Robert Nutile"
+  },
+  "digital": {
+    "domain": "three-sons.net",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 71.2,
+      "outreach_priority": 77.9
+    }
+  },
+  "evidence": {
+    "need": "Dated site; simple template pages",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://three-sons.net",
+    "notes": "Official site checked (three-sons.net) - family-owned, Paul Nutile & son Robert 36+ yrs, Waltham"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 484,
+    "source_rank": 480,
+    "list": "curated-trades"
+  },
+  "slug": "three-sons-window-door-waltham",
+  "id": "a0d40fa2bf16",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

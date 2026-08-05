@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Perfect Air Heating and Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Long Beach",
+    "phone": "(562) 394-6227",
+    "phone_norm": "5623946227",
+    "owner": "Chris Stiner"
+  },
+  "digital": {
+    "domain": "perfectair.biz (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 57,
+      "overall": 85.2,
+      "outreach_priority": 82.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site perfectair.biz; BBB A rating claim",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2008",
+    "years": 17,
+    "employees": 4,
+    "source_url": "https://perfectair.biz",
+    "notes": "Own site story (founded 2008); BBB-linked reviews; Expertise LB HVAC"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 551,
+    "source_rank": 547,
+    "list": "curated-trades"
+  },
+  "slug": "perfect-air-heating-and-air-conditioning-long-beach",
+  "id": "98b73236b1ef",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

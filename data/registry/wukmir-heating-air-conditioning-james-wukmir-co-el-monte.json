@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Wukmir Heating & Air Conditioning (James Wukmir Co.)",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "El Monte",
+    "phone": "(626) 442-2148",
+    "phone_norm": "6264422148",
+    "owner": "Wukmir family"
+  },
+  "digital": {
+    "domain": "jameswukmircompany.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 67,
+      "overall": 88.2,
+      "outreach_priority": 83.9
+    }
+  },
+  "evidence": {
+    "need": "Template site; contact via pacbell.net email; no online scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1963",
+    "years": 63,
+    "employees": 8,
+    "source_url": "https://jameswukmircompany.com",
+    "notes": "BBB A+ profile + Nextdoor (in business since 1963; used 30+ years)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 291,
+    "source_rank": 287,
+    "list": "curated-trades"
+  },
+  "slug": "wukmir-heating-air-conditioning-james-wukmir-co-el-monte",
+  "id": "9d10726cf2f1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

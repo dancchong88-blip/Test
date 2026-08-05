@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Bergan & Company",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Centennial",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Bergan family (3 generations)"
+  },
+  "digital": {
+    "domain": "berganco.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 71,
+      "overall": 67.5,
+      "outreach_priority": 71.1
+    }
+  },
+  "evidence": {
+    "need": "berganco.com: 'family owned since 1961', founded by Wally Johnson; son Jay & grandson Cody Bergan; 19 Denver-metro offices areas",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1961",
+    "years": 64,
+    "employees": 20,
+    "source_url": "https://berganco.com",
+    "notes": "Operating; 3-generation independent PM; functional but plain site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1038,
+    "source_rank": 1034,
+    "list": "curated-trades"
+  },
+  "slug": "bergan-company-centennial",
+  "id": "15f5e50891c7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

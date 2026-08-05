@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Branching Out Tree Service",
+    "trade_label": "Tree Service",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Nassau County, NY",
+    "phone": "(516) 795-1017",
+    "phone_norm": "5167951017",
+    "owner": null
+  },
+  "digital": {
+    "domain": "branchingoutny.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86,
+      "outreach_priority": 93.1
+    }
+  },
+  "evidence": {
+    "need": "Dated template site, no online quote form",
+    "activity": "Own site active with testimonials",
+    "cash_flow": "100",
+    "verification": "Entity status not verified",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED Village of Munsey Park tree contractor 2025 (official village list, \"BRANCHING OUT 516-795-1017\")",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.branchingoutny.com/",
+    "notes": "Crews, robotic grinder equipment, commercial/municipal work"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 446,
+    "source_rank": 442,
+    "list": "contractor-leads"
+  },
+  "slug": "branching-out-tree-service-nassau-county-ny",
+  "id": "a3c7c98301e8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

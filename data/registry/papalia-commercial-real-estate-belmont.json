@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Papalia Commercial Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Belmont",
+    "phone": "617-484-7474",
+    "phone_norm": "6174847474",
+    "owner": "Roy Papalia"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 75,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 82,
+      "capacity": 36,
+      "overall": 81.1,
+      "outreach_priority": 85.9
+    }
+  },
+  "evidence": {
+    "need": "https://www.loopnet.com",
+    "activity": "ACTIVE: Showcase.com broker page updated Jan 2026; active listings",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://www.loopnet.com",
+    "notes": "Independent Belmont commercial brokerage per LoopNet; no own website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 92,
+    "source_rank": 88,
+    "list": "curated-trades"
+  },
+  "slug": "papalia-commercial-real-estate-belmont",
+  "id": "278e5c9a1cfc",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

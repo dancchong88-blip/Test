@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Quality Cleaning, Maid To Order",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Fremont, CA",
+    "phone": "(510) 623-0557",
+    "phone_norm": "5106230557",
+    "owner": null
+  },
+  "digital": {
+    "domain": "mtohousecleaning.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 80,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 84.5,
+      "outreach_priority": 90.1
+    }
+  },
+  "evidence": {
+    "need": "Dated site (©2012-2019); since 1986",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1986",
+    "years": 40,
+    "employees": null,
+    "source_url": "http://mtohousecleaning.com/contacts/",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. since 1986"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 122,
+    "source_rank": 118,
+    "list": "curated-trades"
+  },
+  "slug": "quality-cleaning-maid-to-order-fremont-ca",
+  "id": "095172b8b3e8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

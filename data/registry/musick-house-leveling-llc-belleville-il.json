@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Musick House Leveling LLC",
+    "trade_label": "Foundation",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Belleville, IL",
+    "phone": "(618) 233-6619",
+    "phone_norm": "6182336619",
+    "owner": null
+  },
+  "digital": {
+    "domain": "musickhouseleveling.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site; phone/form contact",
+    "activity": "HomeGuide 2026 listing (39+ yrs, 3rd generation); Angi 4.9 (29) profile active",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via IL SOS; LLC",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, IL) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.musickhouseleveling.com/",
+    "notes": "6,500+ homes repaired, IL+MO coverage"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 224,
+    "source_rank": 220,
+    "list": "contractor-leads"
+  },
+  "slug": "musick-house-leveling-llc-belleville-il",
+  "id": "5ec6f9ea4e46",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

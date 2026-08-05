@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Scharf Building Services",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Belleville",
+    "phone": "618-407-2425",
+    "phone_norm": "6184072425",
+    "owner": null
+  },
+  "digital": {
+    "domain": "scharfbuildingservices.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 57,
+      "overall": 69.7,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 2006",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2006",
+    "years": 19,
+    "employees": 5,
+    "source_url": "https://scharfbuildingservices.com",
+    "notes": "Company site (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1129,
+    "source_rank": 1125,
+    "list": "curated-trades"
+  },
+  "slug": "scharf-building-services-belleville",
+  "id": "b2b776a2294a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

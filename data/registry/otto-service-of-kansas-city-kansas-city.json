@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Otto Service of Kansas City",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "(816) 358-4454",
+    "phone_norm": "8163584454",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ottoservicekc.com (recovered own site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 71,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 62,
+      "capacity": 41,
+      "overall": 73.8,
+      "outreach_priority": 87.6
+    }
+  },
+  "evidence": {
+    "need": "No functional modern site found; 40+ year family shop",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Re-verified & corrected 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1980",
+    "years": 46,
+    "employees": 6,
+    "source_url": "https://expertise.com",
+    "notes": "Expertise.com (family-owned, 4+ decades, South KC Chamber award)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 221,
+    "source_rank": 217,
+    "list": "curated-trades"
+  },
+  "slug": "otto-service-of-kansas-city-kansas-city",
+  "id": "63b9ac2ea678",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "3 Options Realty LLC",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Roswell",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Brenna Blocker"
+  },
+  "digital": {
+    "domain": "3optionsrealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 59,
+      "overall": 66.9,
+      "outreach_priority": 70.9
+    }
+  },
+  "evidence": {
+    "need": "Small independent brokerage; web presence mainly via agent/realtor.com profiles",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://3optionsrealty.com",
+    "notes": "realtor.com agent profile (Roswell office)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1040,
+    "source_rank": 1036,
+    "list": "curated-trades"
+  },
+  "slug": "3-options-realty-llc-roswell",
+  "id": "0566a8c233a4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

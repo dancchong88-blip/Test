@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "At The Shop Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Mateo",
+    "phone": "650-574-1377",
+    "phone_norm": "6505741377",
+    "owner": "Nick"
+  },
+  "digital": {
+    "domain": "attheshopautorepair.net",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 81.2,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Dated .net static site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1984",
+    "years": 42,
+    "employees": 6,
+    "source_url": "https://attheshopautorepair.net",
+    "notes": "Own site ('40 years' experience); local directory listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 652,
+    "source_rank": 648,
+    "list": "curated-trades"
+  },
+  "slug": "at-the-shop-auto-repair-san-mateo",
+  "id": "d87674fbef28",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Adam Garage Door",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Northern Virginia, VA",
+    "phone": "(703) 223-6733",
+    "phone_norm": "7032236733",
+    "owner": null
+  },
+  "digital": {
+    "domain": "adamgaragedoor.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Very basic dated one-page site, no online booking or quote form",
+    "activity": "Site live; 5.0 rating across 155 Google reviews (opened 2025)",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (VA SCC not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (VA DPOR # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://adamgaragedoor.com/",
+    "notes": "155 Google reviews at 5.0"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 346,
+    "source_rank": 342,
+    "list": "contractor-leads"
+  },
+  "slug": "adam-garage-door-northern-virginia-va",
+  "id": "192b5dedb045",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

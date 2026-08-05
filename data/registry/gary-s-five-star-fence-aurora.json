@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gary's Five Star Fence",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Aurora",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Gary"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 36,
+      "overall": 60.9,
+      "outreach_priority": 84.3
+    }
+  },
+  "evidence": {
+    "need": "Expertise.com Denver fence companies: serves Denver metro/Lakewood/Golden, more than 20 years of experience, 12703 E Asbury Cir Aurora",
+    "activity": "ACTIVE: Google reviews Dec/Nov 2025; Expertise top-3 Jul 2026",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2003",
+    "years": 23,
+    "employees": 5,
+    "source_url": "https://expertise.com",
+    "notes": "Operating per Expertise.com; 20+ yrs; no website surfaced"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 248,
+    "source_rank": 244,
+    "list": "curated-trades"
+  },
+  "slug": "gary-s-five-star-fence-aurora",
+  "id": "464653ee114d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

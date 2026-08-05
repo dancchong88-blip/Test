@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "NH Plumbing Service",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Sugar Land, TX",
+    "phone": "(346) 481-7251",
+    "phone_norm": "3464817251",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 93,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92,
+      "outreach_priority": 95.2
+    }
+  },
+  "evidence": {
+    "need": "No website listed",
+    "activity": "Active directory listing with 5.0 review",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/plumbing/sugar-land.tx.html",
+    "notes": "1 review so far (early stage)"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 16,
+    "source_rank": 12,
+    "list": "contractor-leads"
+  },
+  "slug": "nh-plumbing-service-sugar-land-tx",
+  "id": "fb4033144f69",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

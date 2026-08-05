@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Adobe Drywall, L.L.C.",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 243-9097",
+    "phone_norm": "6022439097",
+    "owner": "Raymond Lewis (contact)"
+  },
+  "digital": {
+    "domain": "adobedrywall.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 83.9,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://adobedrywall.com",
+    "notes": "ASA (asaonline.com) member directory; downtobid drywall Phoenix; own site (5213 S 30th St)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 587,
+    "source_rank": 583,
+    "list": "curated-trades"
+  },
+  "slug": "adobe-drywall-l-l-c-phoenix",
+  "id": "76fdf5f9d04c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

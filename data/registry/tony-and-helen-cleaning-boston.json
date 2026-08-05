@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Tony and Helen Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston",
+    "phone": "617-924-2200",
+    "phone_norm": "6179242200",
+    "owner": "Tony & Helen (family)"
+  },
+  "digital": {
+    "domain": "tonyandhelen.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 83,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 80.7,
+      "outreach_priority": 78.7
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site; family cleaning service since 2002; Yelp 4.6",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2002",
+    "years": 24,
+    "employees": 10,
+    "source_url": "https://tonyandhelen.com",
+    "notes": "tonyandhelen.com + Yelp (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 670,
+    "source_rank": 666,
+    "list": "curated-trades"
+  },
+  "slug": "tony-and-helen-cleaning-boston",
+  "id": "6dbed35f2e8c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

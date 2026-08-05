@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Priced Right Heating & Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lenexa",
+    "phone": "913-713-5911",
+    "phone_norm": "9137135911",
+    "owner": "James Ferguson"
+  },
+  "digital": {
+    "domain": "pricedrightheatingandcooling.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 57,
+      "overall": 81.8,
+      "outreach_priority": 81.6
+    }
+  },
+  "evidence": {
+    "need": "Site present; family-owned since 2010; founded by James Ferguson",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2010",
+    "years": 15,
+    "employees": 6,
+    "source_url": "https://pricedrightheatingandcooling.com",
+    "notes": "Own site about page (founded 2010 by James Ferguson, Lenexa KS, family-owned)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 984,
+    "source_rank": 980,
+    "list": "curated-trades"
+  },
+  "slug": "priced-right-heating-cooling-lenexa",
+  "id": "e69d67a25b13",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

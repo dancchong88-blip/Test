@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Precision Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 253-6363",
+    "phone_norm": "7022536363",
+    "owner": null
+  },
+  "digital": {
+    "domain": "precisionplumbinglv.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88.5,
+      "outreach_priority": 94
+    }
+  },
+  "evidence": {
+    "need": "Dated site content (homepage testimonial dated 04/15/18; older site pages)",
+    "activity": "Site accessed 2026-04-09; 4.8 (2,144) reviews displayed; 24/7 dispatch",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0066040 C-1D Plumbing (NV)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.precisionplumbinglv.com/",
+    "notes": "2,144 reviews 4.8; city-wide trucks"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 136,
+    "source_rank": 132,
+    "list": "contractor-leads"
+  },
+  "slug": "precision-plumbing-las-vegas-nv",
+  "id": "a8d9002f5bf9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

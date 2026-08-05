@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Dolan & Knight Property Management Inc.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": "(626) 584-8007",
+    "phone_norm": "6265848007",
+    "owner": "Founded by Anthony Dolan (1979)"
+  },
+  "digital": {
+    "domain": "dolanknight.com (minimal site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 65,
+      "overall": 79.8,
+      "outreach_priority": 75.4
+    }
+  },
+  "evidence": {
+    "need": "Minimal site; BBB + directory profiles corroborate; DRE license 00530364 (pre-1984 issue), rocketreach/zoominfo profiles (dolanknight.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1979",
+    "years": 46,
+    "employees": 10,
+    "source_url": "https://dolanknight.com",
+    "notes": "445 S Hudson/180 S Lake Ave) + BBB profile + propertymanagerdirectory.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1093,
+    "source_rank": 1089,
+    "list": "curated-trades"
+  },
+  "slug": "dolan-knight-property-management-inc-pasadena",
+  "id": "06bee1429edd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

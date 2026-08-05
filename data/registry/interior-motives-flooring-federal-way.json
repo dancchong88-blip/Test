@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Interior Motives Flooring",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Federal Way",
+    "phone": "(253) 533-9375",
+    "phone_norm": "2535339375",
+    "owner": null
+  },
+  "digital": {
+    "domain": "interiormotivesflooring.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 78.9,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "interiormotivesflooring.com: family-run flooring company, in business since 1989, serving Federal Way 30+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 37,
+    "employees": 10,
+    "source_url": "https://interiormotivesflooring.com",
+    "notes": "Family-owned since 1989 per own basic site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 718,
+    "source_rank": 714,
+    "list": "curated-trades"
+  },
+  "slug": "interior-motives-flooring-federal-way",
+  "id": "75dd1c067be5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "25th Street Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 955-2637",
+    "phone_norm": "6029552637",
+    "owner": "Bill Hightower"
+  },
+  "digital": {
+    "domain": "25thstreetautomotive.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 93,
+      "need": 62,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 37,
+      "overall": 80.9,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "Old blog-format site (©2006 posts), no online booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c. 2000s (20+ yrs)",
+    "years": 26,
+    "employees": 6,
+    "source_url": "https://25thstreetautomotive.com",
+    "notes": "Official site; NAPA AutoCare listing; Nextdoor (BBB Ethics & AAA Top Shop awards)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 971,
+    "source_rank": 967,
+    "list": "curated-trades"
+  },
+  "slug": "25th-street-automotive-phoenix",
+  "id": "2fca7de95bb5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

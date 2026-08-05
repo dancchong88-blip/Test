@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "K-Motion Auto Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Englewood",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Jim Kristie"
+  },
+  "digital": {
+    "domain": "kmotionauto.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 38,
+      "overall": 71.6,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "kmotionauto.com: family-owned Englewood shop, owner Jim Kristie, 25+ years",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1998",
+    "years": 27,
+    "employees": 7,
+    "source_url": "https://kmotionauto.com",
+    "notes": "Operating; independent; basic website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 498,
+    "source_rank": 494,
+    "list": "curated-trades"
+  },
+  "slug": "k-motion-auto-service-englewood",
+  "id": "750801702c13",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

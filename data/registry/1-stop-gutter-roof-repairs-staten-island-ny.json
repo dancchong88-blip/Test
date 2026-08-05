@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "1-Stop Gutter & Roof Repairs",
+    "trade_label": "Roofing/Gutters",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Staten Island, NY",
+    "phone": "(347) 424-1345",
+    "phone_norm": "3474241345",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 90.2,
+      "outreach_priority": 94.6
+    }
+  },
+  "evidence": {
+    "need": "No website listed in directory profile",
+    "activity": "LocalProBook listing with posted hours",
+    "cash_flow": "100",
+    "verification": "NOT FOUND",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NYC DCWP # NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/roofers/queens.ny.html",
+    "notes": "5.0 of 18 directory reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 93,
+    "source_rank": 89,
+    "list": "contractor-leads"
+  },
+  "slug": "1-stop-gutter-roof-repairs-staten-island-ny",
+  "id": "831a2a273de9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

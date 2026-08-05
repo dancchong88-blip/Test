@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Busy Buggy Car Care",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas",
+    "phone": "(702) 570-0700",
+    "phone_norm": "7025700700",
+    "owner": null
+  },
+  "digital": {
+    "domain": "busybuggy.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 41,
+      "overall": 77.8,
+      "outreach_priority": 79
+    }
+  },
+  "evidence": {
+    "need": "Own site: \"Certified Auto Repair & Service Established in 1983\"; \"small family owned and operated garage\"",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1983",
+    "years": 42,
+    "employees": 7,
+    "source_url": "https://busybuggy.com",
+    "notes": "Verified via web search (busybuggy.com + onthestrip.com)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 789,
+    "source_rank": 785,
+    "list": "curated-trades"
+  },
+  "slug": "busy-buggy-car-care-las-vegas",
+  "id": "d6e41fe67262",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

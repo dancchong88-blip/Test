@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Aardvark Carpet Service",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore MD (Parkville)",
+    "phone": "(410) 661-0029",
+    "phone_norm": "4106610029",
+    "owner": "Robert's son (2nd gen owner)"
+  },
+  "digital": {
+    "domain": "aardvarkcarpet.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 86.6,
+      "outreach_priority": 80.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned since 1986, son continued after founder's 2014 passing",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1986",
+    "years": 39,
+    "employees": 6,
+    "source_url": "https://aardvarkcarpet.com",
+    "notes": "Official site (our story) + BBB A+ profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 417,
+    "source_rank": 413,
+    "list": "curated-trades"
+  },
+  "slug": "aardvark-carpet-service-baltimore-md-parkville",
+  "id": "14c1cc2b5d80",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

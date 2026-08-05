@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "San Juan Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Whittier",
+    "phone": "(562) 217-6208",
+    "phone_norm": "5622176208",
+    "owner": null
+  },
+  "digital": {
+    "domain": "sanjuanautomotive.com (basic template site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 48,
+      "overall": 78.2,
+      "outreach_priority": 79.1
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; 'Reliable Auto Care Since 1949'; BBB profile corroborates, sanjuanautomotive.com (since 1949",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1949",
+    "years": 76,
+    "employees": 8,
+    "source_url": "https://sanjuanautomotive.com",
+    "notes": "family-owned) + BBB profile (11823 Valley View Ave)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 785,
+    "source_rank": 781,
+    "list": "curated-trades"
+  },
+  "slug": "san-juan-automotive-whittier",
+  "id": "2dee2645ea72",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

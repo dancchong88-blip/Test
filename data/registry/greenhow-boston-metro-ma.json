@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Greenhow",
+    "trade_label": "Pest Control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston Metro, MA",
+    "phone": "(617) 964-4733",
+    "phone_norm": "6179644733",
+    "owner": null
+  },
+  "digital": {
+    "domain": "greenhow.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 87.5,
+      "outreach_priority": 93.6
+    }
+  },
+  "evidence": {
+    "need": "Content-driven but no online booking",
+    "activity": "Greenhow blog 'Best Pest Control Companies in Boston of 2026' dated 2026-04-17",
+    "cash_flow": "100",
+    "verification": "Family-owned (Sean & Lauren Greenhow), Newton MA",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA LICENSED: MA Commercial Pesticide Applicator licenses (MDAR) held by techs; CEO Sean Greenhow holds MA Commercial Certification (Categories 36,37,41,42,43,44,47,50), NH + CT supervisory licenses; QualityPro/GreenPro accredited",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://greenhow.com/pest-control-blog/the-best-pest-control-companies-in-the-boston-area-of-2026/",
+    "notes": "4.9/5.0 average review score"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 181,
+    "source_rank": 177,
+    "list": "contractor-leads"
+  },
+  "slug": "greenhow-boston-metro-ma",
+  "id": "3cb31c39ea81",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

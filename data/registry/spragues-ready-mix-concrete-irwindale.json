@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Spragues' Ready Mix Concrete",
+    "trade_label": "Masonry/Concrete",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Irwindale",
+    "phone": "(626) 445-2125",
+    "phone_norm": "6264452125",
+    "owner": "Toland family / Michael Toland"
+  },
+  "digital": {
+    "domain": "spragues.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 75,
+      "overall": 84.7,
+      "outreach_priority": 82.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site; news coverage",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1927",
+    "years": 98,
+    "employees": 15,
+    "source_url": "https://spragues.com",
+    "notes": "Family concrete co since 1927; Irwindale; ~10 employees per profiles"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 553,
+    "source_rank": 549,
+    "list": "curated-trades"
+  },
+  "slug": "spragues-ready-mix-concrete-irwindale",
+  "id": "329efd555f5d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

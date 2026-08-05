@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Legacy Restoration Services",
+    "trade_label": "Water Damage Restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Cumming, GA",
+    "phone": "(678) 572-1401",
+    "phone_norm": "6785721401",
+    "owner": null
+  },
+  "digital": {
+    "domain": "legacyrestorationservices.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Phone-first dispatch; no online claims portal",
+    "activity": "Best Pick profile with project requests through Apr 2026; 5.0/128 reviews",
+    "cash_flow": "45",
+    "verification": "Legacy Restoration Services, Inc. (Inc. per contractornearyou)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (GA license # not published; restoration work largely unlicensed in GA)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.bestpickreports.com/water-damage-restoration/atlanta",
+    "notes": "128 five-star reviews; certified Best Pick"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 483,
+    "source_rank": 479,
+    "list": "contractor-leads"
+  },
+  "slug": "legacy-restoration-services-cumming-ga",
+  "id": "17497b18f33a",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

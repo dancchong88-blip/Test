@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "LA Premier Group",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Glendale",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "lapremiergroup.com (dated wix-style site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 69,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 59,
+      "overall": 63.7,
+      "outreach_priority": 69.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site; independent realty/PM/investment firm; $100MM+ transactions",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2009",
+    "years": 16,
+    "employees": 10,
+    "source_url": "https://lapremiergroup.com",
+    "notes": "lapremiergroup.com + expertise.com Glendale PM comparison list (500 N Brand Blvd)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 954,
+    "source_rank": 950,
+    "list": "curated-trades"
+  },
+  "slug": "la-premier-group-glendale",
+  "id": "2ca4cb710834",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

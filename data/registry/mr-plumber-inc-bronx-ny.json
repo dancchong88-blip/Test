@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Mr. Plumber Inc",
+    "trade_label": "Plumbing/Heating",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Bronx, NY",
+    "phone": "(347) 565-5130",
+    "phone_norm": "3475655130",
+    "owner": null
+  },
+  "digital": {
+    "domain": "mrplumber.nyc",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic one-page site, no online booking",
+    "activity": "Own site active with posted hours (open today)",
+    "cash_flow": "45",
+    "verification": "Inc.; est. 1995, 3867 E Tremont Ave Bronx",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NYC Licensed Master Plumber on staff claimed (performs LL152 gas inspections, which require LMP); # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://mrplumber.nyc/",
+    "notes": "4.5 of 11 directory reviews; 24/7 emergency"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 501,
+    "source_rank": 497,
+    "list": "contractor-leads"
+  },
+  "slug": "mr-plumber-inc-bronx-ny",
+  "id": "f4345d3d0faa",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

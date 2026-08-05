@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "All Seasons Pest Control",
+    "trade_label": "Pest Control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Spanaway, WA",
+    "phone": "(253) 535-5600",
+    "phone_norm": "2535355600",
+    "owner": null
+  },
+  "digital": {
+    "domain": "allseasonspest.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic review-driven site, no online quote",
+    "activity": "Review pages updated 2026-03; contact page current 2025-07",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSE CLAIM - BBB profile + Nextdoor 'licensed and bonded'; WA # not located",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://allseasonspest.com/contact-us/",
+    "notes": "Serves South King, Pierce, Thurston counties; commercial accounts"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 277,
+    "source_rank": 273,
+    "list": "contractor-leads"
+  },
+  "slug": "all-seasons-pest-control-spanaway-wa",
+  "id": "9bc2556bd12b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

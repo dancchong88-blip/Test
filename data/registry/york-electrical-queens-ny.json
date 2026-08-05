@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "York Electrical",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Queens, NY",
+    "phone": "(718) 353-7227",
+    "phone_norm": "7183537227",
+    "owner": null
+  },
+  "digital": {
+    "domain": "yorkelectrical.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.9,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Simple one-page site, no online scheduling",
+    "activity": "Own site active with recent Google review quotes (weeks old)",
+    "cash_flow": "100",
+    "verification": "Entity status not verified",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NYC Licensed Electrical Contractor (self-published; family business since 1989); license # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://yorkelectrical.com/",
+    "notes": "5.0 rating, 420+ Google reviews, 37+ years"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 431,
+    "source_rank": 427,
+    "list": "contractor-leads"
+  },
+  "slug": "york-electrical-queens-ny",
+  "id": "3ee4e00a0443",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

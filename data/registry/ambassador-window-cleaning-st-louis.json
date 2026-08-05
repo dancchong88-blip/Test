@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ambassador Window Cleaning",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "636-498-6006",
+    "phone_norm": "6364986006",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ambassadorwindowcleaningstl.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 80,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 39,
+      "overall": 76,
+      "outreach_priority": 77.1
+    }
+  },
+  "evidence": {
+    "need": "ambassadorwindowcleaningstl.com (dated WP w/ leftover template text)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1991",
+    "years": 35,
+    "employees": 7,
+    "source_url": "https://ambassadorwindowcleaningstl.com",
+    "notes": "Own dated site checked; family-owned since 1991; operating"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 804,
+    "source_rank": 800,
+    "list": "curated-trades"
+  },
+  "slug": "ambassador-window-cleaning-st-louis",
+  "id": "b091ec89d83d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

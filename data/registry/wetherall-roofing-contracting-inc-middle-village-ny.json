@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Wetherall Roofing & Contracting, Inc.",
+    "trade_label": "Roofing/Exteriors",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Middle Village, NY",
+    "phone": "(718) 894-7011",
+    "phone_norm": "7188947011",
+    "owner": null
+  },
+  "digital": {
+    "domain": "wetherallroofingandcontracting.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Basic template site, no online booking/quote engine",
+    "activity": "Own site active, services Queens/Brooklyn/Manhattan/Bronx",
+    "cash_flow": "100",
+    "verification": "NOT FOUND",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.wetherallroofingandcontracting.com/",
+    "notes": "GAF Master Elite; authorized installer for Carlisle, Firestone, GAF"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 313,
+    "source_rank": 309,
+    "list": "contractor-leads"
+  },
+  "slug": "wetherall-roofing-contracting-inc-middle-village-ny",
+  "id": "7e9c0418efa4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

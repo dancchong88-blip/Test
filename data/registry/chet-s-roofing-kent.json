@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Chet's Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Kent",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "chetsroofing.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 64,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 61,
+      "overall": 62.1,
+      "outreach_priority": 74.7
+    }
+  },
+  "evidence": {
+    "need": "chetsroofing.com: 'long-time family-owned business operating in the Puget Sound since 1998', Kent WA address",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1998",
+    "years": 28,
+    "employees": 10,
+    "source_url": "https://chetsroofing.com",
+    "notes": "Family-owned since 1998 per own site; dated site - weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 922,
+    "source_rank": 918,
+    "list": "curated-trades"
+  },
+  "slug": "chet-s-roofing-kent",
+  "id": "fc45d7a59eec",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

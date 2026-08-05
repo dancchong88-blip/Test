@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Carl's Quality Cooling and Heating",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Conroe",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Carl"
+  },
+  "digital": {
+    "domain": "carlscoolingllc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 72.7,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Basic Webflow one-pager, © 2024; no scheduling software",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://carlscoolingllc.com",
+    "notes": "Official site (checked); 400+ Google reviews cited on site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 334,
+    "source_rank": 330,
+    "list": "curated-trades"
+  },
+  "slug": "carl-s-quality-cooling-and-heating-conroe",
+  "id": "3adc65331fbf",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "JB Garage Door Repair (Garage Door Repair Las Vegas)",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 527-1985",
+    "phone_norm": "7025271985",
+    "owner": null
+  },
+  "digital": {
+    "domain": "jbgaragedoorrepair.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated thin site with typos ('Las Vages'); no booking",
+    "activity": "Site page dated 2025-10-23",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0090811 C-3D Overhead Doors (NV) (prior #0080600 Cancelled Not Renewed)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.jbgaragedoorrepair.com/",
+    "notes": "Serves LV valley; 45-min arrival claim"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 242,
+    "source_rank": 238,
+    "list": "contractor-leads"
+  },
+  "slug": "jb-garage-door-repair-garage-door-repair-las-vegas-las-vegas-nv",
+  "id": "c01c48d49fd1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

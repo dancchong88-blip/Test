@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "D & D Climate Control",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "La Porte",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Owner (30+ yrs experience"
+  },
+  "digital": {
+    "domain": "ddclimatecontrol.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 61,
+      "overall": 71.3,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "name not published)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1994",
+    "years": 32,
+    "employees": 8,
+    "source_url": "https://ddclimatecontrol.com",
+    "notes": "Dated site with testimonial scroll; family-owned and operated since 1994 serving Pasadena/Baytown/SE Houston, Official site ddclimatecontrol.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 471,
+    "source_rank": 467,
+    "list": "curated-trades"
+  },
+  "slug": "d-d-climate-control-la-porte",
+  "id": "7d99bbbec0ab",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

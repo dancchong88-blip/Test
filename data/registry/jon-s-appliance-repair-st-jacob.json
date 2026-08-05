@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Jon's Appliance Repair",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Jacob",
+    "phone": "618-667-6084",
+    "phone_norm": "6186676084",
+    "owner": "Jon"
+  },
+  "digital": {
+    "domain": "jonsappliancerepair.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 61,
+      "overall": 78.8,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "Veteran/family-owned since 1986",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1986",
+    "years": 39,
+    "employees": 3,
+    "source_url": "https://jonsappliancerepair.com",
+    "notes": "Company site (checked); Nextdoor"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1003,
+    "source_rank": 999,
+    "list": "curated-trades"
+  },
+  "slug": "jon-s-appliance-repair-st-jacob",
+  "id": "eaae1dde743e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

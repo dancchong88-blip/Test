@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "WABO Roofing Systems",
+    "trade_label": "Roofing/Exteriors",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Sugar Land, TX",
+    "phone": "(832) 509-5022",
+    "phone_norm": "8325095022",
+    "owner": null
+  },
+  "digital": {
+    "domain": "waboroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.4,
+      "outreach_priority": 93.6
+    }
+  },
+  "evidence": {
+    "need": "Location-template site",
+    "activity": "Sugar Land page dated 2026-04-10",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no roofer license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://waboroofing.com/areas-we-serve/sugar-land-tx/",
+    "notes": "A+ BBB, GAF Master Elite, CertainTeed MSA"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 195,
+    "source_rank": 191,
+    "list": "contractor-leads"
+  },
+  "slug": "wabo-roofing-systems-sugar-land-tx",
+  "id": "f897ae32c687",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

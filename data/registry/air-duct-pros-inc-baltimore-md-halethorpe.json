@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Air Duct Pros Inc",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore MD (Halethorpe)",
+    "phone": "(410) 536-1273",
+    "phone_norm": "4105361273",
+    "owner": "Melissa Warfield (co-owner/CFO)"
+  },
+  "digital": {
+    "domain": "airductprosinc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 36,
+      "overall": 86.4,
+      "outreach_priority": 80.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; small family-owned duct cleaner since 2006, 7,000+ jobs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2006",
+    "years": 19,
+    "employees": 6,
+    "source_url": "https://airductprosinc.com",
+    "notes": "Best Pick Reports company profile + BBB A+ + official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 419,
+    "source_rank": 415,
+    "list": "curated-trades"
+  },
+  "slug": "air-duct-pros-inc-baltimore-md-halethorpe",
+  "id": "ab5ef5fd745b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

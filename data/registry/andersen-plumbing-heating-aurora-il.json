@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Andersen Plumbing & Heating",
+    "trade_label": "Plumbing/HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Aurora, IL",
+    "phone": "(630) 937-3837",
+    "phone_norm": "6309373837",
+    "owner": null
+  },
+  "digital": {
+    "domain": "andersenph.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 2,
+    "wave_label": "Wave 2 — Standard",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86,
+      "outreach_priority": 83.1
+    }
+  },
+  "evidence": {
+    "need": "Strong ops but dated site; big upside for digital services",
+    "activity": "5.0/5 across 1,498 reviews; Nextdoor Neighborhood Fave 2023; profile in 2026-01 plumber roundup",
+    "cash_flow": "75",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "CLAIMED licensed per third-party roundup - no # verified",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://andersenph.com/joliet-il-plumber/",
+    "notes": "1,498 reviews at 5.0"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 458,
+    "source_rank": 454,
+    "list": "contractor-leads"
+  },
+  "slug": "andersen-plumbing-heating-aurora-il",
+  "id": "f09a4b85db26",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

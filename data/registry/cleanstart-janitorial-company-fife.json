@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Cleanstart Janitorial Company",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Fife",
+    "phone": "253-921-2593",
+    "phone_norm": "2539212593",
+    "owner": "Caleb (owner)"
+  },
+  "digital": {
+    "domain": "thecleanstart.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 42,
+      "overall": 78.7,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "thecleanstart.com ('over 25-28 years in the cleaning industry')",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1996",
+    "years": 28,
+    "employees": 20,
+    "source_url": "https://thecleanstart.com",
+    "notes": "Fife-based janitorial firm serving Puget Sound"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1083,
+    "source_rank": 1079,
+    "list": "curated-trades"
+  },
+  "slug": "cleanstart-janitorial-company-fife",
+  "id": "7b53bff15184",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

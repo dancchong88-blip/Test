@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Q & Q Services",
+    "trade_label": "Roofing/Construction",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Waukegan, IL",
+    "phone": "(224) 789-9998",
+    "phone_norm": "2247899998",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 95,
+      "receptivity": 93,
+      "contactability": 88,
+      "capacity": 45,
+      "overall": 90.2,
+      "outreach_priority": 94.6
+    }
+  },
+  "evidence": {
+    "need": "No website in listing",
+    "activity": "Active directory listing with 4.5 stars (6 reviews)",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/roofers/waukegan.il.html",
+    "notes": "6 reviews, small crew"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 113,
+    "source_rank": 109,
+    "list": "contractor-leads"
+  },
+  "slug": "q-q-services-waukegan-il",
+  "id": "262409bf8125",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

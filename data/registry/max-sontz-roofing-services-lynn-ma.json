@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Max Sontz Roofing Services",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Lynn, MA",
+    "phone": "(781) 593-9300",
+    "phone_norm": "7815939300",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.1,
+      "outreach_priority": 94.9
+    }
+  },
+  "evidence": {
+    "need": "No website listed in directory profile",
+    "activity": "LocalProBook listing with posted hours",
+    "cash_flow": "100",
+    "verification": "Inc. listed in Blue Book; MA SOS not independently verified",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "MA HIC/CSL NOT FOUND in opened sources (BuildZoom profile exists; no # captured)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/roofers/lynn.ma.html",
+    "notes": "5.0 directory rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 39,
+    "source_rank": 35,
+    "list": "contractor-leads"
+  },
+  "slug": "max-sontz-roofing-services-lynn-ma",
+  "id": "bc6bdf07e5fa",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

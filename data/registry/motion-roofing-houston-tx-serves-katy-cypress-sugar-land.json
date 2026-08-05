@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Motion Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston, TX (serves Katy/Cypress/Sugar Land)",
+    "phone": "(346) 450-7321",
+    "phone_norm": "3464507321",
+    "owner": null
+  },
+  "digital": {
+    "domain": "motionroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Basic service-area pages",
+    "activity": "Channelview/Baytown service pages live 2026",
+    "cash_flow": "100",
+    "verification": "LLC per GuildQuality; TX SOS not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no roofer license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.motionroofing.com/service-areas/channelview",
+    "notes": "BBB accredited, Owens Corning Preferred"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 287,
+    "source_rank": 283,
+    "list": "contractor-leads"
+  },
+  "slug": "motion-roofing-houston-tx-serves-katy-cypress-sugar-land",
+  "id": "f92b52bc68e5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Tracy Drywall",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Spring",
+    "phone": "(713) 895-8201",
+    "phone_norm": "7138958201",
+    "owner": "Justin & Jennifer Tracy"
+  },
+  "digital": {
+    "domain": "tracydrywall.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 62,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 82,
+      "outreach_priority": 81.7
+    }
+  },
+  "evidence": {
+    "need": "Self-built site; text-heavy design; no booking engine",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2003",
+    "years": 22,
+    "employees": 4,
+    "source_url": "https://tracydrywall.com",
+    "notes": "Official site (checked); A+ BBB claim; Houston Chronicle feature cited; since 2003"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 966,
+    "source_rank": 962,
+    "list": "curated-trades"
+  },
+  "slug": "tracy-drywall-spring",
+  "id": "15dd77606001",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Real Estate Professionals, Inc. REALTORS",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Essex / Dundalk, MD",
+    "phone": "(410) 285-4800",
+    "phone_norm": "4102854800",
+    "owner": "Robert D. Kaetzel"
+  },
+  "digital": {
+    "domain": "reprofessionals.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; listing video walkthroughs"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 99,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 87.4,
+      "outreach_priority": 88.1
+    }
+  },
+  "evidence": {
+    "need": "Footer copyright stuck at © 2018; basic non-responsive HTML layout; no virtual tours, video, or modern IDX search; lead capture limited to an email 'hotlist' signup",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ FIX",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://reprofessionals.com",
+    "notes": "Real operating brokerage since 2002; HQ is 518 Eastern Blvd Essex MD (Dundalk is a branch at 196 German Hill Rd (410) 285-4800) — location/phone need correction."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 148,
+    "source_rank": 144,
+    "list": "curated-trades"
+  },
+  "slug": "real-estate-professionals-inc-realtors-essex-dundalk-md",
+  "id": "8db16b51e48e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Charity's Cleaning Company",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Lakewood",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Charity (owner)"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 60,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 34,
+      "overall": 64,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "homeguide.com (13+ years in business)",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.2011",
+    "years": 15,
+    "employees": 3,
+    "source_url": "https://homeguide.com/wa/kent/apartment-cleaning/",
+    "notes": "Current HomeGuide listing corroborates the business in the Seattle-area market."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 253,
+    "source_rank": 249,
+    "list": "curated-trades"
+  },
+  "slug": "charity-s-cleaning-company-lakewood",
+  "id": "7076482b413c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

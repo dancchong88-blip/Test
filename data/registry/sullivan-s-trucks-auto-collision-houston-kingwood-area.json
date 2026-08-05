@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sullivan's Trucks Auto & Collision",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston (Kingwood area)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Sullivan family (Kelly Sullivan)"
+  },
+  "digital": {
+    "domain": "sullivanstruckandautorepair.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 44,
+      "overall": 67.8,
+      "outreach_priority": 75.5
+    }
+  },
+  "evidence": {
+    "need": "Community Impact July 2025: celebrated 40th anniversary",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 41,
+    "employees": 17,
+    "source_url": "https://sullivanstruckandautorepair.com",
+    "notes": "22500 Loop 494; dated site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 861,
+    "source_rank": 857,
+    "list": "curated-trades"
+  },
+  "slug": "sullivan-s-trucks-auto-collision-houston-kingwood-area",
+  "id": "a3f41e024f4f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

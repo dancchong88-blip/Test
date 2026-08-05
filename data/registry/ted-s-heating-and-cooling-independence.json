@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ted's Heating and Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Independence",
+    "phone": "816-796-1800",
+    "phone_norm": "8167961800",
+    "owner": "Ted"
+  },
+  "digital": {
+    "domain": "tedsheatingandcooling.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 82,
+      "outreach_priority": 81.7
+    }
+  },
+  "evidence": {
+    "need": "Old WordPress site (page_id URLs, 2022 content); 30 years experience stated",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1990",
+    "years": 36,
+    "employees": 8,
+    "source_url": "https://tedsheatingandcooling.com",
+    "notes": "Own site (family owned, 30 years); promptloop HVAC directory"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 983,
+    "source_rank": 979,
+    "list": "curated-trades"
+  },
+  "slug": "ted-s-heating-and-cooling-independence",
+  "id": "f48cd1b097eb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

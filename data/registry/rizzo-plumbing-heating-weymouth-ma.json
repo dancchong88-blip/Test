@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Rizzo Plumbing & Heating",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Weymouth, MA",
+    "phone": "(781) 413-6253",
+    "phone_norm": "7814136253",
+    "owner": "John Rizzo"
+  },
+  "digital": {
+    "domain": "rizzoplumbingandheating.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; AI receptionist; local SEO; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 98,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 78,
+      "overall": 91,
+      "outreach_priority": 84.8
+    }
+  },
+  "evidence": {
+    "need": "WordPress site last modified Nov 2018; no online scheduling; static mid-2010s layout with Facebook-only social integration",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://rizzoplumbingandheating.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 160,
+    "source_rank": 156,
+    "list": "curated-trades"
+  },
+  "slug": "rizzo-plumbing-heating-weymouth-ma",
+  "id": "08faf192014c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

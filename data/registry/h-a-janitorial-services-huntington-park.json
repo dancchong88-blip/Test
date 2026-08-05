@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "H & A Janitorial Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Huntington Park",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "hajanitorial.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 64,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 38,
+      "overall": 60.9,
+      "outreach_priority": 71.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned; serves LA/Orange/Riverside counties, hajanitorial.com (Huntington Park based",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2010",
+    "years": 15,
+    "employees": 15,
+    "source_url": "https://hajanitorial.com",
+    "notes": "family-owned)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 945,
+    "source_rank": 941,
+    "list": "curated-trades"
+  },
+  "slug": "h-a-janitorial-services-huntington-park",
+  "id": "e2ac25b82e84",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

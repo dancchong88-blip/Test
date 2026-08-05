@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Larry L. Vaught Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Liberty",
+    "phone": "816-781-2263",
+    "phone_norm": "8167812263",
+    "owner": "Vaught family"
+  },
+  "digital": {
+    "domain": "vaughtroofing.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 69,
+      "overall": 86.4,
+      "outreach_priority": 83.2
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned since 1967; GAF Master Elite",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1967",
+    "years": 58,
+    "employees": 15,
+    "source_url": "https://vaughtroofing.com",
+    "notes": "Reverbico Liberty roofing guide (family-owned since 1967); BBB A+ noted"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 372,
+    "source_rank": 368,
+    "list": "curated-trades"
+  },
+  "slug": "larry-l-vaught-roofing-liberty",
+  "id": "86eac69a7db1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

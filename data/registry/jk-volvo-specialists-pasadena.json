@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "JK Volvo Specialists",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": "(626) 792-2240",
+    "phone_norm": "6267922240",
+    "owner": "Kefalas family (founder John Kefalas, now 2nd gen)"
+  },
+  "digital": {
+    "domain": "jkvolvospecialists.com (dated, typos)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 43,
+      "overall": 84.5,
+      "outreach_priority": 81.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site with copy typos; 'serving community 55 years'; family-run",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1969",
+    "years": 56,
+    "employees": 5,
+    "source_url": "https://jkvolvospecialists.com",
+    "notes": "jkvolvospecialists.com/about-us (since 1969) + nextdoor.com page (1587 E Walnut St)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 621,
+    "source_rank": 617,
+    "list": "curated-trades"
+  },
+  "slug": "jk-volvo-specialists-pasadena",
+  "id": "6e24992f36e9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

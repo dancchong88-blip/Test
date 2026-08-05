@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Bud's Concrete Inc",
+    "trade_label": "Concrete/Foundations",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Naperville, IL",
+    "phone": "(630) 904-0078",
+    "phone_norm": "6309040078",
+    "owner": null
+  },
+  "digital": {
+    "domain": "budsconcreteinc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic site, phone/fax contact",
+    "activity": "Naperville page dated 2026-06-09",
+    "cash_flow": "100",
+    "verification": "Inc per name; IL SOS not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.budsconcreteinc.com/naperville/",
+    "notes": "Serving Naperville since 1986"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 392,
+    "source_rank": 388,
+    "list": "contractor-leads"
+  },
+  "slug": "bud-s-concrete-inc-naperville-il",
+  "id": "86d83fa7aa4d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Jp Concrete Construction",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Arvada",
+    "phone": "970-747-8606",
+    "phone_norm": "9707478606",
+    "owner": "JP (owner)"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 65,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 34,
+      "overall": 73.1,
+      "outreach_priority": 88.6
+    }
+  },
+  "evidence": {
+    "need": "HomeGuide Arvada landscaping profile: 16+ yrs in business; 'Licensed, insured and bonded with 23 years of concrete construction experience'",
+    "activity": "ACTIVE: active HomeGuide 2026 profile; recent BBB complaints = ongoing work",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2009",
+    "years": 17,
+    "employees": 3,
+    "source_url": null,
+    "notes": "Operating per HomeGuide; direct phone listed; no website found"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 191,
+    "source_rank": 187,
+    "list": "curated-trades"
+  },
+  "slug": "jp-concrete-construction-arvada",
+  "id": "572df5873381",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

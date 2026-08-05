@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Dole Heating & Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis, MO",
+    "phone": "(314) 631-6900",
+    "phone_norm": "3146316900",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 82,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.4,
+      "outreach_priority": 95
+    }
+  },
+  "evidence": {
+    "need": "No website cited in guide",
+    "activity": "Featured in stlmag HVAC guide (Feb 2025)",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; in business since 2004 per TheHomeMag",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (St. Louis, MO) - # not published; TheHomeMag \"Verified - Licensed & Insured\"",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.stlmag.com/design/a-guide-to-hvac-services-in-st-louis/",
+    "notes": "Long-standing S. Broadway shop, duct-cleaning add-on line"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 108,
+    "source_rank": 104,
+    "list": "contractor-leads"
+  },
+  "slug": "dole-heating-air-conditioning-st-louis-mo",
+  "id": "3348aaebe61a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

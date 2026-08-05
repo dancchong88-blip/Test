@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "S. Brackett (Burbank Fence Company)",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Burbank",
+    "phone": "(818) 846-1995",
+    "phone_norm": "8188461995",
+    "owner": "S. Brackett"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 66,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 40,
+      "overall": 73.8,
+      "outreach_priority": 78.8
+    }
+  },
+  "evidence": {
+    "need": "No website found; Yelp/directory listings",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 40,
+    "employees": 5,
+    "source_url": null,
+    "notes": "Burbank fence co opened 1985; Yelp reviews; expertise home-improvement Burbank fences"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 205,
+    "source_rank": 201,
+    "list": "curated-trades"
+  },
+  "slug": "s-brackett-burbank-fence-company-burbank",
+  "id": "4ac7c19e115b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

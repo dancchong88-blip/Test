@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "J Griffin Heating & Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Cambridge",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Griffin family"
+  },
+  "digital": {
+    "domain": "jgriffinheatingplumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 75.1,
+      "outreach_priority": 79.3
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; service-area pages, no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://jgriffinheatingplumbing.com",
+    "notes": "Official site checked (jgriffinheatingplumbing.com) - local family-owned, serves Malden/Cambridge"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 275,
+    "source_rank": 271,
+    "list": "curated-trades"
+  },
+  "slug": "j-griffin-heating-plumbing-cambridge",
+  "id": "7066c8ab83aa",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

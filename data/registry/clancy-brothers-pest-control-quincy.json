@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Clancy Brothers Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Quincy",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Zachary Brown"
+  },
+  "digital": {
+    "domain": "clancybrospestcontrol.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 69,
+      "overall": 69.4,
+      "outreach_priority": 77.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site; simple template pages",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1962",
+    "years": 64,
+    "employees": 14,
+    "source_url": "https://clancybrospestcontrol.com",
+    "notes": "QualityPro/NPMA profile + site checked - since 1962, 288 Willard St Quincy, 10 FT + 4 PT employees"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 830,
+    "source_rank": 826,
+    "list": "curated-trades"
+  },
+  "slug": "clancy-brothers-pest-control-quincy",
+  "id": "088e107aab50",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

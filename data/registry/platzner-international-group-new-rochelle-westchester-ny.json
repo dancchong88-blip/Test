@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Platzner International Group",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "New Rochelle (Westchester), NY",
+    "phone": "(914) 235-7770",
+    "phone_norm": "9142357770",
+    "owner": "Merrick Platzner"
+  },
+  "digital": {
+    "domain": "platznerrealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 100,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 72,
+      "overall": 88.4,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: runs on a legacy ProAgentWebsites realtor template with generic branding and no copyright year; no blog, newest dated content is an April 2022 disclosure; YP lists 106 years in business at 309 North Ave",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "106 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": "https://platznerrealty.com",
+    "notes": "template is mobile-responsive with IDX and a video — this is a template-replacement play, weakest prospect in the NY set"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 671,
+    "source_rank": 667,
+    "list": "curated-trades"
+  },
+  "slug": "platzner-international-group-new-rochelle-westchester-ny",
+  "id": "763441c20ddb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Jacoby Auto Electronic & Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose",
+    "phone": "408-281-3062",
+    "phone_norm": "4082813062",
+    "owner": "Ron Jacoby"
+  },
+  "digital": {
+    "domain": "jacobyautoelectronic.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 41,
+      "overall": 83,
+      "outreach_priority": 90.8
+    }
+  },
+  "evidence": {
+    "need": "Very dated static HTML site",
+    "activity": "ACTIVE: magicpin verified listing Jun 2026; active Nextdoor recs",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1980s (decades per site)",
+    "years": 46,
+    "employees": 6,
+    "source_url": "https://jacobyautoelectronic.com",
+    "notes": "Own site (dated design); Bay Area directory listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 144,
+    "source_rank": 140,
+    "list": "curated-trades"
+  },
+  "slug": "jacoby-auto-electronic-service-san-jose",
+  "id": "626b226b3b99",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

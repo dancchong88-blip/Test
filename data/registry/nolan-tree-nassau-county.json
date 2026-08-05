@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Nolan Tree",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Nassau County",
+    "phone": "516-807-1168",
+    "phone_norm": "5168071168",
+    "owner": null
+  },
+  "digital": {
+    "domain": "nolantreeny.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 70,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Family-owned, 30+ yrs Nassau",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1990",
+    "years": 36,
+    "employees": 10,
+    "source_url": "https://nolantreeny.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1124,
+    "source_rank": 1120,
+    "list": "curated-trades"
+  },
+  "slug": "nolan-tree-nassau-county",
+  "id": "63f3483e6d22",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

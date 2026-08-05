@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Bamford Realty / Bamford Companies",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Arvada",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Greg & David Bamford"
+  },
+  "digital": {
+    "domain": "bamfordcompanies.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 68,
+      "overall": 70.7,
+      "outreach_priority": 72.2
+    }
+  },
+  "evidence": {
+    "need": "Dated site (\"Whitewing at Ralston Summit\" pages); founded 1958 Haxtun CO; Denver-metro operations",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1958",
+    "years": 68,
+    "employees": 7,
+    "source_url": "https://bamfordcompanies.com",
+    "notes": "Own site company history timeline via search"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 877,
+    "source_rank": 873,
+    "list": "curated-trades"
+  },
+  "slug": "bamford-realty-bamford-companies-arvada",
+  "id": "0d62c7203af3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Atlanta Rug Cleaning & Restoration",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Alpharetta",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Minority/family-operated"
+  },
+  "digital": {
+    "domain": "atlantarugrestoration.com (dated w",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 72,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 44,
+      "overall": 71.8,
+      "outreach_priority": 75.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site with literal placeholder text; 'since 1970, 100+ yrs combined experience, BBB members'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1970",
+    "years": 56,
+    "employees": 8,
+    "source_url": "https://atlantarugrestoration.com",
+    "notes": "atlantarugrestoration.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 257,
+    "source_rank": 253,
+    "list": "curated-trades"
+  },
+  "slug": "atlanta-rug-cleaning-restoration-alpharetta",
+  "id": "20a222773e8b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

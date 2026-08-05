@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Accredited Building Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family/woman-owned"
+  },
+  "digital": {
+    "domain": "accreditedbuildingservices.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 83,
+      "contactability": 50,
+      "capacity": 48,
+      "overall": 70.8,
+      "outreach_priority": 75.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site: family owned woman owned; Houston commercial janitorial",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 41,
+    "employees": 37,
+    "source_url": "https://accreditedbuildingservices.com",
+    "notes": "Long-running commercial office cleaning firm; est. yr approximate"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 527,
+    "source_rank": 523,
+    "list": "curated-trades"
+  },
+  "slug": "accredited-building-services-houston",
+  "id": "0b854f472633",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

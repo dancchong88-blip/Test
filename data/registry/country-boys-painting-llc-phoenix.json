@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Country Boys Painting LLC",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 944-4940",
+    "phone_norm": "6029444940",
+    "owner": null
+  },
+  "digital": {
+    "domain": "countryboyspainting.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 77.5,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1996",
+    "years": 30,
+    "employees": 15,
+    "source_url": "https://countryboyspainting.com",
+    "notes": "Own site (est. 1996, family-owned, ROC CR34-137024); ZoomInfo 11-50 employees; downtobid"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 743,
+    "source_rank": 739,
+    "list": "curated-trades"
+  },
+  "slug": "country-boys-painting-llc-phoenix",
+  "id": "f86da579049c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Nolan Painting",
+    "trade_label": "Painting",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Havertown, PA",
+    "phone": "(610) 572-2806",
+    "phone_norm": "6105722806",
+    "owner": null
+  },
+  "digital": {
+    "domain": "nolanpainting.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Quote by form/phone; no online booking",
+    "activity": "Profile current Feb 2026; 1,500+ five-star Google reviews",
+    "cash_flow": "45",
+    "verification": "PA DOS Entity #1038368, Domestic Business Corp, filed 1988 (per ChoozPainters citation of PA DOS search)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE PA HIC #PA020814, active through July 2027 (PA AG registration)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.paintingcompanyindex.com/painting-companies-in-philadelphia-pennsylvania/",
+    "notes": "1,500+ reviews; EPA Lead-Safe Certified Firm"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 480,
+    "source_rank": 476,
+    "list": "contractor-leads"
+  },
+  "slug": "nolan-painting-havertown-pa",
+  "id": "a3a6c7bc6972",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

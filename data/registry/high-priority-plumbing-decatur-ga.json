@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "High Priority Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Decatur, GA",
+    "phone": "(770) 874-1464",
+    "phone_norm": "7708741464",
+    "owner": null
+  },
+  "digital": {
+    "domain": "highpriorityplumbing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "No online booking; call-first",
+    "activity": "Service page current (Aug 2025)",
+    "cash_flow": "45",
+    "verification": "NOT VERIFIED (GA SOS not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed GA (\"Certified & Licensed Plumbers\" per site; # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://highpriorityplumbing.com/service-area/plumber-decatur-ga/",
+    "notes": "20+ years metro-wide; 24/7 live local answering"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 488,
+    "source_rank": 484,
+    "list": "contractor-leads"
+  },
+  "slug": "high-priority-plumbing-decatur-ga",
+  "id": "0a892acc07a2",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

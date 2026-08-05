@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Auburn Collision Center (Auburn Collision 1)",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Auburn",
+    "phone": "253-833-4460",
+    "phone_norm": "2538334460",
+    "owner": null
+  },
+  "digital": {
+    "domain": "auburncollision.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 41,
+      "overall": 77.8,
+      "outreach_priority": 79
+    }
+  },
+  "evidence": {
+    "need": "Basic site; estimates by phone/visit only; family-owned body shop",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1981",
+    "years": 45,
+    "employees": 6,
+    "source_url": "https://auburncollision.com",
+    "notes": "auburncollision.com (family owned since 1981); SureCritic profile; Yelp"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 788,
+    "source_rank": 784,
+    "list": "curated-trades"
+  },
+  "slug": "auburn-collision-center-auburn-collision-1-auburn",
+  "id": "5b0ad2386ddd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

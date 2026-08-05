@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Everlasting Fence Company",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Glenside",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Michael J. Hensley (founder)"
+  },
+  "digital": {
+    "domain": "everlastingfence.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 72,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 64,
+      "overall": 65.4,
+      "outreach_priority": 75.9
+    }
+  },
+  "evidence": {
+    "need": "everlastingfence.com: founded 1980, family-owned",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1980",
+    "years": 46,
+    "employees": 8,
+    "source_url": "https://everlastingfence.com",
+    "notes": "Official history page checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1026,
+    "source_rank": 1022,
+    "list": "curated-trades"
+  },
+  "slug": "everlasting-fence-company-glenside",
+  "id": "aa613d75534d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

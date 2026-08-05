@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Reynas Roofing Repair",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Baytown, TX",
+    "phone": "(832) 866-7582",
+    "phone_norm": "8328667582",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.1,
+      "outreach_priority": 94.9
+    }
+  },
+  "evidence": {
+    "need": "No website in citation",
+    "activity": "Listed in 2025-04 Baytown local services guide",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no roofer license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://garagedoordoctor.biz/baytown-tx-garage-door-repair-installation-near-you/",
+    "notes": "Small crew"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 35,
+    "source_rank": 31,
+    "list": "contractor-leads"
+  },
+  "slug": "reynas-roofing-repair-baytown-tx",
+  "id": "2d1a2cb708ae",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

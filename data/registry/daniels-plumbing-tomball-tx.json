@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Daniels Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Tomball, TX",
+    "phone": "(281) 351-6661",
+    "phone_norm": "2813516661",
+    "owner": "Mike Daniels (MPL/RMP #17690)"
+  },
+  "digital": {
+    "domain": "danielsplumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 83,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 81.9,
+      "outreach_priority": 81.7
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: footer copyright reads 2024 (stale); built on a small regional builder per footer credit; 225 Foster St, 40 years in business; no video anywhere, blog posts carry no visible dates, and \"Request Service Now\" is a plain contact form — no real online scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "40 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": "https://danielsplumbing.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 617,
+    "source_rank": 613,
+    "list": "curated-trades"
+  },
+  "slug": "daniels-plumbing-tomball-tx",
+  "id": "2787ca5f1a5c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

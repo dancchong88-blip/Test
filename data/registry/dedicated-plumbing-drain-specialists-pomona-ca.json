@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Dedicated Plumbing & Drain Specialists",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pomona, CA",
+    "phone": "(909) 969-1909",
+    "phone_norm": "9099691909",
+    "owner": null
+  },
+  "digital": {
+    "domain": "dedicatedplumbingservice.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "No online booking; call-only",
+    "activity": "Homepage dated 2026-01-30; recent reviews praising tech Eddie",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1044430 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://dedicatedplumbingservice.com/",
+    "notes": "Licensed/bonded/insured; Sunday emergency calls"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 360,
+    "source_rank": 356,
+    "list": "contractor-leads"
+  },
+  "slug": "dedicated-plumbing-drain-specialists-pomona-ca",
+  "id": "38d5daa48915",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

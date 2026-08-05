@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Rapid Repair Pro",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Ballwin",
+    "phone": "800-741-6056",
+    "phone_norm": "8007416056",
+    "owner": null
+  },
+  "digital": {
+    "domain": "rapidrepairpro.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 58,
+      "overall": 69.8,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Locally owned, 14548 Manchester Rd",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://rapidrepairpro.com",
+    "notes": "Company site (checked); ZoomInfo"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1127,
+    "source_rank": 1123,
+    "list": "curated-trades"
+  },
+  "slug": "rapid-repair-pro-ballwin",
+  "id": "9f6936d97e41",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

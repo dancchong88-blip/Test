@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "United Pest Solutions",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Kenmore",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "unitedpestsolutions.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 69,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 69,
+      "overall": 64.2,
+      "outreach_priority": 75.5
+    }
+  },
+  "evidence": {
+    "need": "unitedpestsolutions.com: family-owned, 'providing Seattle reliable pest control service for over 60 years - longer than any other local company'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1960",
+    "years": 66,
+    "employees": 10,
+    "source_url": "https://unitedpestsolutions.com",
+    "notes": "Family-owned 60+ yrs per own basic site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 898,
+    "source_rank": 894,
+    "list": "curated-trades"
+  },
+  "slug": "united-pest-solutions-kenmore",
+  "id": "231af246671a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

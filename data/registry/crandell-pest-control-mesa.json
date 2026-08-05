@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Crandell Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Mesa",
+    "phone": "(480) n/a",
+    "phone_norm": null,
+    "owner": "Preston Crandell (owner)"
+  },
+  "digital": {
+    "domain": "crandellpest.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 59,
+      "overall": 68.9,
+      "outreach_priority": 77.1
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2001",
+    "years": 25,
+    "employees": 6,
+    "source_url": "https://crandellpest.com",
+    "notes": "HomeGuide profile (24 yrs in business, 6 employees); own site crandellpest.com; Angi Facebook reviews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 836,
+    "source_rank": 832,
+    "list": "curated-trades"
+  },
+  "slug": "crandell-pest-control-mesa",
+  "id": "066047112b7f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

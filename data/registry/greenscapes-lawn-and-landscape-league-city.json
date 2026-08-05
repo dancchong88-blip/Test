@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Greenscapes Lawn and Landscape",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "League City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Joe Cunningham"
+  },
+  "digital": {
+    "domain": "greenscapeslawnandlandscape.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 56,
+      "overall": 72.6,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Basic Webflow site, © 2024; testimonial page; no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2013",
+    "years": 12,
+    "employees": 5,
+    "source_url": "https://greenscapeslawnandlandscape.com",
+    "notes": "Official site (checked); reviews name owner Joe; founded 2013 stated"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 337,
+    "source_rank": 333,
+    "list": "curated-trades"
+  },
+  "slug": "greenscapes-lawn-and-landscape-league-city",
+  "id": "0d086b55eb48",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

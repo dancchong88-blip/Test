@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Spartan Agency",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Sumner",
+    "phone": "253-863-6122",
+    "phone_norm": "2538636122",
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "spartanagency.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 89,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 66,
+      "overall": 80.8,
+      "outreach_priority": 75.8
+    }
+  },
+  "evidence": {
+    "need": "spartanagency.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1965",
+    "years": 60,
+    "employees": 6,
+    "source_url": "https://spartanagency.com",
+    "notes": "'Family owned since 1965'; Sumner residential PM; NARPM member"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1017,
+    "source_rank": 1013,
+    "list": "curated-trades"
+  },
+  "slug": "spartan-agency-sumner",
+  "id": "9f629d906581",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

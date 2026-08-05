@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "AB Carnes Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Lynn",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Barry & Anastasiya Carnes"
+  },
+  "digital": {
+    "domain": "abcarnesroofing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 64,
+      "overall": 69.7,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; dated design",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1977",
+    "years": 49,
+    "employees": 6,
+    "source_url": "https://abcarnesroofing.com",
+    "notes": "Official site checked (abcarnesroofing.com) - family-owned since 1977, Lynn/Essex County"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 490,
+    "source_rank": 486,
+    "list": "curated-trades"
+  },
+  "slug": "ab-carnes-roofing-lynn",
+  "id": "feee53b725ac",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

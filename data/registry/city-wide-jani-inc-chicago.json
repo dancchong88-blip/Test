@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "City Wide Jani Inc",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago",
+    "phone": "(773) 643-7000",
+    "phone_norm": "7736437000",
+    "owner": "Calenthia Torrence-Harper"
+  },
+  "digital": {
+    "domain": "citywidejani.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 100,
+      "capacity": 45,
+      "overall": 81.9,
+      "outreach_priority": 79.2
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 26,
+    "employees": 30,
+    "source_url": "https://citywidejani.com",
+    "notes": "Company site: woman/minority-owned since 1999; 5228 S Blackstone; BBB A+"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 894,
+    "source_rank": 890,
+    "list": "curated-trades"
+  },
+  "slug": "city-wide-jani-inc-chicago",
+  "id": "4c3870b4de08",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

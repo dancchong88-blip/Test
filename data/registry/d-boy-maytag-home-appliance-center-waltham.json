@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "D Boy Maytag Home Appliance Center",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Waltham",
+    "phone": "781-899-7000",
+    "phone_norm": "7818997000",
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "dboymaytag.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 86.2,
+      "outreach_priority": 83.2
+    }
+  },
+  "evidence": {
+    "need": "Dated site; simple template",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://dboymaytag.com",
+    "notes": "Official site checked (dboymaytag.com) - family-owned Waltham appliance center"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 381,
+    "source_rank": 377,
+    "list": "curated-trades"
+  },
+  "slug": "d-boy-maytag-home-appliance-center-waltham",
+  "id": "c0a514421251",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

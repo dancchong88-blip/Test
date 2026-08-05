@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "European Car Specialist",
+    "trade_label": "Auto detailing",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena, CA",
+    "phone": "(626) 449-4064",
+    "phone_norm": "6264494064",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 52,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 44,
+      "overall": 65.3,
+      "outreach_priority": 74.6
+    }
+  },
+  "evidence": {
+    "need": "YP detail page lists 62 years in business at 1547 E Walnut St with NO website URL listed at all; only 2 YP reviews; no independent domain surfaced in any directory sweep",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "62 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": null,
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 237,
+    "source_rank": 233,
+    "list": "curated-trades"
+  },
+  "slug": "european-car-specialist-pasadena-ca",
+  "id": "668a1fd823db",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

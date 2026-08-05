@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "AGNG Electric, Inc.",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Glendale, CA",
+    "phone": "(818) 464-6815",
+    "phone_norm": "8184646815",
+    "owner": null
+  },
+  "digital": {
+    "domain": "agngelectric.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Estimate form only; no online scheduling",
+    "activity": "Live site citing 5.0 rating on 25+ Google & Yelp reviews; 24/7 emergency",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE (CLEAR) #1002566 CA (C-10), exp 4/30/2027",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://agngelectric.com/electrician/burbank",
+    "notes": "CSLB C-10 #1002566; trusted since 2015"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 343,
+    "source_rank": 339,
+    "list": "contractor-leads"
+  },
+  "slug": "agng-electric-inc-glendale-ca",
+  "id": "df9a242f42cb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

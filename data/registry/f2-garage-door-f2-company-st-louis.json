@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "F2 Garage Door (F2 Company)",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-749-1609",
+    "phone_norm": "3147491609",
+    "owner": null
+  },
+  "digital": {
+    "domain": "f2company.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 57,
+      "overall": 71.5,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 2006",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2006",
+    "years": 19,
+    "employees": 5,
+    "source_url": "https://f2company.com",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1115,
+    "source_rank": 1111,
+    "list": "curated-trades"
+  },
+  "slug": "f2-garage-door-f2-company-st-louis",
+  "id": "7b76fc4d6abd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

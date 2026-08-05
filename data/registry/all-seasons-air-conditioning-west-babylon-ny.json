@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "All Seasons Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "West Babylon, NY",
+    "phone": "(631) 694-1616",
+    "phone_norm": "6316941616",
+    "owner": null
+  },
+  "digital": {
+    "domain": "seasonsair.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "No online booking, call/form only",
+    "activity": "Site page dated 2026-06-23",
+    "cash_flow": "100",
+    "verification": "Entity status not verified",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NY license # NOT FOUND (BBB Accredited A+)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://seasonsair.com/",
+    "notes": "Named management team; 24/7 emergency service; five-star rated"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 263,
+    "source_rank": 259,
+    "list": "contractor-leads"
+  },
+  "slug": "all-seasons-air-conditioning-west-babylon-ny",
+  "id": "29775e0d8d2d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

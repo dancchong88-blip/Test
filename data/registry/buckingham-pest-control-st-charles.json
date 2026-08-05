@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Buckingham Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Charles",
+    "phone": "636-274-7400",
+    "phone_norm": "6362747400",
+    "owner": "Noel Buckingham"
+  },
+  "digital": {
+    "domain": "buckinghampestcontrol.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 76.4,
+      "outreach_priority": 79.7
+    }
+  },
+  "evidence": {
+    "need": "20+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2000",
+    "years": 26,
+    "employees": 5,
+    "source_url": "https://buckinghampestcontrol.com",
+    "notes": "Company site (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1070,
+    "source_rank": 1066,
+    "list": "curated-trades"
+  },
+  "slug": "buckingham-pest-control-st-charles",
+  "id": "43411d5cac5d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

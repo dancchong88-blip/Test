@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Amendola's Fence Co.",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Amityville, NY",
+    "phone": "(631) 842-7800",
+    "phone_norm": "6318427800",
+    "owner": null
+  },
+  "digital": {
+    "domain": "amendolas.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Dated site design, no online quote tool",
+    "activity": "Own site shows dated Google reviews: Jun 16 2025, Jul 28 2025, Sep 16 2025",
+    "cash_flow": "45",
+    "verification": "Co.; long-standing Amityville business",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NY license claimed; # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://amendolas.com/",
+    "notes": "Decades of experience; repeat-customer base"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 497,
+    "source_rank": 493,
+    "list": "contractor-leads"
+  },
+  "slug": "amendola-s-fence-co-amityville-ny",
+  "id": "34d45a9f2004",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

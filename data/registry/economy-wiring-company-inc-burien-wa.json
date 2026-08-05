@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Economy Wiring Company Inc",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Burien, WA",
+    "phone": "(206) 244-7542",
+    "phone_norm": "2062447542",
+    "owner": "Jay & Gail Smith"
+  },
+  "digital": {
+    "domain": "economywiring.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; AI receptionist (missed-call capture); lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 99,
+      "need": 82,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 89,
+      "overall": 93.7,
+      "outreach_priority": 95.8
+    }
+  },
+  "evidence": {
+    "need": "Blog hosted on legacy Blogspot; no online scheduling anywhere; no video content — for a 70+ year contractor",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": "est. 1953",
+    "years": 73,
+    "employees": 8,
+    "source_url": "https://economywiring.com",
+    "notes": "Family-owned electrical/HVAC contractor since 1953, Burien; owners Jay & Gail Smith (B-Town Blog); site live"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 102,
+    "source_rank": 98,
+    "list": "curated-trades"
+  },
+  "slug": "economy-wiring-company-inc-burien-wa",
+  "id": "82e94d3a2d37",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

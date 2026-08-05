@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Webster Groves Complete Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Webster Groves",
+    "phone": "314-961-2728",
+    "phone_norm": "3149612728",
+    "owner": "Scott & Jerry Pfitzinger"
+  },
+  "digital": {
+    "domain": "webstergrovesauto.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 41,
+      "overall": 75.5,
+      "outreach_priority": 78.2
+    }
+  },
+  "evidence": {
+    "need": "webstergrovesauto.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1982",
+    "years": 44,
+    "employees": 6,
+    "source_url": "https://webstergrovesauto.com",
+    "notes": "Own site checked; operating since 1982"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1082,
+    "source_rank": 1078,
+    "list": "curated-trades"
+  },
+  "slug": "webster-groves-complete-auto-repair-webster-groves",
+  "id": "85ab85565249",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

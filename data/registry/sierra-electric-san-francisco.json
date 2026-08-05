@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sierra Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Francisco",
+    "phone": "415-752-2850",
+    "phone_norm": "4157522850",
+    "owner": "Family owned"
+  },
+  "digital": {
+    "domain": "sierraelectric.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 68,
+      "overall": 84.9,
+      "outreach_priority": 82.7
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1960",
+    "years": 66,
+    "employees": 8,
+    "source_url": "https://sierraelectric.com",
+    "notes": "Own site ('family-owned for 65+ years'); Bay Area contractor directories"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 390,
+    "source_rank": 386,
+    "list": "curated-trades"
+  },
+  "slug": "sierra-electric-san-francisco",
+  "id": "c3099304bad6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

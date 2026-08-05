@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Jefferson Water Damage & Restoration",
+    "trade_label": "Water Damage Restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia, PA",
+    "phone": "(267) 641-0090",
+    "phone_norm": "2676410090",
+    "owner": null
+  },
+  "digital": {
+    "domain": "jeffersonrestoration.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Template site (Nicepage mirror); no online claims portal",
+    "activity": "Philly Mag Best of Philly listing; Apple Maps 24-hr card current",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (PA SOS not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (PA HIC # not located)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://jeffersonrestoration.com/",
+    "notes": "4.9/66 Thumbtack reviews; 60-minute response promise"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 341,
+    "source_rank": 337,
+    "list": "contractor-leads"
+  },
+  "slug": "jefferson-water-damage-restoration-philadelphia-pa",
+  "id": "b7d335bbf302",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

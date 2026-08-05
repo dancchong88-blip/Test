@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "PME Corp",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago",
+    "phone": "(773) 853-0785",
+    "phone_norm": "7738530785",
+    "owner": null
+  },
+  "digital": {
+    "domain": "pmecorp.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 38,
+      "overall": 76.3,
+      "outreach_priority": 77.2
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2005",
+    "years": 21,
+    "employees": 12,
+    "source_url": "https://pmecorp.com",
+    "notes": "Company site: locally operated family-owned; A+ BBB since 2011"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 802,
+    "source_rank": 798,
+    "list": "curated-trades"
+  },
+  "slug": "pme-corp-chicago",
+  "id": "422a7826ad3d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

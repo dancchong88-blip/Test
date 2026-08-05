@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Scot Roof Co",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Signal Hill",
+    "phone": "(562) 572-8874",
+    "phone_norm": "5625728874",
+    "owner": "Scot Chamberlain"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 66,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 38,
+      "overall": 73.7,
+      "outreach_priority": 88.8
+    }
+  },
+  "evidence": {
+    "need": "No website found; directory listings",
+    "activity": "ACTIVE: BuildZoom: 9 projects 2025; site up",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1995",
+    "years": 30,
+    "employees": 5,
+    "source_url": null,
+    "notes": "Owner Scot Chamberlain; Signal Hill roofer 30 yrs; Expertise LB roofing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 189,
+    "source_rank": 185,
+    "list": "curated-trades"
+  },
+  "slug": "scot-roof-co-signal-hill",
+  "id": "1d406caf1ced",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

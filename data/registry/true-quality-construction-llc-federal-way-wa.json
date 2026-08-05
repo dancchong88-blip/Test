@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "True Quality Construction LLC",
+    "trade_label": "GC/Remodeling",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Federal Way, WA",
+    "phone": "(253) 332-5815",
+    "phone_norm": "2533325815",
+    "owner": null
+  },
+  "digital": {
+    "domain": "tqconstructionllc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 85.1,
+      "outreach_priority": 92.8
+    }
+  },
+  "evidence": {
+    "need": "Basic template site, phone-first contact",
+    "activity": "Page dated 2025-05, site live",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSE CLAIM - own site 'fully licensed and insured'; WA L&I # not located",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://tqconstructionllc.com/",
+    "notes": "40-50 years combined experience"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 451,
+    "source_rank": 447,
+    "list": "contractor-leads"
+  },
+  "slug": "true-quality-construction-llc-federal-way-wa",
+  "id": "b65277300e31",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

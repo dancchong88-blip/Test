@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Garage Door Pasadena TX",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Pasadena",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "garagedoorpasadenatx.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 65,
+      "need": 82,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 57,
+      "overall": 64.7,
+      "outreach_priority": 75.6
+    }
+  },
+  "evidence": {
+    "need": "Dated 44KB template site, © 2024; no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 4,
+    "source_url": "https://garagedoorpasadenatx.com",
+    "notes": "Official site (checked); family-owned copy"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 349,
+    "source_rank": 345,
+    "list": "curated-trades"
+  },
+  "slug": "garage-door-pasadena-tx-pasadena",
+  "id": "fb824e28392b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

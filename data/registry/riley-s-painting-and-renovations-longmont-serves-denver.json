@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Riley's Painting And Renovations",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Longmont (serves Denver)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Rich Riley"
+  },
+  "digital": {
+    "domain": "rileyspaintingandrenovation.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 61,
+      "overall": 72.7,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "HomeGuide Longmont profile: family owned, started 1991, 6 employees, 35 yrs; own basic site; serves Denver metro",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1991",
+    "years": 35,
+    "employees": 6,
+    "source_url": "https://rileyspaintingandrenovation.com",
+    "notes": "Family-owned since 1991 per HomeGuide + own site; basic website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 462,
+    "source_rank": 458,
+    "list": "curated-trades"
+  },
+  "slug": "riley-s-painting-and-renovations-longmont-serves-denver",
+  "id": "e4a9ef47dfba",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

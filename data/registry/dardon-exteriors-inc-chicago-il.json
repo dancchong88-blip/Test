@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Dardon Exteriors Inc.",
+    "trade_label": "Roofing/Masonry/GC",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago, IL",
+    "phone": "(773) 447-6423",
+    "phone_norm": "7734476423",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92.5,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "No website listed in ranking profile",
+    "activity": "Included in 2026 \"10 Best Roofing Companies in Chicago\" with verified reviews; BBB verified review quoted",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE - IL IDFPR Roofing Contractor #104018821",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://roofpitch.net/roofing-companies-chicago/",
+    "notes": "45+ yrs, 26+ permitted projects in 3 yrs, top 9% of IL contractors on BuildZoom"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 22,
+    "source_rank": 18,
+    "list": "contractor-leads"
+  },
+  "slug": "dardon-exteriors-inc-chicago-il",
+  "id": "7ef2c9b42963",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

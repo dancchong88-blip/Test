@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Mac-Vik Plumbing Heating & Electrical",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Golden",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Tom Cox"
+  },
+  "digital": {
+    "domain": "macvik.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 67,
+      "overall": 73.2,
+      "outreach_priority": 78.6
+    }
+  },
+  "evidence": {
+    "need": "Dated multi-trade contractor site; no online scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1962",
+    "years": 64,
+    "employees": 8,
+    "source_url": "https://macvik.com",
+    "notes": "Own site and local listings via search"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 330,
+    "source_rank": 326,
+    "list": "curated-trades"
+  },
+  "slug": "mac-vik-plumbing-heating-electrical-golden",
+  "id": "454a04fdf952",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

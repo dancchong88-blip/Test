@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "J&K Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Golden",
+    "phone": "303-425-7531",
+    "phone_norm": "3034257531",
+    "owner": null
+  },
+  "digital": {
+    "domain": "jkroofing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 82,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 81.4,
+      "outreach_priority": 81.5
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 1984; functional but dated site; no online booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1984",
+    "years": 42,
+    "employees": 8,
+    "source_url": "https://jkroofing.com",
+    "notes": "GuildQuality profile; Team Dave Logan listing; Birdeye reviews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 324,
+    "source_rank": 320,
+    "list": "curated-trades"
+  },
+  "slug": "j-k-roofing-golden",
+  "id": "d8bee545db53",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

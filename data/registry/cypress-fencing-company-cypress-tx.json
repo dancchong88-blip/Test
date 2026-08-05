@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Cypress Fencing Company",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Cypress, TX",
+    "phone": "(281) 595-1797",
+    "phone_norm": "2815951797",
+    "owner": null
+  },
+  "digital": {
+    "domain": "cypressfencingcompany.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Thin template site",
+    "activity": "Active site with client reviews",
+    "cash_flow": "100",
+    "verification": "LLC per Trustindex; TX SOS not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no fence license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://cypressfencingcompany.com/",
+    "notes": "Residential + commercial crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 386,
+    "source_rank": 382,
+    "list": "contractor-leads"
+  },
+  "slug": "cypress-fencing-company-cypress-tx",
+  "id": "06b72388114b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

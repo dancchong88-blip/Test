@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Delfino Refrigeration (HVAC)",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Antioch",
+    "phone": "847-650-6444",
+    "phone_norm": "8476506444",
+    "owner": "Delfino family"
+  },
+  "digital": {
+    "domain": "delfinohvac.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 87.6,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Template SEO site; family-owned HVAC/refrigeration; calls go direct to owner",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 8,
+    "source_url": "https://delfinohvac.com",
+    "notes": "delfinohvac.com (family-owned Antioch HVAC)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 366,
+    "source_rank": 362,
+    "list": "curated-trades"
+  },
+  "slug": "delfino-refrigeration-hvac-antioch",
+  "id": "c1cb7b15a7ec",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

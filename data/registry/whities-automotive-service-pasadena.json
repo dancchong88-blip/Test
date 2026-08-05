@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Whities Automotive Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": "(626) 796-8106",
+    "phone_norm": "6267968106",
+    "owner": null
+  },
+  "digital": {
+    "domain": "whitiesautoservice.com (basic 2021 site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 45,
+      "overall": 78,
+      "outreach_priority": 79
+    }
+  },
+  "evidence": {
+    "need": "Basic site; 'family-owned for over 60 years'; CarTalk Mechanics Files reviews",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1960",
+    "years": 65,
+    "employees": 5,
+    "source_url": "https://whitiesautoservice.com",
+    "notes": "whitiesautoservice.com (60+ years) + cartalk.com shop review (1640 E Walnut St)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 786,
+    "source_rank": 782,
+    "list": "curated-trades"
+  },
+  "slug": "whities-automotive-service-pasadena",
+  "id": "d847778aa5a2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ross Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Belleville, IL",
+    "phone": "(618) 234-1176",
+    "phone_norm": "6182341176",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 52,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 41,
+      "overall": 65.2,
+      "outreach_priority": 74.6
+    }
+  },
+  "evidence": {
+    "need": "YP lists 47 years in business at 1826 Raab Ave; only web address on record is an auto-generated Thryv/localsearch subdomain — no independent domain owned; no service menu, booking, or reviews on that stub",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "47 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": null,
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 238,
+    "source_rank": 234,
+    "list": "curated-trades"
+  },
+  "slug": "ross-automotive-belleville-il",
+  "id": "656da5e6f8a6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Twelve Oaks Realty Corp.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Channahon/Joliet",
+    "phone": "(815) 744-2288",
+    "phone_norm": "8157442288",
+    "owner": "Virginia Ferry"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 79,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 82,
+      "capacity": 37,
+      "overall": 80.2,
+      "outreach_priority": 85.6
+    }
+  },
+  "evidence": {
+    "need": "No own website; appears only as MLS listing office",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://www.atproperties.com/6020972/26440-waterford-trail-channahon-illinois-60410-nei",
+    "notes": "Current 2026 MLS-distributed listing names Twelve Oaks Realty Corp and the office phone."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 101,
+    "source_rank": 97,
+    "list": "curated-trades"
+  },
+  "slug": "twelve-oaks-realty-corp-channahon-joliet",
+  "id": "3c97b8ee0db0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

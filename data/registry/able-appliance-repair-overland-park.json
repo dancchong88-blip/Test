@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Able Appliance Repair",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-254-7066",
+    "phone_norm": "9132547066",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ableappliance.net (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 67,
+      "overall": 79.1,
+      "outreach_priority": 80.7
+    }
+  },
+  "evidence": {
+    "need": "Dated site; established 1983; grew from 1 tech to ~20 technicians",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1983",
+    "years": 42,
+    "employees": 20,
+    "source_url": "https://ableappliance.net",
+    "notes": "Own site (ableappliance.net — 'Family-Owned Since 1983', Overland Park KS, ~20 techs)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 716,
+    "source_rank": 712,
+    "list": "curated-trades"
+  },
+  "slug": "able-appliance-repair-overland-park",
+  "id": "221b56d54304",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

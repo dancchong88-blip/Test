@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "World Class Remodeling",
+    "trade_label": "Remodeling/Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Queens, NY",
+    "phone": "(718) 924-2422",
+    "phone_norm": "7189242422",
+    "owner": null
+  },
+  "digital": {
+    "domain": "worldclass-ny.com",
+    "platform_only": false,
+    "website_status": "Dead or broken site",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 96,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 90.6,
+      "outreach_priority": 94.7
+    }
+  },
+  "evidence": {
+    "need": "Dated template site",
+    "activity": "Own site active",
+    "cash_flow": "100",
+    "verification": "NOT FOUND",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://worldclass-ny.com/",
+    "notes": "Lifetime performance warranty; full interior/exterior trades"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 109,
+    "source_rank": 105,
+    "list": "contractor-leads"
+  },
+  "slug": "world-class-remodeling-queens-ny",
+  "id": "d48602491602",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

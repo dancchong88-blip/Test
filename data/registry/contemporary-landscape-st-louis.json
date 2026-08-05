@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Contemporary Landscape",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-237-7623",
+    "phone_norm": "3142377623",
+    "owner": null
+  },
+  "digital": {
+    "domain": "contemporarylandscape.net",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 63,
+      "overall": 71.8,
+      "outreach_priority": 78.1
+    }
+  },
+  "evidence": {
+    "need": "Family-owned 40 yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1985",
+    "years": 40,
+    "employees": 10,
+    "source_url": "https://contemporarylandscape.net",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1108,
+    "source_rank": 1104,
+    "list": "curated-trades"
+  },
+  "slug": "contemporary-landscape-st-louis",
+  "id": "770861cf40a3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

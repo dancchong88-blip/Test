@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Bolton Family Overhead Door",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Quincy, MA",
+    "phone": "(617) 533-3125",
+    "phone_norm": "6175333125",
+    "owner": "Bolton family"
+  },
+  "digital": {
+    "domain": "boltonohd.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Template site, no online booking",
+    "activity": "Site page dated 2026-03-23",
+    "cash_flow": "100",
+    "verification": "LLC (Bolton Family Overhead Door, LLC, Quincy)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA license # NOT FOUND (garage doors; no HIC # published)",
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://www.boltonohd.com/",
+    "notes": "Licensed/insured team; senior & veteran discounts"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 269,
+    "source_rank": 265,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 186,
+      "name_as_listed": "Bolton Family Overhead Door",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "bolton-family-overhead-door-quincy-ma",
+  "id": "d27393c78a7a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

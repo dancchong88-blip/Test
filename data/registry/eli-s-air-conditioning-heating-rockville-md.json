@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Eli's Air Conditioning & Heating",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Rockville MD",
+    "phone": "(301) 299-2189",
+    "phone_norm": "3012992189",
+    "owner": "Eli (owner); Ron (team)"
+  },
+  "digital": {
+    "domain": "mdheatandair.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 87.6,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Plain dated site; 'call Eli's' phone focus; talk to the owner directly",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 8,
+    "source_url": "https://mdheatandair.com",
+    "notes": "mdheatandair.com reviewed (family-owned, serves Bethesda/Rockville/Potomac)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 365,
+    "source_rank": 361,
+    "list": "curated-trades"
+  },
+  "slug": "eli-s-air-conditioning-heating-rockville-md",
+  "id": "84e29df5c605",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

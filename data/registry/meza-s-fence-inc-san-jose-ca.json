@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Meza's Fence, Inc.",
+    "trade_label": "Fencing/decks",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 998-0402",
+    "phone_norm": "4089980402",
+    "owner": null
+  },
+  "digital": {
+    "domain": "mezasfence.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.4,
+      "outreach_priority": 93.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site (c) 2023; uses aol.com email address",
+    "activity": "Active BBB A+ profile; live site with estimate requests",
+    "cash_flow": "100",
+    "verification": "CA SOS: MEZA'S FENCE INC. #4057548 filed 08/24/2017, status ACTIVE (agent Juan Carlos Meza)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND under business name (note: MEZA MIGUEL GENERAL CONTRACTOR #979937 San Jose Active - different name, unconfirmed)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.mezasfence.com/",
+    "notes": "Serves fencing, decks, retaining walls"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 197,
+    "source_rank": 193,
+    "list": "contractor-leads"
+  },
+  "slug": "meza-s-fence-inc-san-jose-ca",
+  "id": "5a2d1b278425",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

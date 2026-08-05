@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "New Vision Enterprises",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Tacoma",
+    "phone": "(253) 576-3622",
+    "phone_norm": "2535763622",
+    "owner": "Veteran-owned"
+  },
+  "digital": {
+    "domain": "newvisionenterpriseinc.com (recovered own site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 36,
+      "overall": 60.9,
+      "outreach_priority": 81.8
+    }
+  },
+  "evidence": {
+    "need": "veteranownedbusiness.com listing (Tacoma 98466)",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Re-verified & corrected 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.2010s",
+    "years": 16,
+    "employees": 8,
+    "source_url": "https://veteranownedbusiness.com",
+    "notes": "Veteran-owned commercial cleaning/janitorial in Tacoma"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 254,
+    "source_rank": 250,
+    "list": "curated-trades"
+  },
+  "slug": "new-vision-enterprises-tacoma",
+  "id": "5fed9844bfe2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

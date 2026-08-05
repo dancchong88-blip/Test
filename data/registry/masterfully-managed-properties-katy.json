@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Masterfully Managed Properties",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Katy",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Jennifer Godwin"
+  },
+  "digital": {
+    "domain": "masterfullymanagedproperties.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 59,
+      "overall": 65.1,
+      "outreach_priority": 70.3
+    }
+  },
+  "evidence": {
+    "need": "Solo-owner PM firm; simple site, 20+ years experience claimed",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://masterfullymanagedproperties.com",
+    "notes": "Official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1042,
+    "source_rank": 1038,
+    "list": "curated-trades"
+  },
+  "slug": "masterfully-managed-properties-katy",
+  "id": "7a8ebf0a3b34",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "1st Call Garage Doors",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 371-3882",
+    "phone_norm": "7023713882",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92.5,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "No website found; directory-only presence",
+    "activity": "LocalProBook profile: 4.8 (20 reviews), Open 24 Hours",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0081486 C-3D Overhead Doors (NV)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/garage-door-pros/las-vegas.nv.html",
+    "notes": "35+ yrs experience; 4.8 (20 reviews)"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 29,
+    "source_rank": 25,
+    "list": "contractor-leads"
+  },
+  "slug": "1st-call-garage-doors-las-vegas-nv",
+  "id": "975d086bcda0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

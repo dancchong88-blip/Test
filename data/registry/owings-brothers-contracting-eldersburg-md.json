@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Owings Brothers Contracting",
+    "trade_label": "Remodeling/GC",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Eldersburg, MD",
+    "phone": "(410) 781-7022",
+    "phone_norm": "4107817022",
+    "owner": null
+  },
+  "digital": {
+    "domain": "owingsbrothers.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "No online booking; appointment by phone/contact only",
+    "activity": "Active Montgomery County service page (opened; page dated 2025-07-24)",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (MD SDAT not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED — MD MHIC (per Baltimore Sun: \"licensed by the Maryland Home Improvement Commission\"; # not shown)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.owingsbrothers.com/montgomery-county/",
+    "notes": "1,500+ projects completed; MBIA member since 1999"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 210,
+    "source_rank": 206,
+    "list": "contractor-leads"
+  },
+  "slug": "owings-brothers-contracting-eldersburg-md",
+  "id": "a8097210baa7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

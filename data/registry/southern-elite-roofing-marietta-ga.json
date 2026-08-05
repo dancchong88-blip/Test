@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Southern Elite Roofing",
+    "trade_label": "Roofing/Restoration",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Marietta, GA",
+    "phone": "(678) 335-5800",
+    "phone_norm": "6783355800",
+    "owner": null
+  },
+  "digital": {
+    "domain": "southerneliteroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "No online booking; call for free estimate",
+    "activity": "Active Marietta service page (opened via search 2025-26)",
+    "cash_flow": "45",
+    "verification": "Southern Elite Roofing, Inc. (registry name)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (GA license # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.southerneliteroofing.com/areas-served/marietta-ga-roofing-company",
+    "notes": "20+ years crew experience; full restoration division"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 486,
+    "source_rank": 482,
+    "list": "contractor-leads"
+  },
+  "slug": "southern-elite-roofing-marietta-ga",
+  "id": "d263b4ebd20f",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Mr. Suds Window Cleaning & Pressure Washing",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Kingwood",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Cory & Brooke Cooper"
+  },
+  "digital": {
+    "domain": "mrsuds.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 38,
+      "overall": 69.2,
+      "outreach_priority": 74.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site: established 1995; transferred 2013 to husband-wife team",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1995",
+    "years": 31,
+    "employees": 5,
+    "source_url": "https://mrsuds.com",
+    "notes": "Residential window cleaning/pressure washing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 868,
+    "source_rank": 864,
+    "list": "curated-trades"
+  },
+  "slug": "mr-suds-window-cleaning-pressure-washing-kingwood",
+  "id": "6a4912cb52f7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

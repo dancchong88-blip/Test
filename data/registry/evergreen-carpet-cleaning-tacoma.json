@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Evergreen Carpet Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Tacoma",
+    "phone": "253-627-1848",
+    "phone_norm": "2536271848",
+    "owner": null
+  },
+  "digital": {
+    "domain": "evergreencarpetcare.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 76,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 37,
+      "overall": 74.4,
+      "outreach_priority": 76.5
+    }
+  },
+  "evidence": {
+    "need": "Basic site; phone quotes; family-owned",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2009",
+    "years": 17,
+    "employees": 10,
+    "source_url": "https://evergreencarpetcare.com",
+    "notes": "evergreencarpetcare.com (family-owned Tacoma carpet cleaner since 2009); BBB; Yelp"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 809,
+    "source_rank": 805,
+    "list": "curated-trades"
+  },
+  "slug": "evergreen-carpet-cleaning-tacoma",
+  "id": "66c9a5d1f5d9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

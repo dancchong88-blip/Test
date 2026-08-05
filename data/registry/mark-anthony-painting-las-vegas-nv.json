@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Mark Anthony Painting",
+    "trade_label": "Painting",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 860-3573",
+    "phone_norm": "7028603573",
+    "owner": null
+  },
+  "digital": {
+    "domain": "markanthonypainting.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Quote form only; no online scheduling",
+    "activity": "Reviews page dated 2025-11-23 with posted hours",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0076752 C-4A Painting (NV) via MARK ANTHONY CONSTRUCTION",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.markanthonypainting.com/reviews",
+    "notes": "32+ yrs experience; 5.0 (28 Houzz reviews)"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 243,
+    "source_rank": 239,
+    "list": "contractor-leads"
+  },
+  "slug": "mark-anthony-painting-las-vegas-nv",
+  "id": "0844e6d28142",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

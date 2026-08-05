@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Baytown Tree Service Experts",
+    "trade_label": "Tree Service",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Baytown, TX",
+    "phone": "(281) 612-7767",
+    "phone_norm": "2816127767",
+    "owner": null
+  },
+  "digital": {
+    "domain": "baytowntreeserviceexperts.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Dated blog-style site",
+    "activity": "Site live (2024-05 build, active)",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "N/A - TX no tree-service license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://baytowntreeserviceexperts.com/",
+    "notes": "Trimming/removal crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 396,
+    "source_rank": 392,
+    "list": "contractor-leads"
+  },
+  "slug": "baytown-tree-service-experts-baytown-tx",
+  "id": "29149f52e205",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

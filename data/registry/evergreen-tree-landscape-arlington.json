@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Evergreen Tree & Landscape",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Arlington",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "masstreeandlandscape.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 68.8,
+      "outreach_priority": 77.1
+    }
+  },
+  "evidence": {
+    "need": "Dated site; old HTML layout",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://masstreeandlandscape.com",
+    "notes": "Official site checked (masstreeandlandscape.com) - 25+ yrs, Arlington"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 843,
+    "source_rank": 839,
+    "list": "curated-trades"
+  },
+  "slug": "evergreen-tree-landscape-arlington",
+  "id": "4710304779a3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

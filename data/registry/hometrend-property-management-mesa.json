@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Hometrend Property Management",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Mesa",
+    "phone": "(480) 832-6757",
+    "phone_norm": "4808326757",
+    "owner": "Not found"
+  },
+  "digital": {
+    "domain": "hometrendrentals.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 84.5,
+      "outreach_priority": 77.1
+    }
+  },
+  "evidence": {
+    "need": "Dated site (blog posts 2018-2019)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "25+ years",
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://hometrendrentals.com",
+    "notes": "Official site (owner operated 25+ years); BBB profile (Mesa)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 454,
+    "source_rank": 450,
+    "list": "curated-trades"
+  },
+  "slug": "hometrend-property-management-mesa",
+  "id": "d22ba2752954",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

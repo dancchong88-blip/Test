@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ben Bay Realty Co.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn (Bay Ridge)",
+    "phone": "718-238-6080",
+    "phone_norm": "7182386080",
+    "owner": "Girgenti family"
+  },
+  "digital": {
+    "domain": "benbayre.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 100,
+      "capacity": 76,
+      "overall": 84.9,
+      "outreach_priority": 77.2
+    }
+  },
+  "evidence": {
+    "need": "Official site: 'Founded in 1954 by the Girgenti family... over 70 years'; dated design",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1954",
+    "years": 71,
+    "employees": 35,
+    "source_url": "https://benbayre.com",
+    "notes": "Operating; dated website; family brokerage"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 896,
+    "source_rank": 892,
+    "list": "curated-trades"
+  },
+  "slug": "ben-bay-realty-co-brooklyn-bay-ridge",
+  "id": "26578bd6a8fe",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

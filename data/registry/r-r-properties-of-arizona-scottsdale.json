@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "R & R Properties of Arizona",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Scottsdale",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "rrpropertiesaz.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 65,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 58,
+      "overall": 62.3,
+      "outreach_priority": 69.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 21,
+    "employees": 5,
+    "source_url": "https://rrpropertiesaz.com",
+    "notes": "Expertise.com ('family-owned and family-operated company... Scottsdale')"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 957,
+    "source_rank": 953,
+    "list": "curated-trades"
+  },
+  "slug": "r-r-properties-of-arizona-scottsdale",
+  "id": "71aed014a127",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

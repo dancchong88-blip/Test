@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Consolidated Garage Doors",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Naperville, IL",
+    "phone": "(630) 634-9896",
+    "phone_norm": "6306349896",
+    "owner": null
+  },
+  "digital": {
+    "domain": "doormn.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 77,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 87.1,
+      "outreach_priority": 93.5
+    }
+  },
+  "evidence": {
+    "need": "Dated site; estimate by phone/form only",
+    "activity": "Naperville page dated 2026-07-14 with current customer reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (no IL license req.)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.doormn.com/our-service-area/naperville-il/",
+    "notes": "Multiple recent reviews on page"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 147,
+    "source_rank": 143,
+    "list": "contractor-leads"
+  },
+  "slug": "consolidated-garage-doors-naperville-il",
+  "id": "238f9de69c37",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

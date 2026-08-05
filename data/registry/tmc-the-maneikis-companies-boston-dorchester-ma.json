@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "TMC — The Maneikis Companies",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston (Dorchester), MA",
+    "phone": "(617) 326-6365",
+    "phone_norm": "6173266365",
+    "owner": "Charlie Maneikis"
+  },
+  "digital": {
+    "domain": "tmcregroup.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; listing video walkthroughs; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 99,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 87.4,
+      "outreach_priority": 88.1
+    }
+  },
+  "evidence": {
+    "need": "Legacy Visual Composer WordPress builder; newest site assets/documents dated 2014; no IDX listing feed, no video or virtual tours, no blog",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://tmcregroup.com",
+    "notes": "Real Dorchester real estate brokerage (Dotcentric RE by Maneikis Companies); basic site, owner Charlie Maneikis confirmed on tmcregroup.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 147,
+    "source_rank": 143,
+    "list": "curated-trades"
+  },
+  "slug": "tmc-the-maneikis-companies-boston-dorchester-ma",
+  "id": "8282b144905a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

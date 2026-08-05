@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Father & Son Masonry",
+    "trade_label": "Masonry/Concrete",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(602) 323-9690",
+    "phone_norm": "6023239690",
+    "owner": "David & Karen Carrillo"
+  },
+  "digital": {
+    "domain": "fandsmasonry.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Request-bid form only; no online scheduling",
+    "activity": "Site updated 2026-03-31 with current client testimonials",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE ROC 361725 KB-1 + ROC 172071 CR-31 Masonry (AZ)",
+    "established": "1994",
+    "years": 32,
+    "employees": 15,
+    "source_url": "https://fandsmasonry.com/",
+    "notes": "30+ yrs; 95% on-time completion; CR-31 license"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 372,
+    "source_rank": 368,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 470,
+      "name_as_listed": "Father & Son Masonry, Inc.",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "father-son-masonry-phoenix-az",
+  "id": "1a209c6cb5e1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

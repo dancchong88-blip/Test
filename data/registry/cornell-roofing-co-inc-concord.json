@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Cornell Roofing Co. Inc",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Concord",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Clint (family owner)"
+  },
+  "digital": {
+    "domain": "cornellroofingco.com (basic testimonials page)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 70,
+      "overall": 73.2,
+      "outreach_priority": 78.6
+    }
+  },
+  "evidence": {
+    "need": "Company site: locally-owned family-operated, 70+ years; customer notes family business ~64 yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1955",
+    "years": 71,
+    "employees": 10,
+    "source_url": "https://cornellroofingco.com",
+    "notes": "Operating per own site (2026); third-generation independent"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 455,
+    "source_rank": 451,
+    "list": "curated-trades"
+  },
+  "slug": "cornell-roofing-co-inc-concord",
+  "id": "7893f8dc7b62",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Campo's Corporation",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore MD",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "camposcorporation.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 39,
+      "overall": 71.6,
+      "outreach_priority": 75.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family-owned commercial/residential cleaner since 2007",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2007",
+    "years": 18,
+    "employees": 15,
+    "source_url": "https://camposcorporation.com",
+    "notes": "Expertise.com office-cleaning profile + official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 502,
+    "source_rank": 498,
+    "list": "curated-trades"
+  },
+  "slug": "campo-s-corporation-baltimore-md",
+  "id": "e432b3dd978b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Flaherty Plumbing & HVAC",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Framingham",
+    "phone": "508-653-1775",
+    "phone_norm": "5086531775",
+    "owner": "Flaherty family"
+  },
+  "digital": {
+    "domain": "flahertyplumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 87.8,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Dated template site with old CMS layout; no online booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://flahertyplumbing.com",
+    "notes": "Official site checked (flahertyplumbing.com) - 40+ yrs Framingham"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 293,
+    "source_rank": 289,
+    "list": "curated-trades"
+  },
+  "slug": "flaherty-plumbing-hvac-framingham",
+  "id": "aad46059230f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

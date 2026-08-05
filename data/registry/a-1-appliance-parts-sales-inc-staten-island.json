@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "A-1 Appliance Parts & Sales Inc.",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Staten Island",
+    "phone": "718-948-9004",
+    "phone_norm": "7189489004",
+    "owner": null
+  },
+  "digital": {
+    "domain": "a1applianceshop.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 67,
+      "overall": 70.2,
+      "outreach_priority": 77.6
+    }
+  },
+  "evidence": {
+    "need": "Family-owned 50+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1970",
+    "years": 56,
+    "employees": 10,
+    "source_url": "https://a1applianceshop.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1120,
+    "source_rank": 1116,
+    "list": "curated-trades"
+  },
+  "slug": "a-1-appliance-parts-sales-inc-staten-island",
+  "id": "79e7a8d623f8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

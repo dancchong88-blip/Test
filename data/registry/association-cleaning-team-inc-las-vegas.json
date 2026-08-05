@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Association Cleaning Team Inc",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "actlasvegas.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 69,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 39,
+      "overall": 62.7,
+      "outreach_priority": 72.4
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family-owned HOA janitorial firm \"since 1998\"",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1998",
+    "years": 28,
+    "employees": 10,
+    "source_url": "https://actlasvegas.com",
+    "notes": "Official site (\"over 27 years of experience\")"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 940,
+    "source_rank": 936,
+    "list": "curated-trades"
+  },
+  "slug": "association-cleaning-team-inc-las-vegas",
+  "id": "71643b35fd70",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

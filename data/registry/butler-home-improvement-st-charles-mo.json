@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Butler Home Improvement",
+    "trade_label": "Remodeling",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Charles, MO",
+    "phone": "(314) 329-5489",
+    "phone_norm": "3143295489",
+    "owner": null
+  },
+  "digital": {
+    "domain": "butlerhomeimprovement.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "No online booking; call/form",
+    "activity": "Live St. Charles service page; A+ BBB, Angi Super Service Award",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; 29+ yrs operating",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO/IL) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.butlerhomeimprovement.com/home-improvement/st-charles/",
+    "notes": "25+ years, full interior/exterior crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 339,
+    "source_rank": 335,
+    "list": "contractor-leads"
+  },
+  "slug": "butler-home-improvement-st-charles-mo",
+  "id": "0574f3eb6759",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

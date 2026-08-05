@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Deyvin's Construction Inc",
+    "trade_label": "Roofing/Siding",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Lynn, MA",
+    "phone": "(781) 215-4301",
+    "phone_norm": "7812154301",
+    "owner": null
+  },
+  "digital": {
+    "domain": "deyvinsroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated one-page site with typos, no quote form",
+    "activity": "Own Lynn service page active",
+    "cash_flow": "100",
+    "verification": "Inc.; 118 New Park St, Lynn MA",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA HIC #198542 REGISTERED, expiration 10/17/2026 (per Angi; also on own site footer)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://deyvinsroofing.com/lynn-ma.html",
+    "notes": "5.0 rating on directory reviews; 20-yr hand-nail warranty"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 270,
+    "source_rank": 266,
+    "list": "contractor-leads"
+  },
+  "slug": "deyvin-s-construction-inc-lynn-ma",
+  "id": "65a874a2c1be",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

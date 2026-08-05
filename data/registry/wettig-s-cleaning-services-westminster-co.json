@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Wettig's Cleaning Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Westminster, CO",
+    "phone": "(720) 519-2630",
+    "phone_norm": "7205192630",
+    "owner": "Jeremy (co-owner, per site)"
+  },
+  "digital": {
+    "domain": "wettigscleaning.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 36,
+      "overall": 84.9,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Built on GoDaddy Website Builder (\"Powered by GoDaddy\" footer); no online booking anywhere; thin 6-page site with empty image sources/incomplete scripts (YP: 13 years)",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://wettigscleaning.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 320,
+    "source_rank": 316,
+    "list": "curated-trades"
+  },
+  "slug": "wettig-s-cleaning-services-westminster-co",
+  "id": "7812da81e7d5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

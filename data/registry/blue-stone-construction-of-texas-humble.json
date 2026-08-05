@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Blue Stone Construction of Texas",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Humble",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Edwin Salgado"
+  },
+  "digital": {
+    "domain": "bluestoneconstructiontx.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 71.3,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Template remodeler site; no booking software",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://bluestoneconstructiontx.com",
+    "notes": "Official site (checked); family-run, owner Edwin Salgado named"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 340,
+    "source_rank": 336,
+    "list": "curated-trades"
+  },
+  "slug": "blue-stone-construction-of-texas-humble",
+  "id": "dbac4c46e066",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

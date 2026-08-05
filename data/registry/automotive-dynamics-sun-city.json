@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Automotive Dynamics",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Sun City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "automotivedynamics.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 65,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 42,
+      "overall": 61.5,
+      "outreach_priority": 73.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1982",
+    "years": 44,
+    "employees": 10,
+    "source_url": "https://automotivedynamics.com",
+    "notes": "automotivedynamics.com ('Family Owned & Operated Since 1982')"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 930,
+    "source_rank": 926,
+    "list": "curated-trades"
+  },
+  "slug": "automotive-dynamics-sun-city",
+  "id": "abc71af0f9e0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

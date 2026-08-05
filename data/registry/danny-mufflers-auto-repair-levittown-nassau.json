@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Danny Mufflers & Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Levittown (Nassau)",
+    "phone": "(516) 520-5333",
+    "phone_norm": "5165205333",
+    "owner": "Danny (owner-operator)"
+  },
+  "digital": {
+    "domain": "dannymufflers.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 42,
+      "overall": 82.7,
+      "outreach_priority": 80.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; Long Island Press/Best of LI listings confirm family shop since 1976",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1976",
+    "years": 49,
+    "employees": 6,
+    "source_url": "https://dannymufflers.com",
+    "notes": "Operating; basic dated site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 645,
+    "source_rank": 641,
+    "list": "curated-trades"
+  },
+  "slug": "danny-mufflers-auto-repair-levittown-nassau",
+  "id": "70db97d5cd20",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

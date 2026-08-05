@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "DuoPro Plumbing LLC",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Independence",
+    "phone": "816-833-2467",
+    "phone_norm": "8168332467",
+    "owner": null
+  },
+  "digital": {
+    "domain": "duoproplumbing.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 57,
+      "overall": 77.2,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Basic site; explicitly owner-operated",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2010",
+    "years": 15,
+    "employees": 5,
+    "source_url": "https://duoproplumbing.com",
+    "notes": "Downtobid verified profile (1226 N Kiger Rd, Independence MO; owner-operated)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 769,
+    "source_rank": 765,
+    "list": "curated-trades"
+  },
+  "slug": "duopro-plumbing-llc-independence",
+  "id": "605346325399",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

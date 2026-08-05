@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sugarland Property Management Group",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Sugar Land",
+    "phone": "(281) 302-5689",
+    "phone_norm": "2813025689",
+    "owner": "Family owned"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 70,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 70,
+      "capacity": 38,
+      "overall": 77.4,
+      "outreach_priority": 74.6
+    }
+  },
+  "evidence": {
+    "need": "Family owned & operated brokerage/PM; 23+ years experience per industry roundup; modest web presence",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2000",
+    "years": 26,
+    "employees": 7,
+    "source_url": null,
+    "notes": "ProperResident best-PM-companies review"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 182,
+    "source_rank": 178,
+    "list": "curated-trades"
+  },
+  "slug": "sugarland-property-management-group-sugar-land",
+  "id": "9e23ad37b3cf",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

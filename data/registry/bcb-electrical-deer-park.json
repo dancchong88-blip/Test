@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "BCB Electrical",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Deer Park",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Benny Pena"
+  },
+  "digital": {
+    "domain": "bcbelectrical.net",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 56,
+      "overall": 68.4,
+      "outreach_priority": 76.9
+    }
+  },
+  "evidence": {
+    "need": "Thin city-page WordPress site; footer © 2026 but basic template",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2013",
+    "years": 12,
+    "employees": 4,
+    "source_url": "https://bcbelectrical.net",
+    "notes": "Official site reviews page (checked); TECL 31819 shown; 11-yr customer testimonial"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 852,
+    "source_rank": 848,
+    "list": "curated-trades"
+  },
+  "slug": "bcb-electrical-deer-park",
+  "id": "24f41c7a4a60",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

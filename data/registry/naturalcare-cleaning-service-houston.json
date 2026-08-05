@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Naturalcare Cleaning Service",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "281-531-0544",
+    "phone_norm": "2815310544",
+    "owner": "Husband-and-wife owners (Candice)"
+  },
+  "digital": {
+    "domain": "naturalcarecleaningservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 39,
+      "overall": 78.5,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Site + Nextdoor: family servicing Houston since 2008; founded Oct 2008",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2008",
+    "years": 18,
+    "employees": 17,
+    "source_url": "https://naturalcarecleaningservice.com",
+    "notes": "Natural/eco cleaning; 747 W 18th St"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1084,
+    "source_rank": 1080,
+    "list": "curated-trades"
+  },
+  "slug": "naturalcare-cleaning-service-houston",
+  "id": "a59ddf99880d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

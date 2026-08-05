@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Haith & Company Inc.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-888-3456",
+    "phone_norm": "9138883456",
+    "owner": "Josh Haith"
+  },
+  "digital": {
+    "domain": "haith.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Owner says 50-year-old company needed website modernization; dated web presence",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1975",
+    "years": 51,
+    "employees": 7,
+    "source_url": "https://haith.com",
+    "notes": "VoyageKC interview (est. Dec 1975, 2nd gen); prospeo profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 679,
+    "source_rank": 675,
+    "list": "curated-trades"
+  },
+  "slug": "haith-company-inc-overland-park",
+  "id": "d60f9bae7e68",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

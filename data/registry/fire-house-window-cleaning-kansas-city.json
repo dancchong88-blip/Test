@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Fire House Window Cleaning",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "913-685-8125",
+    "phone_norm": "9136858125",
+    "owner": "Gary, Gregory & Zach McCulley (3rd gen)"
+  },
+  "digital": {
+    "domain": "firehousetintandclean.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 82.6,
+      "outreach_priority": 79.4
+    }
+  },
+  "evidence": {
+    "need": "Basic site; third-generation KC window cleaners",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1980s",
+    "years": 40,
+    "employees": 6,
+    "source_url": "https://firehousetintandclean.com",
+    "notes": "groupodell.com preferred-vendor profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 666,
+    "source_rank": 662,
+    "list": "curated-trades"
+  },
+  "slug": "fire-house-window-cleaning-kansas-city",
+  "id": "d601d5a67b4e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

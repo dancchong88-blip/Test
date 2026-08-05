@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Providence Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Conyers",
+    "phone": "(770) 880-4939",
+    "phone_norm": "7708804939",
+    "owner": "Greg Sweat"
+  },
+  "digital": {
+    "domain": "providencepestco.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 89,
+      "contactability": 100,
+      "capacity": 56,
+      "overall": 85,
+      "outreach_priority": 82.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; locally owned",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2015",
+    "years": 9,
+    "employees": 8,
+    "source_url": "https://providencepestco.com",
+    "notes": "Own site (owner Greg Sweat, locally owned, 233+ reviews)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 521,
+    "source_rank": 517,
+    "list": "curated-trades"
+  },
+  "slug": "providence-pest-control-conyers",
+  "id": "7be255842ae3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

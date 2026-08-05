@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Bernstein Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "713.932.1032",
+    "phone_norm": "7139321032",
+    "owner": "Amy Bernstein"
+  },
+  "digital": {
+    "domain": "bernsteinrealty.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 88,
+      "contactability": 100,
+      "capacity": 70,
+      "overall": 85.1,
+      "outreach_priority": 77.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site; own about page: founded Jan 1985; HBJ profiles",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 41,
+    "employees": 30,
+    "source_url": "https://bernsteinrealty.com",
+    "notes": "Independent residential brokerage + property management"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 526,
+    "source_rank": 522,
+    "list": "curated-trades"
+  },
+  "slug": "bernstein-realty-houston",
+  "id": "d33bbc31e303",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

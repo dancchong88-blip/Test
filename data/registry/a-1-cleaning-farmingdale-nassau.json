@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "A-1 Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Farmingdale (Nassau)",
+    "phone": "516-872-4242",
+    "phone_norm": "5168724242",
+    "owner": "Wayne (family-owned)"
+  },
+  "digital": {
+    "domain": "a-1cleaning.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 100,
+      "capacity": 48,
+      "overall": 82.1,
+      "outreach_priority": 79.2
+    }
+  },
+  "evidence": {
+    "need": "Official site: 'Founded in 1984... family owned and operated... 36+ years'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1984",
+    "years": 41,
+    "employees": 50,
+    "source_url": "https://a-1cleaning.com",
+    "notes": "Operating; dated website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 820,
+    "source_rank": 816,
+    "list": "curated-trades"
+  },
+  "slug": "a-1-cleaning-farmingdale-nassau",
+  "id": "222f75aea368",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

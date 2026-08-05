@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Dial Appliance Service",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn",
+    "phone": "718-368-1512",
+    "phone_norm": "7183681512",
+    "owner": null
+  },
+  "digital": {
+    "domain": "dialappliance.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 59,
+      "overall": 69.8,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Family-owned Brooklyn appliance repair",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://dialappliance.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1128,
+    "source_rank": 1124,
+    "list": "curated-trades"
+  },
+  "slug": "dial-appliance-service-brooklyn",
+  "id": "7a53e55e4b83",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

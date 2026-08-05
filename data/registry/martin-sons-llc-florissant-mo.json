@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Martin & Sons LLC",
+    "trade_label": "Roofing/Siding/Windows",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Florissant, MO",
+    "phone": "(314) 839-0700",
+    "phone_norm": "3148390700",
+    "owner": null
+  },
+  "digital": {
+    "domain": "martinandsons-stl.com",
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92.5,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "No online booking; phone/form estimate only",
+    "activity": "Google reviews \"2 weeks ago\" & job completed 4/16/26 on site (page Jun 2025+); BBB A+ zero complaints",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; LLC",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.martinandsons-stl.com/",
+    "notes": "165+ Birdeye reviews, 5-star Google, 60+ yrs combined experience"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 33,
+    "source_rank": 29,
+    "list": "contractor-leads"
+  },
+  "slug": "martin-sons-llc-florissant-mo",
+  "id": "ab7ac12c3c6f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Lotus Cleaning Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Oakland",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family-operated"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 37,
+      "overall": 61,
+      "outreach_priority": 71.8
+    }
+  },
+  "evidence": {
+    "need": "Family-operated since 2006; same team each visit",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2006",
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://expertise.com",
+    "notes": "Expertise.com Oakland house cleaning profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 259,
+    "source_rank": 255,
+    "list": "curated-trades"
+  },
+  "slug": "lotus-cleaning-services-oakland",
+  "id": "7affec4e5878",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

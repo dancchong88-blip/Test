@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Doc Holloway's Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-352-9494",
+    "phone_norm": "3143529494",
+    "owner": "Steven B. Holloway"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 65,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 37,
+      "overall": 73.3,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "No website found; Car Talk listing shows \"Website URL: (none) - claim this shop\"",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "30+ yrs (long-running)",
+    "years": 25,
+    "employees": 6,
+    "source_url": null,
+    "notes": "BBB Business Profile; MO DOR registered dealer list (HOLLOWAY STEVEN B,  6000 S Grand); Car Talk reviews since 2012; PreferredMechanic"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 211,
+    "source_rank": 207,
+    "list": "curated-trades"
+  },
+  "slug": "doc-holloway-s-auto-repair-st-louis",
+  "id": "89e65f2c0f61",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

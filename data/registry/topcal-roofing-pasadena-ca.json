@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "TopCal Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena, CA",
+    "phone": "(626) 399-9951",
+    "phone_norm": "6263999951",
+    "owner": null
+  },
+  "digital": {
+    "domain": "topcalroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 88.8,
+      "outreach_priority": 94.1
+    }
+  },
+  "evidence": {
+    "need": "No online booking engine; form + phone only",
+    "activity": "Named \"San Gabriel Valley's Best Roofing Company 2025\" on site; running 2025 promo",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "License #1112937 CA (C-39) per company site; CSLB live status NOT VERIFIED (DB in scheduled maintenance; name search returned no TopCal listing)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://topcalroofing.com/faq/",
+    "notes": "500+ roofs completed; CSLB #1112937; Owens Corning Preferred"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 186,
+    "source_rank": 182,
+    "list": "contractor-leads"
+  },
+  "slug": "topcal-roofing-pasadena-ca",
+  "id": "795cc28a4f9d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

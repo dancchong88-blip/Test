@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Nesbitt Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Alexandria VA",
+    "phone": "(703) 765-0300",
+    "phone_norm": "7037650300",
+    "owner": "Nesbitt family"
+  },
+  "digital": {
+    "domain": "nesbittrealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 61,
+      "overall": 83.6,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "Plain dated site; family-run Alexandria brokerage",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990s",
+    "years": 30,
+    "employees": 8,
+    "source_url": "https://nesbittrealty.com",
+    "notes": "Official site + Yelp/Nextdoor listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 695,
+    "source_rank": 691,
+    "list": "curated-trades"
+  },
+  "slug": "nesbitt-realty-alexandria-va",
+  "id": "485b76486c70",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

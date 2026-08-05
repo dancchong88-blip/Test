@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Karen's Make Ready Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston, TX",
+    "phone": "(281) 406-6810",
+    "phone_norm": "2814066810",
+    "owner": "Karen"
+  },
+  "digital": {
+    "domain": "k4makereadyservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 99,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 88.8,
+      "outreach_priority": 91.6
+    }
+  },
+  "evidence": {
+    "need": "Free WordPress.com-hosted site — footer reads 'Blog at WordPress.com', no copyright year; last modified Oct 2021 on an early-2010s template; no online booking; footer links break out to old subdomain URLs",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 10,
+    "source_url": "https://k4makereadyservice.com",
+    "notes": "Real Houston make-ready/cleaning service since 2008; simple dated site."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 108,
+    "source_rank": 104,
+    "list": "curated-trades"
+  },
+  "slug": "karen-s-make-ready-services-houston-tx",
+  "id": "4dd7d6ce26da",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

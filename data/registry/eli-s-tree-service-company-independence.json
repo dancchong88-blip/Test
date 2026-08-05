@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Eli's Tree Service Company",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Independence",
+    "phone": "816-287-1123",
+    "phone_norm": "8162871123",
+    "owner": "Ivan Roque"
+  },
+  "digital": {
+    "domain": "treeremovalskc.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 57,
+      "overall": 86.1,
+      "outreach_priority": 83.1
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned; owner named",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2008",
+    "years": 17,
+    "employees": 6,
+    "source_url": "https://treeremovalskc.com",
+    "notes": "Own site (treeremovalskc.com — owner Ivan Roque, 17 years, Independence MO); LawnStarter profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 387,
+    "source_rank": 383,
+    "list": "curated-trades"
+  },
+  "slug": "eli-s-tree-service-company-independence",
+  "id": "f5672cefc6c2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

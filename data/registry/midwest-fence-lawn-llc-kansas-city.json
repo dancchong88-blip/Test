@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Midwest Fence & Lawn LLC",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "816-525-1500",
+    "phone_norm": "8165251500",
+    "owner": null
+  },
+  "digital": {
+    "domain": "midwestfenceandlawn.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 58,
+      "overall": 77.3,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned/operated since 2005",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 20,
+    "employees": 6,
+    "source_url": "https://midwestfenceandlawn.com",
+    "notes": "Expertise.com KC fence profile (since 2005, family-owned and operated)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 766,
+    "source_rank": 762,
+    "list": "curated-trades"
+  },
+  "slug": "midwest-fence-lawn-llc-kansas-city",
+  "id": "649e305270e2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

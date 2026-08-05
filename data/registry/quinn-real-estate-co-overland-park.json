@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Quinn Real Estate Co",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-681-1230",
+    "phone_norm": "9136811230",
+    "owner": "Dan Quinn"
+  },
+  "digital": {
+    "domain": "quinnkc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 83.9,
+      "outreach_priority": 76.9
+    }
+  },
+  "evidence": {
+    "need": "Basic dated brokerage site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://quinnkc.com",
+    "notes": "Heartland MLS office roster (Overland Park KS); landsearch brokerage profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 690,
+    "source_rank": 686,
+    "list": "curated-trades"
+  },
+  "slug": "quinn-real-estate-co-overland-park",
+  "id": "9b1fb73894d5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

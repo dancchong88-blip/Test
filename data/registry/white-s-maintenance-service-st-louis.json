@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "White's Maintenance Service",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "David White"
+  },
+  "digital": {
+    "domain": "whitesmaintenanceservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 52,
+      "receptivity": 86,
+      "contactability": 50,
+      "capacity": 43,
+      "overall": 66.1,
+      "outreach_priority": 73.6
+    }
+  },
+  "evidence": {
+    "need": "expertise.com office-cleaning listing (since 1987, owner-operated)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1987",
+    "years": 39,
+    "employees": 17,
+    "source_url": "https://whitesmaintenanceservice.com",
+    "notes": "Expertise.com listing checked; operating"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1033,
+    "source_rank": 1029,
+    "list": "curated-trades"
+  },
+  "slug": "white-s-maintenance-service-st-louis",
+  "id": "948b4bd0dc59",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

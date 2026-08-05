@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "MET Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Cypress",
+    "phone": "(281) 599-3336",
+    "phone_norm": "2815993336",
+    "owner": "Marion Tucker"
+  },
+  "digital": {
+    "domain": "met-plumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 62,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 56,
+      "overall": 80.1,
+      "outreach_priority": 81
+    }
+  },
+  "evidence": {
+    "need": "WordPress site with 2023-era images; no booking software",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2013",
+    "years": 12,
+    "employees": 6,
+    "source_url": "https://met-plumbing.com",
+    "notes": "Official site (checked); owner Marion Tucker quoted on site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 969,
+    "source_rank": 965,
+    "list": "curated-trades"
+  },
+  "slug": "met-plumbing-cypress",
+  "id": "255ed0ee9930",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

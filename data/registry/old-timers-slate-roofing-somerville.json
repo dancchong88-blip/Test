@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Old Timers Slate Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Somerville",
+    "phone": "617-625-....",
+    "phone_norm": null,
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "oldtimersslateroofingco.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 72,
+      "overall": 70.1,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; simple design",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1922",
+    "years": 104,
+    "employees": 6,
+    "source_url": "https://oldtimersslateroofingco.com",
+    "notes": "Official site checked - family-owned since 1922, Somerville"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 489,
+    "source_rank": 485,
+    "list": "curated-trades"
+  },
+  "slug": "old-timers-slate-roofing-somerville",
+  "id": "c2859bb6ebc5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

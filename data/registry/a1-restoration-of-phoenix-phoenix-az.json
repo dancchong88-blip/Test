@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "A1 Restoration of Phoenix",
+    "trade_label": "Water/Fire Restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(480) 372-8411",
+    "phone_norm": "4803728411",
+    "owner": null
+  },
+  "digital": {
+    "domain": "a1restorationteam.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 60,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic location page; no booking",
+    "activity": "Page dated 2025-10-13; 24/7 emergency line",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "PROBLEM (suspended/revoked/expired)",
+    "license_number": "NOT FOUND (AZ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://a1restorationteam.com/phoenix/",
+    "notes": "24/7 response teams"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 478,
+    "source_rank": 474,
+    "list": "contractor-leads"
+  },
+  "slug": "a1-restoration-of-phoenix-phoenix-az",
+  "id": "722f609d5a1c",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

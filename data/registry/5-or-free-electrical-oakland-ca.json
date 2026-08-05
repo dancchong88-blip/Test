@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "5 Or Free Electrical",
+    "trade_label": "Electrical/HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Oakland, CA",
+    "phone": "(510) 560-5394",
+    "phone_norm": "5105605394",
+    "owner": null
+  },
+  "digital": {
+    "domain": "5orfreeelectrical.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 88.8,
+      "outreach_priority": 94.1
+    }
+  },
+  "evidence": {
+    "need": "Basic landing-page style site",
+    "activity": "Oakland page citing 4.9 stars from 200+ Google reviews; BBB A+",
+    "cash_flow": "100",
+    "verification": "C20, WC insurance on file",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE (CLEAR) #1002667 CA (C-10, C-20), exp 4/30/2027",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://5orfreeelectrical.com/oakland",
+    "notes": "1,400+ total reviews claimed"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 191,
+    "source_rank": 187,
+    "list": "contractor-leads"
+  },
+  "slug": "5-or-free-electrical-oakland-ca",
+  "id": "fa7abd4493fc",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pat Sementa's Plumbing & Heating",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Bronx, NY",
+    "phone": "(718) 829-5464",
+    "phone_norm": "7188295464",
+    "owner": "Pat Sementa"
+  },
+  "digital": {
+    "domain": "psphc.net (broken ssl)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; AI receptionist; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 82,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 82,
+      "overall": 86.6,
+      "outreach_priority": 83.3
+    }
+  },
+  "evidence": {
+    "need": "Own domain unreachable over HTTPS — SSL certificate hostname mismatch throws browser security errors; 42 years in business per YP (677 Van Nest Ave) with no working modern site or online scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Diagnostic fetch failure (dead/no-SSL site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "42 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": "https://psphc.net",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 198,
+    "source_rank": 194,
+    "list": "curated-trades"
+  },
+  "slug": "pat-sementa-s-plumbing-heating-bronx-ny",
+  "id": "0b7b476d89a9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

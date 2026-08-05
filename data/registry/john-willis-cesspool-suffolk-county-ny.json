@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "John Willis Cesspool",
+    "trade_label": "Septic/Excavation",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Suffolk County, NY",
+    "phone": "(631) 268-0870",
+    "phone_norm": "6312680870",
+    "owner": null
+  },
+  "digital": {
+    "domain": "jwcesspool.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Template site, no online booking",
+    "activity": "Site page dated 2025-11-06",
+    "cash_flow": "100",
+    "verification": "Family-owned since 1991",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED Suffolk County NY, License LW113 (self-published on own site); I/A OWTS certified; on Suffolk County grant list",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.jwcesspool.com/excavation-and-site-prep",
+    "notes": "4.7 (37 ratings); lifetime installation warranty"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 265,
+    "source_rank": 261,
+    "list": "contractor-leads"
+  },
+  "slug": "john-willis-cesspool-suffolk-county-ny",
+  "id": "b83b7b32d12d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

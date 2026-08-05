@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Clean Air Heating & Air Conditioning",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Dundalk, MD",
+    "phone": "(410) 633-8350",
+    "phone_norm": "4106338350",
+    "owner": null
+  },
+  "digital": {
+    "domain": "cleanairhvac.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 77,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site; phone scheduling only",
+    "activity": "Site live (opened 2025); estimate requests open",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (MD HVACR license not verified; no license # located online)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.cleanairhvac.com/",
+    "notes": "50+ years; certified techs; multi-manufacturer installs"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 126,
+    "source_rank": 122,
+    "list": "contractor-leads"
+  },
+  "slug": "clean-air-heating-air-conditioning-dundalk-md",
+  "id": "0a995eb6f27e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "J Fence & Construction Corp.",
+    "trade_label": "Fencing/Exteriors",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Nassau County, NY",
+    "phone": "(516) 324-2375",
+    "phone_norm": "5163242375",
+    "owner": null
+  },
+  "digital": {
+    "domain": "jmelgarfence.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Template site, no online quote form",
+    "activity": "Site page dated 2025-08-25",
+    "cash_flow": "45",
+    "verification": "Corp.; in business since 2016 per site",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NY license claimed; # not shown (obtains permits per FAQ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.jmelgarfence.com/",
+    "notes": "12+ years; 4.9 (50 ratings); expanded into asphalt/concrete/decks"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 495,
+    "source_rank": 491,
+    "list": "contractor-leads"
+  },
+  "slug": "j-fence-construction-corp-nassau-county-ny",
+  "id": "999e9822d056",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

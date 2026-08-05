@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "TRC Roofing Inc.",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Long Beach, CA",
+    "phone": "(562) 682-9027",
+    "phone_norm": "5626829027",
+    "owner": null
+  },
+  "digital": {
+    "domain": "trcroofing.net",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Dated single-page site, no online booking or quote form",
+    "activity": "Site post dated 2025-09-19; customer review dated March 2025 on site",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #712184 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://trcroofing.net/",
+    "notes": "In business since 1995 (30+ years); posted hours Mon-Fri 8-5"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 356,
+    "source_rank": 352,
+    "list": "contractor-leads"
+  },
+  "slug": "trc-roofing-inc-long-beach-ca",
+  "id": "641b118e2283",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

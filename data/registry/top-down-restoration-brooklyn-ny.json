@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Top Down Restoration",
+    "trade_label": "Roofing/Masonry Restoration",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn, NY",
+    "phone": "(347) 896-2429",
+    "phone_norm": "3478962429",
+    "owner": null
+  },
+  "digital": {
+    "domain": "topdown-restoration.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic single-page site with embedded review widget only",
+    "activity": "Site dated 2025-06-08; Google reviews widget shows 37 reviews",
+    "cash_flow": "100",
+    "verification": "Entity status not verified",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NYC DCWP # NOT FOUND (masonry/restoration; no license # published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://topdown-restoration.com/",
+    "notes": "37 Google reviews, Excellent rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 415,
+    "source_rank": 411,
+    "list": "contractor-leads"
+  },
+  "slug": "top-down-restoration-brooklyn-ny",
+  "id": "055de23496f3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

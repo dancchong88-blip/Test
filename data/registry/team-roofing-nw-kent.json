@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Team Roofing NW",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Kent",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Jean Paul Seward"
+  },
+  "digital": {
+    "domain": "teamroofingnw.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 56,
+      "overall": 72.5,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "teamroofingnw.com: family-owned company by Jean Paul Seward, Kent WA 98032, (253) 449-3008",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2010",
+    "years": 16,
+    "employees": 3,
+    "source_url": "https://teamroofingnw.com",
+    "notes": "Family-owned per own basic site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 465,
+    "source_rank": 461,
+    "list": "curated-trades"
+  },
+  "slug": "team-roofing-nw-kent",
+  "id": "b98798edff05",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

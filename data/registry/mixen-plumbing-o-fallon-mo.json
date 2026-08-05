@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Mixen Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "O'Fallon, MO",
+    "phone": "(314) 363-4103",
+    "phone_norm": "3143634103",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92.5,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "No own website cited; directory-only presence",
+    "activity": "Experience.com profile live, \"top-rated plumber in O'Fallon\"",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED plumber (self-reported, St. Charles/St. Louis County MO) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.experience.com/reviews/mixen-22672690",
+    "notes": "Local O'Fallon plumbing operation"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 24,
+    "source_rank": 20,
+    "list": "contractor-leads"
+  },
+  "slug": "mixen-plumbing-o-fallon-mo",
+  "id": "429b9e430f71",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

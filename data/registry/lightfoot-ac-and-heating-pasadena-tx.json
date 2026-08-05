@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Lightfoot AC and Heating",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Pasadena, TX",
+    "phone": "(832) 851-4394",
+    "phone_norm": "8328514394",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 93,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92,
+      "outreach_priority": 95.2
+    }
+  },
+  "evidence": {
+    "need": "No website listed in directory",
+    "activity": "4.8 across 99 reviews; open 24 hours per April 2026 directory",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (TDLR not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://hvac-usa.nears.me/hvac-contractor/united-states/pennsylvania/philadelphia/highly-rated-lightfoot-ac-and-heating-pasadena-tx/",
+    "notes": "99 reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 15,
+    "source_rank": 11,
+    "list": "contractor-leads"
+  },
+  "slug": "lightfoot-ac-and-heating-pasadena-tx",
+  "id": "dfcb09c19199",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

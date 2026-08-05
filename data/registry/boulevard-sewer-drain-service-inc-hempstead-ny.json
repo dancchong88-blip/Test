@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Boulevard Sewer & Drain Service Inc",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Hempstead, NY",
+    "phone": "(516) 489-8800",
+    "phone_norm": "5164898800",
+    "owner": null
+  },
+  "digital": {
+    "domain": "247sewer.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 80,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 84.5,
+      "outreach_priority": 92.6
+    }
+  },
+  "evidence": {
+    "need": "Dated static single-page site; 40 yrs",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1986",
+    "years": 40,
+    "employees": null,
+    "source_url": "https://www.yellowpages.com/hempstead-ny/mip/boulevard-sewer-drain-service-inc-999503",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. 40 yrs"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 113,
+    "source_rank": 109,
+    "list": "curated-trades"
+  },
+  "slug": "boulevard-sewer-drain-service-inc-hempstead-ny",
+  "id": "b9f47f01bd60",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

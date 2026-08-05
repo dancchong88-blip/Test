@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Wm F Meyer Co",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Aurora, IL",
+    "phone": "(630) 851-4441",
+    "phone_norm": "6308514441",
+    "owner": null
+  },
+  "digital": {
+    "domain": "wmfmeyer.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": "Active in 2026 directory with 61 Google reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (IL IDPH not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://serviceagent.ai/directory/illinois/aurora/plumbing/water-heater/",
+    "notes": "61 reviews, established history"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 296,
+    "source_rank": 292,
+    "list": "contractor-leads"
+  },
+  "slug": "wm-f-meyer-co-aurora-il",
+  "id": "3b561ce0aa43",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

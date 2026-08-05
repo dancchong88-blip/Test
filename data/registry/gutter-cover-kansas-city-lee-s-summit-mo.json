@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Gutter Cover Kansas City",
+    "trade_label": "Gutters",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lee's Summit, MO",
+    "phone": "(816) 282-2106",
+    "phone_norm": "8162822106",
+    "owner": null
+  },
+  "digital": {
+    "domain": "guttercoverkc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.9,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling; call-to-quote",
+    "activity": "Mar 2025 KC design-mag feature; Oct 2025 blog update, 4.9/500+ reviews",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; ~25 yrs (founded ~2001)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published",
+    "established": "2001",
+    "years": 24,
+    "employees": 15,
+    "source_url": "https://mydesignkc.com/content-partnership/put-an-end-to-gutter-cleaning-forever-with-gutter-cover-kansas-city/",
+    "notes": "500+ verified reviews, manufactures own guard in KC"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 427,
+    "source_rank": 423,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 1105,
+      "name_as_listed": "Gutter Cover KC",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "gutter-cover-kansas-city-lee-s-summit-mo",
+  "id": "f31e6a8feaf4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

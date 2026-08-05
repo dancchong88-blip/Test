@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Perfect Pitch Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Suffolk County, NY",
+    "phone": "(631) 737-3328",
+    "phone_norm": "6317373328",
+    "owner": null
+  },
+  "digital": {
+    "domain": "perfectpitchroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.9,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Single-location site, no online quote form beyond basic contact",
+    "activity": "Site page dated 2026-06; 4.9 Google rating from 140 reviews cited",
+    "cash_flow": "100",
+    "verification": "Corp. (Perfect Pitch Roofing Corp., Centerport NY)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "Suffolk County NY HIC LICENSE ACTIVE, License 53388, Type H9-Roofing (per BuildZoom)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://perfectpitchroofing.com/",
+    "notes": "140 Google reviews, A+ BBB"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 429,
+    "source_rank": 425,
+    "list": "contractor-leads"
+  },
+  "slug": "perfect-pitch-roofing-suffolk-county-ny",
+  "id": "f5e1c6377944",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

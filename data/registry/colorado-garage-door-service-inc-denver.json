@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Colorado Garage Door Service Inc",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Russell Dunn Sr. (founder); John Dunn"
+  },
+  "digital": {
+    "domain": "cologaragedoor.com (dated php site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 65,
+      "overall": 70.6,
+      "outreach_priority": 77.7
+    }
+  },
+  "evidence": {
+    "need": "Own site: founded 1974 by Russell Dunn Sr., Denver's first garage door service company; son John runs it today",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1974",
+    "years": 52,
+    "employees": 8,
+    "source_url": "https://cologaragedoor.com",
+    "notes": "Operating since 1974 per own site; dated legacy PHP website; family-run"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 823,
+    "source_rank": 819,
+    "list": "curated-trades"
+  },
+  "slug": "colorado-garage-door-service-inc-denver",
+  "id": "32b9b362f234",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

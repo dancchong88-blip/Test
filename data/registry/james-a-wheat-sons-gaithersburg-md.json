@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "James A. Wheat & Sons",
+    "trade_label": "Plumbing/HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Gaithersburg, MD",
+    "phone": "(301) 241-9636",
+    "phone_norm": "3012419636",
+    "owner": null
+  },
+  "digital": {
+    "domain": "wheatandsons.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 87,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 89.3,
+      "outreach_priority": 94.3
+    }
+  },
+  "evidence": {
+    "need": "Coupons dated; booking via form/phone",
+    "activity": "Checkbook customer comment Oct 25, 2025; FAQ page current Apr 2026",
+    "cash_flow": "100",
+    "verification": "James A Wheat & Sons Inc (BBB name; NOT BBB accredited)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed MD — WSSC Plumb/Gas 782; MD HVAC 2473; MD Plumb/Gas 3099; MD Home Improvement (per own site)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://wheatandsons.com/faqs-resources",
+    "notes": "45+ years; deep tech bench (Jon, Tom, Cliff named)"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 133,
+    "source_rank": 129,
+    "list": "contractor-leads"
+  },
+  "slug": "james-a-wheat-sons-gaithersburg-md",
+  "id": "cab27914010f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

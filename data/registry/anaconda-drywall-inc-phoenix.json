@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Anaconda Drywall, Inc.",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 287-9766",
+    "phone_norm": "6022879766",
+    "owner": "Donald K. Robbins (owner)"
+  },
+  "digital": {
+    "domain": "anacondadrywall.com (dated, 2008-2011 copyright)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 84.1,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Dated site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990 (as DKR Drywall; corp. 1997)",
+    "years": 36,
+    "employees": 10,
+    "source_url": "https://anacondadrywall.com",
+    "notes": "Own site anacondadrywall.com (est. 1997, DKR since 1990); ZoomInfo; Prime Buyer's Report"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 569,
+    "source_rank": 565,
+    "list": "curated-trades"
+  },
+  "slug": "anaconda-drywall-inc-phoenix",
+  "id": "43a2bae96c6a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

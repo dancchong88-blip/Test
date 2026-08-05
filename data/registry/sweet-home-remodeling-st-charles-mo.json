@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Sweet Home Remodeling",
+    "trade_label": "Remodeling",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Charles, MO",
+    "phone": "(636) 794-4944",
+    "phone_norm": "6367944944",
+    "owner": null
+  },
+  "digital": {
+    "domain": "sweethomeremodeling.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86,
+      "outreach_priority": 93.1
+    }
+  },
+  "evidence": {
+    "need": "Dated template site; phone-led",
+    "activity": "Site © 2025, \"top-rated home remodeling company\"",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; LLC; active since 2010 per site",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published; \"licensed team\" per site",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://sweethomeremodeling.com/",
+    "notes": "Kitchen/bath/deck crews, St. Charles County"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 442,
+    "source_rank": 438,
+    "list": "contractor-leads"
+  },
+  "slug": "sweet-home-remodeling-st-charles-mo",
+  "id": "72725d3bab72",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

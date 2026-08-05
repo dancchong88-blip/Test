@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Andy's Custom Gutters Inc",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Park Ridge (serves Schaumburg etc.)",
+    "phone": "(847) 677-9974",
+    "phone_norm": "8476779974",
+    "owner": null
+  },
+  "digital": {
+    "domain": "andyscustomgutters.net (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 65,
+      "overall": 77.6,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "andyscustomgutters.net; yellowpages.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1974",
+    "years": 51,
+    "employees": 8,
+    "source_url": "https://andyscustomgutters.net",
+    "notes": "Family-owned since 1974, 50+ yrs per own site; YP listed"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 740,
+    "source_rank": 736,
+    "list": "curated-trades"
+  },
+  "slug": "andy-s-custom-gutters-inc-park-ridge-serves-schaumburg-etc",
+  "id": "c64a57fc5ada",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Superior Transmission Inc.",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Aurora",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "— (family owned)"
+  },
+  "digital": {
+    "domain": "superiortransmission.org",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 40,
+      "overall": 71.7,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "Dated .org template site; family owned since 1984",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1984",
+    "years": 42,
+    "employees": 6,
+    "source_url": "https://superiortransmission.org",
+    "notes": "superiortransmission.org; BBB/directory listings for Aurora IL"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 496,
+    "source_rank": 492,
+    "list": "curated-trades"
+  },
+  "slug": "superior-transmission-inc-aurora",
+  "id": "e0df8335619d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Roots Heating & Air",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver, CO",
+    "phone": "(303) 381-3061",
+    "phone_norm": "3033813061",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 90.2,
+      "outreach_priority": 94.6
+    }
+  },
+  "evidence": {
+    "need": "Website exists but minimal business info per directory",
+    "activity": "Live Google-sourced directory profile, verified 2026; open 24 hours",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (CO license # not located)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://serviceagent.ai/directory/colorado/denver/hvac/roots-heating-air/",
+    "notes": "5.0 rating, 267 Google reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 105,
+    "source_rank": 101,
+    "list": "contractor-leads"
+  },
+  "slug": "roots-heating-air-denver-co",
+  "id": "0579efe3ae18",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

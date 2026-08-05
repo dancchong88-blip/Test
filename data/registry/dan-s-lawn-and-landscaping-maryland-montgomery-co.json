@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Dan's Lawn and Landscaping",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Maryland (Montgomery Co.)",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "danslawnandlandscaping.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 59,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 62,
+      "overall": 60.4,
+      "outreach_priority": 74.1
+    }
+  },
+  "evidence": {
+    "need": "danslawnandlandscaping.com: family owned since 1989",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 37,
+    "employees": 8,
+    "source_url": "https://danslawnandlandscaping.com",
+    "notes": "Official site checked (dated)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 927,
+    "source_rank": 923,
+    "list": "curated-trades"
+  },
+  "slug": "dan-s-lawn-and-landscaping-maryland-montgomery-co",
+  "id": "30680c305d51",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

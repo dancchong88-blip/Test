@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "K & E Auto Body & Collision Center",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Richmond Hill (Queens), NY",
+    "phone": "(718) 847-7393",
+    "phone_norm": "7188477393",
+    "owner": "Chris Pauquette"
+  },
+  "digital": {
+    "domain": "kecollision.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; AI receptionist"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 99,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 91.4,
+      "outreach_priority": 93.7
+    }
+  },
+  "evidence": {
+    "need": "Dated early-2010s static .php page architecture; broken/placeholder image references; thin near-duplicate service pages; appointments only via embedded third-party Wufoo form",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 6,
+    "source_url": "https://kecollision.com",
+    "notes": "Real family shop since 1995, 111-12 101st Ave Richmond Hill; founded by Chris Pauquette & father Michael"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 93,
+    "source_rank": 89,
+    "list": "curated-trades"
+  },
+  "slug": "k-e-auto-body-collision-center-richmond-hill-queens-ny",
+  "id": "dfae662b0288",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

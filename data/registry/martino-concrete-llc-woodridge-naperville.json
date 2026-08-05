@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Martino Concrete LLC",
+    "trade_label": "Masonry/Concrete",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Woodridge/Naperville",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "John Lamorgese"
+  },
+  "digital": {
+    "domain": "martinoconcrete.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 66,
+      "overall": 73,
+      "outreach_priority": 78.6
+    }
+  },
+  "evidence": {
+    "need": "martinoconcrete.com; nextdoor; redsoutdoor.com list",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1970",
+    "years": 55,
+    "employees": 8,
+    "source_url": "https://martinoconcrete.com",
+    "notes": "50+ yrs family-owned concrete; Nextdoor presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 458,
+    "source_rank": 454,
+    "list": "curated-trades"
+  },
+  "slug": "martino-concrete-llc-woodridge-naperville",
+  "id": "a281297e0a8f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pinnacle Fencing Solutions",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 451-0035",
+    "phone_norm": "6024510035",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 58,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 37,
+      "overall": 67,
+      "outreach_priority": 86.4
+    }
+  },
+  "evidence": {
+    "need": "No official site surfaced",
+    "activity": "ACTIVE: Expertise.com Best Phoenix Fence Jul 2026",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 21,
+    "employees": 8,
+    "source_url": null,
+    "notes": "downtobid fences Phoenix (family-owned since 2005); BBB profile (PO Box 97515); primebuyersreport (12641 N 23rd St)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 223,
+    "source_rank": 219,
+    "list": "curated-trades"
+  },
+  "slug": "pinnacle-fencing-solutions-phoenix",
+  "id": "51ace618eea0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

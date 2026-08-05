@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Duffy Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Narberth PA",
+    "phone": "(610) 667-6655",
+    "phone_norm": "6106676655",
+    "owner": "B. John Duffy"
+  },
+  "digital": {
+    "domain": "duffyrealestate.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 88,
+      "contactability": 100,
+      "capacity": 71,
+      "overall": 86.9,
+      "outreach_priority": 77.9
+    }
+  },
+  "evidence": {
+    "need": "Dated site; locally owned independent Main Line firm since 1978",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1978",
+    "years": 47,
+    "employees": 35,
+    "source_url": "https://duffyrealestate.com",
+    "notes": "Main Line Media News (2011) + official site + Nestfully office profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 524,
+    "source_rank": 520,
+    "list": "curated-trades"
+  },
+  "slug": "duffy-real-estate-narberth-pa",
+  "id": "fc64c27ce87d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

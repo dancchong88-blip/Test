@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Weerts Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Los Angeles (West LA), CA",
+    "phone": "(310) 826-5595",
+    "phone_norm": "3108265595",
+    "owner": "Chris Weerts"
+  },
+  "digital": {
+    "domain": "weertsrealestate.com (http-only)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 82,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 36,
+      "overall": 84.3,
+      "outreach_priority": 77
+    }
+  },
+  "evidence": {
+    "need": "Own domain probed twice: HTTPS 302-redirects DOWN to plain HTTP — no working SSL, site unreachable securely; indexed permalink dated 2018 (date-based WordPress URLs, stale 8 yrs); title tag still advertises a fax line; 30 yrs per YP, 21 Yelp reviews",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Diagnostic fetch failure (dead/no-SSL site)",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://weertsrealestate.com",
+    "notes": "site title tag shows a different phone than YP — verify before outreach"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 213,
+    "source_rank": 209,
+    "list": "curated-trades"
+  },
+  "slug": "weerts-real-estate-los-angeles-west-la-ca",
+  "id": "30bddc5bfd19",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

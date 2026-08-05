@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "MCL Electric & Solar",
+    "trade_label": "Solar/electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 834-3325",
+    "phone_norm": "4088343325",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 93,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92,
+      "outreach_priority": 95.2
+    }
+  },
+  "evidence": {
+    "need": "Directory-only presence; no own website surfaced",
+    "activity": "Nears.me profile dated 2026-04-07 with posted business hours",
+    "cash_flow": "100",
+    "verification": "CA SOS: MCL ELECTRIC corp #3718781 filed 10/10/2014, status ACTIVE (agent Leonel Perez)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND (name search incl. \"MCL Electric\", \"M C L\")",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://electrician-usa.nears.me/business/united-states/california/san-jose/mcl-electric-solar-san-jose-ca/",
+    "notes": "Focused solar electrician niche"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 17,
+    "source_rank": 13,
+    "list": "contractor-leads"
+  },
+  "slug": "mcl-electric-solar-san-jose-ca",
+  "id": "d93750111d39",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

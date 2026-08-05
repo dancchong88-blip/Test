@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Whistle Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Daly City",
+    "phone": "650-664-3139",
+    "phone_norm": "6506643139",
+    "owner": null
+  },
+  "digital": {
+    "domain": "whistleplumbingdalycity.com (dated one-page site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 67,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 56,
+      "overall": 76.3,
+      "outreach_priority": 79.7
+    }
+  },
+  "evidence": {
+    "need": "Company site: family owned & operated, in business since May 2011, Daly City",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2011",
+    "years": 15,
+    "employees": 4,
+    "source_url": "https://whistleplumbingdalycity.com",
+    "notes": "Operating per own site (2025); basic placeholder-style site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 233,
+    "source_rank": 229,
+    "list": "curated-trades"
+  },
+  "slug": "whistle-plumbing-daly-city",
+  "id": "61f5b29b38d4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

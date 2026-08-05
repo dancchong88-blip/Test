@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Leo The Plumber",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago, IL",
+    "phone": "847-730-9683",
+    "phone_norm": "8477309683",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "New website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 82,
+      "need": 95,
+      "receptivity": 75,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 84.4,
+      "outreach_priority": 92.5
+    }
+  },
+  "evidence": {
+    "need": "Only Yelp + Nextdoor presence; recs current 2026",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://nextdoor.com/pages/leo-the-plumber-chicago-il/",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. n/a"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 69,
+    "source_rank": 65,
+    "list": "curated-trades"
+  },
+  "slug": "leo-the-plumber-chicago-il",
+  "id": "b7f46af2290f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

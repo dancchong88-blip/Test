@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Intown Craftsmen",
+    "trade_label": "Remodeling/GC",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Decatur, GA",
+    "phone": "(404) 939-1220",
+    "phone_norm": "4049391220",
+    "owner": null
+  },
+  "digital": {
+    "domain": "intowncraftsmen.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 87,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.8,
+      "outreach_priority": 93.7
+    }
+  },
+  "evidence": {
+    "need": "No online booking; estimate by phone/form",
+    "activity": "Site live with current reviews; owner gives complimentary in-home estimates",
+    "cash_flow": "100",
+    "verification": "Intown Craftsmen, Inc. (BBB name; NOT BBB accredited but A+ claimed)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed GA Residential Contractor #RBCO006293 (company) / #RBQA006292 (qualifying agent Russ Melton) (GA)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.intowncraftsmen.com/",
+    "notes": "2,000+ clients; A+ BBB; licensed GA RBQA006292"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 322,
+    "source_rank": 318,
+    "list": "contractor-leads"
+  },
+  "slug": "intown-craftsmen-decatur-ga",
+  "id": "4979da5e678c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

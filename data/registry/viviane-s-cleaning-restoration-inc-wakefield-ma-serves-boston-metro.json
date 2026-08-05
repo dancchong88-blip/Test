@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Viviane's Cleaning & Restoration Inc.",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Wakefield, MA (serves Boston metro)",
+    "phone": "(978) 216-2484",
+    "phone_norm": "9782162484",
+    "owner": "Marcus"
+  },
+  "digital": {
+    "domain": "vivianes-cleaning.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 99,
+      "need": 62,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 85.4,
+      "outreach_priority": 90.4
+    }
+  },
+  "evidence": {
+    "need": "Old-style .htm underscore URLs (e.g. /House-Cleaning_Somerville_MA.htm); 'Current Cleaning Specials' CTAs lead to empty placeholders; contact form capped at '3 messages per day'; newest badge is a 2021 award; no online booking",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": "20+ yrs",
+    "years": 25,
+    "employees": 10,
+    "source_url": "https://vivianes-cleaning.com",
+    "notes": "BBB A+ Wakefield cleaning co since ~2002 at 95 Audubon Rd; site current (2026 coupons); principal Marcus per site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 154,
+    "source_rank": 150,
+    "list": "curated-trades"
+  },
+  "slug": "viviane-s-cleaning-restoration-inc-wakefield-ma-serves-boston-metro",
+  "id": "61d4f6425d75",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

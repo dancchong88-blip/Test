@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Jerry Fink Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Howard Beach (Queens), NY",
+    "phone": "(718) 360-1989",
+    "phone_norm": "7183601989",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; AI receptionist; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 52,
+      "need": 98,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 90,
+      "overall": 70.1,
+      "outreach_priority": 72
+    }
+  },
+  "evidence": {
+    "need": "YP shows 78 years in business at 160-10 Crossbay Blvd; no independent domain — only an auto-generated localsearch stub; no IDX property search, no online scheduling, no owned web presence at all",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "78 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": null,
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 170,
+    "source_rank": 166,
+    "list": "curated-trades"
+  },
+  "slug": "jerry-fink-real-estate-howard-beach-queens-ny",
+  "id": "5c87904da0cf",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

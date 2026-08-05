@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Glaenzer Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Belleville",
+    "phone": "618-277-2500",
+    "phone_norm": "6182772500",
+    "owner": null
+  },
+  "digital": {
+    "domain": "glaenzerelectric.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 62,
+      "overall": 70,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Family-owned 25+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1995",
+    "years": 31,
+    "employees": 10,
+    "source_url": "https://glaenzerelectric.com",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1122,
+    "source_rank": 1118,
+    "list": "curated-trades"
+  },
+  "slug": "glaenzer-electric-belleville",
+  "id": "b514eddb08a6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

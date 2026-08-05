@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Superior Mile High Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Aurora, CO",
+    "phone": "(303) 304-0784",
+    "phone_norm": "3033040784",
+    "owner": null
+  },
+  "digital": {
+    "domain": "superiormilehighplumbing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": "Site verified 2026-05",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (CO) - Plumbing Contractor PC.0004234 + Master Plumber MP.03002268 (owner Hector Frias Chavarria)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://superiormilehighplumbing.com/",
+    "notes": "Aurora/Denver metro coverage"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 280,
+    "source_rank": 276,
+    "list": "contractor-leads"
+  },
+  "slug": "superior-mile-high-plumbing-aurora-co",
+  "id": "1290517f74ac",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

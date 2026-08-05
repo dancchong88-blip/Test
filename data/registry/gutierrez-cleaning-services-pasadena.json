@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gutierrez Cleaning Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Gutierrez family"
+  },
+  "digital": {
+    "domain": "gutierrezcleaningcare.com (basic template with lorem ipsum)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 39,
+      "overall": 69.3,
+      "outreach_priority": 74.8
+    }
+  },
+  "evidence": {
+    "need": "Basic template site with unfilled lorem-ipsum; HomeAdvisor '24 years of experience', homeadvisor.com rated profile (24 yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2001",
+    "years": 24,
+    "employees": 12,
+    "source_url": "https://gutierrezcleaningcare.com",
+    "notes": "100 W Montana St) + care.com listing (15+ yrs ago started with 2 cleaners)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 864,
+    "source_rank": 860,
+    "list": "curated-trades"
+  },
+  "slug": "gutierrez-cleaning-services-pasadena",
+  "id": "bd13214537e9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

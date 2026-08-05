@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "NOL Garage Door",
+    "trade_label": "Garage door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "San Fernando Valley, CA",
+    "phone": "(818) 669-4414",
+    "phone_norm": "8186694414",
+    "owner": null
+  },
+  "digital": {
+    "domain": "nolgarage.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling; call-only",
+    "activity": "Project page dated 2025-12-17 with recent trusted reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1075940 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://nolgarage.com/project/garage-door-repair-sfv-ca/",
+    "notes": "20 years experience; 60-minute response across LA & Riverside"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 359,
+    "source_rank": 355,
+    "list": "contractor-leads"
+  },
+  "slug": "nol-garage-door-san-fernando-valley-ca",
+  "id": "d749d5d92889",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Royal Roofing Company",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Bell Gardens",
+    "phone": "(562) 928-1200",
+    "phone_norm": "5629281200",
+    "owner": "Steve Pinkus"
+  },
+  "digital": {
+    "domain": "royalroofingco.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 66,
+      "overall": 84.2,
+      "outreach_priority": 82.5
+    }
+  },
+  "evidence": {
+    "need": "Dated site; directory listings",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1980",
+    "years": 45,
+    "employees": 15,
+    "source_url": "https://royalroofingco.com",
+    "notes": "Since 1980 Bell Gardens; contact Steve Pinkus; seamless 11-50 est"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 561,
+    "source_rank": 557,
+    "list": "curated-trades"
+  },
+  "slug": "royal-roofing-company-bell-gardens",
+  "id": "47fbce7bb8fa",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

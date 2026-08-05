@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Precision Plumbing Solutions",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "O'Fallon, MO",
+    "phone": "(636) 887-4367",
+    "phone_norm": "6368874367",
+    "owner": null
+  },
+  "digital": {
+    "domain": "stlplumbing.net",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site (2024); no online scheduling",
+    "activity": "Live site; A+ BBB; \"on-time guarantee or service fee free\"",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; family-owned, 70+ yrs combined experience",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (St. Charles/St. Louis County MO) - \"licensed, bonded, insured\" per site; # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://stlplumbing.net/",
+    "notes": "Established St. Charles County team"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 220,
+    "source_rank": 216,
+    "list": "contractor-leads"
+  },
+  "slug": "precision-plumbing-solutions-o-fallon-mo",
+  "id": "3a55bcc55e6d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

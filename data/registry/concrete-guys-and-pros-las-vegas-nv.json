@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Concrete Guys and Pros",
+    "trade_label": "Concrete/Foundation",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(725) 257-4578",
+    "phone_norm": "7252574578",
+    "owner": null
+  },
+  "digital": {
+    "domain": "concrete-guys-and.localo.site",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Placeholder localo.site subdomain site - no real website",
+    "activity": "Blog posts dated June-July 2025; 5.0 (23 Google reviews)",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND under DBA (NV); NSCB \"Concrete Guys\" DBA maps to Sierra Maintenance & Construction LLC (Reno) - unconfirmed relation",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://concrete-guys-and.localo.site/",
+    "notes": "23 Google reviews 5.0"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 388,
+    "source_rank": 384,
+    "list": "contractor-leads"
+  },
+  "slug": "concrete-guys-and-pros-las-vegas-nv",
+  "id": "ab66193011b3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

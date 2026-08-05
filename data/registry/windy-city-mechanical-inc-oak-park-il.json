@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Windy City Mechanical Inc",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Oak Park, IL",
+    "phone": "(708) 497-5464",
+    "phone_norm": "7084975464",
+    "owner": null
+  },
+  "digital": {
+    "domain": "windycitymechanical.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Dated template site",
+    "activity": "Active Oak Park contractor page",
+    "cash_flow": "100",
+    "verification": "Corporation per name; IL SOS not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (no registry hit)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.windycitymechanical.com/air-conditioner-furnace-hvac-contractor-oak-park-il-60301-60302-60304/",
+    "notes": "Full residential/commercial HVAC line"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 383,
+    "source_rank": 379,
+    "list": "contractor-leads"
+  },
+  "slug": "windy-city-mechanical-inc-oak-park-il",
+  "id": "9e007c886779",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

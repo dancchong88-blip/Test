@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ramsey Auto Center",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Glendale, AZ",
+    "phone": "(623) 937-7580",
+    "phone_norm": "6239377580",
+    "owner": "Nick (owner, per site)"
+  },
+  "digital": {
+    "domain": "ramseyautocenter.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 42,
+      "overall": 82.7,
+      "outreach_priority": 80.7
+    }
+  },
+  "evidence": {
+    "need": "Footer 'Proudly created with Wix.com' template; copyright year 2023 (stale); dated DIY-builder site for a shop in business since 1977. Spot-check: an online booking link exists — pitch rebuild/SEO, not scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Fetched + spot-checked ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1977",
+    "years": null,
+    "employees": null,
+    "source_url": "https://ramseyautocenter.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 642,
+    "source_rank": 638,
+    "list": "curated-trades"
+  },
+  "slug": "ramsey-auto-center-glendale-az",
+  "id": "6464b31570e0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

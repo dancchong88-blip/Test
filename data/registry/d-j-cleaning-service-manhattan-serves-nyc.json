@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "D&J Cleaning Service",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Manhattan (serves NYC)",
+    "phone": "917-301-9884",
+    "phone_norm": "9173019884",
+    "owner": "Daniel (owner-operator)"
+  },
+  "digital": {
+    "domain": "djcleaningservice.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 84.9,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Official site: 'Family-owned and operated since 1990. Serving NYC with pride for over 30 years'; © 2010 footer",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 35,
+    "employees": 10,
+    "source_url": "https://djcleaningservice.com",
+    "notes": "Operating; basic dated site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 426,
+    "source_rank": 422,
+    "list": "curated-trades"
+  },
+  "slug": "d-j-cleaning-service-manhattan-serves-nyc",
+  "id": "3df386083b57",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

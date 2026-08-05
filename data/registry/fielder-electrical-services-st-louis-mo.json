@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Fielder Electrical Services",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis, MO",
+    "phone": "(314) 773-4955",
+    "phone_norm": "3147734955",
+    "owner": null
+  },
+  "digital": {
+    "domain": "fielderelectric.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Free estimates by phone; no online booking",
+    "activity": "homemag \"10 Best St Louis Electric Companies\" (2025 update), 5.0/25+ reviews",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; Inc.",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (St. Louis, MO) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://stlouis.thehomemag.online/best-st-louis-electric-companies/",
+    "notes": "35+ years, residential/commercial/industrial"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 221,
+    "source_rank": 217,
+    "list": "contractor-leads"
+  },
+  "slug": "fielder-electrical-services-st-louis-mo",
+  "id": "ec395a966ef5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

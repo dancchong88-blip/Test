@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "All Star Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Watertown, MA",
+    "phone": "(617) 826-3490",
+    "phone_norm": "6178263490",
+    "owner": "Jerry Mazzeo (principal broker)"
+  },
+  "digital": {
+    "domain": "visitallstarrealty.com (http-only)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 41,
+      "overall": 85.1,
+      "outreach_priority": 77.3
+    }
+  },
+  "evidence": {
+    "need": "HTTPS force-redirects to HTTP — no working SSL; site unrenderable in fetch; independent 3-agent brokerage, principal serving since 1979 per realty.com/LoopNet",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Diagnostic fetch failure (dead/no-SSL site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1979",
+    "years": null,
+    "employees": null,
+    "source_url": "https://visitallstarrealty.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 181,
+    "source_rank": 177,
+    "list": "curated-trades"
+  },
+  "slug": "all-star-realty-watertown-ma",
+  "id": "873119535f4b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

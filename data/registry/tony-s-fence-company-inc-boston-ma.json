@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Tony's Fence Company Inc.",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston, MA",
+    "phone": "(617) 364-6627",
+    "phone_norm": "6173646627",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 2,
+    "wave_label": "Wave 2 — Standard",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86,
+      "outreach_priority": 83.1
+    }
+  },
+  "evidence": {
+    "need": "Houzz-only presence, no website on profile",
+    "activity": "Houzz profile active",
+    "cash_flow": "75",
+    "verification": "Inc.; listed in Hyde Park Main Streets business directory as current member",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA HIC LICENSED per BBB \"Occupational Licensure\" note on profile; # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/tony-s-fence-company-inc-pfvwus-pf~504816428",
+    "notes": "40 years in business"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 461,
+    "source_rank": 457,
+    "list": "contractor-leads"
+  },
+  "slug": "tony-s-fence-company-inc-boston-ma",
+  "id": "b8c1891cf306",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

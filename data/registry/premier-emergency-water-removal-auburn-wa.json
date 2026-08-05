@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Premier Emergency Water Removal",
+    "trade_label": "Water Damage Restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Auburn, WA",
+    "phone": "(253) 400-5633",
+    "phone_norm": "2534005633",
+    "owner": null
+  },
+  "digital": {
+    "domain": "premierwaterremoval.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Marketing site, no online claim/booking system",
+    "activity": "Site verified 2026-04 with recent named reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSE CLAIM - BBB profile; IICRC-certified techs; WA L&I # not located",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://premierwaterremoval.com/",
+    "notes": "24/7 dispatch, King/Pierce/Kitsap/Mason/Thurston coverage"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 278,
+    "source_rank": 274,
+    "list": "contractor-leads"
+  },
+  "slug": "premier-emergency-water-removal-auburn-wa",
+  "id": "e3768e9e9f63",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

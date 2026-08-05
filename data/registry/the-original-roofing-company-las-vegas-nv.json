@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "The Original Roofing Company",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 739-7663",
+    "phone_norm": "7027397663",
+    "owner": null
+  },
+  "digital": {
+    "domain": "theroofingcompanylasvegas.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; contact by phone/online form only, no scheduling",
+    "activity": "GuildQuality profile accessed 2026-06-17 with phone",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0056078 C-15 + 5 more active licenses (NV)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.guildquality.com/profile/the-original-roofing-company",
+    "notes": "50+ yrs, 32+ yrs on HomeGuide; techs avg 10 yrs experience"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 236,
+    "source_rank": 232,
+    "list": "contractor-leads"
+  },
+  "slug": "the-original-roofing-company-las-vegas-nv",
+  "id": "f4dce75742be",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

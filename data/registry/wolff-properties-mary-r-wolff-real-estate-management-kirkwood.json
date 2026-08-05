@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Wolff Properties (Mary R. Wolff Real Estate Management)",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Kirkwood",
+    "phone": "314-991-1500",
+    "phone_norm": "3149911500",
+    "owner": "Jon Wolff (CEO) & Steve Wolff (Chairman)"
+  },
+  "digital": {
+    "domain": "wolffproperties.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 72,
+      "overall": 88.2,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Basic site; no online tenant/owner portal observed",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1937",
+    "years": 89,
+    "employees": 7,
+    "source_url": "https://wolffproperties.com",
+    "notes": "Chesterfield Chamber member listing; RocketReach (Founded 1937,  4th-gen family-owned); official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 433,
+    "source_rank": 429,
+    "list": "curated-trades"
+  },
+  "slug": "wolff-properties-mary-r-wolff-real-estate-management-kirkwood",
+  "id": "7c9192fb87ec",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

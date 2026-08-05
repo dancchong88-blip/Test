@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Floorco (R.P. Edgington Enterprises)",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Mesa",
+    "phone": "(480) 820-8128",
+    "phone_norm": "4808208128",
+    "owner": "Edgington family"
+  },
+  "digital": {
+    "domain": "azfloorco.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 84,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Basic dated site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 37,
+    "employees": 8,
+    "source_url": "https://azfloorco.com",
+    "notes": "Own site azfloorco.com (Established 1989, family operated, 530 W 2nd Ave Mesa); prospeo (1-10 employees)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 575,
+    "source_rank": 571,
+    "list": "curated-trades"
+  },
+  "slug": "floorco-r-p-edgington-enterprises-mesa",
+  "id": "b8e261f74804",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

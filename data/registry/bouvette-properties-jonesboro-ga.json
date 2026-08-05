@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Bouvette Properties",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Jonesboro, GA",
+    "phone": "(470) 818-6039",
+    "phone_norm": "4708186039",
+    "owner": "Bouvette family (since 1964)"
+  },
+  "digital": {
+    "domain": "bpmetro.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 87.5,
+      "outreach_priority": 78.1
+    }
+  },
+  "evidence": {
+    "need": "Footer copyright stuck at 2022; live placeholder text \"Slide title / Write your caption here\" on homepage galleries; no virtual tours or video, static AppFolio template",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://bpmetro.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 209,
+    "source_rank": 205,
+    "list": "curated-trades"
+  },
+  "slug": "bouvette-properties-jonesboro-ga",
+  "id": "6f65a3db09b8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

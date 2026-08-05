@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Halvatzis Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Astoria",
+    "phone": "718-545-8300",
+    "phone_norm": "7185458300",
+    "owner": "George Halvatzis"
+  },
+  "digital": {
+    "domain": "halvatzisrealty.com (recovered own site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 60,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 37,
+      "overall": 71.5,
+      "outreach_priority": 82.5
+    }
+  },
+  "evidence": {
+    "need": "No official site found; directory listings only",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Re-verified & corrected 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "35+ yrs",
+    "years": 25,
+    "employees": 7,
+    "source_url": null,
+    "notes": "Astoria/Queens brokerage listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 201,
+    "source_rank": 197,
+    "list": "curated-trades"
+  },
+  "slug": "halvatzis-realty-astoria",
+  "id": "07376eb8418e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

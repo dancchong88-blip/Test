@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Alexander Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Charles, MO",
+    "phone": "(636) 669-1717",
+    "phone_norm": "6366691717",
+    "owner": "Mark Ottinger, Owner/Broker"
+  },
+  "digital": {
+    "domain": "alexrlty.com (host unreachable)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 77,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 83.7,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "27-28 years in business per YP; the domain failed to respond on three separate fetch attempts (robots.txt connection timeouts) — unreliable/unreachable host; agents run on separate legacy subdomains rather than one unified site",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Diagnostic fetch failure (dead/no-SSL site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "28 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": "https://alexrlty.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 217,
+    "source_rank": 213,
+    "list": "curated-trades"
+  },
+  "slug": "alexander-realty-st-charles-mo",
+  "id": "676fb3897345",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Any-House Exterminating Service",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn",
+    "phone": "718-443-9134",
+    "phone_norm": "7184439134",
+    "owner": "Albert J. Hardy (founder)"
+  },
+  "digital": {
+    "domain": "anyhouse-exterminating.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 66,
+      "overall": 84.8,
+      "outreach_priority": 82.7
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 1973; basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1973",
+    "years": 52,
+    "employees": 10,
+    "source_url": "https://anyhouse-exterminating.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 391,
+    "source_rank": 387,
+    "list": "curated-trades"
+  },
+  "slug": "any-house-exterminating-service-brooklyn",
+  "id": "ca4a8a4799f6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

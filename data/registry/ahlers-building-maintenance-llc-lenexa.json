@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ahlers Building Maintenance LLC",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lenexa",
+    "phone": "913-894-4440",
+    "phone_norm": "9138944440",
+    "owner": "Mollie Ahlers-Estes"
+  },
+  "digital": {
+    "domain": "ahlersbuildingmaintenance.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 39,
+      "overall": 84.3,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Basic site; small family-run commercial cleaner",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2000",
+    "years": 26,
+    "employees": 10,
+    "source_url": "https://ahlersbuildingmaintenance.com",
+    "notes": "Pine Ridge Business Park newsletter Q&A (founded 2000); RocketReach (founded 2000); YellowPages"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 657,
+    "source_rank": 653,
+    "list": "curated-trades"
+  },
+  "slug": "ahlers-building-maintenance-llc-lenexa",
+  "id": "8f8fcb9fe2b0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

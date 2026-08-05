@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Rebecca's House Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Friendswood/League City, TX",
+    "phone": "(281) 507-9062",
+    "phone_norm": "2815079062",
+    "owner": "Rebecca (owner)"
+  },
+  "digital": {
+    "domain": "rebeccashousecleaning.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 83,
+      "need": 62,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 36,
+      "overall": 77.4,
+      "outreach_priority": 77.6
+    }
+  },
+  "evidence": {
+    "need": "Footer copyright stuck at 2024; estimate form broken (\"JavaScript is required\" fallback showing); nav typo \"Commerical Services\"; no online booking; operating since 2008",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 2008",
+    "years": null,
+    "employees": null,
+    "source_url": "https://rebeccashousecleaning.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 974,
+    "source_rank": 970,
+    "list": "curated-trades"
+  },
+  "slug": "rebecca-s-house-cleaning-friendswood-league-city-tx",
+  "id": "eae15e07a2be",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

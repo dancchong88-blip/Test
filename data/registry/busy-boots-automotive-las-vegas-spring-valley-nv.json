@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Busy Boots Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas (Spring Valley), NV",
+    "phone": "(702) 984-6600",
+    "phone_norm": "7029846600",
+    "owner": "Hamid Sheikhai, ASE-certified"
+  },
+  "digital": {
+    "domain": "busyboots.com (plus a duplicate second domain)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; AI receptionist; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 78,
+      "overall": 87,
+      "outreach_priority": 82.2
+    }
+  },
+  "evidence": {
+    "need": "Site fetched (both domains): two competing GoDaddy Website Builder sites splitting the same shop's SEO authority; the second is fixed-width and non-responsive; no online appointment booking on either site, phone-only; 350 Yelp reviews at 4160 S Durango Dr",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://busyboots.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 306,
+    "source_rank": 302,
+    "list": "curated-trades"
+  },
+  "slug": "busy-boots-automotive-las-vegas-spring-valley-nv",
+  "id": "b20f3012346a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

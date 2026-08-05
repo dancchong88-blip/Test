@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Excelsior Roofing Co.",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Francisco, CA",
+    "phone": "(415) 822-4488",
+    "phone_norm": "4158224488",
+    "owner": "Mark Powers (President/Owner since 1983)"
+  },
+  "digital": {
+    "domain": "excelsiorroofing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 99,
+      "need": 98,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 73,
+      "overall": 94.6,
+      "outreach_priority": 96.1
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling — phone/quote form only; team page indexed on a template placeholder slug ('/our-team/chris-doe/') now returning 404; newest dated content Dec 2024",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1906",
+    "years": 120,
+    "employees": 8,
+    "source_url": "https://excelsiorroofing.com",
+    "notes": "SF's oldest roofing firm (1906); union shop, modern site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 5,
+    "source_rank": 1,
+    "list": "curated-trades"
+  },
+  "slug": "excelsior-roofing-co-san-francisco-ca",
+  "id": "3486075579b9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

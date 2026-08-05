@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Shepherd & Sons Inc.",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore MD",
+    "phone": "(410) 737-2131",
+    "phone_norm": "4107372131",
+    "owner": "Shepherd family"
+  },
+  "digital": {
+    "domain": "shepherdandsonsgutters.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 85.3,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "Dated site; MHIC #51349; call/online form only",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1997",
+    "years": 29,
+    "employees": 8,
+    "source_url": "https://shepherdandsonsgutters.com",
+    "notes": "shepherdandsonsgutters.com about page (28+ years, since 1997)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 538,
+    "source_rank": 534,
+    "list": "curated-trades"
+  },
+  "slug": "shepherd-sons-inc-baltimore-md",
+  "id": "588f9869c0b6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

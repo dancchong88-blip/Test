@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pann Home Services and Remodeling",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Cambridge",
+    "phone": "800-268-5959",
+    "phone_norm": "8002685959",
+    "owner": "Pann family"
+  },
+  "digital": {
+    "domain": "pannhomeservices.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 82,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 61,
+      "overall": 90.2,
+      "outreach_priority": 84.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site design; older layout, no online booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 15,
+    "source_url": "https://pannhomeservices.com",
+    "notes": "Official site checked (pannhomeservices.com) - family-owned 65+ yrs, 126 Inman St Cambridge"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 264,
+    "source_rank": 260,
+    "list": "curated-trades"
+  },
+  "slug": "pann-home-services-and-remodeling-cambridge",
+  "id": "18db0bf4a719",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

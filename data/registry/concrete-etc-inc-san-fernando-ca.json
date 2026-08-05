@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Concrete Etc, Inc.",
+    "trade_label": "Concrete/masonry",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "San Fernando, CA",
+    "phone": "(818) 921-0948",
+    "phone_norm": "8189210948",
+    "owner": null
+  },
+  "digital": {
+    "domain": "concreteetc.net",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic site; no online estimate tool",
+    "activity": "Live San Fernando page citing 5.0 reviews",
+    "cash_flow": "100",
+    "verification": "CA SOS: CONCRETE ETC, INC. #3125936 filed 07/25/2008, status ACTIVE (agent Jeramie Alajarin)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND under business name",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://concreteetc.net/san-fernando-concrete",
+    "notes": "Structural + hardscape capability"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 404,
+    "source_rank": 400,
+    "list": "contractor-leads"
+  },
+  "slug": "concrete-etc-inc-san-fernando-ca",
+  "id": "fd5abd1f1e33",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

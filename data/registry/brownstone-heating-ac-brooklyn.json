@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Brownstone Heating & AC",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn",
+    "phone": "347-997-3360",
+    "phone_norm": "3479973360",
+    "owner": null
+  },
+  "digital": {
+    "domain": "brownstoneheatingac.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 76,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 55,
+      "overall": 69.6,
+      "outreach_priority": 77.4
+    }
+  },
+  "evidence": {
+    "need": "Owner-operated 10+ years in Brooklyn",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2014",
+    "years": 12,
+    "employees": 3,
+    "source_url": "https://brownstoneheatingac.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1130,
+    "source_rank": 1126,
+    "list": "curated-trades"
+  },
+  "slug": "brownstone-heating-ac-brooklyn",
+  "id": "6a28fbf692f8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

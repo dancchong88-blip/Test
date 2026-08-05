@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Kansas City Siding and Windows",
+    "trade_label": "Windows/Siding",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City, MO",
+    "phone": "(816) 373-3733",
+    "phone_norm": "8163733733",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 87.5,
+      "outreach_priority": 93.6
+    }
+  },
+  "evidence": {
+    "need": "Houzz-only presence; no own website cited",
+    "activity": "Houzz profile live with 5.0 average across 27 reviews",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via SOS; 40+ yrs in business",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO/KS) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.houzz.com/professionals/siding-and-exteriors/kansas-city-siding-and-windows-pfvwus-pf~1639468891",
+    "notes": "27 Houzz reviews, perfect rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 182,
+    "source_rank": 178,
+    "list": "contractor-leads"
+  },
+  "slug": "kansas-city-siding-and-windows-kansas-city-mo",
+  "id": "5ff3e0f123c9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

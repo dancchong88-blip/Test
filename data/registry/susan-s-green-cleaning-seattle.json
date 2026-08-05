@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Susan's Green Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Seattle",
+    "phone": "206-781-9390",
+    "phone_norm": "2067819390",
+    "owner": "Susan (founder)"
+  },
+  "digital": {
+    "domain": "susansgreencleaning.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 37,
+      "overall": 75.3,
+      "outreach_priority": 76.9
+    }
+  },
+  "evidence": {
+    "need": "Older eco-cleaner site; quote request form",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2006",
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://susansgreencleaning.com",
+    "notes": "susansgreencleaning.com (Seattle green cleaning, ~20 years); homeservicebase.com; Yelp"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1091,
+    "source_rank": 1087,
+    "list": "curated-trades"
+  },
+  "slug": "susan-s-green-cleaning-seattle",
+  "id": "9d2378d8c0a7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

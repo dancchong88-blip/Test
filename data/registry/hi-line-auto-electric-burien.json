@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Hi-Line Auto Electric",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Burien",
+    "phone": "206-243-8910",
+    "phone_norm": "2062438910",
+    "owner": "Tim Eaton"
+  },
+  "digital": {
+    "domain": "hilineautoelectric.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 46,
+      "overall": 77.1,
+      "outreach_priority": 78.7
+    }
+  },
+  "evidence": {
+    "need": "hilineautoelectric.com; bbb.org (started 1/1/1956)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1956",
+    "years": 69,
+    "employees": 8,
+    "source_url": "https://hilineautoelectric.com",
+    "notes": "Burien full-service shop since 1956"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1080,
+    "source_rank": 1076,
+    "list": "curated-trades"
+  },
+  "slug": "hi-line-auto-electric-burien",
+  "id": "1db379dcaf09",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "G T Drywall Inc",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Chandler",
+    "phone": "(480) n/a",
+    "phone_norm": null,
+    "owner": "Greg Wayne Tripp"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 60,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 39,
+      "overall": 64.3,
+      "outreach_priority": 85.5
+    }
+  },
+  "evidence": {
+    "need": "No official site surfaced",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1996",
+    "years": 30,
+    "employees": 10,
+    "source_url": "https://www.buildzoom.com/contractor/gt-drywall-inc",
+    "notes": "Contractor profile and Arizona licensing records corroborate an active identity."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 243,
+    "source_rank": 239,
+    "list": "curated-trades"
+  },
+  "slug": "g-t-drywall-inc-chandler",
+  "id": "16da49d1ab08",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

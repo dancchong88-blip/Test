@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Jim's Tree Service",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Bucks County",
+    "phone": "(215) 943-8271",
+    "phone_norm": "2159438271",
+    "owner": "Jim & Dawn"
+  },
+  "digital": {
+    "domain": "jims-treeservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 80.1,
+      "outreach_priority": 81
+    }
+  },
+  "evidence": {
+    "need": "jims-treeservice.com/about-us: family-owned 25+ yrs Bucks/Mont/Philly",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 8,
+    "source_url": "https://jims-treeservice.com",
+    "notes": "Official about page checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 999,
+    "source_rank": 995,
+    "list": "curated-trades"
+  },
+  "slug": "jim-s-tree-service-bucks-county",
+  "id": "208b0f1e4e72",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

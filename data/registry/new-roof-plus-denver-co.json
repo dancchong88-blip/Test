@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "New Roof Plus",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver, CO",
+    "phone": "(303) 974-5218",
+    "phone_norm": "3039745218",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 93,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92,
+      "outreach_priority": 95.2
+    }
+  },
+  "evidence": {
+    "need": "No website cited in roundup",
+    "activity": "Listed in 2026 Denver best-roofers roundup (5.0 stars, 188 reviews)",
+    "cash_flow": "100",
+    "verification": "Not checked (CO SOS JS-gated)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (CO license # not located)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://elite-roofs.com/best-roofing-companies-in-denver/",
+    "notes": "188 Google reviews, metro-wide coverage"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 20,
+    "source_rank": 16,
+    "list": "contractor-leads"
+  },
+  "slug": "new-roof-plus-denver-co",
+  "id": "1f65dffdc5e1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

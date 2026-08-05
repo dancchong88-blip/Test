@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pedro's Tire Shop",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston, TX",
+    "phone": "(832) 876-3728",
+    "phone_norm": "8328763728",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "New website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 82,
+      "need": 95,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 86.2,
+      "outreach_priority": 91.9
+    }
+  },
+  "evidence": {
+    "need": "Facebook only; family-owned; 371+ Google reviews; since 2006",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 2006",
+    "years": 20,
+    "employees": null,
+    "source_url": "https://maps.apple.com/place?place-id=I994F2C985D728937",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. since 2006"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 31,
+    "source_rank": 27,
+    "list": "curated-trades"
+  },
+  "slug": "pedro-s-tire-shop-houston-tx",
+  "id": "d8029f0b60cb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

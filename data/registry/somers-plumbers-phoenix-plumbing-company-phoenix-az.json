@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Somers Plumbers - Phoenix Plumbing Company",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(480) 568-2596",
+    "phone_norm": "4805682596",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.6,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "Directory-listed; minimal own web presence",
+    "activity": "Awarded Best Plumbers Service Paradise Valley Village 2025 (SteelToe list 2026-07-07)",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE ROC 337014 CR-37 Plumbing (AZ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://steeltoedigital.com/blog/the-25-best-plumbing-companies-in-america-2026/",
+    "notes": "5.0 (305+ Google reviews) per Buildermuse"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 62,
+    "source_rank": 58,
+    "list": "contractor-leads"
+  },
+  "slug": "somers-plumbers-phoenix-plumbing-company-phoenix-az",
+  "id": "03deaea810a9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

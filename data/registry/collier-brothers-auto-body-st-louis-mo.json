@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Collier Brothers Auto Body",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis, MO",
+    "phone": "(314) 367-8679",
+    "phone_norm": "3143678679",
+    "owner": "Collier family"
+  },
+  "digital": {
+    "domain": "collierbrothersautobody.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; multimedia ads"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 86,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 70,
+      "overall": 83.4,
+      "outreach_priority": 90.9
+    }
+  },
+  "evidence": {
+    "need": "Among oldest Black-owned businesses; 75+ years; likely minimal web",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ FIX",
+    "license_status": null,
+    "license_number": null,
+    "established": "since ~1946",
+    "years": 80,
+    "employees": 6,
+    "source_url": "https://collierbrothersautobody.com",
+    "notes": "Input said no site but collierbrothersautobody.com is live; at 4561 Delmar since 1946."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 143,
+    "source_rank": 139,
+    "list": "curated-trades"
+  },
+  "slug": "collier-brothers-auto-body-st-louis-mo",
+  "id": "96c34d9f552d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

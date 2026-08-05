@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Diamond Roofing & Construction",
+    "trade_label": "Roofing/Construction",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Seattle, WA",
+    "phone": "(206) 973-6575",
+    "phone_norm": "2069736575",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 100,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 85,
+      "overall": 91.7,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "No website cited in ranking source; directory-only presence",
+    "activity": "Ranked in 2025-26 WA roofer rankings with 5.0 avg",
+    "cash_flow": "100",
+    "verification": "Not checked (WA SOS JS-gated)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (WA L&I # not located in opened sources)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://roofersranked.com/best-roofers/washington",
+    "notes": "5.0 average across 368 reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 8,
+    "source_rank": 4,
+    "list": "contractor-leads"
+  },
+  "slug": "diamond-roofing-construction-seattle-wa",
+  "id": "4435ef2b27be",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

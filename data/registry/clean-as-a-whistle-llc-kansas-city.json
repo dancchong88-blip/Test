@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Clean As A Whistle LLC",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Juanita Torres (founder)"
+  },
+  "digital": {
+    "domain": "cleanasawhistlellc.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 83,
+      "contactability": 50,
+      "capacity": 45,
+      "overall": 69.2,
+      "outreach_priority": 74.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; women/family-owned since 1999",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 26,
+    "employees": 30,
+    "source_url": "https://cleanasawhistlellc.com",
+    "notes": "cleanasawhistlellc.com; expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 529,
+    "source_rank": 525,
+    "list": "curated-trades"
+  },
+  "slug": "clean-as-a-whistle-llc-kansas-city",
+  "id": "92c99cc05484",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

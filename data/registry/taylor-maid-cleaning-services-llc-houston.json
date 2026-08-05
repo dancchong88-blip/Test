@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Taylor Maid Cleaning Services LLC",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "(281) 210-7000",
+    "phone_norm": "2812107000",
+    "owner": "Dorian Tucker / Dianne Taylor"
+  },
+  "digital": {
+    "domain": "servicestaylormaid.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 100,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 41,
+      "overall": 83.4,
+      "outreach_priority": 89.7
+    }
+  },
+  "evidence": {
+    "need": "ZoomInfo: family owned & operated; mgmt 25+ yrs experience",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1998",
+    "years": 28,
+    "employees": 17,
+    "source_url": "https://www.zoominfo.com/c/taylor-maid-cleaning-services-llc/358952007",
+    "notes": "Current company profile supplied an owned domain, main phone, and principals."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 155,
+    "source_rank": 151,
+    "list": "curated-trades"
+  },
+  "slug": "taylor-maid-cleaning-services-llc-houston",
+  "id": "ca45eb06acce",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Robert DeFalco Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Staten Island",
+    "phone": "718-987-7900",
+    "phone_norm": "7189877900",
+    "owner": "Robert DeFalco"
+  },
+  "digital": {
+    "domain": "defalcorealty.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 83,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 100,
+      "capacity": 70,
+      "overall": 81.4,
+      "outreach_priority": 76
+    }
+  },
+  "evidence": {
+    "need": "Company history pages confirm independent SI brokerage founded by Robert DeFalco",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1987",
+    "years": 38,
+    "employees": 50,
+    "source_url": "https://defalcorealty.com",
+    "notes": "Operating; dated web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 860,
+    "source_rank": 856,
+    "list": "curated-trades"
+  },
+  "slug": "robert-defalco-realty-staten-island",
+  "id": "e5d69e24c78a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

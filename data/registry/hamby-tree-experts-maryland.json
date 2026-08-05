@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Hamby Tree Experts",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Maryland",
+    "phone": "(443) 962-4731",
+    "phone_norm": "4439624731",
+    "owner": null
+  },
+  "digital": {
+    "domain": "hambytreeexperts.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 80,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 67,
+      "overall": 71.6,
+      "outreach_priority": 78.1
+    }
+  },
+  "evidence": {
+    "need": "hambytreeexperts.com: family-owned since 1965, 2nd gen",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1965",
+    "years": 61,
+    "employees": 8,
+    "source_url": "https://hambytreeexperts.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1111,
+    "source_rank": 1107,
+    "list": "curated-trades"
+  },
+  "slug": "hamby-tree-experts-maryland",
+  "id": "db5106c95515",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

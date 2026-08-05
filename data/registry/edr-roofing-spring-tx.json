@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "EDR Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Spring, TX",
+    "phone": "(832) 791-9060",
+    "phone_norm": "8327919060",
+    "owner": null
+  },
+  "digital": {
+    "domain": "edrroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Wix-style dated site; text typo (\"832-791-90601\")",
+    "activity": "Active Spring roofing page with current reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "CLAIMED \"licensed and certified\" (TX has no roofer license); A+ BBB claimed",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.edrroofing.com/spring-roofing-company",
+    "notes": "1,000+ roof replacements completed claimed"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 325,
+    "source_rank": 321,
+    "list": "contractor-leads"
+  },
+  "slug": "edr-roofing-spring-tx",
+  "id": "87c18dc97e24",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

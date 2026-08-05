@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Redhammer Roof Group",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City, MO",
+    "phone": "(816) 965-6220",
+    "phone_norm": "8169656220",
+    "owner": null
+  },
+  "digital": {
+    "domain": "redhammerroof.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Basic web presence; no online estimate tool cited",
+    "activity": "Featured in May 2026 KC best-roofers guide with posted Mon-Fri hours",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; LLC founded 1998",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published; CertainTeed SELECT ShingleMaster, GAF certified",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://premier-roofing.com/blog/the-best-roofing-companies-in-kansas-city/",
+    "notes": "Strong storm-season volume, gutter/exterior add-on lines"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 333,
+    "source_rank": 329,
+    "list": "contractor-leads"
+  },
+  "slug": "redhammer-roof-group-kansas-city-mo",
+  "id": "d16bd3e1fd9a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

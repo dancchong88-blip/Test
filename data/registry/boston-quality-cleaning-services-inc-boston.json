@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Boston Quality Cleaning Services Inc.",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston",
+    "phone": "617-202-3800",
+    "phone_norm": "6172023800",
+    "owner": "Jean Brito"
+  },
+  "digital": {
+    "domain": "bostonqualitycleaningservices.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 84.2,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Dated site; 'in business since 2002'; BBB accredited since 2006",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2002",
+    "years": 24,
+    "employees": 10,
+    "source_url": "https://bostonqualitycleaningservices.com",
+    "notes": "bostonqualitycleaningservices.com Our History + BBB (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 658,
+    "source_rank": 654,
+    "list": "curated-trades"
+  },
+  "slug": "boston-quality-cleaning-services-inc-boston",
+  "id": "5795acfddd61",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

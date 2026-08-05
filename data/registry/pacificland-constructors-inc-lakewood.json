@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pacificland Constructors Inc",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Lakewood",
+    "phone": "(562) 900-5360",
+    "phone_norm": "5629005360",
+    "owner": "Martin Ruvalcaba"
+  },
+  "digital": {
+    "domain": "pacificland.net (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 83.9,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Dated site; Newport Beach biz license record",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1995",
+    "years": 30,
+    "employees": 6,
+    "source_url": "https://pacificland.net",
+    "notes": "CSLB lic #715187; owner Martin Ruvalcaba; city license record ACTIVE"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 584,
+    "source_rank": 580,
+    "list": "curated-trades"
+  },
+  "slug": "pacificland-constructors-inc-lakewood",
+  "id": "f57abc1c0ff3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

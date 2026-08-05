@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "American Home Concepts",
+    "trade_label": "Remodeling/GC",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Bala Cynwyd, PA",
+    "phone": "(610) 667-7775",
+    "phone_norm": "6106677775",
+    "owner": null
+  },
+  "digital": {
+    "domain": "americanhomeconcepts.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "\"Get Your Free Quote\" form only; no online design/quote tool",
+    "activity": "Site current (Apr 2026) with recent client reviews",
+    "cash_flow": "100",
+    "verification": "American Home Concepts, Inc. (BBB name)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed PA #PA008523 (PA AG HIC) + Phila. L&I license",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://americanhomeconcepts.com/",
+    "notes": "30+ years; licensed/insured crews across 3 counties"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 212,
+    "source_rank": 208,
+    "list": "contractor-leads"
+  },
+  "slug": "american-home-concepts-bala-cynwyd-pa",
+  "id": "9ae17e2c36bd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Royal Door",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City, MO",
+    "phone": "(816) 875-6015",
+    "phone_norm": "8168756015",
+    "owner": null
+  },
+  "digital": {
+    "domain": "royaldoorkc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88.5,
+      "outreach_priority": 94
+    }
+  },
+  "evidence": {
+    "need": "Online presence basic; phone-led estimates",
+    "activity": "Site live Jan 2026 showing 5.0 rating across 1,098 reviews",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published; \"Licensed & insured\" per website",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://royaldoorkc.com/",
+    "notes": "1,000+ reviews — high review growth"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 140,
+    "source_rank": 136,
+    "list": "contractor-leads"
+  },
+  "slug": "royal-door-kansas-city-mo",
+  "id": "def735205419",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

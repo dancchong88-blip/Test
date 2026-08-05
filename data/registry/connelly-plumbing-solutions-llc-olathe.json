@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Connelly Plumbing Solutions LLC",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Olathe",
+    "phone": "913-768-7676",
+    "phone_norm": "9137687676",
+    "owner": "Steve Connelly"
+  },
+  "digital": {
+    "domain": "connellyplumbing.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 56,
+      "overall": 85.1,
+      "outreach_priority": 82.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; owner founded 2012 with 17 yrs prior experience",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2012",
+    "years": 13,
+    "employees": 4,
+    "source_url": "https://connellyplumbing.com",
+    "notes": "LocalProBook profile (Olathe KS; formed 2012 by Steve Connelly)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 552,
+    "source_rank": 548,
+    "list": "curated-trades"
+  },
+  "slug": "connelly-plumbing-solutions-llc-olathe",
+  "id": "7c1cd1d71985",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

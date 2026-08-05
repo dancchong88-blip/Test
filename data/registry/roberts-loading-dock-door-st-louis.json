@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Roberts Loading Dock & Door",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-752-3625",
+    "phone_norm": "3147523625",
+    "owner": "Tom (contact)"
+  },
+  "digital": {
+    "domain": "robertsdock.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 65,
+      "overall": 78.4,
+      "outreach_priority": 80.4
+    }
+  },
+  "evidence": {
+    "need": "Since 1979",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1979",
+    "years": 46,
+    "employees": 10,
+    "source_url": "https://robertsdock.com",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1051,
+    "source_rank": 1047,
+    "list": "curated-trades"
+  },
+  "slug": "roberts-loading-dock-door-st-louis",
+  "id": "3fc20035bed0",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

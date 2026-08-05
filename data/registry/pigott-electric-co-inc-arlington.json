@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pigott Electric Co. Inc.",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Arlington",
+    "phone": "781-643-5446",
+    "phone_norm": "7816435446",
+    "owner": "James B. Pigott (3rd generation)"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 79,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 82,
+      "capacity": 49,
+      "overall": 80.8,
+      "outreach_priority": 91.3
+    }
+  },
+  "evidence": {
+    "need": "No real website; presence limited to Manta/Citysearch/BuildZoom listings",
+    "activity": "ACTIVE: BuildZoom: 2 permitted projects 2025; BBB A+",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1943",
+    "years": 83,
+    "employees": 8,
+    "source_url": "https://expertise.com",
+    "notes": "BBB/Expertise.com + Manta (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 95,
+    "source_rank": 91,
+    "list": "curated-trades"
+  },
+  "slug": "pigott-electric-co-inc-arlington",
+  "id": "acb2fb6e3580",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

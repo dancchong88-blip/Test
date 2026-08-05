@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Carpet Transformers",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Loganville",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Antoine Meeks (founder)"
+  },
+  "digital": {
+    "domain": "carpettransformers.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 36,
+      "overall": 67.4,
+      "outreach_priority": 76.6
+    }
+  },
+  "evidence": {
+    "need": "Basic site; 'since 2011, started as carpet cleaning business'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2011",
+    "years": 15,
+    "employees": 8,
+    "source_url": "https://carpettransformers.com",
+    "notes": "carpettransformers.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 853,
+    "source_rank": 849,
+    "list": "curated-trades"
+  },
+  "slug": "carpet-transformers-loganville",
+  "id": "b1002e54f995",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

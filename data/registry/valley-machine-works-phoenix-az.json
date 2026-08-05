@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Valley Machine Works",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(602) 254-4173",
+    "phone_norm": "6022544173",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "New website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 82,
+      "need": 95,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 86.2,
+      "outreach_priority": 93.2
+    }
+  },
+  "evidence": {
+    "need": "No website — Manta/BBB listings only; since 1909",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1909",
+    "years": 117,
+    "employees": null,
+    "source_url": "https://www.bbb.org/us/az/phoenix/profile/machine-shop/valley-machine-works-inc-1126-11666",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. since 1909"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 15,
+    "source_rank": 11,
+    "list": "curated-trades"
+  },
+  "slug": "valley-machine-works-phoenix-az",
+  "id": "baba04a45828",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

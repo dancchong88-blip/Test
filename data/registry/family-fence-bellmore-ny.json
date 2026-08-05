@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Family Fence",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Bellmore, NY",
+    "phone": "(516) 783-4904",
+    "phone_norm": "5167834904",
+    "owner": null
+  },
+  "digital": {
+    "domain": "familyfenceny.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic site, no e-commerce/booking",
+    "activity": "Houzz profile updated 2025-12-28; own site dated 2025-11-27",
+    "cash_flow": "45",
+    "verification": "Entity status not verified",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED: Nassau H-130379000, Suffolk HI-69984, NYC 1404484-DCA (self-published on own site)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://familyfenceny.com/",
+    "notes": "24+ years, 10,000+ fences installed, 1,200+ 5-star reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 496,
+    "source_rank": 492,
+    "list": "contractor-leads"
+  },
+  "slug": "family-fence-bellmore-ny",
+  "id": "f0caebf23150",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

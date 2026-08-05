@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Solar Topps",
+    "trade_label": "Solar",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(480) 940-1201",
+    "phone_norm": "4809401201",
+    "owner": null
+  },
+  "digital": {
+    "domain": "solartopps.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; call CTA, no booking",
+    "activity": "Site updated 2026-07-08 (c)2026",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE ROC 270389 KB-1 + ROC 264968 CR-11 (AZ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.solartopps.com/",
+    "notes": "30,000+ systems installed; A+ BBB"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 260,
+    "source_rank": 256,
+    "list": "contractor-leads"
+  },
+  "slug": "solar-topps-phoenix-az",
+  "id": "95f0bad876f3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

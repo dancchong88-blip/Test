@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Goodwin Garage Door",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Shawnee",
+    "phone": "913-631-3535",
+    "phone_norm": "9136313535",
+    "owner": "Goodwin family"
+  },
+  "digital": {
+    "domain": "goodwingaragedoor.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 87.7,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned in Shawnee since 1985",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 40,
+    "employees": 6,
+    "source_url": "https://goodwingaragedoor.com",
+    "notes": "HomeGuide KC garage door profile ('family-owned... based in Shawnee, Kansas, since 1985')"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 363,
+    "source_rank": 359,
+    "list": "curated-trades"
+  },
+  "slug": "goodwin-garage-door-shawnee",
+  "id": "71b821ff821b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

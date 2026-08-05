@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "JMS Air Conditioning and Heating",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Van Nuys",
+    "phone": "(818) 501-6750",
+    "phone_norm": "8185016750",
+    "owner": "Joe Mesica"
+  },
+  "digital": {
+    "domain": "jmsacandheating.com (dated 2019 footer)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 61,
+      "overall": 84,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Dated site; Nextdoor recommendations 20+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 35,
+    "employees": 7,
+    "source_url": "https://jmsacandheating.com",
+    "notes": "CSLB lic #673678; D&B (Joe Mesica); Nextdoor 20+ yrs; BBB profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 576,
+    "source_rank": 572,
+    "list": "curated-trades"
+  },
+  "slug": "jms-air-conditioning-and-heating-van-nuys",
+  "id": "454e0399e920",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

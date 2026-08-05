@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Galvan's Lawn & Landscape LLC",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Blue Springs",
+    "phone": "816-537-3224",
+    "phone_norm": "8165373224",
+    "owner": "Alberto Galvan"
+  },
+  "digital": {
+    "domain": "galvanslawn.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 87.7,
+      "outreach_priority": 83.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned lawn care since 1990",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 35,
+    "employees": 8,
+    "source_url": "https://galvanslawn.com",
+    "notes": "Own site (galvanslawn.com — family owned, Blue Springs since 1990, 30+ yrs)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 362,
+    "source_rank": 358,
+    "list": "curated-trades"
+  },
+  "slug": "galvan-s-lawn-landscape-llc-blue-springs",
+  "id": "4f4a430c5fda",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

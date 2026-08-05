@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gino's Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Staten Island, NY",
+    "phone": "(718) 236-9488",
+    "phone_norm": "7182369488",
+    "owner": "Gino"
+  },
+  "digital": {
+    "domain": "ginosroof.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 94,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 87.1,
+      "outreach_priority": 93.5
+    }
+  },
+  "evidence": {
+    "need": "Main site runs on a free Google Sites template with no proper footer or branding; presence fragmented across a second DIY .html site; phone-only estimates — no online scheduling",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Deep-verified ✓ KEEP",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1997",
+    "years": 29,
+    "employees": 8,
+    "source_url": "https://ginosroof.com",
+    "notes": "Real Staten Island roofer (Gino's Home Improvement), 89 Little Clove Rd; ginosroof.com live, phone matches"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 107,
+    "source_rank": 103,
+    "list": "curated-trades"
+  },
+  "slug": "gino-s-roofing-staten-island-ny",
+  "id": "339a269e6be9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

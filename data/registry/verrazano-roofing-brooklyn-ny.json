@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Verrazano Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn, NY",
+    "phone": "(718) 924-4655",
+    "phone_norm": "7189244655",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 95,
+      "receptivity": 77,
+      "contactability": 88,
+      "capacity": 45,
+      "overall": 78.6,
+      "outreach_priority": 68.5
+    }
+  },
+  "evidence": {
+    "need": "No website listed in directory profile",
+    "activity": "LocalProBook listing with posted hours 9:00AM-6:00PM",
+    "cash_flow": "45",
+    "verification": "Verrazano Restoration Corp active in FMCSA SAFER (federal registration)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NYC license # NOT FOUND (claims \"fully licensed and insured\"; BuildZoom-level # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/roofers/queens.ny.html",
+    "notes": "4.6 of 20 directory reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 469,
+    "source_rank": 465,
+    "list": "contractor-leads"
+  },
+  "slug": "verrazano-roofing-brooklyn-ny",
+  "id": "eed4c5e6143e",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

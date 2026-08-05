@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "PasadenaClean.com",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Pasadena",
+    "phone": "(713) 943-1431",
+    "phone_norm": "7139431431",
+    "owner": "Juan & Diane Aillon"
+  },
+  "digital": {
+    "domain": "pasadenaclean.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 76.7,
+      "outreach_priority": 77.3
+    }
+  },
+  "evidence": {
+    "need": "Residential/commercial janitorial; BBB profile lists owners; thin web presence",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 10,
+    "source_url": "https://pasadenaclean.com",
+    "notes": "BBB Business Profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1089,
+    "source_rank": 1085,
+    "list": "curated-trades"
+  },
+  "slug": "pasadenaclean-com-pasadena",
+  "id": "793e50eaacdd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

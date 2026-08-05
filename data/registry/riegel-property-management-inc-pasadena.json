@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Riegel Property Management Inc.",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Pasadena",
+    "phone": "(626) 799-2211",
+    "phone_norm": "6267992211",
+    "owner": "Richard Riegel (broker); Cyndie Rapoza (mgmt)"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 70,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 63,
+      "overall": 76.3,
+      "outreach_priority": 74.2
+    }
+  },
+  "evidence": {
+    "need": "No prominent company website; BBB 38 yrs in business (started 1/1/1988), BBB business profile (38 years",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1988",
+    "years": 37,
+    "employees": 10,
+    "source_url": null,
+    "notes": "Pasadena) + trustanalytica reviews naming broker Richard Riegel"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 219,
+    "source_rank": 215,
+    "list": "curated-trades"
+  },
+  "slug": "riegel-property-management-inc-pasadena",
+  "id": "772a1fe5e456",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

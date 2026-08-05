@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Dewey Pest Control",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "South Pasadena, CA",
+    "phone": "(626) 844-6822",
+    "phone_norm": "6268446822",
+    "owner": null
+  },
+  "digital": {
+    "domain": "deweypest.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 89.4,
+      "outreach_priority": 94.3
+    }
+  },
+  "evidence": {
+    "need": "Branch pages are thin; no online booking",
+    "activity": "South Pasadena branch page dated 2025-12-18 with posted 24/7 hours",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE - CA CDPR pest-control license PCM 44851 (MAIN, Pasadena) valid thru 12/31/2026 + branch PCB 38650; BBB cites Structural Pest Control Board lic #1652",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://deweypest.com/location/south-pasadena/",
+    "notes": "95+ years; multiple branch offices"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 117,
+    "source_rank": 113,
+    "list": "contractor-leads"
+  },
+  "slug": "dewey-pest-control-south-pasadena-ca",
+  "id": "2b14433dccf9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

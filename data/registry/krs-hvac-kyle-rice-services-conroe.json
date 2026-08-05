@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "KRS HVAC (Kyle Rice Services)",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Conroe",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Kyle Rice"
+  },
+  "digital": {
+    "domain": "krshvac.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 72.7,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Simple WordPress brochure site; no online scheduling",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2007",
+    "years": 18,
+    "employees": 6,
+    "source_url": "https://krshvac.com",
+    "notes": "Official site (checked); customer testimonials on site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 335,
+    "source_rank": 331,
+    "list": "curated-trades"
+  },
+  "slug": "krs-hvac-kyle-rice-services-conroe",
+  "id": "a812eb566193",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

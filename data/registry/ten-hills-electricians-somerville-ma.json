@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Ten Hills Electricians",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Somerville, MA",
+    "phone": "(617) 600-6407",
+    "phone_norm": "6176006407",
+    "owner": null
+  },
+  "digital": {
+    "domain": "tenhills-electricians.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Minimal one-page site, no online booking",
+    "activity": "Customer reviews dated Jul 2025 through Feb 2026 on site",
+    "cash_flow": "45",
+    "verification": "Owner Roosevelt Becker; small team",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "MA Licensed Electrical Contractor claimed (\"Massachusetts Licensed Electrician... All licenses & permits current\"); # not shown",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://tenhills-electricians.com/",
+    "notes": "Monthly dated review stream; decades in Somerville triple-deckers"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 502,
+    "source_rank": 498,
+    "list": "contractor-leads"
+  },
+  "slug": "ten-hills-electricians-somerville-ma",
+  "id": "68c7b82422b1",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

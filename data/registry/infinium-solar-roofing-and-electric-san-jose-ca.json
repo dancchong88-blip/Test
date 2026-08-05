@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Infinium Solar Roofing and Electric",
+    "trade_label": "Solar/roofing/electrical",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(650) 600-0747",
+    "phone_norm": "6506000747",
+    "owner": null
+  },
+  "digital": {
+    "domain": "infiniumsolar.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 88.8,
+      "outreach_priority": 94.1
+    }
+  },
+  "evidence": {
+    "need": "No online quote configurator",
+    "activity": "Live about page with current service lines",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1031953 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.infiniumsolar.com/about/",
+    "notes": "Since 2008; stocks own products"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 187,
+    "source_rank": 183,
+    "list": "contractor-leads"
+  },
+  "slug": "infinium-solar-roofing-and-electric-san-jose-ca",
+  "id": "7c18f1872d13",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

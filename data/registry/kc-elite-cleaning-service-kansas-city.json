@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "KC Elite Cleaning Service",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "kcelitecleaningservice.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 64,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 38,
+      "overall": 60.9,
+      "outreach_priority": 71.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; family-owned, 20+ years commercial cleaning",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.2004",
+    "years": 21,
+    "employees": 12,
+    "source_url": "https://kcelitecleaningservice.com",
+    "notes": "kcelitecleaningservice.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 944,
+    "source_rank": 940,
+    "list": "curated-trades"
+  },
+  "slug": "kc-elite-cleaning-service-kansas-city",
+  "id": "aed2c5f42824",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

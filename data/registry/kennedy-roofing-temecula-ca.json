@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Kennedy Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Temecula, CA",
+    "phone": "(951) 378-3906",
+    "phone_norm": "9513783906",
+    "owner": null
+  },
+  "digital": {
+    "domain": "kennedyroofing-ca.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic template site with photo gallery only",
+    "activity": "Recent on-site review: \"Dave came with short notice and took care of job same day\"",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND for Temecula (only LA/San Diego/other-city Kennedy Roofing entries)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.kennedyroofing-ca.com/",
+    "notes": "Serves 15+ Inland Empire communities"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 401,
+    "source_rank": 397,
+    "list": "contractor-leads"
+  },
+  "slug": "kennedy-roofing-temecula-ca",
+  "id": "d403eeefce92",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

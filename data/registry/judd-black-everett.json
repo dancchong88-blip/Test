@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Judd & Black",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Everett",
+    "phone": "(425) 258-4557",
+    "phone_norm": "4252584557",
+    "owner": "Bob Long III & Cory Long (4th gen)"
+  },
+  "digital": {
+    "domain": "juddblack.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 100,
+      "capacity": 79,
+      "overall": 85.4,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "heraldnet.com 2016: 75 years in business, Everett family appliance company, 5 stores, ~100 employees, repair service dept",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1940",
+    "years": 86,
+    "employees": 100,
+    "source_url": "https://juddblack.com",
+    "notes": "75+ yrs family-owned per HeraldNet news; dated site - weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 818,
+    "source_rank": 814,
+    "list": "curated-trades"
+  },
+  "slug": "judd-black-everett",
+  "id": "b16910046fe2",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

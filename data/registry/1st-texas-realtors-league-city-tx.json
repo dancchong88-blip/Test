@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "1st Texas Realtors",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "League City, TX",
+    "phone": "(281) 241-3121",
+    "phone_norm": "2812413121",
+    "owner": "Jay Herder (listed agent)"
+  },
+  "digital": {
+    "domain": "1sttexasrealtors.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; AI receptionist; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 78,
+      "overall": 90.8,
+      "outreach_priority": 79.3
+    }
+  },
+  "evidence": {
+    "need": "Dead Google+ links still in footer (platform shut down 2019); placeholder SVGs and broken image references throughout; independent brokerage + property management since 2004 on aging WordPress/IDX build",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 2004",
+    "years": null,
+    "employees": null,
+    "source_url": "https://1sttexasrealtors.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 180,
+    "source_rank": 176,
+    "list": "curated-trades"
+  },
+  "slug": "1st-texas-realtors-league-city-tx",
+  "id": "5622b1bf9abb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

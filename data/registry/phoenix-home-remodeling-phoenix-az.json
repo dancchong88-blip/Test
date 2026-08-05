@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Phoenix Home Remodeling",
+    "trade_label": "Remodeling",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(602) 492-8205",
+    "phone_norm": "6024928205",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 92.5,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "Profile-based web presence; no site linked",
+    "activity": "Houzz profile live: 5.0 (46 reviews)",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE ROC 313636 B-3 General Remodeling/Repair (AZ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.houzz.com/professionals/kitchen-and-bath-remodelers/phoenix-home-remodeling-pfvwus-pf~2049501982",
+    "notes": "46 Houzz reviews 5.0"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 30,
+    "source_rank": 26,
+    "list": "contractor-leads"
+  },
+  "slug": "phoenix-home-remodeling-phoenix-az",
+  "id": "ef9426c1ce89",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

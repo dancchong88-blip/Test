@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Campbell Overhead Doors Inc.",
+    "trade_label": "Garage door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 889-5197",
+    "phone_norm": "4088895197",
+    "owner": null
+  },
+  "digital": {
+    "domain": "campbelloverheaddoor.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 60,
+      "need": 75,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 75.9,
+      "outreach_priority": 67.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site; no online booking",
+    "activity": "Page dated 2026-03-13 with posted working hours",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "PROBLEM (suspended/revoked/expired)",
+    "license_number": "ACTIVE #1058711 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://campbelloverheaddoor.com/",
+    "notes": "80+ years; serves 3 counties"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 475,
+    "source_rank": 471,
+    "list": "contractor-leads"
+  },
+  "slug": "campbell-overhead-doors-inc-san-jose-ca",
+  "id": "75c581565bfa",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

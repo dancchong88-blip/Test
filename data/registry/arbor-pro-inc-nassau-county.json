@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Arbor-Pro Inc.",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Nassau County",
+    "phone": "516-873-1744",
+    "phone_norm": "5168731744",
+    "owner": "Gerard Arnold"
+  },
+  "digital": {
+    "domain": "arbor-protreeservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 76.6,
+      "outreach_priority": 79.8
+    }
+  },
+  "evidence": {
+    "need": "35+ yrs, certified arborist",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1988",
+    "years": 38,
+    "employees": 10,
+    "source_url": "https://arbor-protreeservice.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1068,
+    "source_rank": 1064,
+    "list": "curated-trades"
+  },
+  "slug": "arbor-pro-inc-nassau-county",
+  "id": "cd4a30df7314",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

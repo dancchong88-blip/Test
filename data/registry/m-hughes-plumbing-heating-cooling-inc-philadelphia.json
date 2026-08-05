@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "M. Hughes Plumbing, Heating & Cooling Inc.",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Mark Hughes"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 64,
+      "need": 88,
+      "receptivity": 90,
+      "contactability": 32,
+      "capacity": 37,
+      "overall": 67.9,
+      "outreach_priority": 86.8
+    }
+  },
+  "evidence": {
+    "need": "lktrendsetters.com/affiliates: founder Mark Hughes, master plumber 25+ yrs",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 8,
+    "source_url": "https://www.homeadvisor.com/rated.MHUGHESPLBGHTGCOOLING.31573091.html",
+    "notes": "Current service-marketplace profile corroborates the business and principal."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 184,
+    "source_rank": 180,
+    "list": "curated-trades"
+  },
+  "slug": "m-hughes-plumbing-heating-cooling-inc-philadelphia",
+  "id": "6af1a5ed44df",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

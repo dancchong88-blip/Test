@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Belmont Appliance Service",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Belmont",
+    "phone": "617-484-7300",
+    "phone_norm": "6174847300",
+    "owner": "Locally owned"
+  },
+  "digital": {
+    "domain": "belmontappliance.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 86.4,
+      "outreach_priority": 83.2
+    }
+  },
+  "evidence": {
+    "need": "Dated site; simple text layout, no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1994",
+    "years": 32,
+    "employees": 5,
+    "source_url": "https://belmontappliance.com",
+    "notes": "Official site checked (belmontappliance.com) - since 1994, serves Waltham/Arlington/Newton"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 302,
+    "source_rank": 298,
+    "list": "curated-trades"
+  },
+  "slug": "belmont-appliance-service-belmont",
+  "id": "661e96718472",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

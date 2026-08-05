@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Clean Slate",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Braintree",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Shakora Daley"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 60,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 36,
+      "overall": 64.1,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "https://www.homeaglow.com",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://www.homeaglow.com/us/ma/braintree/deep-cleaning/",
+    "notes": "Active cleaner profile with substantial completed-job and review history."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 252,
+    "source_rank": 248,
+    "list": "curated-trades"
+  },
+  "slug": "clean-slate-braintree",
+  "id": "8a3d6e6dc580",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

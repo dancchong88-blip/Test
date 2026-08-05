@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Discount Transmission Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia PA",
+    "phone": "(215) 334-5650",
+    "phone_norm": "2153345650",
+    "owner": null
+  },
+  "digital": {
+    "domain": "discounttransmissionservice.com (recovered own site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 62,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 39,
+      "overall": 68.6,
+      "outreach_priority": 85.8
+    }
+  },
+  "evidence": {
+    "need": "No real site; family-owned Passyunk Ave transmission shop, independent",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Re-verified & corrected 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 36,
+    "employees": 5,
+    "source_url": null,
+    "notes": "BBB profile + Go4Trans shop analysis (founded 1989)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 225,
+    "source_rank": 221,
+    "list": "curated-trades"
+  },
+  "slug": "discount-transmission-service-philadelphia-pa",
+  "id": "4058cb1d553d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

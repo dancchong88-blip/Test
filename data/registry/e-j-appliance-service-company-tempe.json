@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "E&J Appliance Service Company",
+    "trade_label": "Appliance repair",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Tempe",
+    "phone": "(480) n/a",
+    "phone_norm": null,
+    "owner": "Ernie (owner/founder)"
+  },
+  "digital": {
+    "domain": "ejappliance.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 73,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 63,
+      "overall": 71.4,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1982",
+    "years": 44,
+    "employees": 6,
+    "source_url": "https://ejappliance.com",
+    "notes": "Own site ejappliance.com (family-owned since 1982, Tempe); repairhit.com profile (5010 S Ash Ave)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 469,
+    "source_rank": 465,
+    "list": "curated-trades"
+  },
+  "slug": "e-j-appliance-service-company-tempe",
+  "id": "3eaa3090deb5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

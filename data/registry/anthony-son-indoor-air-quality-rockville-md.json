@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Anthony & Son Indoor Air Quality",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Rockville, MD",
+    "phone": "(240) 683-6862",
+    "phone_norm": "2406836862",
+    "owner": null
+  },
+  "digital": {
+    "domain": "anthonyandsonhac.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 82,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88.4,
+      "outreach_priority": 93.9
+    }
+  },
+  "evidence": {
+    "need": "Dated template site, latest badge from 2022, no online scheduling",
+    "activity": "Active site and review wall (opened; search index dated 2026-04-20)",
+    "cash_flow": "100",
+    "verification": "Anthony & Son Indoor Air Quality, LLC (magicpin verified listing, Rockville)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (MD HVACR # not published in sources opened)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://anthonyandsonhac.com/",
+    "notes": "27+ years, Carrier partner, Expertise.com 2022 award, dozens of reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 164,
+    "source_rank": 160,
+    "list": "contractor-leads"
+  },
+  "slug": "anthony-son-indoor-air-quality-rockville-md",
+  "id": "fee6d3f0e208",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

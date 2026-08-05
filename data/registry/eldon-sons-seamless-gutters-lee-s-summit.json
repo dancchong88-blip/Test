@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Eldon & Sons Seamless Gutters",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lee's Summit",
+    "phone": "816-524-2830",
+    "phone_norm": "8165242830",
+    "owner": "Eldon family"
+  },
+  "digital": {
+    "domain": "eldonandsonsgutters.com (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 66,
+      "overall": 87.9,
+      "outreach_priority": 83.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family-owned since 1968; KC's longest-running gutter installer",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1968",
+    "years": 57,
+    "employees": 8,
+    "source_url": "https://eldonandsonsgutters.com",
+    "notes": "PremierGuttersKC market survey (family-owned since 1968, Lee's Summit MO); own site ('since 1970')"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 356,
+    "source_rank": 352,
+    "list": "curated-trades"
+  },
+  "slug": "eldon-sons-seamless-gutters-lee-s-summit",
+  "id": "84268c7b4955",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Popeye's Handyman Service",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Daly City",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Andrew Renowitzky"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 64,
+      "need": 88,
+      "receptivity": 90,
+      "contactability": 32,
+      "capacity": 57,
+      "overall": 68.9,
+      "outreach_priority": 87.1
+    }
+  },
+  "evidence": {
+    "need": "Expertise.com Daly City handymen: family-owned, established by Andrew Renowitzky, 30+ yrs industry experience",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Web-audited 26 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2010",
+    "years": 16,
+    "employees": 5,
+    "source_url": "https://www.expertise.com/home-improvement/handyman/california/daly-city",
+    "notes": "Current 2026 handyman review page corroborates the operating identity."
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 183,
+    "source_rank": 179,
+    "list": "curated-trades"
+  },
+  "slug": "popeye-s-handyman-service-daly-city",
+  "id": "9abe13e8d4b1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

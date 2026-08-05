@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Kevin Ginnings Plumbing Service Inc.",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Raytown",
+    "phone": "816-356-5700",
+    "phone_norm": "8163565700",
+    "owner": "Kevin Ginnings"
+  },
+  "digital": {
+    "domain": "kevin-ginnings-plumbing.com (very dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 85.4,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "Legacy static HTML site; 'Since 1985... over 41 years of experience'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 40,
+    "employees": 6,
+    "source_url": "https://kevin-ginnings-plumbing.com",
+    "notes": "Own dated site (kevin-ginnings-plumbing.com — Raytown plumbing since 1985)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 535,
+    "source_rank": 531,
+    "list": "curated-trades"
+  },
+  "slug": "kevin-ginnings-plumbing-service-inc-raytown",
+  "id": "17ae0dd09d98",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

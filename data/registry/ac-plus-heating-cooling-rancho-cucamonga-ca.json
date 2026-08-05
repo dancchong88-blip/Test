@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "AC Plus Heating & Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Rancho Cucamonga, CA",
+    "phone": "(909) 490-3540",
+    "phone_norm": "9094903540",
+    "owner": null
+  },
+  "digital": {
+    "domain": "callacplushvac.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "No online booking visible",
+    "activity": "Live Rancho Cucamonga page citing 3,000+ 5-star reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1093346 CA (C-20) - probable match",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://callacplushvac.com/rancho-cucamonga/",
+    "notes": "3,000+ 5-star reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 229,
+    "source_rank": 225,
+    "list": "contractor-leads"
+  },
+  "slug": "ac-plus-heating-cooling-rancho-cucamonga-ca",
+  "id": "3d10d2218931",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

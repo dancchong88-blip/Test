@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pasadena Auto Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Pasadena",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Woman/minority-owned (family)"
+  },
+  "digital": {
+    "domain": "pasadenaautoservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 41,
+      "overall": 74.2,
+      "outreach_priority": 77.7
+    }
+  },
+  "evidence": {
+    "need": "Dated builder site; 'family-owned... over 40 years'; no online booking beyond call-now",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1980",
+    "years": 46,
+    "employees": 6,
+    "source_url": "https://pasadenaautoservice.com",
+    "notes": "Official site (pasadenaautoservice.com)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 285,
+    "source_rank": 281,
+    "list": "curated-trades"
+  },
+  "slug": "pasadena-auto-service-pasadena",
+  "id": "215e09d27418",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Access Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Pahrump, NV",
+    "phone": "(775) 727-2332",
+    "phone_norm": "7757272332",
+    "owner": null
+  },
+  "digital": {
+    "domain": "pahrumpaccessrealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "local SEO; video walkthrough/demo; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 75,
+      "need": 62,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 59,
+      "overall": 72,
+      "outreach_priority": 72.7
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: WordPress build credited to a property-management vendor with no footer copyright year present; no video anywhere on site and no online scheduling/appointment booking; states family owned and in business locally \"since 2000\" (26 years)",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 2000",
+    "years": null,
+    "employees": null,
+    "source_url": "https://pahrumpaccessrealty.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 980,
+    "source_rank": 976,
+    "list": "curated-trades"
+  },
+  "slug": "access-realty-pahrump-nv",
+  "id": "2bd98ed4c047",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

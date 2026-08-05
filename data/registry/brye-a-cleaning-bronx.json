@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Brye A+ Cleaning",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Bronx",
+    "phone": "718-450-9273",
+    "phone_norm": "7184509273",
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "bryeapluscleaning.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 84.8,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Business profiles: 'family-owned business... over 20 years of experience' Bronx commercial cleaning",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.2003",
+    "years": 23,
+    "employees": 10,
+    "source_url": "https://bryeapluscleaning.com",
+    "notes": "Operating; basic dated site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 429,
+    "source_rank": 425,
+    "list": "curated-trades"
+  },
+  "slug": "brye-a-cleaning-bronx",
+  "id": "ca8c3e82f94a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

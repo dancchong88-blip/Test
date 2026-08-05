@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "A 1 Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Carrollton, GA",
+    "phone": "(770) 838-0999",
+    "phone_norm": "7708380999",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "New website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 82,
+      "need": 95,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 86.2,
+      "outreach_priority": 91.9
+    }
+  },
+  "evidence": {
+    "need": "Domain does not resolve; SureCritic/YP listings with new reviews; since 1996",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1996",
+    "years": 30,
+    "employees": null,
+    "source_url": "https://www.surecritic.com/reviews/a-1-auto-repair",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. since 1996"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 35,
+    "source_rank": 31,
+    "list": "curated-trades"
+  },
+  "slug": "a-1-auto-repair-carrollton-ga",
+  "id": "542d2ae90057",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

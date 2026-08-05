@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Five Star Cleaning Services and Supplies Inc",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia PA",
+    "phone": "(215) 851-8660",
+    "phone_norm": "2158518660",
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "phillyfivestar.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 44,
+      "overall": 85.1,
+      "outreach_priority": 80.3
+    }
+  },
+  "evidence": {
+    "need": "Very dated single-page site; family-owned 35+ years, staff tenure 25+ years",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1989",
+    "years": 36,
+    "employees": 20,
+    "source_url": "https://phillyfivestar.com",
+    "notes": "Official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 423,
+    "source_rank": 419,
+    "list": "curated-trades"
+  },
+  "slug": "five-star-cleaning-services-and-supplies-inc-philadelphia-pa",
+  "id": "b9f88dbd5c44",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "The Car & Truck Clinic",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 926-6949",
+    "phone_norm": "4089266949",
+    "owner": "Richard Sanchez"
+  },
+  "digital": {
+    "domain": "cartruckclinic.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 88,
+      "need": 82,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 86.1,
+      "outreach_priority": 81.9
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: built on Wix, dated early-2010s layout, footer copyright range ends 2025; only 5 pages, no online booking — site tells visitors to \"call ahead to make an appointment\"; no video and no blog; est. 1998, 38 yrs per YP",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "est. 1998",
+    "years": null,
+    "employees": null,
+    "source_url": "https://cartruckclinic.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 311,
+    "source_rank": 307,
+    "list": "curated-trades"
+  },
+  "slug": "the-car-truck-clinic-san-jose-ca",
+  "id": "17385622562d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

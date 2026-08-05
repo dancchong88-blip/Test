@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Astra Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Aurora, IL",
+    "phone": "(630) 277-3759",
+    "phone_norm": "6302773759",
+    "owner": null
+  },
+  "digital": {
+    "domain": "astraroofs.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Basic single-trade site; no online booking noted in directory profile",
+    "activity": "Ranked in 2026 Aurora roofing directory with 5.0 stars across 38 Google reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (IL IDFPR not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://serviceagent.ai/directory/illinois/aurora/roofing/",
+    "notes": "38 Google reviews, 5.0 rating"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 380,
+    "source_rank": 376,
+    "list": "contractor-leads"
+  },
+  "slug": "astra-roofing-aurora-il",
+  "id": "ae88fca44cf7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

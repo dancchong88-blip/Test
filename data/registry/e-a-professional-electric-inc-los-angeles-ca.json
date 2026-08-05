@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "E.A. Professional Electric, Inc.",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Los Angeles, CA",
+    "phone": "(818) 441-4062",
+    "phone_norm": "8184414062",
+    "owner": null
+  },
+  "digital": {
+    "domain": "eaproelectric.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Dated site design; no online quote or booking",
+    "activity": "Page dated 2025-11-11 with recent client quote",
+    "cash_flow": "100",
+    "verification": "CA SOS: E.A. PROFESSIONAL ELECTRIC, INC. #4143972 filed 04/20/2018, status ACTIVE (agent Edvin Mikaeilian)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND under business name",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://eaproelectric.com/",
+    "notes": "Licensed & insured; 6-days/week operation"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 402,
+    "source_rank": 398,
+    "list": "contractor-leads"
+  },
+  "slug": "e-a-professional-electric-inc-los-angeles-ca",
+  "id": "934493201674",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

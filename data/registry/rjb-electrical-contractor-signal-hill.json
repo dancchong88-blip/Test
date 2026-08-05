@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "RJB Electrical Contractor",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Signal Hill",
+    "phone": "(562) 595-4999",
+    "phone_norm": "5625954999",
+    "owner": "Richard J. Blakeman"
+  },
+  "digital": {
+    "domain": "rjbelectrical.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 62,
+      "overall": 84,
+      "outreach_priority": 82.4
+    }
+  },
+  "evidence": {
+    "need": "Dated site; BBB profile",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1984",
+    "years": 41,
+    "employees": 5,
+    "source_url": "https://rjbelectrical.com",
+    "notes": "Owner Richard J. Blakeman; Signal Hill electrician; BBB; Expertise LB electricians"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 577,
+    "source_rank": 573,
+    "list": "curated-trades"
+  },
+  "slug": "rjb-electrical-contractor-signal-hill",
+  "id": "7f64ebb00788",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Complete Drywall & Painting",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Valley Park",
+    "phone": "314-686-1949",
+    "phone_norm": "3146861949",
+    "owner": "Matt (contact)"
+  },
+  "digital": {
+    "domain": "completedrywallstl.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 57,
+      "overall": 80.4,
+      "outreach_priority": 81.1
+    }
+  },
+  "evidence": {
+    "need": "Family-owned since 2007",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2007",
+    "years": 18,
+    "employees": 5,
+    "source_url": "https://completedrywallstl.com",
+    "notes": "Company site (checked); Google reviews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 994,
+    "source_rank": 990,
+    "list": "curated-trades"
+  },
+  "slug": "complete-drywall-painting-valley-park",
+  "id": "16d38db2bd18",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

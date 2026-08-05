@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Vip Cleaners",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Independence",
+    "phone": "816-461-1655",
+    "phone_norm": "8164611655",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 62,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 38,
+      "overall": 68.5,
+      "outreach_priority": 74.5
+    }
+  },
+  "evidence": {
+    "need": "No website; family-owned dry cleaner, directory listings only",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 10,
+    "source_url": null,
+    "notes": "ThreeBestRated Independence (family-owned); laundromatradar listing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 239,
+    "source_rank": 235,
+    "list": "curated-trades"
+  },
+  "slug": "vip-cleaners-independence",
+  "id": "6d8edf953f2d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

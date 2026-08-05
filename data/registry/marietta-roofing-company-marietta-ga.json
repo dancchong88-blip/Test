@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "Marietta Roofing Company",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Marietta, GA",
+    "phone": "(404) 376-2023",
+    "phone_norm": "4043762023",
+    "owner": "Brian Simpson"
+  },
+  "digital": {
+    "domain": "mariettaroofingcompany.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Dated template site; no online scheduling or quote form",
+    "activity": "Site live (opened 2025); FAQ and job-seeker postings current",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (GA SOS not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (GA license # not published)",
+    "established": null,
+    "years": 25,
+    "employees": 8,
+    "source_url": "https://mariettaroofingcompany.com/",
+    "notes": "Serves 5 metro counties; licensed/insured with COI"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 329,
+    "source_rank": 325,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 827,
+      "name_as_listed": "Marietta Roofing Company",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "marietta-roofing-company-marietta-ga",
+  "id": "43ed28b5d143",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

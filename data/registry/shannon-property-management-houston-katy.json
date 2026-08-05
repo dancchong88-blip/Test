@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Shannon Property Management",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston/Katy",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Steven & Greg Shannon"
+  },
+  "digital": {
+    "domain": "shannonpropertymanagement.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 59,
+      "overall": 68.5,
+      "outreach_priority": 71.5
+    }
+  },
+  "evidence": {
+    "need": "Brothers-run family PM firm (5th-gen Houstonians); basic marketing site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 7,
+    "source_url": "https://shannonpropertymanagement.com",
+    "notes": "Official site Katy property management page"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 885,
+    "source_rank": 881,
+    "list": "curated-trades"
+  },
+  "slug": "shannon-property-management-houston-katy",
+  "id": "8aafc7b5b3f7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

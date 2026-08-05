@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Norfleet Family Plumbing, LLC",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Mesa",
+    "phone": "(480) 681-1764",
+    "phone_norm": "4806811764",
+    "owner": "Nick Norfleet"
+  },
+  "digital": {
+    "domain": "norfleetfamilyplumbing.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 57,
+      "overall": 83.8,
+      "outreach_priority": 82.3
+    }
+  },
+  "evidence": {
+    "need": "Basic site + old Squarespace copy",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2012",
+    "years": 14,
+    "employees": 6,
+    "source_url": "https://norfleetfamilyplumbing.com",
+    "notes": "Own site (since 2012); BBB profile (636 W Kiowa Ave Mesa); AZ ROC 307612 active (bidroom.io)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 593,
+    "source_rank": 589,
+    "list": "curated-trades"
+  },
+  "slug": "norfleet-family-plumbing-llc-mesa",
+  "id": "a422b282698d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

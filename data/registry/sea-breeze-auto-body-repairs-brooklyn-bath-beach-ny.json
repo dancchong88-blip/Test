@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sea Breeze Auto Body Repairs",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Brooklyn (Bath Beach), NY",
+    "phone": "(718) 372-5600",
+    "phone_norm": "7183725600",
+    "owner": null
+  },
+  "digital": {
+    "domain": "seabreezebrooklyn.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 80,
+      "need": 82,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 58,
+      "overall": 79.4,
+      "outreach_priority": 79.5
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: thin single-page Squarespace site with a broken/empty logo image source; contact email is a legacy earthlink.net address; no footer copyright year, no online estimate form, no booking, no video; \"family owned over thirty years,\" YP shows 37 yrs",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://seabreezebrooklyn.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 327,
+    "source_rank": 323,
+    "list": "curated-trades"
+  },
+  "slug": "sea-breeze-auto-body-repairs-brooklyn-bath-beach-ny",
+  "id": "16696b97fac4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

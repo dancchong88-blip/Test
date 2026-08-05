@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Daisy Electrician Service",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "New York",
+    "city_state": "Ridgewood",
+    "phone": "347-696-7302",
+    "phone_norm": "3476967302",
+    "owner": "Wallace Beck"
+  },
+  "digital": {
+    "domain": "daisyelectricianservice.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 85,
+      "contactability": 100,
+      "capacity": 54,
+      "overall": 78.8,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "Solo licensed electrician, no staff/vans per site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2019",
+    "years": 6,
+    "employees": 1,
+    "source_url": "https://daisyelectricianservice.com",
+    "notes": "Official site checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1045,
+    "source_rank": 1041,
+    "list": "curated-trades"
+  },
+  "slug": "daisy-electrician-service-ridgewood",
+  "id": "f8470044511f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

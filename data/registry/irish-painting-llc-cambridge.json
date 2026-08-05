@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Irish Painting LLC",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Cambridge",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Eoin McCarthy"
+  },
+  "digital": {
+    "domain": "ipaintingco.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 82,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 61,
+      "overall": 72.9,
+      "outreach_priority": 78.5
+    }
+  },
+  "evidence": {
+    "need": "Dated site; testimonial-heavy old layout, no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1992",
+    "years": 34,
+    "employees": 6,
+    "source_url": "https://ipaintingco.com",
+    "notes": "Official site checked (ipaintingco.com) - since 1992, owner Eoin McCarthy, Cambridge"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 332,
+    "source_rank": 328,
+    "list": "curated-trades"
+  },
+  "slug": "irish-painting-llc-cambridge",
+  "id": "f1b027732acd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

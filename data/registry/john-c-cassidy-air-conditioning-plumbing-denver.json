@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "John C. Cassidy Air Conditioning & Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "cassidyac.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 64,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 68,
+      "overall": 62.4,
+      "outreach_priority": 74.8
+    }
+  },
+  "evidence": {
+    "need": "Dated contractor site; family-owned since 1960",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1960",
+    "years": 66,
+    "employees": 8,
+    "source_url": "https://cassidyac.com",
+    "notes": "Own site reviewed via search"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 917,
+    "source_rank": 913,
+    "list": "curated-trades"
+  },
+  "slug": "john-c-cassidy-air-conditioning-plumbing-denver",
+  "id": "84789c911bf6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

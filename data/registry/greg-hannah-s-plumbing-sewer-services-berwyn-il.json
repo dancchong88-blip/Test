@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Greg Hannah's Plumbing & Sewer Services",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Berwyn, IL",
+    "phone": "(708) 637-4446",
+    "phone_norm": "7086374446",
+    "owner": "Greg Hannah"
+  },
+  "digital": {
+    "domain": "greghannahplumbing.com (http-only)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; AI receptionist; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 78,
+      "overall": 90.8,
+      "outreach_priority": 84.8
+    }
+  },
+  "evidence": {
+    "need": "Manta profile shows established 1988, family-owned, 10-19 employees at 4421 S Harlem Ave; Birdeye shows 136 reviews at 4.4 stars with the most recent 4 days ago, confirming active operation; the URL published across directories is HTTP-only (no HTTPS) and both YP and Birdeye profiles are unclaimed",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Partially verified — see Notes",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://greghannahplumbing.com",
+    "notes": "site not fetched — HTTP-only status is from directory-published URL, no on-page diagnostics claimed"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 176,
+    "source_rank": 172,
+    "list": "curated-trades"
+  },
+  "slug": "greg-hannah-s-plumbing-sewer-services-berwyn-il",
+  "id": "ae60cc1febe3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

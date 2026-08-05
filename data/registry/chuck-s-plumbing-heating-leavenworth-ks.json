@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Chuck's Plumbing & Heating",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Leavenworth, KS",
+    "phone": "(913) 682-7776",
+    "phone_norm": "9136827776",
+    "owner": null
+  },
+  "digital": {
+    "domain": "chucksplumbingheating.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; AI receptionist; lead-gen funnel; local SEO"
+  },
+  "commercial": {
+    "package_usd": 10000,
+    "deposit_usd": 5500,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 80,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 88,
+      "overall": 82.4,
+      "outreach_priority": 81.8
+    }
+  },
+  "evidence": {
+    "need": "Site fetched: a Thryv/localsearch template build (Thryv widget-builder assets in page source); family-owned since 1958 (67 yrs) yet zero online booking/scheduling and no video; advertises 24-hour emergency service but offers only a phone number for after-hours capture; address cross-confirmed in an independent directory",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1958",
+    "years": null,
+    "employees": null,
+    "source_url": "https://chucksplumbingheating.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 226,
+    "source_rank": 222,
+    "list": "curated-trades"
+  },
+  "slug": "chuck-s-plumbing-heating-leavenworth-ks",
+  "id": "340dd80f5584",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "The Lindsay Company Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Spring, TX",
+    "phone": "(281) 373-3333",
+    "phone_norm": "2813733333",
+    "owner": "Lindsay family"
+  },
+  "digital": {
+    "domain": "lindsayplumbing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Dated design; mixed online ratings noted by reviewers",
+    "activity": "Active Spring page with current reviews",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND",
+    "established": "1982",
+    "years": 43,
+    "employees": 6,
+    "source_url": "https://www.lindsayplumbing.com/plumbing-service-area/spring-tx",
+    "notes": "40+ years local know-how"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 306,
+    "source_rank": 302,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 282,
+      "name_as_listed": "The Lindsay Company Plumbing",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "the-lindsay-company-plumbing-spring-tx",
+  "id": "34d550a3e910",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

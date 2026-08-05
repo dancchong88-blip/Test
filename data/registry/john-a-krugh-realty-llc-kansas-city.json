@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "John A. Krugh Realty LLC",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "816-753-1923",
+    "phone_norm": "8167531923",
+    "owner": "Eric Krugh Sr & Jr"
+  },
+  "digital": {
+    "domain": "krugh.net (wix template)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 75,
+      "overall": 88.4,
+      "outreach_priority": 88.4
+    }
+  },
+  "evidence": {
+    "need": "Dated Wix site; family-owned Westport realty/PM since 1923",
+    "activity": "ACTIVE: Quality Business Awards 2026 winner; 4.4/81 Google reviews",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1923",
+    "years": 102,
+    "employees": 15,
+    "source_url": "https://krugh.net",
+    "notes": "krugh.net; expertise.com KC PM list"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 129,
+    "source_rank": 125,
+    "list": "curated-trades"
+  },
+  "slug": "john-a-krugh-realty-llc-kansas-city",
+  "id": "ad2bdf992245",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

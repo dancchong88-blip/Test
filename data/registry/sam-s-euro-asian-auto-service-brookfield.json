@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sam's Euro Asian Auto Service",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Brookfield",
+    "phone": "(708) 485-7700",
+    "phone_norm": "7084857700",
+    "owner": "Sam"
+  },
+  "digital": {
+    "domain": "samseuroasian.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 42,
+      "overall": 85.4,
+      "outreach_priority": 81.6
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1981",
+    "years": 44,
+    "employees": 10,
+    "source_url": "https://samseuroasian.com",
+    "notes": "Company site: established 1981, family-owned; Car Talk reviews; 9022 Ogden"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 405,
+    "source_rank": 401,
+    "list": "curated-trades"
+  },
+  "slug": "sam-s-euro-asian-auto-service-brookfield",
+  "id": "0294ec407477",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

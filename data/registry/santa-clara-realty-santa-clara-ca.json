@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Santa Clara Realty",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Santa Clara, CA",
+    "phone": "(408) 241-2520",
+    "phone_norm": "4082412520",
+    "owner": "Antonio Avelar (Broker)"
+  },
+  "digital": {
+    "domain": "santaclararealty.com (dormant",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 83,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 85.7,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Association directory entry confirms 1212 El Camino Real #101, phone and broker but lists NO website field; targeted web search returned only Yelp, Facebook, MLSListings and ZoomInfo profiles — the domain never surfaced, indicating a dormant/unindexed site; 27 yrs per YP",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Partially verified — see Notes",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://santaclararealty.com",
+    "notes": "domain listed exactly as YP shows it — could not be fetched to confirm it resolves"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 210,
+    "source_rank": 206,
+    "list": "curated-trades"
+  },
+  "slug": "santa-clara-realty-santa-clara-ca",
+  "id": "cde74570cfcb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

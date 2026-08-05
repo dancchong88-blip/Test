@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Gamma Tree Experts",
+    "trade_label": "Tree Service",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis, MO",
+    "phone": "(314) 725-6159",
+    "phone_norm": "3147256159",
+    "owner": null
+  },
+  "digital": {
+    "domain": "gammatree.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site; phone-led estimates",
+    "activity": "Site updated Apr 2026 with seasonal-care calendar",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://gammatree.com/",
+    "notes": "70+ years, residential/commercial/municipal clients"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 223,
+    "source_rank": 219,
+    "list": "contractor-leads"
+  },
+  "slug": "gamma-tree-experts-st-louis-mo",
+  "id": "e90ec2ec3505",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Hendrickson Tree Care Company",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Overland Park",
+    "phone": "913-492-2300",
+    "phone_norm": "9134922300",
+    "owner": "Joe Hendrickson"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 70,
+      "need": 88,
+      "receptivity": 95,
+      "contactability": 70,
+      "capacity": 39,
+      "overall": 77.5,
+      "outreach_priority": 90.1
+    }
+  },
+  "evidence": {
+    "need": "No website found; LawnStarter/directory profiles only; family-owned",
+    "activity": "ACTIVE: LawnStarter Top Tree Care Jul 2026; site live",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1990",
+    "years": 34,
+    "employees": 8,
+    "source_url": null,
+    "notes": "LawnStarter OP tree care profile (5611 W 84th St, OP KS; family-owned; 34 yrs; 8 employees)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 171,
+    "source_rank": 167,
+    "list": "curated-trades"
+  },
+  "slug": "hendrickson-tree-care-company-overland-park",
+  "id": "e67ec9bc0039",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

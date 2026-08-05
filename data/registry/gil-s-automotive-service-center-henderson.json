@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gil's Automotive Service Center",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Henderson",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Gil (family-owned)"
+  },
+  "digital": {
+    "domain": "gilsautorepair.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 39,
+      "overall": 71.6,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "\"Family-owned and operated... Since 1999, providing the Henderson, Nevada drivers with dependable repairs\"",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1999",
+    "years": 26,
+    "employees": 10,
+    "source_url": "https://gilsautorepair.com",
+    "notes": "Verified via web search (gilsautorepair.com + surecritic.com)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 497,
+    "source_rank": 493,
+    "list": "curated-trades"
+  },
+  "slug": "gil-s-automotive-service-center-henderson",
+  "id": "b01364226bb6",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

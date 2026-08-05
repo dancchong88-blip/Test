@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "O'Bannon Plumbing & Sewer",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Chicago (Hegewisch), IL",
+    "phone": "(773) 862-5112",
+    "phone_norm": "7738625112",
+    "owner": "Eric O'Bannon (3rd generation)"
+  },
+  "digital": {
+    "domain": "obannonplumbingandsewer.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 62,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 80.2,
+      "outreach_priority": 81.1
+    }
+  },
+  "evidence": {
+    "need": "Footer stuck at \"© 2021\"; content last modified Oct 2021 and a promotion that expired July 2019 still posted; no online booking — contact forms and phone only",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Site fetched & inspected",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://obannonplumbingandsewer.com",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 968,
+    "source_rank": 964,
+    "list": "curated-trades"
+  },
+  "slug": "o-bannon-plumbing-sewer-chicago-hegewisch-il",
+  "id": "b7526cca09c3",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

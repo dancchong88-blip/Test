@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "One Way Septic",
+    "trade_label": "Septic",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Acworth, GA",
+    "phone": "(404) 775-1164",
+    "phone_norm": "4047751164",
+    "owner": null
+  },
+  "digital": {
+    "domain": "onewaysepticandsewer.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Request service by phone/email; no online booking",
+    "activity": "Blog current (Apr 2025); active Nextdoor recommendations",
+    "cash_flow": "45",
+    "verification": "NOT VERIFIED (GA SOS not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (GA septic certification # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.onewaysepticandsewer.com/blog/septic-repair-service-georgia/",
+    "notes": "30+ years combined experience; serves north metro"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 490,
+    "source_rank": 486,
+    "list": "contractor-leads"
+  },
+  "slug": "one-way-septic-acworth-ga",
+  "id": "be87443e7cb0",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

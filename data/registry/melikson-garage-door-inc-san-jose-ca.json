@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Melikson Garage Door Inc.",
+    "trade_label": "Garage door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(888) 798-0103",
+    "phone_norm": "8887980103",
+    "owner": null
+  },
+  "digital": {
+    "domain": "meliksongaragedoor.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Duda template site; no booking engine",
+    "activity": "Live pages citing 150+ 5-star reviews; BBB A+",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #1087379 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.meliksongaragedoor.com/garage-door-repair-san-jose-ca",
+    "notes": "Decades of experience; thousands served yearly"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 362,
+    "source_rank": 358,
+    "list": "contractor-leads"
+  },
+  "slug": "melikson-garage-door-inc-san-jose-ca",
+  "id": "e2fcdda5c01c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

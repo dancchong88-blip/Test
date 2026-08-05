@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Retro Roofers",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Kennesaw, GA",
+    "phone": "(678) 500-1977",
+    "phone_norm": "6785001977",
+    "owner": null
+  },
+  "digital": {
+    "domain": "retroroofers.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Estimate scheduling only; no online quotes",
+    "activity": "Active site with current service pages (opened 2026)",
+    "cash_flow": "100",
+    "verification": "Retro Roofers LLC (directory name)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-verified GA (nationalroofingdirectory: \"License: Verified\" from registration/licensing data; # not shown); BBB A+ per GA Roof Advisors ranking",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.retroroofers.com/",
+    "notes": "25+ years experience; GAF Master Elite; BBB profile"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 327,
+    "source_rank": 323,
+    "list": "contractor-leads"
+  },
+  "slug": "retro-roofers-kennesaw-ga",
+  "id": "fce0266125d8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

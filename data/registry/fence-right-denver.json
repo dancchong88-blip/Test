@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Fence Right",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Matt Wagoner"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 90,
+      "contactability": 32,
+      "capacity": 38,
+      "overall": 63.4,
+      "outreach_priority": 75.2
+    }
+  },
+  "evidence": {
+    "need": "Expertise.com Denver fence companies: locally owned, 1193 S. Inca St Denver; owner Matt Wagoner brings over 25 years of experience",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1998",
+    "years": 28,
+    "employees": 6,
+    "source_url": "https://expertise.com",
+    "notes": "Operating per Expertise.com 2026 listing; owner-led; no strong web presence surfaced"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 187,
+    "source_rank": 183,
+    "list": "curated-trades"
+  },
+  "slug": "fence-right-denver",
+  "id": "f937518b81e7",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

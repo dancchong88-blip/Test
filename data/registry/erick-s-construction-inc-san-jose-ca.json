@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Erick's Construction Inc.",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 929-2082",
+    "phone_norm": "4089292082",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ericksconstructioninc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 1,
+    "wave_label": "Wave 1 — verified cash flow + high need",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 80,
+      "receptivity": 85,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 84.5,
+      "outreach_priority": 92.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site (©2014, typos); since 1980",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "New — sourced & web-verified 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "since 1980",
+    "years": 46,
+    "employees": null,
+    "source_url": "https://ericksconstructioninc.com/",
+    "notes": "New lead added in 28 Jul 2026 audit expansion; verified operating via cited source. since 1980"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 115,
+    "source_rank": 111,
+    "list": "curated-trades"
+  },
+  "slug": "erick-s-construction-inc-san-jose-ca",
+  "id": "d5223ec13489",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

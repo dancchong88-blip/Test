@@ -1,0 +1,79 @@
+{
+  "identity": {
+    "name": "First Mate Heating & Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lee's Summit, MO",
+    "phone": "(816) 601-5621",
+    "phone_norm": "8166015621",
+    "owner": "Tom Marren"
+  },
+  "digital": {
+    "domain": "callfirstmate.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 87,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 89.3,
+      "outreach_priority": 94.3
+    }
+  },
+  "evidence": {
+    "need": "No online booking; call/contact only",
+    "activity": "Service-area page updated May 2025 with current review quote",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; operating since 1971 per website",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED - EPA and Master Mechanical licensed (Lee's Summit Chamber posting); # not published",
+    "established": "1971",
+    "years": 54,
+    "employees": 15,
+    "source_url": "https://callfirstmate.com/service-area/independence-mo/",
+    "notes": "Multi-tech team serving KC metro and Independence"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 127,
+    "source_rank": 123,
+    "list": "contractor-leads"
+  },
+  "overlap": [
+    {
+      "list": "curated-trades",
+      "source_row": 982,
+      "name_as_listed": "First Mate Heating & Cooling",
+      "package_usd": 7500,
+      "wave": 2
+    }
+  ],
+  "slug": "first-mate-heating-cooling-lee-s-summit-mo",
+  "id": "99eec5345a6d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

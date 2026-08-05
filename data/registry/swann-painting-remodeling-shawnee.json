@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Swann Painting & Remodeling",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Shawnee",
+    "phone": "913-631-5533",
+    "phone_norm": "9136315533",
+    "owner": null
+  },
+  "digital": {
+    "domain": "swannpainting.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 66,
+      "overall": 79.1,
+      "outreach_priority": 80.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; established 1970; family-owned 50+ years; two full-time carpenters",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1970",
+    "years": 55,
+    "employees": 8,
+    "source_url": "https://swannpainting.com",
+    "notes": "Own site (swannpainting.com — est. 1970, family-owned, Shawnee KS)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 715,
+    "source_rank": 711,
+    "list": "curated-trades"
+  },
+  "slug": "swann-painting-remodeling-shawnee",
+  "id": "e97e7d1f629a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

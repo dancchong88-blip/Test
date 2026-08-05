@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Evergreen State Heat & AC (Evergreen Eastside Heat & AC)",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Everett/Maltby",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Russ & Pam Kimball (owners since 1998)"
+  },
+  "digital": {
+    "domain": "essmwa.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 69,
+      "overall": 73.1,
+      "outreach_priority": 78.6
+    }
+  },
+  "evidence": {
+    "need": "HomeGuide: founded 1968; essmwa.com company history: founded in Everett as Evergreen State Sheet Metal, bought by Russ & Pam Kimball 1998, BBB A+, 142 Google reviews 5.0",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1968",
+    "years": 58,
+    "employees": 17,
+    "source_url": "https://essmwa.com",
+    "notes": "Operating since 1968; BBB A+; family-owned; basic self-published site - weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 456,
+    "source_rank": 452,
+    "list": "curated-trades"
+  },
+  "slug": "evergreen-state-heat-ac-evergreen-eastside-heat-ac-everett-maltby",
+  "id": "fb71343d412a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Expert Flooring Solutions",
+    "trade_label": "Flooring",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 524-4940",
+    "phone_norm": "7025244940",
+    "owner": null
+  },
+  "digital": {
+    "domain": "expertflooring.net",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Estimate form only; no online scheduling",
+    "activity": "Site updated 2026-07-07: 1,000+ 5-star reviews claimed",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #0056481A C-16 + #0060817 C-3B + #0060820 C-20 (NV)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://expertflooring.net/",
+    "notes": "1,000+ 5-star reviews; 20+ yrs in LV valley"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 244,
+    "source_rank": 240,
+    "list": "contractor-leads"
+  },
+  "slug": "expert-flooring-solutions-las-vegas-nv",
+  "id": "5f6e8a72a166",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

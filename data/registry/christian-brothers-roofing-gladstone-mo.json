@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Christian Brothers Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Gladstone, MO",
+    "phone": "(816) 453-7663",
+    "phone_norm": "8164537663",
+    "owner": null
+  },
+  "digital": {
+    "domain": "christianbrothersroofingllc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "No online booking; quote via phone/contact form only",
+    "activity": "Site updated Apr 2026 with current homeowner reviews; listed in May 2026 KC best-roofers guide with posted hours",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; LLC",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published; GAF certified commercial roofer",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.christianbrothersroofingllc.com/",
+    "notes": "High review volume, decades local, commercial+residential crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 331,
+    "source_rank": 327,
+    "list": "contractor-leads"
+  },
+  "slug": "christian-brothers-roofing-gladstone-mo",
+  "id": "e6be95590cb9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

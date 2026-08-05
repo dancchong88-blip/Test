@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Allied Fence & Security of Kansas",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City",
+    "phone": "913-287-0855",
+    "phone_norm": "9132870855",
+    "owner": null
+  },
+  "digital": {
+    "domain": "alliedfenceks.com (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 65,
+      "overall": 79,
+      "outreach_priority": 90.6
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family-owned 40+ years; BBB accredited",
+    "activity": "ACTIVE: own-site reviews dated Apr 2026, Sep/Jul/Jun 2025",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1980",
+    "years": 46,
+    "employees": 10,
+    "source_url": "https://alliedfenceks.com",
+    "notes": "Expertise.com KC fence profile ('family owned... serving the Kansas City area for over 40 years', BBB accredited)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 709,
+    "source_rank": 705,
+    "list": "curated-trades"
+  },
+  "slug": "allied-fence-security-of-kansas-kansas-city",
+  "id": "c1cbbbdfed37",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

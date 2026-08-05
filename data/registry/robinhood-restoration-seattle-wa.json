@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Robinhood Restoration",
+    "trade_label": "Water/Fire Restoration",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Seattle, WA",
+    "phone": "(206) 309-2455",
+    "phone_norm": "2063092455",
+    "owner": null
+  },
+  "digital": {
+    "domain": "robinhood-restorations.com",
+    "platform_only": false,
+    "website_status": "Dead or broken site",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 96,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 89.7,
+      "outreach_priority": 94.4
+    }
+  },
+  "evidence": {
+    "need": "Thin SEO-style site, no online booking",
+    "activity": "Site verified 2026-05",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (WA L&I # not located)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://robinhood-restorations.com/",
+    "notes": "24/7 rapid response crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 112,
+    "source_rank": 108,
+    "list": "contractor-leads"
+  },
+  "slug": "robinhood-restoration-seattle-wa",
+  "id": "9883584ec389",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

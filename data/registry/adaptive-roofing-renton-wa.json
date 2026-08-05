@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Adaptive Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Renton, WA",
+    "phone": "(425) 947-1090",
+    "phone_norm": "4259471090",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.6,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "No website listed in chamber directory; phone-only",
+    "activity": "Active Renton Chamber member listing, verified 2026",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE (WA) #ADAPTR785NU, exp 08/31/2026",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://chamber.gorenton.com/list/category/construction-contractors-224",
+    "notes": "Small local crew"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 46,
+    "source_rank": 42,
+    "list": "contractor-leads"
+  },
+  "slug": "adaptive-roofing-renton-wa",
+  "id": "755f4086a73b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

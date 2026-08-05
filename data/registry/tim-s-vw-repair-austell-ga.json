@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Tim's VW Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Austell, GA",
+    "phone": "(770) 941-7329",
+    "phone_norm": "7709417329",
+    "owner": null
+  },
+  "digital": {
+    "domain": "third-party hub.biz directory stub only",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; video walkthrough/demo; GEO/AI-search optimization"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 61,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 62,
+      "capacity": 65,
+      "overall": 71.5,
+      "outreach_priority": 76.8
+    }
+  },
+  "evidence": {
+    "need": "YP lists 56 years in business at 2660 Clay Rd; no real domain — only a hub.biz directory-stub microsite, a classic legacy-listing placeholder; independent VW specialist, no chain affiliation",
+    "activity": null,
+    "cash_flow": "Likely — live owned site",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "56 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": "https://hub.biz",
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 236,
+    "source_rank": 232,
+    "list": "curated-trades"
+  },
+  "slug": "tim-s-vw-repair-austell-ga",
+  "id": "07b525f448a4",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

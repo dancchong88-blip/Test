@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Absolute Pro Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Oakland, CA",
+    "phone": "(510) 364-9926",
+    "phone_norm": "5103649926",
+    "owner": null
+  },
+  "digital": {
+    "domain": "absoluteproplumbing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 60,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 75,
+      "outreach_priority": 67.2
+    }
+  },
+  "evidence": {
+    "need": "Quote form only; no online scheduling",
+    "activity": "Live site with current offers (5% off water heater installs)",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "PROBLEM (suspended/revoked/expired)",
+    "license_number": "ACTIVE #1080649 CA",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://absoluteproplumbing.com/",
+    "notes": "14+ years; 5,000+ customers; 4.9 stars; Lic #1080649"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 476,
+    "source_rank": 472,
+    "list": "contractor-leads"
+  },
+  "slug": "absolute-pro-plumbing-oakland-ca",
+  "id": "30f0da2b0756",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

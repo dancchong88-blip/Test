@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "The Clean Team Inc.",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": "303-235-8005",
+    "phone_norm": "3032358005",
+    "owner": "Steve Cassaday (founder); Keegan Maselli"
+  },
+  "digital": {
+    "domain": "cleanteamdenver.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 39,
+      "overall": 80.9,
+      "outreach_priority": 81.3
+    }
+  },
+  "evidence": {
+    "need": "cleanteamdenver.com About: 'In 1995 our founder Steve Cassaday... The Clean Team was born'; BBB profile (Denver)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1995",
+    "years": 30,
+    "employees": 10,
+    "source_url": "https://cleanteamdenver.com",
+    "notes": "Operating; independent; modest site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 987,
+    "source_rank": 983,
+    "list": "curated-trades"
+  },
+  "slug": "the-clean-team-inc-denver",
+  "id": "fc5885316961",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "DuKane Contract Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Batavia",
+    "phone": "(630) 761-9056",
+    "phone_norm": "6307619056",
+    "owner": "Mr. Reams"
+  },
+  "digital": {
+    "domain": "dukaneservices.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 88,
+      "contactability": 100,
+      "capacity": 48,
+      "overall": 84.4,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1985",
+    "years": 40,
+    "employees": 30,
+    "source_url": "https://dukaneservices.com",
+    "notes": "Company site + BBB: local family-owned since 1985; 1468 Louis Bork Dr"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 522,
+    "source_rank": 518,
+    "list": "curated-trades"
+  },
+  "slug": "dukane-contract-services-batavia",
+  "id": "dd6ee156911f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

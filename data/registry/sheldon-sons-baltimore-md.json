@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Sheldon & Sons",
+    "trade_label": "Painting",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore, MD",
+    "phone": "(410) 654-6000",
+    "phone_norm": "4106546000",
+    "owner": null
+  },
+  "digital": {
+    "domain": "sheldonandsons.com",
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.6,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "Testimonial-driven site; no online quote tool",
+    "activity": "Site updated May 2026; review stream includes 2025-26 projects",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED (MD SDAT not searched)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED-claimed MD MHIC #51964 (MD)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://sheldonandsons.com/",
+    "notes": "Repeat clients since 2012; five-person crews; corporate office"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 43,
+    "source_rank": 39,
+    "list": "contractor-leads"
+  },
+  "slug": "sheldon-sons-baltimore-md",
+  "id": "49ce1baca34f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Madsen Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Tacoma",
+    "phone": "253-383-8611",
+    "phone_norm": "2533838611",
+    "owner": "Madsen family"
+  },
+  "digital": {
+    "domain": "madsenelectric.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 71,
+      "overall": 77,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Older corporate site; quote by phone",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1946",
+    "years": 80,
+    "employees": 8,
+    "source_url": "https://madsenelectric.com",
+    "notes": "BBB profile (long-established Tacoma electrical contractor); madsenelectric.com company history"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1065,
+    "source_rank": 1061,
+    "list": "curated-trades"
+  },
+  "slug": "madsen-electric-tacoma",
+  "id": "de7711d26002",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

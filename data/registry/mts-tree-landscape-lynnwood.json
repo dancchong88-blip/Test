@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "MTS Tree & Landscape",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Seattle",
+    "city_state": "Lynnwood",
+    "phone": "(425) 369-8733",
+    "phone_norm": "4253698733",
+    "owner": null
+  },
+  "digital": {
+    "domain": "mattstreeservice-llc.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 85,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 60,
+      "overall": 78.8,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "mattstreeservice-llc.com: family-owned since 2005, Eastside & Seattle, licensed/bonded/insured, OSHA/ISA standards",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 21,
+    "employees": 10,
+    "source_url": "https://mattstreeservice-llc.com",
+    "notes": "Family-owned since 2005 per own basic site; weak web presence"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 724,
+    "source_rank": 720,
+    "list": "curated-trades"
+  },
+  "slug": "mts-tree-landscape-lynnwood",
+  "id": "8f32273e34f9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Reiner Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Ballwin, MO",
+    "phone": "(636) 527-5600",
+    "phone_norm": "6365275600",
+    "owner": null
+  },
+  "digital": {
+    "domain": "reinerelectric.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 77,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 89.4,
+      "outreach_priority": 94.3
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling; call-led",
+    "activity": "Site updated Aug 2025; Google reviews ~7 months old quoted",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED - Electrical license + 8 other licenses per BuildZoom (Ballwin, MO)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://reinerelectric.com/",
+    "notes": "Multi-project residential+commercial, West County Chamber member"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 118,
+    "source_rank": 114,
+    "list": "contractor-leads"
+  },
+  "slug": "reiner-electric-ballwin-mo",
+  "id": "a94e252685e8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

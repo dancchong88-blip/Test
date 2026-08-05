@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Crown Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Jose, CA",
+    "phone": "(408) 210-9500",
+    "phone_norm": "4082109500",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 91.6,
+      "outreach_priority": 95.1
+    }
+  },
+  "evidence": {
+    "need": "Noted via third-party guide; no own digital asset cited",
+    "activity": "Listed in 2026-updated local plumbers guide",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "ACTIVE #855792 CA (C-36)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.ventureplumbinginc.net/10-best-plumbers-in-san-jose-ca-updated-2026",
+    "notes": "Serving San Jose since 2001"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 56,
+    "source_rank": 52,
+    "list": "contractor-leads"
+  },
+  "slug": "crown-plumbing-san-jose-ca",
+  "id": "182cbc315713",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

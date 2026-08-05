@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Terra Residential Services Inc. CRMC",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston",
+    "phone": "713.895.9966",
+    "phone_norm": "7138959966",
+    "owner": "Mike Mengden (Broker/President)"
+  },
+  "digital": {
+    "domain": "terraresidential.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 64,
+      "overall": 78,
+      "outreach_priority": 74.8
+    }
+  },
+  "evidence": {
+    "need": "Site + BBB (accredited 1991); first NARPM CRMC in Houston",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1990",
+    "years": 36,
+    "employees": 15,
+    "source_url": "https://terraresidential.com",
+    "notes": "Single-family PM specialist"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1097,
+    "source_rank": 1093,
+    "list": "curated-trades"
+  },
+  "slug": "terra-residential-services-inc-crmc-houston",
+  "id": "e3539f0f441a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

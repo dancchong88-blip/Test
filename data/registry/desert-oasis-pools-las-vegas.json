@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Desert Oasis Pools",
+    "trade_label": "Pool services",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas",
+    "phone": "(702) 461-9465",
+    "phone_norm": "7024619465",
+    "owner": "John Stahl"
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 66,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 37,
+      "overall": 73.6,
+      "outreach_priority": 88.8
+    }
+  },
+  "evidence": {
+    "need": "No own website found",
+    "activity": "ACTIVE: HomeAdvisor live; Alignable recs",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2001",
+    "years": 25,
+    "employees": 6,
+    "source_url": null,
+    "notes": "YP: 25 yrs in business; RocketReach profile (John Stahl, Desert Oasis Pools LLC)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 190,
+    "source_rank": 186,
+    "list": "curated-trades"
+  },
+  "slug": "desert-oasis-pools-las-vegas",
+  "id": "04fdf98ac684",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

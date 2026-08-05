@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Heights Auto Repair",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Houston (Heights)",
+    "phone": "(713) 880-2440",
+    "phone_norm": "7138802440",
+    "owner": "Alfredo (owner-mechanic)"
+  },
+  "digital": {
+    "domain": "heightsautorepair.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 83,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 40,
+      "overall": 83.1,
+      "outreach_priority": 80.8
+    }
+  },
+  "evidence": {
+    "need": "Basic site: since 1995 family owned,  40+ yrs experience",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1995",
+    "years": 31,
+    "employees": 10,
+    "source_url": "https://heightsautorepair.com",
+    "notes": "Independent Heights shop"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 418,
+    "source_rank": 414,
+    "list": "curated-trades"
+  },
+  "slug": "heights-auto-repair-houston-heights",
+  "id": "295a6b0c27c5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

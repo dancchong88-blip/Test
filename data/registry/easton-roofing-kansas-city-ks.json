@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Easton Roofing",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Kansas City, KS",
+    "phone": "(913) 257-5426",
+    "phone_norm": "9132575426",
+    "owner": null
+  },
+  "digital": {
+    "domain": "eastonroofing.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Basic site; no online quote/scheduling tool noted in guide",
+    "activity": "Featured in \"9 Best Roofing Companies in KC: 2026 Guide\" (May 2026) with posted Mon-Fri hours",
+    "cash_flow": "100",
+    "verification": "KS roofing registration + JoCo license per Houzz",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED - Johnson County Contractor License #2017-7482 + Kansas Roofing Registration (per Houzz profile)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://premier-roofing.com/blog/the-best-roofing-companies-in-kansas-city/",
+    "notes": "Consistent review ratings, established KCK residential roofer"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 332,
+    "source_rank": 328,
+    "list": "contractor-leads"
+  },
+  "slug": "easton-roofing-kansas-city-ks",
+  "id": "0f58c56a5282",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

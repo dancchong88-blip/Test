@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Astro Roofing Inc",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Oakland",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Salomon Urizar-Jimenez & Sonia Bustamante"
+  },
+  "digital": {
+    "domain": "astroroofinginc.net (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 77,
+      "need": 72,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 56,
+      "overall": 72.5,
+      "outreach_priority": 78.4
+    }
+  },
+  "evidence": {
+    "need": "Company site: Oakland family-driven business founded March 2015, CSLB #1001992, BBB member, NRCA member",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2015",
+    "years": 11,
+    "employees": 6,
+    "source_url": "https://astroroofinginc.net",
+    "notes": "Operating per own site (2026); small family independent"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 464,
+    "source_rank": 460,
+    "list": "curated-trades"
+  },
+  "slug": "astro-roofing-inc-oakland",
+  "id": "a1e97374c271",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "A Better Garage Door Inc",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Broomfield",
+    "phone": "303-920-2267",
+    "phone_norm": "3039202267",
+    "owner": "Mike (owner)"
+  },
+  "digital": {
+    "domain": "abettergaragedoorinc.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 85.3,
+      "outreach_priority": 82.9
+    }
+  },
+  "evidence": {
+    "need": "GetLocalVerified 2026 directory: in business ~2000 (~26 yrs), BBB A+ accredited since 2012, 4 metro locations, owner Mike",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2000",
+    "years": 26,
+    "employees": 8,
+    "source_url": "https://abettergaragedoorinc.com",
+    "notes": "Operating per verified directory + BBB accreditation; basic site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 543,
+    "source_rank": 539,
+    "list": "curated-trades"
+  },
+  "slug": "a-better-garage-door-inc-broomfield",
+  "id": "8c553004ac80",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

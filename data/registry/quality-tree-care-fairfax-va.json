@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Quality Tree Care",
+    "trade_label": "Tree Service",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Fairfax, VA",
+    "phone": "(703) 273-6111",
+    "phone_norm": "7032736111",
+    "owner": null
+  },
+  "digital": {
+    "domain": "qualitytreecare.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 86.5,
+      "outreach_priority": 93.3
+    }
+  },
+  "evidence": {
+    "need": "Free-quote form only; no online scheduling",
+    "activity": "Site live with testimonial stream (opened 2025); 30+ years in business",
+    "cash_flow": "100",
+    "verification": "Quality Tree Care, Inc. (Best Pick name)",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (VA does not license tree services statewide; no license # published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.qualitytreecare.com/",
+    "notes": "30+ years; serves 15+ NoVA towns"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 309,
+    "source_rank": 305,
+    "list": "contractor-leads"
+  },
+  "slug": "quality-tree-care-fairfax-va",
+  "id": "93542ad519ed",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

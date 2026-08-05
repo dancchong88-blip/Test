@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Aaark Heating Air Conditioning & Electrical",
+    "trade_label": "HVAC/Electrical/Plumbing",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Arvada, CO",
+    "phone": "(303) 431-8015",
+    "phone_norm": "3034318015",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 100,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 85,
+      "overall": 92.6,
+      "outreach_priority": 95.4
+    }
+  },
+  "evidence": {
+    "need": "Social-only presence (Nextdoor), no website surfaced",
+    "activity": "Nextdoor neighbor recommendations, verified 2026",
+    "cash_flow": "100",
+    "verification": "Not checked (CO SOS JS-gated)",
+    "license_status": "UNVERIFIED",
+    "license_number": "LICENSES ON FILE (CO) - BuildZoom: Aaark Total Home Services/Aaark Heating & AC Inc, Arvada, 61 licenses per Centennial license board",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://nextdoor.com/pages/aaark-heating-air-conditioning-electrical-arvada-co/",
+    "notes": "Multi-trade Arvada/Westminster coverage"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 5,
+    "source_rank": 1,
+    "list": "contractor-leads"
+  },
+  "slug": "aaark-heating-air-conditioning-electrical-arvada-co",
+  "id": "bc75ad3fc20d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

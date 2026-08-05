@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Katy Construction Remodeling",
+    "trade_label": "GC/Remodeling",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Katy, TX",
+    "phone": "(832) 257-0294",
+    "phone_norm": "8322570294",
+    "owner": null
+  },
+  "digital": {
+    "domain": "katyconstructionremodeling.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 750,
+    "arr_usd": 9000,
+    "year1_usd": 16500,
+    "ltv3_usd": 34500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 77,
+      "receptivity": 93,
+      "contactability": 95,
+      "capacity": 85,
+      "overall": 88.9,
+      "outreach_priority": 94.1
+    }
+  },
+  "evidence": {
+    "need": "Dated site (2022 build)",
+    "activity": "Active site; \"Voted best contractor per Katy Times 3 years in a row\"",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (TX no GC license)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.katyconstructionremodeling.com/",
+    "notes": "Multi-year local award winner"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 116,
+    "source_rank": 112,
+    "list": "contractor-leads"
+  },
+  "slug": "katy-construction-remodeling-katy-tx",
+  "id": "ff2ab9e617e1",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

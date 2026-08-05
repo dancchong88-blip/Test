@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "ATS Mechanical Heating & AC",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Cypress, TX",
+    "phone": "(832) 377-4903",
+    "phone_norm": "8323774903",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ats-mechanical.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 85.6,
+      "outreach_priority": 93
+    }
+  },
+  "evidence": {
+    "need": "Content-heavy dated design",
+    "activity": "Cypress page dated 2025-09-03; homepage 2026-02-16; recent Google reviews shown",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "NOT FOUND (TDLR not searched)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://ats-mechanical.com/cypress-tx/",
+    "notes": "32 years experience; 500+ Google reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 385,
+    "source_rank": 381,
+    "list": "contractor-leads"
+  },
+  "slug": "ats-mechanical-heating-ac-cypress-tx",
+  "id": "2948385d7fec",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

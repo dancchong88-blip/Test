@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Pro Roofers LLC",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Blue Springs, MO",
+    "phone": "(816) 499-2676",
+    "phone_norm": "8164992676",
+    "owner": null
+  },
+  "digital": {
+    "domain": "proroofersllc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Thin web presence; no online booking",
+    "activity": "5.0-rated in EcoWatch KC local services guide",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; LLC",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published; \"completely licensed and insured\" per Zillow profile",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.ecowatch.com/gutters/best-services/ks/kansas-city",
+    "notes": "Local residential roofing crews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 351,
+    "source_rank": 347,
+    "list": "contractor-leads"
+  },
+  "slug": "pro-roofers-llc-blue-springs-mo",
+  "id": "0c6eed83b468",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

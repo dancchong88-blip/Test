@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Belco Electric",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Stone Mountain",
+    "phone": "(770) 455-4556",
+    "phone_norm": "7704554556",
+    "owner": null
+  },
+  "digital": {
+    "domain": "belcoinc.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 80,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 65,
+      "overall": 71.5,
+      "outreach_priority": 78
+    }
+  },
+  "evidence": {
+    "need": "Site shows broken/visible page-builder shortcodes; family owned since 1972",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1972",
+    "years": 54,
+    "employees": 8,
+    "source_url": "https://belcoinc.com",
+    "notes": "Official site + Smoke Signal community ads + Yelp"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1112,
+    "source_rank": 1108,
+    "list": "curated-trades"
+  },
+  "slug": "belco-electric-stone-mountain",
+  "id": "930d6a2c2783",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

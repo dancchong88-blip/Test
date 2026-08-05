@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sebastian Co. Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Park Ridge",
+    "phone": "(847) 823-3117",
+    "phone_norm": "8478233117",
+    "owner": "Donald Sebastian"
+  },
+  "digital": {
+    "domain": "sebastianco.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 74,
+      "overall": 84.6,
+      "outreach_priority": 77.1
+    }
+  },
+  "evidence": {
+    "need": "Dated Squarespace site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1930",
+    "years": 95,
+    "employees": 12,
+    "source_url": "https://sebastianco.com",
+    "notes": "Company site + realtor.com: family brokerage at 601 Devon since 1930"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 684,
+    "source_rank": 680,
+    "list": "curated-trades"
+  },
+  "slug": "sebastian-co-real-estate-park-ridge",
+  "id": "2c7b47f549a5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

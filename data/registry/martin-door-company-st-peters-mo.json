@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Martin Door Company",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Peters, MO",
+    "phone": "(636) 928-3875",
+    "phone_norm": "6369283875",
+    "owner": null
+  },
+  "digital": {
+    "domain": "martindoor.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "No online scheduling; dealer/phone contact",
+    "activity": "Listed as active Clopay dealer serving St. Charles County; cited in May 2026 comparison",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED (municipal, MO) - # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.clopaydoor.com/dealers/garage-doors-saint-peters-mo-martin",
+    "notes": "Long-established local provider with showroom depth"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 222,
+    "source_rank": 218,
+    "list": "contractor-leads"
+  },
+  "slug": "martin-door-company-st-peters-mo",
+  "id": "14c6fdaa9701",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

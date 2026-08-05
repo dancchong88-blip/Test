@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Arizona Solar Concepts",
+    "trade_label": "Solar",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix, AZ",
+    "phone": "(480) 446-3600",
+    "phone_norm": "4804463600",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 60,
+      "need": 98,
+      "receptivity": 88,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 79.6,
+      "outreach_priority": 68.9
+    }
+  },
+  "evidence": {
+    "need": "Profile-only presence; no site linked on EnergySage",
+    "activity": "EnergySage 2026 supplier profile live",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "PROBLEM (suspended/revoked/expired)",
+    "license_number": "REVOKED ROC 249334 CR-11 Electrical (AZ)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.energysage.com/supplier/24902/arizona-solar-concepts/",
+    "notes": "5,000+ installations; hundreds of Google reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 465,
+    "source_rank": 461,
+    "list": "contractor-leads"
+  },
+  "slug": "arizona-solar-concepts-phoenix-az",
+  "id": "156d594ccee2",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

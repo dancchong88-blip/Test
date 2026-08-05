@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Advanced Transmission Center",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Westminster",
+    "phone": "303-421-4140",
+    "phone_norm": "3034214140",
+    "owner": null
+  },
+  "digital": {
+    "domain": "advancedtransmission.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 85,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 41,
+      "overall": 72.1,
+      "outreach_priority": 77
+    }
+  },
+  "evidence": {
+    "need": "advancedtransmission.com: Westminster transmission specialist founded in the 1980s",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1986",
+    "years": 39,
+    "employees": 10,
+    "source_url": "https://advancedtransmission.com",
+    "notes": "Operating; independent; modest website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1131,
+    "source_rank": 1127,
+    "list": "curated-trades"
+  },
+  "slug": "advanced-transmission-center-westminster",
+  "id": "9c996682c350",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

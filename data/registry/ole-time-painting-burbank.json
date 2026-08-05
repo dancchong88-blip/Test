@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ole Time Painting",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Burbank",
+    "phone": "(818) 331-4224",
+    "phone_norm": "8183314224",
+    "owner": "Lenny Castillo"
+  },
+  "digital": {
+    "domain": "oletimepainting.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 58,
+      "overall": 82.1,
+      "outreach_priority": 81.7
+    }
+  },
+  "evidence": {
+    "need": "Basic site; owner direct email/phone",
+    "activity": null,
+    "cash_flow": "Likely — recent activity evidence in notes",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2009 (15+ yrs)",
+    "years": 17,
+    "employees": 8,
+    "source_url": "https://oletimepainting.com",
+    "notes": "Burbank Chamber directory listing (over 15 years; license 906898) + Angi reviews"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 611,
+    "source_rank": 607,
+    "list": "curated-trades"
+  },
+  "slug": "ole-time-painting-burbank",
+  "id": "01012dfd84ed",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

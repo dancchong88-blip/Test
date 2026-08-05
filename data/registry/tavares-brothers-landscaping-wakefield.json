@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Tavares Brothers Landscaping",
+    "trade_label": "Landscaping/Lawn/Tree",
+    "template_family": "landscaping-tree",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Wakefield",
+    "phone": "978-562-1048",
+    "phone_norm": "9785621048",
+    "owner": "Tavares brothers"
+  },
+  "digital": {
+    "domain": "tavareslandscape.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 84,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 60,
+      "overall": 84.5,
+      "outreach_priority": 82.6
+    }
+  },
+  "evidence": {
+    "need": "Basic template site; simple service pages",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1994",
+    "years": 32,
+    "employees": 6,
+    "source_url": "https://tavareslandscape.com",
+    "notes": "Official site checked (tavareslandscape.com) - family-owned since 1994, serves Wakefield"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 394,
+    "source_rank": 390,
+    "list": "curated-trades"
+  },
+  "slug": "tavares-brothers-landscaping-wakefield",
+  "id": "8dfa967f1912",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Ancenta Cleaning Services",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "St. Louis",
+    "phone": "314-735-0071",
+    "phone_norm": "3147350071",
+    "owner": null
+  },
+  "digital": {
+    "domain": "ancenta.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 81,
+      "need": 52,
+      "receptivity": 76,
+      "contactability": 80,
+      "capacity": 36,
+      "overall": 70.4,
+      "outreach_priority": 75.1
+    }
+  },
+  "evidence": {
+    "need": "ancenta.com (family-owned, St. Louis local)",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2012",
+    "years": 14,
+    "employees": 10,
+    "source_url": "https://ancenta.com",
+    "notes": "Own site + expertise.com listing checked; operating"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1133,
+    "source_rank": 1129,
+    "list": "curated-trades"
+  },
+  "slug": "ancenta-cleaning-services-st-louis",
+  "id": "f7f911bd2a1a",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Integrity Automotive",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Los Angeles",
+    "city_state": "Whittier",
+    "phone": "(562) 690-3600",
+    "phone_norm": "5626903600",
+    "owner": "Joe & Susanna Alio"
+  },
+  "digital": {
+    "domain": "integrityautomotiverepair.com (template site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 35,
+      "overall": 86.4,
+      "outreach_priority": 82
+    }
+  },
+  "evidence": {
+    "need": "Template site; family-owned; Joe 2nd-generation master mechanic 40+ yrs",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2008",
+    "years": 17,
+    "employees": 6,
+    "source_url": "https://integrityautomotiverepair.com",
+    "notes": "integrityautomotiverepair.com/about-us (owners named) + Whittier service page"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 403,
+    "source_rank": 399,
+    "list": "curated-trades"
+  },
+  "slug": "integrity-automotive-whittier",
+  "id": "a6ec7f64173f",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Master Mechanical",
+    "trade_label": "General/Other contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Gilbert",
+    "phone": "(480) n/a",
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "mastermechanicalaz.net (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 65,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 61,
+      "overall": 62.4,
+      "outreach_priority": 74.8
+    }
+  },
+  "evidence": {
+    "need": "Basic template site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1997",
+    "years": 29,
+    "employees": 10,
+    "source_url": "https://mastermechanicalaz.net",
+    "notes": "Own site mastermechanicalaz.net (family owned, open since 1997); downtobid Gilbert"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 916,
+    "source_rank": 912,
+    "list": "curated-trades"
+  },
+  "slug": "master-mechanical-gilbert",
+  "id": "f15efdf0a7db",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "New Look Garage Doors",
+    "trade_label": "Garage Door",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Baltimore, MD",
+    "phone": "(410) 671-1516",
+    "phone_norm": "4106711516",
+    "owner": null
+  },
+  "digital": {
+    "domain": "newlookgaragedoors.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 2,
+    "wave_label": "Wave 2 — Standard",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 84.2,
+      "outreach_priority": 82.5
+    }
+  },
+  "evidence": {
+    "need": "Basic site; call-to-schedule",
+    "activity": "Site live with current review wall (opened 2025); 4.8/43 Google",
+    "cash_flow": "75",
+    "verification": "New Look Garage Doors LLC (Angi/HomeAdvisor name)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "NOT VERIFIED (MD MHIC # not published)",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.newlookgaragedoors.com/",
+    "notes": "5+ years; 24-hr emergency; same-day service"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 462,
+    "source_rank": 458,
+    "list": "contractor-leads"
+  },
+  "slug": "new-look-garage-doors-baltimore-md",
+  "id": "e4b7e4c46fde",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

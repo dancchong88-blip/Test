@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Gillett Properties LTD",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Houston",
+    "city_state": "Missouri City, TX",
+    "phone": "(281) 499-4036",
+    "phone_norm": "2814994036",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "website rebuild; local SEO; GEO/AI-search optimization; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": null,
+    "arr_usd": null,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 52,
+      "need": 88,
+      "receptivity": 80,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 66,
+      "outreach_priority": 80.6
+    }
+  },
+  "evidence": {
+    "need": "YP Missouri City real-estate-agents listing: 2440 Texas Pkwy Ste 120, 21 years in business; website field blank — no owned domain present in directory data; independent brokerage with no IDX/listings presence online",
+    "activity": "ACTIVE: own site live; commercial property mgmt (weak)",
+    "cash_flow": "Strong — current trading activity confirmed 28 Jul 2026",
+    "verification": "Directory-verified (no real site)",
+    "license_status": null,
+    "license_number": null,
+    "established": "21 yrs (per directory)",
+    "years": null,
+    "employees": null,
+    "source_url": null,
+    "notes": null
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 231,
+    "source_rank": 227,
+    "list": "curated-trades"
+  },
+  "slug": "gillett-properties-ltd-missouri-city-tx",
+  "id": "fb105636f359",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

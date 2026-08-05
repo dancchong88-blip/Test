@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Executive Standard Sanitation",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Raytown",
+    "phone": "816-731-8616",
+    "phone_norm": "8167318616",
+    "owner": "C. Bowers"
+  },
+  "digital": {
+    "domain": "executivestandardsanitation.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 38,
+      "overall": 84.2,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Basic one-page GoDaddy-style site; gmail-era contact cbowers@execs.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 25,
+    "employees": 10,
+    "source_url": "https://executivestandardsanitation.com",
+    "notes": "Own site (Raytown HQ); Yelp window-washing listing"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 659,
+    "source_rank": 655,
+    "list": "curated-trades"
+  },
+  "slug": "executive-standard-sanitation-raytown",
+  "id": "9ff313eb9b78",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

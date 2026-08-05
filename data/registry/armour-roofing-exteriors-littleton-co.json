@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Armour Roofing & Exteriors",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Littleton, CO",
+    "phone": "(303) 798-7663",
+    "phone_norm": "3037987663",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 95,
+      "receptivity": 77,
+      "contactability": 88,
+      "capacity": 45,
+      "overall": 78.6,
+      "outreach_priority": 68.5
+    }
+  },
+  "evidence": {
+    "need": "No website cited in roundup",
+    "activity": "Listed in 2026 Denver best-roofers roundup (4.9 stars, 117 reviews)",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSE CLAIM - BBB Accredited since 2/9/2011; CO license # not located",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://elite-roofs.com/best-roofing-companies-in-denver/",
+    "notes": "117 Google reviews, fast response reputation"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 470,
+    "source_rank": 466,
+    "list": "contractor-leads"
+  },
+  "slug": "armour-roofing-exteriors-littleton-co",
+  "id": "961ab32959b9",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Antonoff & Co. Brokerage",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": "303-623-0200",
+    "phone_norm": "3036230200",
+    "owner": "Doug Antonoff (CEO)"
+  },
+  "digital": {
+    "domain": "antonoff.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 93,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 67,
+      "overall": 85.7,
+      "outreach_priority": 77.5
+    }
+  },
+  "evidence": {
+    "need": "Simple brochure site; family commercial brokerage since 1962",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1962",
+    "years": 64,
+    "employees": 7,
+    "source_url": "https://antonoff.com",
+    "notes": "Own site; Denver Post Gary Antonoff obituary 2018; LoopNet profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 673,
+    "source_rank": 669,
+    "list": "curated-trades"
+  },
+  "slug": "antonoff-co-brokerage-denver",
+  "id": "3ce2c9f6cd2b",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

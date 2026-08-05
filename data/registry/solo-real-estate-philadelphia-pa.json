@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Solo Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Philadelphia PA",
+    "phone": "(215) 564-7656",
+    "phone_norm": "2155647656",
+    "owner": "Solo family"
+  },
+  "digital": {
+    "domain": "solorealty.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 95,
+      "contactability": 100,
+      "capacity": 71,
+      "overall": 86.4,
+      "outreach_priority": 77.7
+    }
+  },
+  "evidence": {
+    "need": "Dated site; independent Rittenhouse brokerage since 1951",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1951",
+    "years": 74,
+    "employees": 12,
+    "source_url": "https://solorealty.com",
+    "notes": "Official site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 442,
+    "source_rank": 438,
+    "list": "curated-trades"
+  },
+  "slug": "solo-real-estate-philadelphia-pa",
+  "id": "52335eeb5c49",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

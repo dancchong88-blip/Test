@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Weber Flooring / Joe's Carpet",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Olathe",
+    "phone": "913-764-5600",
+    "phone_norm": "9137645600",
+    "owner": null
+  },
+  "digital": {
+    "domain": "weberflooring.com (dated site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 66,
+      "overall": 77.6,
+      "outreach_priority": 80.2
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family-owned/operated 4+ decades",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1980",
+    "years": 46,
+    "employees": 15,
+    "source_url": "https://weberflooring.com",
+    "notes": "Expertise.com Olathe flooring profile (618 N Central St area; family-owned 40+ years)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 737,
+    "source_rank": 733,
+    "list": "curated-trades"
+  },
+  "slug": "weber-flooring-joe-s-carpet-olathe",
+  "id": "1e4630871088",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

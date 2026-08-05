@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sooper Lube",
+    "trade_label": "Auto repair",
+    "template_family": "auto-services",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Joliet",
+    "phone": "815-723-4998",
+    "phone_norm": "8157234998",
+    "owner": "— (family owned)"
+  },
+  "digital": {
+    "domain": "sooperlube.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 87,
+    "scores": {
+      "authenticity": 93,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 41,
+      "overall": 81,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "Old-school static .php site; family owned since 1982",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1982",
+    "years": 44,
+    "employees": 6,
+    "source_url": "https://sooperlube.com",
+    "notes": "sooperlube.com homepage; Carfax/YellowPages listings"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1009,
+    "source_rank": 1005,
+    "list": "curated-trades"
+  },
+  "slug": "sooper-lube-joliet",
+  "id": "32be90816f1d",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

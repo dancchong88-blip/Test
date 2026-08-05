@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Pest Services Company",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Washington DC",
+    "phone": "(301) 779-5800",
+    "phone_norm": "3017795800",
+    "owner": "Lance Williams"
+  },
+  "digital": {
+    "domain": "pestservicescompany.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 91,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 80.1,
+      "outreach_priority": 81
+    }
+  },
+  "evidence": {
+    "need": "pestservicescompany.com/about: family owned 30+ yrs, DC/MD/VA",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 8,
+    "source_url": "https://pestservicescompany.com",
+    "notes": "Official about page checked"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1000,
+    "source_rank": 996,
+    "list": "curated-trades"
+  },
+  "slug": "pest-services-company-washington-dc",
+  "id": "1ea28925a1bb",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

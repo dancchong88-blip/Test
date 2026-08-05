@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Beckner Painting & Contracting",
+    "trade_label": "Painting/Drywall",
+    "template_family": "painting-finishes",
+    "trade_mapped": true,
+    "metro": "St. Louis",
+    "city_state": "Maplewood",
+    "phone": "314-646-7000",
+    "phone_norm": "3146467000",
+    "owner": "H. Edward Wulkopf (president)"
+  },
+  "digital": {
+    "domain": "becknerstl.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 69,
+      "overall": 84.4,
+      "outreach_priority": 82.5
+    }
+  },
+  "evidence": {
+    "need": "WP Twenty Thirteen theme - dated",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~1960",
+    "years": 66,
+    "employees": 10,
+    "source_url": "https://becknerstl.com",
+    "notes": "Company site (checked); Expertise.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 557,
+    "source_rank": 553,
+    "list": "curated-trades"
+  },
+  "slug": "beckner-painting-contracting-maplewood",
+  "id": "f3a5cebc6e13",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

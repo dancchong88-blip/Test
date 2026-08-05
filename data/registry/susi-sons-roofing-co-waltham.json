@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Susi & Sons Roofing Co.",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Waltham",
+    "phone": "781-894-1100",
+    "phone_norm": "7818941100",
+    "owner": "Susi family"
+  },
+  "digital": {
+    "domain": "susiroofing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 88,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 63,
+      "overall": 83.7,
+      "outreach_priority": 82.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site; family roofers serving Waltham since early 1980s",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1982",
+    "years": 44,
+    "employees": 8,
+    "source_url": "https://susiroofing.com",
+    "notes": "susiroofing.com + BBB (checked)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 597,
+    "source_rank": 593,
+    "list": "curated-trades"
+  },
+  "slug": "susi-sons-roofing-co-waltham",
+  "id": "c6ea617d3965",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

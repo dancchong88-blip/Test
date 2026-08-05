@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Miranda's Roofing Company",
+    "trade_label": "Roofing",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "San Rafael, CA",
+    "phone": "(415) 342-2350",
+    "phone_norm": "4153422350",
+    "owner": null
+  },
+  "digital": {
+    "domain": null,
+    "platform_only": true,
+    "website_status": "No website / platform-only",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 93,
+      "need": 98,
+      "receptivity": 83,
+      "contactability": 88,
+      "capacity": 65,
+      "overall": 90.2,
+      "outreach_priority": 94.6
+    }
+  },
+  "evidence": {
+    "need": "No website listed; directory-only presence",
+    "activity": "Directory listing with posted hours (8AM-8PM) current",
+    "cash_flow": "100",
+    "verification": "CA SOS: NOT FOUND",
+    "license_status": "NOT FOUND in registries",
+    "license_number": "CSLB NOT FOUND (name search incl. \"Miranda's Roofing\")",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.localprobook.com/nearme/roofers/san-rafael.ca.html",
+    "notes": "Established San Rafael roofer"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 90,
+    "source_rank": 86,
+    "list": "contractor-leads"
+  },
+  "slug": "miranda-s-roofing-company-san-rafael-ca",
+  "id": "6c3a7069a5cd",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

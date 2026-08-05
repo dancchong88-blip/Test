@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "ABC Fence Company",
+    "trade_label": "Fencing",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Chicago",
+    "city_state": "Elgin",
+    "phone": "(847) 372-8007",
+    "phone_norm": "8473728007",
+    "owner": null
+  },
+  "digital": {
+    "domain": "abcfenceinc.com (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 81,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 60,
+      "overall": 77.4,
+      "outreach_priority": 80.1
+    }
+  },
+  "evidence": {
+    "need": "abcfenceinc.com; buildzoom.com",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "~2000",
+    "years": 26,
+    "employees": 8,
+    "source_url": "https://abcfenceinc.com",
+    "notes": "Family-owned 20+ yrs; BuildZoom licensed contractor"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 757,
+    "source_rank": 753,
+    "list": "curated-trades"
+  },
+  "slug": "abc-fence-company-elgin",
+  "id": "a5ea4803532e",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

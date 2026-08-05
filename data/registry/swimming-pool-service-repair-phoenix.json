@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Swimming Pool Service & Repair",
+    "trade_label": "Pool services",
+    "template_family": "specialty-install",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Phoenix",
+    "phone": "(602) 267-7203",
+    "phone_norm": "6022677203",
+    "owner": "3rd-generation family owners"
+  },
+  "digital": {
+    "domain": "poolfix.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 89,
+      "need": 72,
+      "receptivity": 82,
+      "contactability": 100,
+      "capacity": 72,
+      "overall": 84.5,
+      "outreach_priority": 82.6
+    }
+  },
+  "evidence": {
+    "need": "Dated/plain site for a 69-yr firm",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1957",
+    "years": 69,
+    "employees": 20,
+    "source_url": "https://poolfix.com",
+    "notes": "Own site poolfix.com (since 1957, 3 generations, ROC 048408/070761/173638); BuildZoom; BBB A+"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 556,
+    "source_rank": 552,
+    "list": "curated-trades"
+  },
+  "slug": "swimming-pool-service-repair-phoenix",
+  "id": "f05252d5bd8c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

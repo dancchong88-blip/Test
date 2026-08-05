@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Hoffman Heating and Cooling",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Kansas City",
+    "city_state": "Lee's Summit, MO",
+    "phone": "(816) 681-5457",
+    "phone_norm": "8166815457",
+    "owner": null
+  },
+  "digital": {
+    "domain": "hoffmanheatingandcoolingkc.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 83,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87,
+      "outreach_priority": 93.4
+    }
+  },
+  "evidence": {
+    "need": "Simple site with form; no online scheduling engine",
+    "activity": "Google reviews 1-3 months old on homepage (site updated Mar 2026); BBB accredited since 10/2023",
+    "cash_flow": "100",
+    "verification": "NOT VERIFIED via MO SOS; 8-10 yrs operating",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED - master mechanical certified (per site); # not published",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://hoffmanheatingandcoolingkc.com/",
+    "notes": "Small crew, BBB-accredited, 24-hr service"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 334,
+    "source_rank": 330,
+    "list": "contractor-leads"
+  },
+  "slug": "hoffman-heating-and-cooling-lee-s-summit-mo",
+  "id": "034320191b27",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Windows Plus Inc.",
+    "trade_label": "Cleaning/Housekeeping",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "McDonough",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "windowsplusofmcdonough.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 69,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 42,
+      "overall": 62.9,
+      "outreach_priority": 72.5
+    }
+  },
+  "evidence": {
+    "need": "Basic site; 'family owned, locally owned since 1981, 100+ five-star reviews'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1981",
+    "years": 45,
+    "employees": 8,
+    "source_url": "https://windowsplusofmcdonough.com",
+    "notes": "windowsplusofmcdonough.com; Birdeye reviews; russellwalkerlaw.com"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 939,
+    "source_rank": 935,
+    "list": "curated-trades"
+  },
+  "slug": "windows-plus-inc-mcdonough",
+  "id": "6016b5760667",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

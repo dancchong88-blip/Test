@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "City Service Exterminator",
+    "trade_label": "Pest control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Boston (Hyde Park)",
+    "phone": "(617) 361-3118",
+    "phone_norm": "6173613118",
+    "owner": "Family-operated"
+  },
+  "digital": {
+    "domain": "cityservext.com (recovered own site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 51,
+      "need": 88,
+      "receptivity": 77,
+      "contactability": 32,
+      "capacity": 50,
+      "overall": 61.6,
+      "outreach_priority": 84.6
+    }
+  },
+  "evidence": {
+    "need": "Minimal web presence; directory listings only",
+    "activity": null,
+    "cash_flow": "Strong — independently confirmed operating",
+    "verification": "Re-verified & corrected 28 Jul 2026 ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1920",
+    "years": 106,
+    "employees": 6,
+    "source_url": "https://expertise.com",
+    "notes": "Expertise.com listing checked - family-operated since 1920, 7 A St Hyde Park Boston"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 244,
+    "source_rank": 240,
+    "list": "curated-trades"
+  },
+  "slug": "city-service-exterminator-boston-hyde-park",
+  "id": "c46686449914",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

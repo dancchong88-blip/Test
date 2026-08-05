@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Handydan Handyman Services, LLC",
+    "trade_label": "Handyman/General contractor",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Scottsdale",
+    "phone": "(480) 778-1588",
+    "phone_norm": "4807781588",
+    "owner": "Dan Carlenzoli (owner)"
+  },
+  "digital": {
+    "domain": "none found (cox.net email)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "new",
+    "recommended_solutions": "First website build; local SEO; Google Business Profile; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 66,
+      "need": 88,
+      "receptivity": 82,
+      "contactability": 70,
+      "capacity": 34,
+      "overall": 73.5,
+      "outreach_priority": 78.7
+    }
+  },
+  "evidence": {
+    "need": "No official site surfaced",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2011",
+    "years": 15,
+    "employees": 2,
+    "source_url": null,
+    "notes": "AllBiz profile (founded 2011, 1-4 employees, owner Dan Carlenzoli, 5802 N 81st St Scottsdale)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 207,
+    "source_rank": 203,
+    "list": "curated-trades"
+  },
+  "slug": "handydan-handyman-services-llc-scottsdale",
+  "id": "0edc62a732f9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

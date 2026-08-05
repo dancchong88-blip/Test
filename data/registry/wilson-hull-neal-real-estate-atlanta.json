@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Wilson, Hull & Neal Real Estate",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Atlanta",
+    "city_state": "Atlanta",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Watt Neal (partner)"
+  },
+  "digital": {
+    "domain": "whnre.com (basic wp)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 72,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 50,
+      "capacity": 68,
+      "overall": 69,
+      "outreach_priority": 71.6
+    }
+  },
+  "evidence": {
+    "need": "Basic WP site; 'founded in 1972 by three former Adams Cates professionals'",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1972",
+    "years": 54,
+    "employees": 15,
+    "source_url": "https://whnre.com",
+    "notes": "whnre.com/company; RocketReach"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 882,
+    "source_rank": 878,
+    "list": "curated-trades"
+  },
+  "slug": "wilson-hull-neal-real-estate-atlanta",
+  "id": "2ebbb3dc663c",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

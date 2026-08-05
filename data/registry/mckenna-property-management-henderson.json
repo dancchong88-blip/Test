@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "McKenna Property Management",
+    "trade_label": "Realtor/Real estate",
+    "template_family": "real-estate",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Henderson",
+    "phone": "(702) 434-4663",
+    "phone_norm": "7024344663",
+    "owner": "Jenni McKenna"
+  },
+  "digital": {
+    "domain": "mckennapropertymanagement.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; lead-gen funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 70,
+    "scores": {
+      "authenticity": 88,
+      "need": 52,
+      "receptivity": 78,
+      "contactability": 100,
+      "capacity": 59,
+      "overall": 77.8,
+      "outreach_priority": 74.7
+    }
+  },
+  "evidence": {
+    "need": "Owner/broker Jenni McKenna; \"property management you can trust since 2005\"; 800+ Google reviews",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2005",
+    "years": 20,
+    "employees": 10,
+    "source_url": "https://mckennapropertymanagement.com",
+    "notes": "Verified via web search (mckennapropertymanagement.com)"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 1098,
+    "source_rank": 1094,
+    "list": "curated-trades"
+  },
+  "slug": "mckenna-property-management-henderson",
+  "id": "145b9f59d077",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "John's Mobile Wash",
+    "trade_label": "Power washing/Exterior cleaning",
+    "template_family": "cleaning",
+    "trade_mapped": true,
+    "metro": "Denver",
+    "city_state": "Denver",
+    "phone": null,
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "johnsmobilewash.us (dated)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search"
+  },
+  "commercial": {
+    "package_usd": 5000,
+    "deposit_usd": 2750,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 82,
+    "scores": {
+      "authenticity": 69,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 42,
+      "overall": 62.9,
+      "outreach_priority": 72.5
+    }
+  },
+  "evidence": {
+    "need": "John, johnsmobilewash.us: 'over 40 years' pressure washing the Denver Front Range; family owned; dated site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "c.1983",
+    "years": 42,
+    "employees": 10,
+    "source_url": "https://johnsmobilewash.us",
+    "notes": "Operating; family-owned; dated website"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 938,
+    "source_rank": 934,
+    "list": "curated-trades"
+  },
+  "slug": "john-s-mobile-wash-denver",
+  "id": "9971983526d5",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

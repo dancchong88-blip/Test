@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Comfort World Air Conditioning & Heating",
+    "trade_label": "HVAC",
+    "template_family": "hvac",
+    "trade_mapped": true,
+    "metro": "Phoenix",
+    "city_state": "Scottsdale",
+    "phone": "(480) n/a",
+    "phone_norm": null,
+    "owner": null
+  },
+  "digital": {
+    "domain": "gotcomfortaz.com (basic)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "C",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 65,
+      "need": 72,
+      "receptivity": 75,
+      "contactability": 30,
+      "capacity": 62,
+      "overall": 62.5,
+      "outreach_priority": 74.9
+    }
+  },
+  "evidence": {
+    "need": "Basic site",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "1986",
+    "years": 40,
+    "employees": 6,
+    "source_url": "https://gotcomfortaz.com",
+    "notes": "Own site gotcomfortaz.com (family owned & operated since 1986); airconditioningprofessionals.com profile"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 911,
+    "source_rank": 907,
+    "list": "curated-trades"
+  },
+  "slug": "comfort-world-air-conditioning-heating-scottsdale",
+  "id": "8160223a0fd8",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

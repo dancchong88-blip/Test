@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "LV Home Service",
+    "trade_label": "Remodeling/GC",
+    "template_family": "build-remodel",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Las Vegas, NV",
+    "phone": "(702) 972-1888",
+    "phone_norm": "7029721888",
+    "owner": null
+  },
+  "digital": {
+    "domain": "lvhomeservice.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 500,
+    "arr_usd": 6000,
+    "year1_usd": 13500,
+    "ltv3_usd": 25500,
+    "wave": 1,
+    "wave_label": "Wave 1 — Priority",
+    "tier": "A",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 97,
+      "need": 75,
+      "receptivity": 88,
+      "contactability": 95,
+      "capacity": 65,
+      "overall": 87.9,
+      "outreach_priority": 93.8
+    }
+  },
+  "evidence": {
+    "need": "Dated site (c)2024; no online booking",
+    "activity": "Site live with 2026 crawl; footer (c)2024; large recent testimonial feed",
+    "cash_flow": "100",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "POSSIBLE MATCH - VALLEY HOME SERVICES LLC #0087451/#0088365/#0088928 all Active (NV); name differs, not confirmed",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://lvhomeservice.com/",
+    "notes": "Dozens of onsite customer testimonials; 10+ yrs"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 238,
+    "source_rank": 234,
+    "list": "contractor-leads"
+  },
+  "slug": "lv-home-service-las-vegas-nv",
+  "id": "a3c34a92c0a9",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

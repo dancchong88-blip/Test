@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "In A Flash Heating and Plumbing",
+    "trade_label": "Plumbing",
+    "template_family": "plumbing",
+    "trade_mapped": true,
+    "metro": "Boston",
+    "city_state": "Medford",
+    "phone": null,
+    "phone_norm": null,
+    "owner": "Family-owned"
+  },
+  "digital": {
+    "domain": "flash-plumbing.com",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 72,
+      "need": 82,
+      "receptivity": 90,
+      "contactability": 50,
+      "capacity": 58,
+      "overall": 73.3,
+      "outreach_priority": 78.7
+    }
+  },
+  "evidence": {
+    "need": "Basic template site with stock FAQ blocks; no booking",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": null,
+    "years": 20,
+    "employees": 5,
+    "source_url": "https://flash-plumbing.com",
+    "notes": "Official site checked (flash-plumbing.com) - family owned, Medford MA"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 284,
+    "source_rank": 280,
+    "list": "curated-trades"
+  },
+  "slug": "in-a-flash-heating-and-plumbing-medford",
+  "id": "8712100b2766",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

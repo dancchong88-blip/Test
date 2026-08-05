@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "name": "Sesco Electrical",
+    "trade_label": "Electrical",
+    "template_family": "electrical",
+    "trade_mapped": true,
+    "metro": "San Francisco",
+    "city_state": "Berkeley",
+    "phone": "510-883-0988",
+    "phone_norm": "5108830988",
+    "owner": null
+  },
+  "digital": {
+    "domain": "sescoelectrical.com (basic site)",
+    "platform_only": false,
+    "website_status": null,
+    "build_type": "rebuild",
+    "recommended_solutions": "Website rebuild; local SEO; GEO/AI-search; review capture; quote-request funnel"
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": 4125,
+    "mrr_usd": 450,
+    "arr_usd": 5400,
+    "wave": 2,
+    "wave_label": "Wave 2 — likely active",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 80,
+      "need": 72,
+      "receptivity": 80,
+      "contactability": 80,
+      "capacity": 59,
+      "overall": 77,
+      "outreach_priority": 80
+    }
+  },
+  "evidence": {
+    "need": "Berkeley Parents Network recommendation: 'locally owned company here in Berkeley', long track record on BPN",
+    "activity": null,
+    "cash_flow": "Likely — live site + operating profile",
+    "verification": "New — web-verified ✓",
+    "license_status": null,
+    "license_number": null,
+    "established": "2000",
+    "years": 26,
+    "employees": 6,
+    "source_url": "https://sescoelectrical.com",
+    "notes": "Operating per BPN member recommendations; small local shop, basic site"
+  },
+  "provenance": {
+    "source_file": "5aede89e-SMB_Curated_Trades_List_v3_WaveSorted_2.xlsx",
+    "source_sheet": "Core by Wave (1,130)",
+    "source_row": 771,
+    "source_rank": 767,
+    "list": "curated-trades"
+  },
+  "slug": "sesco-electrical-berkeley",
+  "id": "4e02533f6c87",
+  "pipeline": {
+    "status": "queued",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

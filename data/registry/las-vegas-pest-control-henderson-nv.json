@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Las Vegas Pest Control",
+    "trade_label": "Pest Control",
+    "template_family": "pest-control",
+    "trade_mapped": true,
+    "metro": "Las Vegas",
+    "city_state": "Henderson, NV",
+    "phone": "(702) 472-8706",
+    "phone_norm": "7024728706",
+    "owner": null
+  },
+  "digital": {
+    "domain": "369bugs.com",
+    "platform_only": false,
+    "website_status": "Live site",
+    "build_type": "rebuild",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 72,
+      "receptivity": 77,
+      "contactability": 95,
+      "capacity": 45,
+      "overall": 74.1,
+      "outreach_priority": 66.9
+    }
+  },
+  "evidence": {
+    "need": "Basic site; review-widget driven, no booking",
+    "activity": "Onsite Google reviews feed updated 2025-02-12",
+    "cash_flow": "45",
+    "verification": "Not checked",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "N/A - pest control licensed by NV Dept of Agriculture, not NSCB",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://www.369bugs.com/",
+    "notes": "Multi-year repeat customers per onsite reviews"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 482,
+    "source_rank": 478,
+    "list": "contractor-leads"
+  },
+  "slug": "las-vegas-pest-control-henderson-nv",
+  "id": "4b181a75a4ca",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}

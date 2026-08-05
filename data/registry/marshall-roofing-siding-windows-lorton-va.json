@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Marshall Roofing, Siding & Windows",
+    "trade_label": "Roofing/Siding/Windows",
+    "template_family": "roofing-exteriors",
+    "trade_mapped": true,
+    "metro": "DC–Philly–Baltimore",
+    "city_state": "Lorton, VA",
+    "phone": "(703) 550-0055",
+    "phone_norm": "7035500055",
+    "owner": null
+  },
+  "digital": {
+    "domain": "marshallroofing.com",
+    "platform_only": false,
+    "website_status": "Dead or broken site",
+    "build_type": "new",
+    "recommended_solutions": null
+  },
+  "commercial": {
+    "package_usd": 7500,
+    "deposit_usd": null,
+    "mrr_usd": 350,
+    "arr_usd": 4200,
+    "year1_usd": 11700,
+    "ltv3_usd": 20100,
+    "wave": 3,
+    "wave_label": "Wave 3 — Verify first",
+    "tier": "B",
+    "ai_receptionist_fit": 92,
+    "scores": {
+      "authenticity": 68,
+      "need": 93,
+      "receptivity": 77,
+      "contactability": 88,
+      "capacity": 45,
+      "overall": 78.1,
+      "outreach_priority": 68.3
+    }
+  },
+  "evidence": {
+    "need": "Dated site; estimates by phone/form",
+    "activity": "Alexandria page current (Feb 2025) with client reviews",
+    "cash_flow": "45",
+    "verification": "Marshall Roofing Incorporated (BBB name)",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "license_number": "LICENSED — VA contractor license (per dhremodeling 2026 ranking; # not published); BBB Accredited",
+    "established": null,
+    "years": null,
+    "employees": null,
+    "source_url": "https://marshallroofing.com/alexandria-va-contractor/",
+    "notes": "40+ years; repeat customers; no referral-fee model"
+  },
+  "provenance": {
+    "source_file": "c8845203-SMB_HighMargin_Contractor_Leads_v3.xlsx",
+    "source_sheet": "Contractors — Audited by Wave",
+    "source_row": 473,
+    "source_rank": 469,
+    "list": "contractor-leads"
+  },
+  "slug": "marshall-roofing-siding-windows-lorton-va",
+  "id": "01499e25476f",
+  "pipeline": {
+    "status": "hold",
+    "preview_url": null,
+    "production_url": null,
+    "theme": null,
+    "updated_at": "2026-08-05"
+  }
+}
