@@ -59,10 +59,10 @@
   "slug": "ah-properties-phoenix-az",
   "id": "9849e09a0366",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

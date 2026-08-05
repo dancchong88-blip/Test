@@ -61,10 +61,10 @@
   "slug": "galati-sons-tuckpointing-st-louis-mo",
   "id": "7dc1fe29fc45",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

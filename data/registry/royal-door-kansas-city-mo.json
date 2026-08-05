@@ -61,10 +61,10 @@
   "slug": "royal-door-kansas-city-mo",
   "id": "def735205419",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

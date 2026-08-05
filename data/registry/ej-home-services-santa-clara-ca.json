@@ -61,10 +61,10 @@
   "slug": "ej-home-services-santa-clara-ca",
   "id": "e35a3918eec9",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

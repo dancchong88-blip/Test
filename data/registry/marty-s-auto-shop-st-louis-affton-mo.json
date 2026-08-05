@@ -59,10 +59,10 @@
   "slug": "marty-s-auto-shop-st-louis-affton-mo",
   "id": "bd370569c970",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

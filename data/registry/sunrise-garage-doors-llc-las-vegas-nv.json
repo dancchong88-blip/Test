@@ -61,10 +61,10 @@
   "slug": "sunrise-garage-doors-llc-las-vegas-nv",
   "id": "a2a6808c1531",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

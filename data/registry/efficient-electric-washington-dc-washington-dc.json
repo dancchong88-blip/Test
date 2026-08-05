@@ -59,10 +59,10 @@
   "slug": "efficient-electric-washington-dc-washington-dc",
   "id": "819951915965",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "voltage",
     "updated_at": "2026-08-05"
   }
 }

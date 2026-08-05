@@ -61,10 +61,10 @@
   "slug": "true-quality-construction-llc-federal-way-wa",
   "id": "b65277300e31",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "timber",
     "updated_at": "2026-08-05"
   }
 }

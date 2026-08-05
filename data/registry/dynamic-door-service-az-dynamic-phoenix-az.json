@@ -61,10 +61,10 @@
   "slug": "dynamic-door-service-az-dynamic-phoenix-az",
   "id": "fdaea3f46786",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

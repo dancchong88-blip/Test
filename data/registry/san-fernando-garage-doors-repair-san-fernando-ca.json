@@ -61,10 +61,10 @@
   "slug": "san-fernando-garage-doors-repair-san-fernando-ca",
   "id": "4e4a7f50fb74",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

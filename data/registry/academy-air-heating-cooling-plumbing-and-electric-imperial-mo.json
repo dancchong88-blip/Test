@@ -61,10 +61,10 @@
   "slug": "academy-air-heating-cooling-plumbing-and-electric-imperial-mo",
   "id": "a0efc52596ee",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

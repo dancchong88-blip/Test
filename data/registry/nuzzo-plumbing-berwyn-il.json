@@ -70,10 +70,10 @@
   "slug": "nuzzo-plumbing-berwyn-il",
   "id": "1b5cd1939a2b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

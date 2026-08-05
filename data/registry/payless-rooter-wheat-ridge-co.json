@@ -61,10 +61,10 @@
   "slug": "payless-rooter-wheat-ridge-co",
   "id": "ce0cb8a9d013",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

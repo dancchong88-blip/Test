@@ -59,10 +59,10 @@
   "slug": "twelve-oaks-realty-corp-channahon-joliet",
   "id": "3c97b8ee0db0",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "gerardo-devito-landscaping-staten-island-ny",
   "id": "d0dfc315821d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

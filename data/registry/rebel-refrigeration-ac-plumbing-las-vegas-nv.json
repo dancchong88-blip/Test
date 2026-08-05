@@ -61,10 +61,10 @@
   "slug": "rebel-refrigeration-ac-plumbing-las-vegas-nv",
   "id": "b880d43641bc",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "glacier",
     "updated_at": "2026-08-05"
   }
 }

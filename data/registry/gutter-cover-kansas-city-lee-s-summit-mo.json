@@ -70,10 +70,10 @@
   "slug": "gutter-cover-kansas-city-lee-s-summit-mo",
   "id": "f31e6a8feaf4",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

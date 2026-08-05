@@ -61,10 +61,10 @@
   "slug": "absolute-construction-group-llc-quincy-ma",
   "id": "db2625040824",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "summit-green",
     "updated_at": "2026-08-05"
   }
 }

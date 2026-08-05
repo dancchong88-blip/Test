@@ -61,10 +61,10 @@
   "slug": "american-home-concepts-bala-cynwyd-pa",
   "id": "9ae17e2c36bd",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

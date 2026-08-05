@@ -61,10 +61,10 @@
   "slug": "1-stop-gutter-roof-repairs-staten-island-ny",
   "id": "831a2a273de9",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "5-or-free-electrical-oakland-ca",
   "id": "fa7abd4493fc",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "hearth",
     "updated_at": "2026-08-05"
   }
 }

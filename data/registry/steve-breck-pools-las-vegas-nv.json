@@ -61,10 +61,10 @@
   "slug": "steve-breck-pools-las-vegas-nv",
   "id": "0623938d1446",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

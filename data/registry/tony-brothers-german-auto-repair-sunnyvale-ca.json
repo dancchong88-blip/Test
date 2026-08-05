@@ -59,10 +59,10 @@
   "slug": "tony-brothers-german-auto-repair-sunnyvale-ca",
   "id": "0f8f53bf05c6",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

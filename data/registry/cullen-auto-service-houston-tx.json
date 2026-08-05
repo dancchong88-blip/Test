@@ -59,10 +59,10 @@
   "slug": "cullen-auto-service-houston-tx",
   "id": "698ef328248c",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

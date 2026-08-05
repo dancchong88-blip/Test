@@ -61,10 +61,10 @@
   "slug": "fischer-s-pest-control-las-vegas-nv",
   "id": "6d322200cb14",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "meadowsafe",
     "updated_at": "2026-08-05"
   }
 }

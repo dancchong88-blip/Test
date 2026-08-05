@@ -61,10 +61,10 @@
   "slug": "greenhow-boston-metro-ma",
   "id": "3cb31c39ea81",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "midnight",
     "updated_at": "2026-08-05"
   }
 }

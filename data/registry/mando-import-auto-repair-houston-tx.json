@@ -59,10 +59,10 @@
   "slug": "mando-import-auto-repair-houston-tx",
   "id": "60196605ba5a",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

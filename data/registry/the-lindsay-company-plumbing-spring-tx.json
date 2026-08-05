@@ -70,10 +70,10 @@
   "slug": "the-lindsay-company-plumbing-spring-tx",
   "id": "34d550a3e910",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

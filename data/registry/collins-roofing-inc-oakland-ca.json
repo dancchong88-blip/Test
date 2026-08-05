@@ -59,10 +59,10 @@
   "slug": "collins-roofing-inc-oakland-ca",
   "id": "b2590d587dd4",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ironline",
     "updated_at": "2026-08-05"
   }
 }

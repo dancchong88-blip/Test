@@ -61,10 +61,10 @@
   "slug": "flooddry-water-damage-restoration-san-jose-ca",
   "id": "d6dc4e3fcae3",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

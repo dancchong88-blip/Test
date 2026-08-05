@@ -61,10 +61,10 @@
   "slug": "sweet-home-remodeling-st-charles-mo",
   "id": "72725d3bab72",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

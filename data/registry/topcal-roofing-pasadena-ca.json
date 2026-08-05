@@ -61,10 +61,10 @@
   "slug": "topcal-roofing-pasadena-ca",
   "id": "795cc28a4f9d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

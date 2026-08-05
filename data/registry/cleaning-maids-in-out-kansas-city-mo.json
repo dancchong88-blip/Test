@@ -59,10 +59,10 @@
   "slug": "cleaning-maids-in-out-kansas-city-mo",
   "id": "b7928cdc14c5",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

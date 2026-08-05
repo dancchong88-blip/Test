@@ -61,10 +61,10 @@
   "slug": "j-d-garage-doors-aurora-il",
   "id": "1ee75be86a3b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "graphite",
     "updated_at": "2026-08-05"
   }
 }

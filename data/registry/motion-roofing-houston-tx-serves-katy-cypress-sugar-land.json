@@ -61,10 +61,10 @@
   "slug": "motion-roofing-houston-tx-serves-katy-cypress-sugar-land",
   "id": "f92b52bc68e5",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

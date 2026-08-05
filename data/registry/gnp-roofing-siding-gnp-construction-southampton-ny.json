@@ -61,10 +61,10 @@
   "slug": "gnp-roofing-siding-gnp-construction-southampton-ny",
   "id": "4bb93e7b203b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "summit-green",
     "updated_at": "2026-08-05"
   }
 }

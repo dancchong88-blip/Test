@@ -61,10 +61,10 @@
   "slug": "stack-plumbing-kirkland-wa",
   "id": "db8e5fe688d3",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

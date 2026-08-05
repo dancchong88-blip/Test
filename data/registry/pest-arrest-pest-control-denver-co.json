@@ -61,10 +61,10 @@
   "slug": "pest-arrest-pest-control-denver-co",
   "id": "05b946dc6b4d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "midnight",
     "updated_at": "2026-08-05"
   }
 }

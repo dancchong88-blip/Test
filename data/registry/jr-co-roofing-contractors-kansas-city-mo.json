@@ -61,10 +61,10 @@
   "slug": "jr-co-roofing-contractors-kansas-city-mo",
   "id": "346037bd8b4a",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cedar-crest",
     "updated_at": "2026-08-05"
   }
 }

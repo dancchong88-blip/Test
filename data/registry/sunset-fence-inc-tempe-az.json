@@ -61,10 +61,10 @@
   "slug": "sunset-fence-inc-tempe-az",
   "id": "623e213563ef",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

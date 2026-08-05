@@ -61,10 +61,10 @@
   "slug": "david-s-flooring-of-seattle-bellevue-wa",
   "id": "f928e247b2e1",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

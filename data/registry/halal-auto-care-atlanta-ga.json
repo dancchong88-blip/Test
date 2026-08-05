@@ -59,10 +59,10 @@
   "slug": "halal-auto-care-atlanta-ga",
   "id": "98c6943b6cdb",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

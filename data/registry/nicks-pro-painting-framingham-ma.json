@@ -70,10 +70,10 @@
   "slug": "nicks-pro-painting-framingham-ma",
   "id": "cbdf49b3bd41",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ochre",
     "updated_at": "2026-08-05"
   }
 }

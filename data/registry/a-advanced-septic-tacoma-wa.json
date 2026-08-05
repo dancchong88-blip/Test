@@ -61,10 +61,10 @@
   "slug": "a-advanced-septic-tacoma-wa",
   "id": "dc4c30a685e0",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

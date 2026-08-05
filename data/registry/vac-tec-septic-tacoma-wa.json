@@ -61,10 +61,10 @@
   "slug": "vac-tec-septic-tacoma-wa",
   "id": "ce74f2a1b8ac",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

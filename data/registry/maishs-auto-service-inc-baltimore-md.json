@@ -59,10 +59,10 @@
   "slug": "maishs-auto-service-inc-baltimore-md",
   "id": "819bb6272588",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

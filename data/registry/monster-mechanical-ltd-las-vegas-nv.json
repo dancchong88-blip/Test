@@ -59,10 +59,10 @@
   "slug": "monster-mechanical-ltd-las-vegas-nv",
   "id": "f29901d7f155",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "glacier",
     "updated_at": "2026-08-05"
   }
 }

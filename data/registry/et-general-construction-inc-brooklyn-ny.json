@@ -61,10 +61,10 @@
   "slug": "et-general-construction-inc-brooklyn-ny",
   "id": "e82b93c95eb0",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

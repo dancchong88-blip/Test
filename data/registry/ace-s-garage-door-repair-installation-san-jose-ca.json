@@ -61,10 +61,10 @@
   "slug": "ace-s-garage-door-repair-installation-san-jose-ca",
   "id": "5f4fe7824d83",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

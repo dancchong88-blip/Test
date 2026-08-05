@@ -61,10 +61,10 @@
   "slug": "guaranteed-plumbing-heating-philadelphia-pa",
   "id": "38a3b78a0e43",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "glacier",
     "updated_at": "2026-08-05"
   }
 }

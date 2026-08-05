@@ -61,10 +61,10 @@
   "slug": "cunningham-construction-and-development-inc-pasadena-ca",
   "id": "85a8c1be8e9a",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

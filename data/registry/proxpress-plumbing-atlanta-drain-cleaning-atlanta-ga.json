@@ -59,10 +59,10 @@
   "slug": "proxpress-plumbing-atlanta-drain-cleaning-atlanta-ga",
   "id": "eb35a763477e",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

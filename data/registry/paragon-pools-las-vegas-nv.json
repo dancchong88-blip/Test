@@ -61,10 +61,10 @@
   "slug": "paragon-pools-las-vegas-nv",
   "id": "190d3c55f511",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

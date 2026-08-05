@@ -61,10 +61,10 @@
   "slug": "all-seasons-pest-control-spanaway-wa",
   "id": "9bc2556bd12b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "midnight",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "fortitude-roofing-las-vegas-nv",
   "id": "b8c91790079d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

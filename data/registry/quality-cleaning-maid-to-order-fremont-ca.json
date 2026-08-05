@@ -59,10 +59,10 @@
   "slug": "quality-cleaning-maid-to-order-fremont-ca",
   "id": "095172b8b3e8",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

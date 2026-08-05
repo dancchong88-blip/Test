@@ -59,10 +59,10 @@
   "slug": "bakenhus-electric-houston-tx",
   "id": "44c630ec1669",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gridiron",
     "updated_at": "2026-08-05"
   }
 }

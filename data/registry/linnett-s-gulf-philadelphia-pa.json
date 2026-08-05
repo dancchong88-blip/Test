@@ -59,10 +59,10 @@
   "slug": "linnett-s-gulf-philadelphia-pa",
   "id": "cf1d19301dae",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "baytown-tree-service-experts-baytown-tx",
   "id": "29149f52e205",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

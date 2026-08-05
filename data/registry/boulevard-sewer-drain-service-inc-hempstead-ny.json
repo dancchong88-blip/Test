@@ -59,10 +59,10 @@
   "slug": "boulevard-sewer-drain-service-inc-hempstead-ny",
   "id": "b9f47f01bd60",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

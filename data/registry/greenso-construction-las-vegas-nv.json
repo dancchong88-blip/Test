@@ -61,10 +61,10 @@
   "slug": "greenso-construction-las-vegas-nv",
   "id": "651987b89c91",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

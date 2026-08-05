@@ -61,10 +61,10 @@
   "slug": "meza-s-fence-inc-san-jose-ca",
   "id": "5a2d1b278425",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

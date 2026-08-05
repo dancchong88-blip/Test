@@ -59,10 +59,10 @@
   "slug": "central-bay-roofing-gutters-alameda-ca",
   "id": "8bb4f0c1aeac",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cedar-crest",
     "updated_at": "2026-08-05"
   }
 }

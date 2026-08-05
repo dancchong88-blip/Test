@@ -61,10 +61,10 @@
   "slug": "superior-mile-high-plumbing-aurora-co",
   "id": "1290517f74ac",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

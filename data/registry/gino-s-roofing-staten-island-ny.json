@@ -59,10 +59,10 @@
   "slug": "gino-s-roofing-staten-island-ny",
   "id": "339a269e6be9",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

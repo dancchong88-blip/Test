@@ -70,10 +70,10 @@
   "slug": "marietta-roofing-company-marietta-ga",
   "id": "43ed28b5d143",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "summit-green",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "disalvo-roofing-las-vegas-nv",
   "id": "4f1f48c2fad5",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

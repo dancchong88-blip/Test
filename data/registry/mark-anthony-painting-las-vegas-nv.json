@@ -61,10 +61,10 @@
   "slug": "mark-anthony-painting-las-vegas-nv",
   "id": "0844e6d28142",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "matte",
     "updated_at": "2026-08-05"
   }
 }

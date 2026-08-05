@@ -61,10 +61,10 @@
   "slug": "world-class-remodeling-queens-ny",
   "id": "d48602491602",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "summit-green",
     "updated_at": "2026-08-05"
   }
 }

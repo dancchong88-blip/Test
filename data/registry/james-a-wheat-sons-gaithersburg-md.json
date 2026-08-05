@@ -61,10 +61,10 @@
   "slug": "james-a-wheat-sons-gaithersburg-md",
   "id": "cab27914010f",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "alpine-tree-experts-baltimore-county-md",
   "id": "9ade929c808b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "evergreen",
     "updated_at": "2026-08-05"
   }
 }

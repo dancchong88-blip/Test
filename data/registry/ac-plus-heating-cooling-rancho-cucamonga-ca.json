@@ -61,10 +61,10 @@
   "slug": "ac-plus-heating-cooling-rancho-cucamonga-ca",
   "id": "3d10d2218931",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

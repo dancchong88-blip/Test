@@ -59,10 +59,10 @@
   "slug": "marks-electrical-service-washington-dc",
   "id": "e919a402aca6",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "conduit",
     "updated_at": "2026-08-05"
   }
 }

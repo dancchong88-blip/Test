@@ -59,10 +59,10 @@
   "slug": "collaco-auto-repair-martinez-ca",
   "id": "e18db2f402f8",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "sonny-s-mr-tree-service-las-vegas-nv",
   "id": "6b688283c5ca",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "evergreen",
     "updated_at": "2026-08-05"
   }
 }

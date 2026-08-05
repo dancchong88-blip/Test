@@ -61,10 +61,10 @@
   "slug": "ponderosa-tree-service-oakland-ca",
   "id": "596e0eda4d7e",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "prairie",
     "updated_at": "2026-08-05"
   }
 }

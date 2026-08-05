@@ -61,10 +61,10 @@
   "slug": "w-f-smith-philadelphia-pa",
   "id": "e97d243b8cde",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "glacier",
     "updated_at": "2026-08-05"
   }
 }

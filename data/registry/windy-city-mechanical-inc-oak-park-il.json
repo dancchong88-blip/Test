@@ -61,10 +61,10 @@
   "slug": "windy-city-mechanical-inc-oak-park-il",
   "id": "9e007c886779",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "meridian",
     "updated_at": "2026-08-05"
   }
 }

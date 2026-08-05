@@ -59,10 +59,10 @@
   "slug": "landmark-plumbing-heating-inc-hempstead-ny",
   "id": "047bac4bab8c",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

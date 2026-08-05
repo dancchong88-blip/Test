@@ -61,10 +61,10 @@
   "slug": "air-conditioning-plus-modern-air-conditioning-pasadena-tx",
   "id": "6c3f54f4b74c",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

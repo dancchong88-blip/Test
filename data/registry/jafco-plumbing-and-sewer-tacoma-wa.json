@@ -61,10 +61,10 @@
   "slug": "jafco-plumbing-and-sewer-tacoma-wa",
   "id": "c6be5e18d8d1",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

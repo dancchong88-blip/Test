@@ -61,10 +61,10 @@
   "slug": "charles-graves-painting-company-fairfax-va",
   "id": "413f565d3a91",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "matte",
     "updated_at": "2026-08-05"
   }
 }

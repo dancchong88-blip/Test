@@ -61,10 +61,10 @@
   "slug": "superior-concrete-sugar-land-sugar-land-tx",
   "id": "6191dc6c00a3",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

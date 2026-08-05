@@ -59,10 +59,10 @@
   "slug": "fcr-a-c-heating-las-vegas-nv",
   "id": "f78242babda7",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

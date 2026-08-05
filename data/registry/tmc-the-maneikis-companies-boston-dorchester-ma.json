@@ -59,10 +59,10 @@
   "slug": "tmc-the-maneikis-companies-boston-dorchester-ma",
   "id": "8282b144905a",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

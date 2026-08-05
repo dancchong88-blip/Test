@@ -61,10 +61,10 @@
   "slug": "gary-s-septic-tank-service-renton-wa",
   "id": "9c654a8bfd83",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

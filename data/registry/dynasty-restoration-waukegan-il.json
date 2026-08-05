@@ -61,10 +61,10 @@
   "slug": "dynasty-restoration-waukegan-il",
   "id": "78a6ed3fa3cd",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ironline",
     "updated_at": "2026-08-05"
   }
 }

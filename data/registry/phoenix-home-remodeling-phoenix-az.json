@@ -61,10 +61,10 @@
   "slug": "phoenix-home-remodeling-phoenix-az",
   "id": "ef9426c1ce89",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

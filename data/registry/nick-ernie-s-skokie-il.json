@@ -59,10 +59,10 @@
   "slug": "nick-ernie-s-skokie-il",
   "id": "3b0e6d39d45b",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

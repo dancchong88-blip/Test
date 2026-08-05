@@ -61,10 +61,10 @@
   "slug": "woodlands-roofing-spring-tx",
   "id": "76872013f68e",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

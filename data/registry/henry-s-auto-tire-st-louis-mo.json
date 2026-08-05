@@ -59,10 +59,10 @@
   "slug": "henry-s-auto-tire-st-louis-mo",
   "id": "203dbb0623d8",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

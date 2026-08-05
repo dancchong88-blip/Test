@@ -59,10 +59,10 @@
   "slug": "color-me-beautiful-painting-st-louis",
   "id": "20f76f495f08",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "primer",
     "updated_at": "2026-08-05"
   }
 }

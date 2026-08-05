@@ -61,10 +61,10 @@
   "slug": "all-seasons-air-conditioning-west-babylon-ny",
   "id": "29775e0d8d2d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

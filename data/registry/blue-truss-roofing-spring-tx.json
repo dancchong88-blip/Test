@@ -61,10 +61,10 @@
   "slug": "blue-truss-roofing-spring-tx",
   "id": "9cfc8a93e5ab",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "summit-green",
     "updated_at": "2026-08-05"
   }
 }

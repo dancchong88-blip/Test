@@ -61,10 +61,10 @@
   "slug": "three-tree-roofing-auburn-wa",
   "id": "dd595ac25816",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ironline",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "katy-construction-remodeling-katy-tx",
   "id": "ff2ab9e617e1",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

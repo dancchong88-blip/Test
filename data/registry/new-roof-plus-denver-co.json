@@ -61,10 +61,10 @@
   "slug": "new-roof-plus-denver-co",
   "id": "1f65dffdc5e1",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "stormwatch",
     "updated_at": "2026-08-05"
   }
 }

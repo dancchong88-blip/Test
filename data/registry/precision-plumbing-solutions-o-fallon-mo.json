@@ -61,10 +61,10 @@
   "slug": "precision-plumbing-solutions-o-fallon-mo",
   "id": "3a55bcc55e6d",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

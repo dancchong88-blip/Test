@@ -59,10 +59,10 @@
   "slug": "erick-s-construction-inc-san-jose-ca",
   "id": "d5223ec13489",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

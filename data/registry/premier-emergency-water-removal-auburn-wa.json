@@ -61,10 +61,10 @@
   "slug": "premier-emergency-water-removal-auburn-wa",
   "id": "e3768e9e9f63",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }
