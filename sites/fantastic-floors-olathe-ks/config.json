@@ -1,0 +1,255 @@
+{
+  "slug": "fantastic-floors-olathe-ks",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Fantastic Floors",
+    "phone": "(913) 538-7173",
+    "phone_href": "tel:+19135387173",
+    "city": "Olathe",
+    "state": "KS",
+    "city_state": "Olathe, KS",
+    "metro": "Kansas City",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": null,
+    "license_display": null,
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "fantasticfloorsks.com"
+  },
+  "brand": {
+    "display_name": "Fantastic Floors",
+    "short_name": "Fantastic Floors",
+    "initials": "FF",
+    "tagline": "Flooring"
+  },
+  "theme": {
+    "id": "graphite",
+    "label": "Graphite",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#15171A",
+      "surface": "#1E2126",
+      "ink": "#EBECEE",
+      "ink_soft": "#A4A7AC",
+      "primary": "#EBECEE",
+      "on_primary": "#15171A",
+      "accent": "#35B5C1",
+      "on_accent": "#0A1418",
+      "accent_ink": "#35B5C1",
+      "line": "#2A2D33",
+      "line_strong": "#43474F",
+      "wash": "#1F2227"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Flooring — Olathe",
+    "headline": "Measured. Installed. Flat.",
+    "subhead": "Hardwood, LVP, tile, and carpet from Fantastic Floors — quoted from real measurements, installed on prepared subfloor, finished with clean lines.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (913) 538-7173",
+    "facts": []
+  },
+  "trust_points": [
+    "Serving Olathe & the Kansas City area",
+    "In-home measure and written quote"
+  ],
+  "services": [
+    {
+      "slug": "hardwood",
+      "title": "Hardwood installation",
+      "nav_label": "Hardwood",
+      "summary": "Solid and engineered hardwood installed with acclimation, flat subfloor, and expansion done right — the floor that raises the house.",
+      "body": [
+        "Hardwood rewards patience: material acclimated to the house, subfloor flattened and checked for moisture, expansion gaps honored at every edge. Fantastic Floors installs solid and engineered floors the way the species and the site demand — because wood keeps score.",
+        "Layout is planned before the first board: direction, borders, and where the floor meets everything else."
+      ],
+      "bullets": [
+        "Solid and engineered hardwood",
+        "Acclimation and moisture testing",
+        "Subfloor flattening and prep",
+        "Proper expansion at every edge",
+        "Planned layout and clean transitions"
+      ],
+      "faq": [
+        {
+          "q": "Solid or engineered — which is right for my house?",
+          "a": "Engineered handles humidity swings, slabs, and basements; solid offers the most refinish cycles above grade. The subfloor and the room usually make the choice — we'll tell you which and why."
+        }
+      ]
+    },
+    {
+      "slug": "refinishing",
+      "title": "Hardwood refinishing",
+      "nav_label": "Refinishing",
+      "summary": "Tired floors sanded flat and refinished — the biggest before-and-after in flooring, at a fraction of replacement.",
+      "body": [
+        "Under the scratches and gray traffic paths, most hardwood has another beautiful floor waiting. Fantastic Floors sands flat with dust-contained equipment, repairs what's damaged, and finishes in the sheen and tone you choose — water-based or oil, natural or stained.",
+        "You'll see stain samples on your own floor before we commit the whole thing."
+      ],
+      "bullets": [
+        "Dust-contained sanding systems",
+        "Board repair and replacement weaving",
+        "Stain samples on your actual floor",
+        "Water-based and oil finishes",
+        "Sheen options from matte to gloss"
+      ],
+      "faq": [
+        {
+          "q": "How many times can a floor be refinished?",
+          "a": "Solid hardwood: several times over its life — decades of service. The tongue-and-groove depth decides; we check board thickness first and tell you honestly if a floor is on its last sanding."
+        },
+        {
+          "q": "How long before we can move back in?",
+          "a": "Walk in socks in a day or two depending on finish; furniture after several days; rugs last, once the finish fully cures. You'll get the exact timeline for the finish you choose."
+        }
+      ]
+    },
+    {
+      "slug": "lvp-laminate",
+      "title": "LVP & laminate",
+      "nav_label": "LVP",
+      "summary": "Waterproof luxury vinyl and laminate — the practical floor for kitchens, basements, and busy families, installed flat and tight.",
+      "body": [
+        "LVP earned its popularity honestly: waterproof, durable, good-looking, and kind to budgets. The install still decides everything — subfloor flatness, expansion at the edges, and tight seams are what separate a ten-year floor from a two-year regret.",
+        "Fantastic Floors prepares the subfloor properly and installs to the manufacturer's spec, so the warranty means something."
+      ],
+      "bullets": [
+        "Waterproof LVP and laminate systems",
+        "Subfloor flattening and prep",
+        "Tight seams and expansion done right",
+        "Basement and kitchen appropriate",
+        "Trim and transition finishing"
+      ],
+      "faq": [
+        {
+          "q": "Is LVP really waterproof?",
+          "a": "The planks are; the floor is as waterproof as its weakest edge and the subfloor under it. Correct installation with sealed perimeters in wet rooms is what delivers the promise on the box."
+        }
+      ]
+    },
+    {
+      "slug": "tile",
+      "title": "Tile flooring",
+      "nav_label": "Tile",
+      "summary": "Porcelain and ceramic floors set flat on prepared substrate — lippage-free, grout-lined straight, built for wet rooms.",
+      "body": [
+        "Tile is permanent in both directions — done right it outlasts everything; done wrong it announces itself at every grout line. Fantastic Floors sets tile on properly prepared, uncoupled substrates with leveled surfaces, consistent joints, and waterproofing where the room demands it.",
+        "Bathrooms, kitchens, laundries, entries: the rooms that work hardest get the floor that doesn't care."
+      ],
+      "bullets": [
+        "Porcelain and ceramic installation",
+        "Substrate prep and uncoupling membranes",
+        "Waterproofing in wet areas",
+        "Leveled, lippage-controlled surfaces",
+        "Straight grout lines, sealed properly"
+      ],
+      "faq": [
+        {
+          "q": "Why do some tile floors crack along lines?",
+          "a": "Movement below telegraphing through — substrate flex or missing uncoupling membrane. The membrane and prep are cheap insurance against the crack that can't be patched invisibly."
+        }
+      ]
+    },
+    {
+      "slug": "carpet",
+      "title": "Carpet installation",
+      "nav_label": "Carpet",
+      "summary": "Bedrooms, stairs, and family rooms carpeted with quality pad, power-stretched tight, and seamed where seams belong.",
+      "body": [
+        "Carpet comfort is mostly pad and stretch: the right cushion underneath and a power-stretched install that stays wrinkle-free for its whole life. Fantastic Floors installs with seams planned for traffic and light, edges tucked clean, and stairs wrapped tight.",
+        "Honest fiber guidance up front — where softness matters, where wear resistance matters, and where the budget does."
+      ],
+      "bullets": [
+        "Quality pad matched to the room",
+        "Power-stretched installation",
+        "Seams planned for light and traffic",
+        "Stairs upholstered tight",
+        "Fiber and wear guidance up front"
+      ],
+      "faq": [
+        {
+          "q": "Does pad quality really matter?",
+          "a": "It's half the floor: pad decides how the carpet feels, wears, and insulates. Upgrading pad on mid-grade carpet routinely beats premium carpet on cheap pad."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-flooring",
+      "title": "Commercial flooring",
+      "nav_label": "Commercial",
+      "summary": "Commercial LVT, carpet tile, and resilient flooring for Kansas City spaces — installed off-hours, spec'd for the traffic.",
+      "body": [
+        "Commercial floors are chosen by traffic count and maintenance budget, and installed on a schedule that doesn't close the business. Fantastic Floors installs commercial LVT, carpet tile, and resilient systems with the prep and adhesives the spec sheet actually requires.",
+        "Phased and after-hours installs are normal, not special requests."
+      ],
+      "bullets": [
+        "Commercial LVT and carpet tile",
+        "Traffic-rated product guidance",
+        "Moisture testing on slabs",
+        "After-hours and phased installation",
+        "Transitions ADA-conscious and clean"
+      ],
+      "faq": [
+        {
+          "q": "Can you replace our flooring without closing?",
+          "a": "Sections at a time, after hours — that's the standard commercial playbook. The phasing plan comes with the quote."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Fantastic Floors is based in Olathe and installs across the Kansas City area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Olathe and surrounding Kansas City communities"
+  },
+  "about": {
+    "heading": "About Fantastic Floors",
+    "paragraphs": [
+      "Fantastic Floors is a Olathe flooring company serving the Kansas City area — hardwood, LVP, tile, and carpet for homes and commercial spaces.",
+      "The approach is simple: measure in person, quote in writing, prep the subfloor like the floor depends on it (it does), and install to the spec that keeps your warranty real."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us about the rooms and the floor you have in mind — we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; in-home measures scheduled within days."
+  },
+  "cta_band": {
+    "heading": "You're standing on the argument for calling.",
+    "sub": "Free in-home measures across the Kansas City area."
+  },
+  "ui": {
+    "services_lede": "Hardwood to carpet — prepped subfloors, tight installs, clean transitions.",
+    "services_page": {
+      "headline": "Every floor you'd want underfoot.",
+      "lede": "Hardwood, refinishing, LVP, tile, and carpet — measured in person and installed on subfloors made right first."
+    },
+    "panel_caption": "Hardwood · LVP · tile · carpet — Kansas City",
+    "form_message_label": "What are we flooring?",
+    "form_placeholder": "e.g. kitchen and family room in LVP; hall carpet is done for"
+  },
+  "seo": {
+    "title": "Fantastic Floors — Flooring in Olathe | Hardwood, LVP, Tile & Carpet",
+    "description": "Fantastic Floors: Olathe flooring installation and refinishing — hardwood, LVP, tile, and carpet across the Kansas City area. Free in-home measures.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Hardwood, LVP, tile & carpet — Olathe, Kansas City area."
+  }
+}

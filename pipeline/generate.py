@@ -220,14 +220,17 @@ def framework_name_for(entity):
     return family
 
 
+class MissingFramework(Exception):
+    pass
+
+
 def build_config(entity, mode):
     family = entity["identity"]["template_family"]
     fw_name = framework_name_for(entity)
     fw_path = ROOT / "content" / "frameworks" / f"{fw_name}.json"
     if not fw_path.exists():
-        sys.exit(f"No copy framework yet for '{fw_name}' "
-                 f"(family {family}, trade {entity['identity']['trade_label']!r}). "
-                 f"Build it before generating this entity.")
+        raise MissingFramework(
+            f"'{fw_name}' (family {family}, trade {entity['identity']['trade_label']!r})")
     framework = json.loads(fw_path.read_text(encoding="utf-8"))
 
     slug = entity["slug"]
@@ -352,9 +355,14 @@ def main():
         rows.sort(key=lambda e: -(e["overall"] or 0))
         slugs = [e["slug"] for e in rows[: args.limit or len(rows)]]
 
+    skipped = []
     for slug in slugs:
         entity = load_entity(slug)
-        config, theme_id = build_config(entity, args.mode)
+        try:
+            config, theme_id = build_config(entity, args.mode)
+        except MissingFramework as exc:
+            skipped.append(f"{slug}: no framework {exc}")
+            continue
         out = SITES / slug
         out.mkdir(parents=True, exist_ok=True)
         (out / "config.json").write_text(
@@ -367,6 +375,11 @@ def main():
         (REGISTRY / f"{slug}.json").write_text(
             json.dumps(entity, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"{slug}  theme={theme_id}  → sites/{slug}/config.json")
+
+    if skipped:
+        print(f"\nSkipped {len(skipped)} (no framework yet):")
+        for line in skipped:
+            print(f"  {line}")
 
 
 if __name__ == "__main__":

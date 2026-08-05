@@ -1,0 +1,255 @@
+{
+  "slug": "consolidated-garage-doors-naperville-il",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Consolidated Garage Doors",
+    "phone": "(630) 634-9896",
+    "phone_href": "tel:+16306349896",
+    "city": "Naperville",
+    "state": "IL",
+    "city_state": "Naperville, IL",
+    "metro": "Chicago",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": null,
+    "license_display": null,
+    "license_status": "NOT FOUND in registries",
+    "domain": "doormn.com"
+  },
+  "brand": {
+    "display_name": "Consolidated Garage Doors",
+    "short_name": "Consolidated Garage Doors",
+    "initials": "CG",
+    "tagline": "Garage doors"
+  },
+  "theme": {
+    "id": "workbench",
+    "label": "Workbench",
+    "dark": false,
+    "fonts": {
+      "display": "'Bitter Variable', serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 700,
+      "display_tracking": "-0.01em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F9F5ED",
+      "surface": "#FFFFFF",
+      "ink": "#2D2A22",
+      "ink_soft": "#5E584A",
+      "primary": "#54402A",
+      "on_primary": "#FFFFFF",
+      "accent": "#17635A",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#135249",
+      "line": "#E3DCCB",
+      "line_strong": "#C2B9A1",
+      "wash": "#EFEADB"
+    },
+    "radius": "6px",
+    "hero_variant": "split",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Naperville garage door service",
+    "headline": "The biggest moving thing in your house should move right.",
+    "subhead": "Consolidated Garage Doors repairs, replaces, and tunes garage doors across Chicago — springs, openers, and full systems, fixed safely and quoted straight.",
+    "cta_primary": "Request service",
+    "cta_secondary": "Call (630) 634-9896",
+    "facts": []
+  },
+  "trust_points": [
+    "Serving Naperville & the Chicago area",
+    "Upfront pricing before work"
+  ],
+  "services": [
+    {
+      "slug": "spring-replacement",
+      "title": "Spring replacement",
+      "nav_label": "Springs",
+      "summary": "Broken torsion and extension springs replaced safely, in matched pairs, with the door rebalanced before we leave.",
+      "body": [
+        "A snapped spring is the classic garage door failure — the loud bang, then a door that weighs what it actually weighs. Springs are under serious tension and are genuinely dangerous to handle without the right tools and technique; this is the repair not to DIY.",
+        "Consolidated Garage Doors replaces springs matched to your door's weight, in pairs where the system calls for it, and balances the door so the opener stops fighting physics."
+      ],
+      "bullets": [
+        "Torsion and extension spring replacement",
+        "Springs sized to the door's actual weight",
+        "Paired replacement where systems require",
+        "Full balance and safety check after",
+        "Cables and bearings inspected while we're in there"
+      ],
+      "faq": [
+        {
+          "q": "The spring broke — can I still open the door?",
+          "a": "Don't force it. The spring was carrying most of the door's weight; without it, the opener strains and the door can drop. Leave it down and call — spring calls get priority scheduling."
+        },
+        {
+          "q": "Should both springs be replaced if one broke?",
+          "a": "On a two-spring door, yes — they've aged the same number of cycles, and the survivor is next. Replacing both costs little more than one visit; replacing them in two visits costs two."
+        }
+      ]
+    },
+    {
+      "slug": "opener-repair",
+      "title": "Opener repair & installation",
+      "nav_label": "Openers",
+      "summary": "Openers diagnosed and repaired — or replaced with quiet, secure, sensibly-featured units installed and programmed completely.",
+      "body": [
+        "Opener trouble is usually one of a short list: safety sensors out of alignment, worn gears, a failing logic board, or a door problem the opener is being blamed for. Consolidated Garage Doors diagnoses which, honestly — repairing an opener that's worth it, and saying so when it isn't.",
+        "New installations are set up completely: force and travel limits, safety reverse tested, remotes and keypads programmed, and the wall of blinking defaults explained in plain English."
+      ],
+      "bullets": [
+        "Diagnosis before replacement talk",
+        "Belt, chain, and wall-mount openers",
+        "Safety sensor alignment and testing",
+        "Remotes, keypads, and app setup",
+        "Battery backup options"
+      ],
+      "faq": [
+        {
+          "q": "My opener hums but the door doesn't move — dead?",
+          "a": "Often it's a stripped gear or a disconnected trolley — repairable — or a spring problem the opener can't overcome. The diagnosis sorts it; don't buy a new opener to fix a spring."
+        }
+      ]
+    },
+    {
+      "slug": "door-replacement",
+      "title": "New door installation",
+      "nav_label": "New doors",
+      "summary": "New garage doors — steel, insulated, carriage, or modern — measured right, installed square, and finished with hardware that lasts.",
+      "body": [
+        "A new garage door is the biggest visual change a house's front can get for the money, and one of the few projects that routinely returns its cost at resale. Consolidated Garage Doors helps you choose panel style, insulation, and windows for how the garage is actually used — then installs square, sealed, and balanced.",
+        "Old door and hardware haul-away included; the driveway is clean when we pull out."
+      ],
+      "bullets": [
+        "Steel, insulated, and carriage-style doors",
+        "Measured and ordered to the opening",
+        "New tracks, springs, and hardware",
+        "Weather sealing and threshold fit",
+        "Old door haul-away"
+      ],
+      "faq": [
+        {
+          "q": "Is an insulated door worth it for an unheated garage?",
+          "a": "If the garage is attached, usually yes — it moderates the rooms above and beside it and runs quieter and stiffer. For a detached shell, save the money unless you work out there."
+        }
+      ]
+    },
+    {
+      "slug": "track-roller-repair",
+      "title": "Track, roller & cable repair",
+      "nav_label": "Tracks & rollers",
+      "summary": "Doors that grind, bind, shake, or jumped the track — re-aligned, re-rollered, and running quiet again.",
+      "body": [
+        "Most 'my door sounds terrible' calls end here: worn rollers chattering in bent track, frayed cables winding unevenly, hinges loosening panel by panel. Consolidated Garage Doors re-aligns track, replaces worn rollers and cables, and tightens the system back to quiet.",
+        "A door that jumped its track gets stabilized first, then corrected — don't run it back down with the opener."
+      ],
+      "bullets": [
+        "Track re-alignment and replacement",
+        "Nylon roller upgrades for quiet",
+        "Cable replacement and re-tensioning",
+        "Hinge and panel hardware tightening",
+        "Off-track door recovery"
+      ],
+      "faq": [
+        {
+          "q": "Why is my door suddenly so loud?",
+          "a": "Rollers and hinges wear gradually until they announce it. A roller-and-hardware refresh with lubrication is a modest visit that makes the door sound ten years younger."
+        }
+      ]
+    },
+    {
+      "slug": "tune-up-safety",
+      "title": "Tune-ups & safety checks",
+      "nav_label": "Tune-ups",
+      "summary": "A yearly once-over — balance, lubrication, hardware, and safety reverse — that catches the cheap failure before the expensive one.",
+      "body": [
+        "Garage doors cycle over a thousand times a year, and every part of that motion wears. An annual tune-up checks balance, tightens hardware, lubricates what moves, and tests the safety reverse that protects kids, pets, and bumpers.",
+        "It's the cheapest visit we offer, and it routinely finds the fraying cable or dying spring while it's still a scheduled repair instead of a stuck-in-the-driveway morning."
+      ],
+      "bullets": [
+        "Balance and spring-tension check",
+        "Full lubrication service",
+        "Hardware tightening throughout",
+        "Safety reverse and sensor testing",
+        "Written condition notes"
+      ],
+      "faq": [
+        {
+          "q": "How do I test the safety reverse myself?",
+          "a": "Lay a 2x4 flat where the door lands; the door should touch and reverse. Also block the photo-eyes mid-close — the door should stop and reverse. If either fails, stop using the opener and call."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-doors",
+      "title": "Commercial & overhead doors",
+      "nav_label": "Commercial",
+      "summary": "Rolling steel, sectional, and high-cycle commercial doors for Chicago shops and facilities — serviced with your uptime in mind.",
+      "body": [
+        "A commercial door that won't open is a business that can't operate. Consolidated Garage Doors services rolling steel and commercial sectional doors with response triaged by how hard the failure hits your day — and maintenance programs that keep high-cycle doors off the emergency list.",
+        "High-cycle springs, dock-area doors, and safety compliance handled with documentation."
+      ],
+      "bullets": [
+        "Rolling steel and sectional service",
+        "High-cycle spring systems",
+        "Commercial opener and operator repair",
+        "Planned maintenance programs",
+        "Priority response for stuck-open/closed"
+      ],
+      "faq": [
+        {
+          "q": "Can you service our doors outside business hours?",
+          "a": "Yes — maintenance schedules around your operation, and emergency response runs on operational impact, not the clock."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Consolidated Garage Doors is based in Naperville and runs service calls across the Chicago area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Naperville and surrounding Chicago communities"
+  },
+  "about": {
+    "heading": "About Consolidated Garage Doors",
+    "paragraphs": [
+      "Consolidated Garage Doors is a Naperville garage door company serving the Chicago area — repair, replacement, and maintenance for homes and commercial buildings.",
+      "The approach is simple: diagnose honestly, price before work, replace what's worn — not what's profitable — and leave the door balanced, quiet, and safe."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what the door is doing — or not doing — and we'll come back with a time and an upfront price.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; stuck-door and broken-spring calls triaged first."
+  },
+  "cta_band": {
+    "heading": "Stuck door? Bad sound? Don't force it.",
+    "sub": "Upfront pricing across the Chicago area."
+  },
+  "ui": {
+    "services_lede": "Springs to full systems — one crew accountable for the whole door.",
+    "services_page": {
+      "headline": "Everything the door needs to just work.",
+      "lede": "Springs, openers, tracks, and new installations — diagnosed honestly and priced before the work starts."
+    },
+    "panel_caption": "Springs · openers · new doors — Chicago",
+    "form_message_label": "What's the door doing?",
+    "form_placeholder": "e.g. loud bang in the garage yesterday — now the opener strains and the door barely lifts"
+  },
+  "seo": {
+    "title": "Consolidated Garage Doors — Garage Door Repair in Naperville | Springs, Openers & New Doors",
+    "description": "Consolidated Garage Doors: Naperville garage door service for spring replacement, opener repair, tracks, and new doors across the Chicago area. Upfront pricing.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Garage door repair, openers & installation — Naperville, Chicago area."
+  }
+}

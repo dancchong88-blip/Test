@@ -1,0 +1,261 @@
+{
+  "slug": "jb-garage-door-repair-garage-door-repair-las-vegas-las-vegas-nv",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "JB Garage Door Repair (Garage Door Repair Las Vegas)",
+    "phone": "(702) 527-1985",
+    "phone_href": "tel:+17025271985",
+    "city": "Las Vegas",
+    "state": "NV",
+    "city_state": "Las Vegas, NV",
+    "metro": "Las Vegas",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": "ACTIVE #0090811 C-3D Overhead Doors (NV) (prior #0080600 Cancelled Not Renewed)",
+    "license_display": "#0090811",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "jbgaragedoorrepair.com"
+  },
+  "brand": {
+    "display_name": "JB Garage Door Repair (Garage Door Repair Las Vegas)",
+    "short_name": "JB Garage Door Repair (Garage Door Repair Las Vegas)",
+    "initials": "JG",
+    "tagline": "Garage doors"
+  },
+  "theme": {
+    "id": "brushed",
+    "label": "Brushed",
+    "dark": false,
+    "fonts": {
+      "display": "'Barlow Condensed', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.015em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#F6F6F4",
+      "surface": "#FFFFFF",
+      "ink": "#1E2022",
+      "ink_soft": "#525456",
+      "primary": "#24272A",
+      "on_primary": "#FFFFFF",
+      "accent": "#2762A8",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#22568F",
+      "line": "#DFDFDB",
+      "line_strong": "#BAB9B4",
+      "wash": "#EBEBE7"
+    },
+    "radius": "0px",
+    "hero_variant": "ledger",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Las Vegas garage door service",
+    "headline": "The biggest moving thing in your house should move right.",
+    "subhead": "JB Garage Door Repair (Garage Door Repair Las Vegas) repairs, replaces, and tunes garage doors across Las Vegas — springs, openers, and full systems, fixed safely and quoted straight.",
+    "cta_primary": "Request service",
+    "cta_secondary": "Call (702) 527-1985",
+    "facts": [
+      {
+        "value": "Licensed",
+        "label": "#0090811"
+      }
+    ]
+  },
+  "trust_points": [
+    "Licensed — #0090811",
+    "Serving Las Vegas & nearby communities",
+    "Upfront pricing before work"
+  ],
+  "services": [
+    {
+      "slug": "spring-replacement",
+      "title": "Spring replacement",
+      "nav_label": "Springs",
+      "summary": "Broken torsion and extension springs replaced safely, in matched pairs, with the door rebalanced before we leave.",
+      "body": [
+        "A snapped spring is the classic garage door failure — the loud bang, then a door that weighs what it actually weighs. Springs are under serious tension and are genuinely dangerous to handle without the right tools and technique; this is the repair not to DIY.",
+        "JB Garage Door Repair (Garage Door Repair Las Vegas) replaces springs matched to your door's weight, in pairs where the system calls for it, and balances the door so the opener stops fighting physics."
+      ],
+      "bullets": [
+        "Torsion and extension spring replacement",
+        "Springs sized to the door's actual weight",
+        "Paired replacement where systems require",
+        "Full balance and safety check after",
+        "Cables and bearings inspected while we're in there"
+      ],
+      "faq": [
+        {
+          "q": "The spring broke — can I still open the door?",
+          "a": "Don't force it. The spring was carrying most of the door's weight; without it, the opener strains and the door can drop. Leave it down and call — spring calls get priority scheduling."
+        },
+        {
+          "q": "Should both springs be replaced if one broke?",
+          "a": "On a two-spring door, yes — they've aged the same number of cycles, and the survivor is next. Replacing both costs little more than one visit; replacing them in two visits costs two."
+        }
+      ]
+    },
+    {
+      "slug": "opener-repair",
+      "title": "Opener repair & installation",
+      "nav_label": "Openers",
+      "summary": "Openers diagnosed and repaired — or replaced with quiet, secure, sensibly-featured units installed and programmed completely.",
+      "body": [
+        "Opener trouble is usually one of a short list: safety sensors out of alignment, worn gears, a failing logic board, or a door problem the opener is being blamed for. JB Garage Door Repair (Garage Door Repair Las Vegas) diagnoses which, honestly — repairing an opener that's worth it, and saying so when it isn't.",
+        "New installations are set up completely: force and travel limits, safety reverse tested, remotes and keypads programmed, and the wall of blinking defaults explained in plain English."
+      ],
+      "bullets": [
+        "Diagnosis before replacement talk",
+        "Belt, chain, and wall-mount openers",
+        "Safety sensor alignment and testing",
+        "Remotes, keypads, and app setup",
+        "Battery backup options"
+      ],
+      "faq": [
+        {
+          "q": "My opener hums but the door doesn't move — dead?",
+          "a": "Often it's a stripped gear or a disconnected trolley — repairable — or a spring problem the opener can't overcome. The diagnosis sorts it; don't buy a new opener to fix a spring."
+        }
+      ]
+    },
+    {
+      "slug": "door-replacement",
+      "title": "New door installation",
+      "nav_label": "New doors",
+      "summary": "New garage doors — steel, insulated, carriage, or modern — measured right, installed square, and finished with hardware that lasts.",
+      "body": [
+        "A new garage door is the biggest visual change a house's front can get for the money, and one of the few projects that routinely returns its cost at resale. JB Garage Door Repair (Garage Door Repair Las Vegas) helps you choose panel style, insulation, and windows for how the garage is actually used — then installs square, sealed, and balanced.",
+        "Old door and hardware haul-away included; the driveway is clean when we pull out."
+      ],
+      "bullets": [
+        "Steel, insulated, and carriage-style doors",
+        "Measured and ordered to the opening",
+        "New tracks, springs, and hardware",
+        "Weather sealing and threshold fit",
+        "Old door haul-away"
+      ],
+      "faq": [
+        {
+          "q": "Is an insulated door worth it for an unheated garage?",
+          "a": "If the garage is attached, usually yes — it moderates the rooms above and beside it and runs quieter and stiffer. For a detached shell, save the money unless you work out there."
+        }
+      ]
+    },
+    {
+      "slug": "track-roller-repair",
+      "title": "Track, roller & cable repair",
+      "nav_label": "Tracks & rollers",
+      "summary": "Doors that grind, bind, shake, or jumped the track — re-aligned, re-rollered, and running quiet again.",
+      "body": [
+        "Most 'my door sounds terrible' calls end here: worn rollers chattering in bent track, frayed cables winding unevenly, hinges loosening panel by panel. JB Garage Door Repair (Garage Door Repair Las Vegas) re-aligns track, replaces worn rollers and cables, and tightens the system back to quiet.",
+        "A door that jumped its track gets stabilized first, then corrected — don't run it back down with the opener."
+      ],
+      "bullets": [
+        "Track re-alignment and replacement",
+        "Nylon roller upgrades for quiet",
+        "Cable replacement and re-tensioning",
+        "Hinge and panel hardware tightening",
+        "Off-track door recovery"
+      ],
+      "faq": [
+        {
+          "q": "Why is my door suddenly so loud?",
+          "a": "Rollers and hinges wear gradually until they announce it. A roller-and-hardware refresh with lubrication is a modest visit that makes the door sound ten years younger."
+        }
+      ]
+    },
+    {
+      "slug": "tune-up-safety",
+      "title": "Tune-ups & safety checks",
+      "nav_label": "Tune-ups",
+      "summary": "A yearly once-over — balance, lubrication, hardware, and safety reverse — that catches the cheap failure before the expensive one.",
+      "body": [
+        "Garage doors cycle over a thousand times a year, and every part of that motion wears. An annual tune-up checks balance, tightens hardware, lubricates what moves, and tests the safety reverse that protects kids, pets, and bumpers.",
+        "It's the cheapest visit we offer, and it routinely finds the fraying cable or dying spring while it's still a scheduled repair instead of a stuck-in-the-driveway morning."
+      ],
+      "bullets": [
+        "Balance and spring-tension check",
+        "Full lubrication service",
+        "Hardware tightening throughout",
+        "Safety reverse and sensor testing",
+        "Written condition notes"
+      ],
+      "faq": [
+        {
+          "q": "How do I test the safety reverse myself?",
+          "a": "Lay a 2x4 flat where the door lands; the door should touch and reverse. Also block the photo-eyes mid-close — the door should stop and reverse. If either fails, stop using the opener and call."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-doors",
+      "title": "Commercial & overhead doors",
+      "nav_label": "Commercial",
+      "summary": "Rolling steel, sectional, and high-cycle commercial doors for Las Vegas shops and facilities — serviced with your uptime in mind.",
+      "body": [
+        "A commercial door that won't open is a business that can't operate. JB Garage Door Repair (Garage Door Repair Las Vegas) services rolling steel and commercial sectional doors with response triaged by how hard the failure hits your day — and maintenance programs that keep high-cycle doors off the emergency list.",
+        "High-cycle springs, dock-area doors, and safety compliance handled with documentation."
+      ],
+      "bullets": [
+        "Rolling steel and sectional service",
+        "High-cycle spring systems",
+        "Commercial opener and operator repair",
+        "Planned maintenance programs",
+        "Priority response for stuck-open/closed"
+      ],
+      "faq": [
+        {
+          "q": "Can you service our doors outside business hours?",
+          "a": "Yes — maintenance schedules around your operation, and emergency response runs on operational impact, not the clock."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "JB Garage Door Repair (Garage Door Repair Las Vegas) is based in Las Vegas and runs service calls across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Las Vegas and surrounding communities"
+  },
+  "about": {
+    "heading": "About JB Garage Door Repair (Garage Door Repair Las Vegas)",
+    "paragraphs": [
+      "JB Garage Door Repair (Garage Door Repair Las Vegas) is a Las Vegas garage door company serving the Las Vegas area — repair, replacement, and maintenance for homes and commercial buildings.",
+      "The approach is simple: diagnose honestly, price before work, replace what's worn — not what's profitable — and leave the door balanced, quiet, and safe."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what the door is doing — or not doing — and we'll come back with a time and an upfront price.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; stuck-door and broken-spring calls triaged first."
+  },
+  "cta_band": {
+    "heading": "Stuck door? Bad sound? Don't force it.",
+    "sub": "Upfront pricing across the Las Vegas area."
+  },
+  "ui": {
+    "services_lede": "Springs to full systems — one crew accountable for the whole door.",
+    "services_page": {
+      "headline": "Everything the door needs to just work.",
+      "lede": "Springs, openers, tracks, and new installations — diagnosed honestly and priced before the work starts."
+    },
+    "panel_caption": "Springs · openers · new doors — Las Vegas",
+    "form_message_label": "What's the door doing?",
+    "form_placeholder": "e.g. loud bang in the garage yesterday — now the opener strains and the door barely lifts"
+  },
+  "seo": {
+    "title": "JB Garage Door Repair (Garage Door Repair Las Vegas) — Garage Door Repair in Las Vegas | Springs, Openers & New Doors",
+    "description": "JB Garage Door Repair (Garage Door Repair Las Vegas): Las Vegas garage door service for spring replacement, opener repair, tracks, and new doors across the Las…",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Garage door repair, openers & installation — Las Vegas, Las Vegas area."
+  }
+}

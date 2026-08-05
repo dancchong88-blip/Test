@@ -1,0 +1,256 @@
+{
+  "slug": "pinnacle-fencing-solutions-phoenix-az",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Pinnacle Fencing Solutions",
+    "phone": "(602) 560-8479",
+    "phone_href": "tel:+16025608479",
+    "city": "Phoenix",
+    "state": "AZ",
+    "city_state": "Phoenix, AZ",
+    "metro": "Phoenix",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": "ACTIVE ROC 207954 CR-14 Fencing (AZ) via Lindstrom LTD",
+    "license_display": "ROC 207954",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "pinnaclefencing.com"
+  },
+  "brand": {
+    "display_name": "Pinnacle Fencing Solutions",
+    "short_name": "Pinnacle Fencing Solutions",
+    "initials": "PF",
+    "tagline": "Fencing"
+  },
+  "theme": {
+    "id": "workbench",
+    "label": "Workbench",
+    "dark": false,
+    "fonts": {
+      "display": "'Bitter Variable', serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 700,
+      "display_tracking": "-0.01em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F9F5ED",
+      "surface": "#FFFFFF",
+      "ink": "#2D2A22",
+      "ink_soft": "#5E584A",
+      "primary": "#54402A",
+      "on_primary": "#FFFFFF",
+      "accent": "#17635A",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#135249",
+      "line": "#E3DCCB",
+      "line_strong": "#C2B9A1",
+      "wash": "#EFEADB"
+    },
+    "radius": "6px",
+    "hero_variant": "split",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Phoenix fence builders",
+    "headline": "Good fences are built twice — on paper, then in the ground.",
+    "subhead": "Pinnacle Fencing Solutions builds wood, vinyl, chain link, and steel across Phoenix — set on real posts, run to true lines, and quoted in writing before the first hole.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (602) 560-8479",
+    "facts": []
+  },
+  "trust_points": [
+    "Licensed — ROC 207954",
+    "Serving Phoenix & nearby communities",
+    "Written quotes, marked utilities"
+  ],
+  "services": [
+    {
+      "slug": "wood-fencing",
+      "title": "Wood fencing",
+      "nav_label": "Wood",
+      "summary": "Cedar and pressure-treated privacy, picket, and ranch fences — posts set deep, boards run true, built to weather well.",
+      "body": [
+        "Wood fence quality is decided underground and at the fasteners: posts below frost depth in proper footings, rails square, boards fixed with hardware that won't streak or back out. Pinnacle Fencing Solutions builds it that way because the fence is our sign in your yard for the next twenty years.",
+        "Privacy, shadowbox, picket, or ranch rail — styled to the property and quoted in writing by the foot and the gates."
+      ],
+      "bullets": [
+        "Cedar and pressure-treated construction",
+        "Posts set below frost in concrete",
+        "Privacy, shadowbox, picket, and ranch styles",
+        "Stainless or coated fasteners",
+        "Gates framed to stay square"
+      ],
+      "faq": [
+        {
+          "q": "Cedar or pressure-treated — which should I pick?",
+          "a": "Cedar looks better and resists decay naturally; treated costs less and takes stain once it dries out. Posts are treated either way — that's a durability decision, not a style one."
+        },
+        {
+          "q": "How long will a wood fence last?",
+          "a": "Well-built and maintained, fifteen to twenty-plus years. The failure point is almost always posts — which is why ours go deep, in concrete, every time."
+        }
+      ]
+    },
+    {
+      "slug": "vinyl-composite",
+      "title": "Vinyl & composite fencing",
+      "nav_label": "Vinyl",
+      "summary": "The no-staining, no-rotting option — installed with the post spacing and reinforcement that keeps it from being the wavy one.",
+      "body": [
+        "Vinyl earns its price by ignoring weather: no rot, no staining, a wash-down instead of a maintenance weekend. The catch is installation discipline — correct post spacing, reinforcement where spans and gates need it, and expansion accounted for.",
+        "Pinnacle Fencing Solutions installs vinyl and composite systems that stay straight, because the material only performs as well as the line it's hung on."
+      ],
+      "bullets": [
+        "Privacy, semi-private, and picket styles",
+        "Proper post spacing and reinforcement",
+        "Gate posts reinforced for the swing",
+        "Expansion-aware installation",
+        "Manufacturer-spec assembly"
+      ],
+      "faq": [
+        {
+          "q": "Does vinyl get brittle in winter?",
+          "a": "Modern vinyl handles cold well; impacts in deep cold are its one caution. Quality panels and correct installation — not stretched spans — are what keep it looking new for decades."
+        }
+      ]
+    },
+    {
+      "slug": "chain-link",
+      "title": "Chain link fencing",
+      "nav_label": "Chain link",
+      "summary": "The workhorse — yards, dogs, and commercial lines fenced durably at the best cost per foot, stretched tight and framed right.",
+      "body": [
+        "Chain link is the honest fence: it does the job for decades at the lowest cost per foot, and it only looks cheap when it's hung loose on undersized posts. Pinnacle Fencing Solutions sets proper framework, stretches fabric tight, and finishes with gates that latch like they mean it.",
+        "Vinyl-coated options in black or green disappear into landscaping better than most people expect."
+      ],
+      "bullets": [
+        "Galvanized and vinyl-coated fabric",
+        "Proper framework and tension",
+        "Residential and commercial heights",
+        "Walk and drive gates",
+        "Dog-run and enclosure builds"
+      ],
+      "faq": [
+        {
+          "q": "Is chain link strong enough for a big dog?",
+          "a": "Sized and stretched correctly, yes — height and bottom-edge detail are what matter for jumpers and diggers. We'll spec it to the actual dog, not a brochure."
+        }
+      ]
+    },
+    {
+      "slug": "aluminum-steel",
+      "title": "Aluminum & steel fencing",
+      "nav_label": "Aluminum & steel",
+      "summary": "Ornamental metal for fronts, pools, and boundaries that need to look good from both sides — rated panels, code-aware installs.",
+      "body": [
+        "Ornamental aluminum and steel give the estate look without the estate upkeep — powder-coated, rackable on grades, and identical from both sides. Pinnacle Fencing Solutions installs it square and plumb, with pool-code compliant configurations where the fence is doing safety duty.",
+        "It's the fence for the front of the house: visible, durable, and done once."
+      ],
+      "bullets": [
+        "Powder-coated aluminum and steel panels",
+        "Pool-code compliant configurations",
+        "Grade-following rackable installation",
+        "Matching walk and drive gates",
+        "Decorative finials and options"
+      ],
+      "faq": [
+        {
+          "q": "Does an aluminum pool fence meet code?",
+          "a": "Configured correctly — height, gap spacing, and a self-closing, self-latching gate — yes. We install to your jurisdiction's pool barrier requirements and say so in the scope."
+        }
+      ]
+    },
+    {
+      "slug": "gates-repair",
+      "title": "Gates & fence repair",
+      "nav_label": "Gates & repair",
+      "summary": "Sagging gates, leaning posts, storm sections — repaired properly so the fix outlasts the rest of the fence.",
+      "body": [
+        "Most fences don't need replacing; they need the failed ten percent fixed right. Pinnacle Fencing Solutions resets leaning posts in fresh footings, rebuilds sagging gates with square frames and real hinges, and matches storm-damaged sections into the existing line.",
+        "If the fence is genuinely done, you'll hear that too — with a straight comparison of repair-now versus replace-once."
+      ],
+      "bullets": [
+        "Post resetting in new footings",
+        "Gate rebuilds and hardware upgrades",
+        "Storm section replacement",
+        "Board, rail, and panel matching",
+        "Honest repair-vs-replace assessments"
+      ],
+      "faq": [
+        {
+          "q": "My gate drags — can it be fixed without replacing it?",
+          "a": "Usually. Sag comes from an unbraced frame or a tired hinge post; a diagonal brace, real hinges, and sometimes a reset post bring it back to a clean swing."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-fencing",
+      "title": "Commercial fencing",
+      "nav_label": "Commercial",
+      "summary": "Security, screening, and boundary fencing for Phoenix businesses — spec'd to the site, documented, and built around operations.",
+      "body": [
+        "Commercial fence is security infrastructure: heights, gauges, gate hardware, and access points chosen for what the line protects. Pinnacle Fencing Solutions builds and repairs commercial runs with scheduling that respects your operating hours and documentation your property manager will ask for.",
+        "From dumpster enclosures to full perimeters — scoped in writing, built to spec."
+      ],
+      "bullets": [
+        "Security and perimeter fencing",
+        "Dumpster and equipment enclosures",
+        "Commercial gates and access hardware",
+        "Site-spec'd heights and materials",
+        "Scheduled around operations"
+      ],
+      "faq": [
+        {
+          "q": "Can you match our existing commercial fence?",
+          "a": "Almost always — commercial systems are standardized enough that repairs and extensions blend in. We'll match gauge, mesh, and framework so the addition doesn't announce itself."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we build",
+    "blurb": "Pinnacle Fencing Solutions is based in Phoenix and builds fence across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Phoenix and surrounding communities"
+  },
+  "about": {
+    "heading": "About Pinnacle Fencing Solutions",
+    "paragraphs": [
+      "Pinnacle Fencing Solutions is a Phoenix fence company serving the Phoenix area — wood, vinyl, chain link, and ornamental metal for homes and businesses.",
+      "The approach is simple: walk the line together, quote it in writing, call in utility marking, set posts deep, and build straight. The fence should be the most boring thing you own — it just stands there, working."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us about the line — new fence, replacement, or a repair — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates walked within days."
+  },
+  "cta_band": {
+    "heading": "Good fences don't build themselves.",
+    "sub": "Free written estimates across the Phoenix area."
+  },
+  "ui": {
+    "services_lede": "Wood to ornamental steel — set deep, run true, quoted straight.",
+    "services_page": {
+      "headline": "Every line, every material.",
+      "lede": "Wood, vinyl, chain link, and metal — posts below frost, gates that swing true, and a written quote before the first hole."
+    },
+    "panel_caption": "Wood · vinyl · chain link · steel — Phoenix",
+    "form_message_label": "What's the project?",
+    "form_placeholder": "e.g. ~120 ft of privacy fence along the back line, one walk gate — old fence hauled away"
+  },
+  "seo": {
+    "title": "Pinnacle Fencing Solutions — Fence Company in Phoenix | Wood, Vinyl & Chain Link",
+    "description": "Pinnacle Fencing Solutions: Phoenix fence builders for wood, vinyl, chain link, and ornamental metal across the Phoenix area. Free written estimates.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Fence installation, gates & repair — Phoenix, Phoenix area."
+  }
+}

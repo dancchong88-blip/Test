@@ -1,0 +1,269 @@
+{
+  "slug": "tom-lee-roofing-san-francisco-ca",
+  "mode": "preview",
+  "family": "roofing-exteriors",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Tom Lee Roofing",
+    "phone": "(415) 728-0912",
+    "phone_href": "tel:+14157280912",
+    "city": "San Francisco",
+    "state": "CA",
+    "city_state": "San Francisco, CA",
+    "metro": "San Francisco",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": "ACTIVE #731731 CA",
+    "license_display": "#731731",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "tomleeroofingsanf.com"
+  },
+  "brand": {
+    "display_name": "Tom Lee Roofing",
+    "short_name": "Tom Lee Roofing",
+    "initials": "TL",
+    "tagline": "Roofing & exteriors"
+  },
+  "theme": {
+    "id": "slate-ember",
+    "label": "Slate & Ember",
+    "dark": false,
+    "fonts": {
+      "display": "'Archivo Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.02em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F5F4F0",
+      "surface": "#FFFFFF",
+      "ink": "#1F262D",
+      "ink_soft": "#4E5963",
+      "primary": "#2E3A45",
+      "on_primary": "#FFFFFF",
+      "accent": "#B84E14",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#9C4210",
+      "line": "#DCD8D0",
+      "line_strong": "#B9B3A7",
+      "wash": "#EAE7E1"
+    },
+    "radius": "4px",
+    "hero_variant": "ledger",
+    "motif": "ridge"
+  },
+  "hero": {
+    "eyebrow": "San Francisco roofing, done right",
+    "headline": "A roof should be the last thing you worry about.",
+    "subhead": "Tom Lee Roofing handles replacement, repair, and storm work for San Francisco homes and businesses — straight answers, tidy job sites, and workmanship that holds.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (415) 728-0912",
+    "facts": [
+      {
+        "value": "Licensed",
+        "label": "#731731"
+      }
+    ]
+  },
+  "trust_points": [
+    "Licensed — #731731",
+    "Serving San Francisco & nearby communities",
+    "Free, no-pressure estimates"
+  ],
+  "services": [
+    {
+      "slug": "roof-replacement",
+      "title": "Roof replacement",
+      "nav_label": "Replacement",
+      "summary": "Full tear-off and re-roof with materials matched to San Francisco's weather — quoted plainly, scheduled tightly, cleaned up completely.",
+      "body": [
+        "When repairs stop making financial sense, Tom Lee Roofing gives you a straight assessment and a line-item quote — tear-off, decking condition, underlayment, ventilation, and the finished roof system.",
+        "Crews protect landscaping and siding, magnet-sweep for nails, and haul every scrap of the old roof away. You get a roof built for the next few decades, not the next inspection."
+      ],
+      "bullets": [
+        "Asphalt shingle, metal, and flat systems",
+        "Deck inspection and rot replacement before covering",
+        "Ridge and soffit ventilation balanced to the attic",
+        "Manufacturer-spec installation for valid warranties",
+        "Full site cleanup with magnetic nail sweep"
+      ],
+      "faq": [
+        {
+          "q": "How long does a roof replacement take?",
+          "a": "Most single-family homes take one to three days once material is on site, depending on size, pitch, and how many layers come off. Weather can shift the schedule — you'll know the plan before we start."
+        },
+        {
+          "q": "How do I know it's time to replace instead of repair?",
+          "a": "Widespread granule loss, curling or brittle shingles, soft decking, or repairs that keep recurring in new spots usually point to replacement. An honest inspection settles it — and if a repair will genuinely buy you years, that's what we'll recommend."
+        }
+      ]
+    },
+    {
+      "slug": "roof-repair",
+      "title": "Roof repair",
+      "nav_label": "Repair",
+      "summary": "Leaks, missing shingles, flashing failures, and storm damage — diagnosed at the source and fixed properly the first time.",
+      "body": [
+        "Water rarely enters where the stain shows. Tom Lee Roofing traces leaks to their actual source — flashing, penetrations, valleys, fasteners — and repairs the failure rather than caulking over the symptom.",
+        "Small problems on a roof compound quickly. A prompt, correct repair is the cheapest work a roof will ever need."
+      ],
+      "bullets": [
+        "Leak tracing and targeted repair",
+        "Shingle, ridge cap, and flashing replacement",
+        "Pipe boot, chimney, and skylight resealing",
+        "Valley and penetration repairs",
+        "Post-repair water test on request"
+      ],
+      "faq": [
+        {
+          "q": "My ceiling has a water stain — how urgent is it?",
+          "a": "Treat it as active until proven otherwise. Even a slow leak saturates insulation and framing between rains. Getting eyes on it within days, not weeks, usually keeps the fix small."
+        },
+        {
+          "q": "Do you repair roofs you didn't install?",
+          "a": "Yes. Most repair calls are on roofs installed by someone else. We assess what's there and work with it."
+        }
+      ]
+    },
+    {
+      "slug": "storm-damage",
+      "title": "Storm damage response",
+      "nav_label": "Storm damage",
+      "summary": "Wind, hail, and fallen-limb damage documented properly, tarped fast, and repaired to pre-storm condition or better.",
+      "body": [
+        "After a storm, the order of operations matters: stop the water, document everything, then repair. Tom Lee Roofing tarps and stabilizes first, photographs the damage thoroughly, and gives you a clear written scope you can hand to your insurer.",
+        "You'll get a realistic read on whether the damage justifies a claim — not pressure toward one."
+      ],
+      "bullets": [
+        "Emergency tarping and stabilization",
+        "Photo documentation of all damage",
+        "Written repair scope for insurance review",
+        "Wind, hail, and impact repairs",
+        "Full replacement when damage warrants it"
+      ],
+      "faq": [
+        {
+          "q": "Should I file an insurance claim for roof damage?",
+          "a": "Only when the documented damage clearly exceeds your deductible and the repair scope supports it. We document honestly and tell you what we see; the claim decision stays yours."
+        },
+        {
+          "q": "How fast can someone look at storm damage?",
+          "a": "Call and we'll triage by severity — active leaks and open decking come first. Tarping typically happens the same or next day."
+        }
+      ]
+    },
+    {
+      "slug": "roof-inspections",
+      "title": "Roof inspections",
+      "nav_label": "Inspections",
+      "summary": "A documented, no-pressure condition report — for maintenance planning, a real-estate transaction, or peace of mind after weather.",
+      "body": [
+        "A good inspection tells you what the roof needs now, what it will need in a few years, and what it doesn't need at all. Tom Lee Roofing checks the surface, flashing, penetrations, drainage, and attic-side ventilation, then writes it up plainly with photos.",
+        "If the roof is sound, the report says so. If it isn't, you'll know exactly what to budget and when."
+      ],
+      "bullets": [
+        "Surface, flashing, and penetration check",
+        "Attic-side ventilation and moisture review",
+        "Photo-documented written report",
+        "Maintenance and budget recommendations",
+        "Pre-sale and pre-purchase inspections"
+      ],
+      "faq": [
+        {
+          "q": "How often should a roof be inspected?",
+          "a": "Every two to three years for a roof mid-life, annually past year fifteen, and after any storm severe enough to make the news. Catching flashing wear early is dramatically cheaper than chasing the leak later."
+        }
+      ]
+    },
+    {
+      "slug": "gutters-drainage",
+      "title": "Gutters & drainage",
+      "nav_label": "Gutters",
+      "summary": "Gutters, downspouts, and drainage that move water off the roof and away from the foundation — sized and pitched correctly.",
+      "body": [
+        "A roof system ends where the water lands. Undersized or badly pitched gutters back water under the eaves, rot fascia, and dump runoff at the foundation. Tom Lee Roofing installs and repairs gutter runs sized to the actual roof area feeding them.",
+        "Where trees are part of the picture, guards that actually match the debris load save you the ladder."
+      ],
+      "bullets": [
+        "Seamless gutter installation and replacement",
+        "Downspout sizing and extension",
+        "Fascia and drip-edge repair",
+        "Gutter guard fitting matched to tree cover",
+        "Cleaning and re-pitching of existing runs"
+      ],
+      "faq": [
+        {
+          "q": "Do gutters really matter for the roof itself?",
+          "a": "Yes — backed-up water works under the first shingle courses and rots the fascia the gutter hangs on. Drainage failures show up as roof-edge and foundation problems, both more expensive than the gutter fix."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-roofing",
+      "title": "Commercial & flat roofing",
+      "nav_label": "Commercial",
+      "summary": "Low-slope and flat systems for San Francisco commercial buildings — membrane repair, restoration, and replacement with minimal disruption to operations.",
+      "body": [
+        "Flat roofs fail differently: ponding, seam separation, flashing at parapets and units. Tom Lee Roofing maintains, repairs, and replaces low-slope systems with scheduling built around your business hours, not ours.",
+        "Documented maintenance extends membrane life by years — often the difference between a restoration and a full replacement."
+      ],
+      "bullets": [
+        "TPO, EPDM, and modified bitumen systems",
+        "Leak repair at seams, drains, and penetrations",
+        "Scheduled maintenance programs",
+        "Coating and restoration where the deck allows",
+        "Work windows planned around your operations"
+      ],
+      "faq": [
+        {
+          "q": "Can a flat roof be restored instead of replaced?",
+          "a": "Often, yes — if the insulation is dry and the membrane is fundamentally sound, a coating system can add years at a fraction of replacement cost. A core sample tells the truth; that's where we start."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Tom Lee Roofing is based in San Francisco and works across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "San Francisco and surrounding communities"
+  },
+  "about": {
+    "heading": "About Tom Lee Roofing",
+    "paragraphs": [
+      "Tom Lee Roofing is a San Francisco roofing company serving the San Francisco area — repair, replacement, and storm response for homes and commercial buildings.",
+      "The approach is simple: diagnose honestly, quote in writing, protect the property while the work happens, and leave the site cleaner than we found it. No surprise line items, no pressure toward work the roof doesn't need."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what the roof is doing and where you are — we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; storm emergencies triaged first."
+  },
+  "cta_band": {
+    "heading": "Ready when your roof isn't.",
+    "sub": "Free written estimates across the San Francisco area."
+  },
+  "ui": {
+    "services_lede": "Repair to full replacement — one crew accountable for the whole roof system.",
+    "services_page": {
+      "headline": "Everything a roof needs.",
+      "lede": "One accountable crew for the full system — surface, flashing, ventilation, and drainage. Every job starts with an honest assessment and a written scope."
+    },
+    "panel_caption": "Asphalt · metal · flat systems — San Francisco",
+    "form_message_label": "What's the roof doing?",
+    "form_placeholder": "e.g. water stain on the upstairs ceiling after last week's rain"
+  },
+  "seo": {
+    "title": "Tom Lee Roofing — Roofing in San Francisco | Repair, Replacement & Storm Damage",
+    "description": "Tom Lee Roofing: San Francisco roofing company for repair, replacement, storm damage, inspections, and gutters across the San Francisco area. Free estimates.",
+    "schema_type": "RoofingContractor"
+  },
+  "footer": {
+    "line": "Roof repair, replacement & storm response — San Francisco, San Francisco area."
+  }
+}

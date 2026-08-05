@@ -1,0 +1,271 @@
+{
+  "slug": "steve-s-automotive-marietta",
+  "mode": "preview",
+  "family": "auto-services",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Steve's Automotive",
+    "phone": "(770) 973-4678",
+    "phone_href": "tel:+17709734678",
+    "city": "Marietta",
+    "state": null,
+    "city_state": "Marietta",
+    "metro": "Atlanta",
+    "owner": "Greg (owner, Steve's son)",
+    "owner_short": "Greg",
+    "years": 41,
+    "est_year": "1985",
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "stevesautomotive.net (basic)"
+  },
+  "brand": {
+    "display_name": "Steve's Automotive",
+    "short_name": "Steve's Automotive",
+    "initials": "SS",
+    "tagline": "Auto repair"
+  },
+  "theme": {
+    "id": "chrome",
+    "label": "Chrome",
+    "dark": false,
+    "fonts": {
+      "display": "'Barlow Condensed', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.015em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#F4F5F6",
+      "surface": "#FFFFFF",
+      "ink": "#191C1F",
+      "ink_soft": "#4B5157",
+      "primary": "#232A31",
+      "on_primary": "#FFFFFF",
+      "accent": "#B84E14",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#9C4210",
+      "line": "#DBDEE0",
+      "line_strong": "#B5BABF",
+      "wash": "#E8EAEC"
+    },
+    "radius": "0px",
+    "hero_variant": "ledger",
+    "motif": "tread"
+  },
+  "hero": {
+    "eyebrow": "Serving Marietta since 1985",
+    "headline": "Keeping Marietta on the road since 1985.",
+    "subhead": "41 years of brakes, engines, and honest calls across Atlanta — Steve's Automotive runs on customers who stopped shopping around.",
+    "cta_primary": "Request an estimate",
+    "cta_secondary": "Call (770) 973-4678",
+    "facts": [
+      {
+        "value": "41",
+        "label": "years serving Atlanta drivers"
+      },
+      {
+        "value": "1985",
+        "label": "established"
+      },
+      {
+        "value": "6",
+        "label": "person shop crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "41 years serving Atlanta",
+    "Owner-run by Greg",
+    "6-person shop crew",
+    "Serving Marietta & the Atlanta area"
+  ],
+  "services": [
+    {
+      "slug": "diagnostics",
+      "title": "Diagnostics & check-engine lights",
+      "nav_label": "Diagnostics",
+      "summary": "Warning lights and drivability problems diagnosed with real test procedure — the code is where diagnosis starts, not where it ends.",
+      "body": [
+        "A code reader tells you which system complained, not what failed. Steve's Automotive follows the diagnostic through — live data, circuit tests, component checks — so the part you pay for is the one that fixes the car.",
+        "You get the finding in plain language: what failed, what it affects, what happens if you wait. Then the decision is yours, made with real information."
+      ],
+      "bullets": [
+        "Check-engine and warning light diagnosis",
+        "Drivability and stalling investigation",
+        "Electrical and sensor testing",
+        "Pre-purchase inspections",
+        "Findings explained before any repair"
+      ],
+      "faq": [
+        {
+          "q": "The check-engine light is on but the car drives fine — urgent?",
+          "a": "A steady light with normal driving usually allows a scheduled visit within days. A flashing light means active misfire — that one can destroy a catalytic converter and deserves immediate attention."
+        },
+        {
+          "q": "Do you charge for diagnosis?",
+          "a": "Real diagnosis takes shop time and equipment, so yes — and it's quoted up front. If the repair happens here, the diagnostic work rolls into the job."
+        }
+      ]
+    },
+    {
+      "slug": "brakes",
+      "title": "Brakes",
+      "nav_label": "Brakes",
+      "summary": "Pads, rotors, calipers, and hydraulics — inspected honestly, repaired with quality parts, and road-tested before handback.",
+      "body": [
+        "Brakes are the one system where 'probably fine' isn't a diagnosis. Steve's Automotive measures pads and rotors, checks hydraulics and hardware, and shows you what's left — in millimeters, not vibes.",
+        "If half the friction material remains, you'll hear that too. Brake work sold by fear is the oldest trick in the trade; measurements end the argument."
+      ],
+      "bullets": [
+        "Pad and rotor replacement",
+        "Caliper, hose, and hydraulic repair",
+        "Brake fluid exchange when tests call for it",
+        "ABS diagnosis and repair",
+        "Measurements shown, road test included"
+      ],
+      "faq": [
+        {
+          "q": "My brakes squeal — do I need new ones?",
+          "a": "Sometimes. Squeal can be wear indicators doing their job, glazing, or just dust and moisture. A measurement tells the truth; if there's life left, we'll say so."
+        }
+      ]
+    },
+    {
+      "slug": "oil-maintenance",
+      "title": "Oil & scheduled maintenance",
+      "nav_label": "Maintenance",
+      "summary": "Manufacturer-schedule service that keeps the powertrain warranty honest and catches wear while it's cheap to fix.",
+      "body": [
+        "Maintenance is the cheapest repair you'll ever buy. Steve's Automotive services to the manufacturer schedule — oil, filters, fluids, inspections — and documents everything so your warranty and resale story stay intact.",
+        "Every service includes eyes on the underside: belts, hoses, leaks, tires, brakes. The five-minute look that catches the $80 problem before it's an $800 one."
+      ],
+      "bullets": [
+        "Full-synthetic and conventional oil service",
+        "Factory-schedule maintenance",
+        "Fluid exchanges by condition, not calendar alone",
+        "Belt, hose, and leak inspection every visit",
+        "Service records you can show a buyer"
+      ],
+      "faq": [
+        {
+          "q": "Do I have to service at the dealer to keep my warranty?",
+          "a": "No — the law protects your right to independent service. What matters is following the schedule and keeping records, both of which we handle."
+        }
+      ]
+    },
+    {
+      "slug": "engine-transmission",
+      "title": "Engine & transmission",
+      "nav_label": "Engine & trans",
+      "summary": "From misfires and leaks to timing work and replacements — diagnosed properly and repaired with an honest read on what the vehicle is worth.",
+      "body": [
+        "Major mechanical work deserves a major-decision conversation. Steve's Automotive diagnoses engine and transmission problems thoroughly, then lays out the paths: repair, replace, or — when the math says so — don't.",
+        "Nobody should put a four-thousand-dollar transmission in a three-thousand-dollar car without choosing to. You'll have the numbers to choose with."
+      ],
+      "bullets": [
+        "Misfire, overheating, and leak diagnosis",
+        "Timing belts and chains",
+        "Head gasket and seal work",
+        "Transmission service and replacement",
+        "Repair-vs-value talked through honestly"
+      ],
+      "faq": [
+        {
+          "q": "Is a transmission fluid change risky on high miles?",
+          "a": "The old myth. On a healthy transmission, fresh fluid is good preventive care. On one already slipping, no fluid rescues it — that's a repair conversation, and we'll tell you which one you're in."
+        }
+      ]
+    },
+    {
+      "slug": "steering-suspension",
+      "title": "Steering, suspension & tires",
+      "nav_label": "Suspension",
+      "summary": "Shocks, struts, alignments, and tire wear problems — the system that decides how the car steers, rides, and stops straight.",
+      "body": [
+        "Clunks, wander, uneven tire wear — the steering and suspension system telegraphs its problems if someone reads them. Steve's Automotive inspects on the rack, shows you the worn part, and fixes what the symptoms actually trace to.",
+        "Alignments come with printouts: before and after numbers, not just a steering wheel that sits straight for a week."
+      ],
+      "bullets": [
+        "Shock and strut replacement",
+        "Ball joints, tie rods, and bushings",
+        "Four-wheel alignments with printouts",
+        "Tire wear diagnosis",
+        "Wheel bearing service"
+      ],
+      "faq": [
+        {
+          "q": "The car pulls to one side — alignment or something else?",
+          "a": "Could be alignment, tire pressure or wear, a dragging brake, or worn steering parts. We check the cheap causes first — an alignment on worn parts is money thrown away, so parts get inspected before the rack."
+        }
+      ]
+    },
+    {
+      "slug": "ac-electrical",
+      "title": "A/C, heat & auto electrical",
+      "nav_label": "A/C & electrical",
+      "summary": "Cabin comfort and vehicle electrical — refrigerant systems serviced properly, batteries and charging tested with numbers.",
+      "body": [
+        "Weak A/C usually means the refrigerant went somewhere; finding the leak matters more than topping off the gas. Steve's Automotive tests, finds, and fixes rather than refilling the same leak every June.",
+        "Batteries, alternators, starters, and the gremlins between them get tested with instruments — so a no-start gets a cause, not a parts cannon."
+      ],
+      "bullets": [
+        "A/C diagnosis, leak repair, and recharge",
+        "Heater core and blower service",
+        "Battery, alternator, and starter testing",
+        "Parasitic drain diagnosis",
+        "Wiring and lighting repair"
+      ],
+      "faq": [
+        {
+          "q": "Why does my A/C need a recharge every summer?",
+          "a": "Because it's leaking. Refrigerant doesn't wear out — it escapes. A yearly top-off is a leak subscription; finding and fixing the leak ends it."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where drivers come from",
+    "blurb": "Steve's Automotive is in Marietta, with customers driving in from across the Atlanta area. If you're nearby and unsure, call — we'll tell you straight.",
+    "localities_line": "Marietta and surrounding Atlanta communities"
+  },
+  "about": {
+    "heading": "About Steve's Automotive",
+    "paragraphs": [
+      "Steve's Automotive has kept Marietta on the road since 1985 — 41 years of brakes, engines, and straight answers for Atlanta drivers. Shops don't last that long by selling work cars don't need.",
+      "The shop is run by Greg, and it operates the way owner-run shops do: the person whose name is on the door is the one standing behind the repair.",
+      "The approach is simple: diagnose with procedure, estimate in writing, use parts we'd put in our own cars, and return the vehicle road-tested. If something doesn't need fixing yet, you'll hear that too."
+    ],
+    "owner_line": "Greg, Steve's Automotive"
+  },
+  "contact": {
+    "form_intro": "Tell us what the car is doing — noises, lights, leaks, or just due for service — and we'll come back with a time and an estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during shop hours; no-start and safety issues triaged first."
+  },
+  "cta_band": {
+    "heading": "Hear something? Don't turn the radio up.",
+    "sub": "Written estimates before any work — Atlanta area."
+  },
+  "ui": {
+    "services_lede": "Warning lights to major repairs — one shop accountable for the whole car.",
+    "services_page": {
+      "headline": "Everything under the hood. And behind it.",
+      "lede": "Diagnostics, maintenance, brakes, and major repair — measured, explained, and estimated in writing before the work starts."
+    },
+    "panel_caption": "Domestic · import · light truck — Atlanta",
+    "form_message_label": "What's the car doing?",
+    "form_placeholder": "e.g. grinding when braking downhill; check-engine light since Tuesday"
+  },
+  "seo": {
+    "title": "Steve's Automotive — Auto Repair in Marietta | Brakes, Diagnostics & Maintenance",
+    "description": "Steve's Automotive: Marietta auto repair shop for diagnostics, brakes, maintenance, and engine work — straight answers for Atlanta drivers. Written estimates.",
+    "schema_type": "AutoRepair"
+  },
+  "footer": {
+    "line": "Diagnostics, brakes & honest repair — Marietta, Atlanta area."
+  }
+}

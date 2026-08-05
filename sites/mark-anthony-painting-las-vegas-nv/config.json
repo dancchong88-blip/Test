@@ -1,0 +1,256 @@
+{
+  "slug": "mark-anthony-painting-las-vegas-nv",
+  "mode": "preview",
+  "family": "painting-finishes",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Mark Anthony Painting",
+    "phone": "(702) 860-3573",
+    "phone_href": "tel:+17028603573",
+    "city": "Las Vegas",
+    "state": "NV",
+    "city_state": "Las Vegas, NV",
+    "metro": "Las Vegas",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": "ACTIVE #0076752 C-4A Painting (NV) via MARK ANTHONY CONSTRUCTION",
+    "license_display": "#0076752",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "markanthonypainting.com"
+  },
+  "brand": {
+    "display_name": "Mark Anthony Painting",
+    "short_name": "Mark Anthony Painting",
+    "initials": "MA",
+    "tagline": "Painting & finishes"
+  },
+  "theme": {
+    "id": "matte",
+    "label": "Matte",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#17181A",
+      "surface": "#212226",
+      "ink": "#ECECED",
+      "ink_soft": "#A5A6AA",
+      "primary": "#ECECED",
+      "on_primary": "#17181A",
+      "accent": "#E4572E",
+      "on_accent": "#191008",
+      "accent_ink": "#E4572E",
+      "line": "#2B2C30",
+      "line_strong": "#45464C",
+      "wash": "#1E1F23"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "brushline"
+  },
+  "hero": {
+    "eyebrow": "Painters — Las Vegas",
+    "headline": "Clean lines. No drama.",
+    "subhead": "Interior, exterior, and drywall from Mark Anthony Painting — masked properly, painted evenly, cleaned up completely, quoted in writing first.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (702) 860-3573",
+    "facts": []
+  },
+  "trust_points": [
+    "Licensed — #0076752",
+    "Serving Las Vegas & nearby communities",
+    "Written quotes, tidy job sites"
+  ],
+  "services": [
+    {
+      "slug": "interior-painting",
+      "title": "Interior painting",
+      "nav_label": "Interior",
+      "summary": "Walls, ceilings, and trim painted with real prep and clean edges — your furniture protected and your evenings back on schedule.",
+      "body": [
+        "Interior work is mostly protection and prep: furniture moved and covered, floors masked, holes filled, surfaces sanded and primed where they need it. Then the paint goes on even, and the lines where wall meets trim look like they were drawn.",
+        "Mark Anthony Painting works room by room on a schedule you can live around, and leaves each day's work area clean enough to use."
+      ],
+      "bullets": [
+        "Walls, ceilings, trim, and doors",
+        "Patching, sanding, and spot-priming",
+        "Full masking and furniture protection",
+        "Clean cut lines at every edge",
+        "Low- and zero-VOC options"
+      ],
+      "faq": [
+        {
+          "q": "How long does an interior repaint take?",
+          "a": "A bedroom is a day; a main floor is typically two to four. The quote comes with a schedule, and occupied-home jobs are sequenced so you're never locked out of the rooms you need."
+        },
+        {
+          "q": "Do I need to pick colors before the quote?",
+          "a": "No — the quote is about surfaces and scope. Color can come later, and we'll do test patches so you decide on your own walls, not a paper chip."
+        }
+      ]
+    },
+    {
+      "slug": "exterior-painting",
+      "title": "Exterior painting",
+      "nav_label": "Exterior",
+      "summary": "Wash, scrape, prime, then paint — an exterior finish built to take Las Vegas weather, not just photograph well in June.",
+      "body": [
+        "Exterior paint fails where prep was skipped: unwashed chalk, loose paint painted over, bare wood left unprimed. Mark Anthony Painting washes, scrapes, sands, and primes first — then applies a system matched to your siding and the climate it lives in.",
+        "Caulked gaps and primed repairs mean the finish protects the house, which is the actual job; looking sharp is the bonus."
+      ],
+      "bullets": [
+        "Pressure wash and surface prep",
+        "Scraping, sanding, and priming",
+        "Caulking gaps and joints",
+        "Siding, trim, doors, and shutters",
+        "Weather-appropriate product systems"
+      ],
+      "faq": [
+        {
+          "q": "What time of year can you paint outside?",
+          "a": "Painting season follows temperature and dew, not the calendar — roughly the frost-free months here. We schedule around the forecast, and if a day isn't right for coating, we don't coat."
+        }
+      ]
+    },
+    {
+      "slug": "cabinet-refinishing",
+      "title": "Cabinet painting & refinishing",
+      "nav_label": "Cabinets",
+      "summary": "Kitchen cabinets taken to a factory-smooth finish — a fraction of replacement cost, done with the prep that makes it durable.",
+      "body": [
+        "Cabinet paint lives a hard life: grease, hands, heat, and slammed doors. The finish that survives is the one built right — degreased, scuffed, bonded with the correct primer, and sprayed or leveled to factory-smooth.",
+        "Doors and drawers come off for finishing; the kitchen keeps functioning while boxes are done in place. You get a new-looking kitchen without the demolition."
+      ],
+      "bullets": [
+        "Degrease, scuff, and bonding primer",
+        "Sprayed or leveled smooth finish",
+        "Doors and drawers finished off-site or masked",
+        "Durable cabinet-grade coatings",
+        "Hardware swap coordination"
+      ],
+      "faq": [
+        {
+          "q": "Will painted cabinets chip?",
+          "a": "Badly prepped ones, quickly. With proper degreasing, bonding primer, and cabinet-grade coating, the finish wears like factory — the prep steps are exactly what you're hiring."
+        }
+      ]
+    },
+    {
+      "slug": "drywall-repair",
+      "title": "Drywall repair & texture",
+      "nav_label": "Drywall",
+      "summary": "Holes, cracks, water stains, and texture matching — repaired flat and blended so you can't find where it was.",
+      "body": [
+        "Paint can't hide bad drywall, so the wall gets fixed first. Mark Anthony Painting patches holes and cracks, addresses stains at the surface (and tells you plainly if the cause needs a plumber first), and matches existing texture so the repair disappears.",
+        "Small-patch visits to full-room refinishing — flat, smooth, and ready for finish."
+      ],
+      "bullets": [
+        "Hole and crack repair",
+        "Water-stain surface remediation",
+        "Texture matching and blending",
+        "Skim coating and smoothing",
+        "Prime and paint to finish"
+      ],
+      "faq": [
+        {
+          "q": "Can you match my wall texture?",
+          "a": "Almost always — orange peel, knockdown, and most trowel textures blend well. The repair gets textured, primed, and painted so the wall reads as one surface again."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-painting",
+      "title": "Commercial painting",
+      "nav_label": "Commercial",
+      "summary": "Offices, storefronts, and commercial interiors painted around your operating hours — scoped, scheduled, and finished on the date promised.",
+      "body": [
+        "Commercial painting is a scheduling problem with a paint job attached. Mark Anthony Painting scopes the work in writing, then sequences it — nights, weekends, section by section — so your operation keeps running while the finish goes on.",
+        "Durable, scrubbable systems where traffic demands it; clean, punctual crews everywhere."
+      ],
+      "bullets": [
+        "After-hours and phased scheduling",
+        "Offices, retail, and common areas",
+        "Durable high-traffic coatings",
+        "Clean daily site handback",
+        "Firm written scope and date"
+      ],
+      "faq": [
+        {
+          "q": "Can you paint without closing the business?",
+          "a": "That's the normal case — sections mask off, work runs after hours, and the space hands back usable each morning. The schedule is part of the quote."
+        }
+      ]
+    },
+    {
+      "slug": "trim-carpentry-finish",
+      "title": "Trim & finish work",
+      "nav_label": "Trim & finish",
+      "summary": "Trim repair, caulking, and finish details — the last five percent that makes the whole paint job read as craftsmanship.",
+      "body": [
+        "The difference between a paint job and a finish is the detail pass: trim repaired or replaced where it's split, gaps caulked to clean lines, nail holes gone, doors and windows operating and looking right.",
+        "Mark Anthony Painting folds finish carpentry touch-ups into paint scopes so the job ends complete — not with a list of little things someone else has to come fix."
+      ],
+      "bullets": [
+        "Trim and baseboard repair",
+        "Caulk lines at trim and joints",
+        "Door and window touch-ups",
+        "Stain and clear-coat work",
+        "Detail pass before final walkthrough"
+      ],
+      "faq": [
+        {
+          "q": "Do you replace rotted exterior trim?",
+          "a": "Where rot is found, yes — painting over it just wraps the problem. Small replacements fold into the paint scope; bigger structural issues get flagged honestly."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Mark Anthony Painting is based in Las Vegas and paints across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Las Vegas and surrounding communities"
+  },
+  "about": {
+    "heading": "About Mark Anthony Painting",
+    "paragraphs": [
+      "Mark Anthony Painting is a Las Vegas painting company serving the Las Vegas area — interior, exterior, cabinets, and drywall for homes and businesses.",
+      "The approach is simple: quote in writing, prep like the finish depends on it (it does), keep the site clean, and walk the job with you before we call it done."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what needs paint — rooms, exterior, cabinets — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates scheduled within days."
+  },
+  "cta_band": {
+    "heading": "The walls aren't going to paint themselves.",
+    "sub": "Free written estimates across the Las Vegas area."
+  },
+  "ui": {
+    "services_lede": "Interiors to exteriors — real prep, clean lines, and a finish that lasts.",
+    "services_page": {
+      "headline": "Every surface, properly finished.",
+      "lede": "Interior, exterior, cabinets, and drywall — prepped right, painted evenly, and quoted in writing before we start."
+    },
+    "panel_caption": "Interior · exterior · cabinets — Las Vegas",
+    "form_message_label": "What needs painting?",
+    "form_placeholder": "e.g. living room and hallway, plus peeling trim on the south side of the house"
+  },
+  "seo": {
+    "title": "Mark Anthony Painting — Painters in Las Vegas | Interior, Exterior & Cabinets",
+    "description": "Mark Anthony Painting: Las Vegas painting company for interior, exterior, cabinet, and drywall work across the Las Vegas area. Free written estimates.",
+    "schema_type": "HousePainter"
+  },
+  "footer": {
+    "line": "Interior, exterior & cabinet painting — Las Vegas, Las Vegas area."
+  }
+}
