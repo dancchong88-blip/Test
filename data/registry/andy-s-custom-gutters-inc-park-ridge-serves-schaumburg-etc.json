@@ -59,7 +59,7 @@
   "slug": "andy-s-custom-gutters-inc-park-ridge-serves-schaumburg-etc",
   "id": "c64a57fc5ada",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

@@ -59,7 +59,7 @@
   "slug": "managerenthouses-clark-mcdowell-houston",
   "id": "df54dae3b41c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

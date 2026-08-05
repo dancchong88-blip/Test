@@ -59,7 +59,7 @@
   "slug": "people-s-real-estate-inc-auburn-wa",
   "id": "b7302d935534",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

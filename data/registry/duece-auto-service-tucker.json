@@ -59,7 +59,7 @@
   "slug": "duece-auto-service-tucker",
   "id": "1fbb3705d73c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

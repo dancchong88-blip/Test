@@ -59,7 +59,7 @@
   "slug": "arnett-plumbing-llc-mesa",
   "id": "b5faf53495a4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

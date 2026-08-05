@@ -59,7 +59,7 @@
   "slug": "martino-concrete-llc-woodridge-naperville",
   "id": "a281297e0a8f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

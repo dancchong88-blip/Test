@@ -59,7 +59,7 @@
   "slug": "scot-roof-co-signal-hill",
   "id": "1d406caf1ced",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "slate-ember",

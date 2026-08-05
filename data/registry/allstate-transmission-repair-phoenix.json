@@ -59,7 +59,7 @@
   "slug": "allstate-transmission-repair-phoenix",
   "id": "291267dc0f61",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

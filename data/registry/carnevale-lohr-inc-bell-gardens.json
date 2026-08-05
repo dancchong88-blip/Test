@@ -59,7 +59,7 @@
   "slug": "carnevale-lohr-inc-bell-gardens",
   "id": "e4ea9035fcac",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

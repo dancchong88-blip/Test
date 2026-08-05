@@ -59,7 +59,7 @@
   "slug": "ramsey-auto-center-glendale-az",
   "id": "6464b31570e0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

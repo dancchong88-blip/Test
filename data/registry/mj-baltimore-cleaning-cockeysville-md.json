@@ -59,7 +59,7 @@
   "slug": "mj-baltimore-cleaning-cockeysville-md",
   "id": "3e4aceed77a8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

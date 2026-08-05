@@ -59,7 +59,7 @@
   "slug": "d-boy-maytag-home-appliance-center-waltham",
   "id": "c0a514421251",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

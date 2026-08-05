@@ -59,7 +59,7 @@
   "slug": "a1-expert-hardwood-floors-brooklyn",
   "id": "9d631f4c8d40",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

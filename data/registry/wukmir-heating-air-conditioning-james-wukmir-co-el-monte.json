@@ -59,7 +59,7 @@
   "slug": "wukmir-heating-air-conditioning-james-wukmir-co-el-monte",
   "id": "9d10726cf2f1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "thermostat",

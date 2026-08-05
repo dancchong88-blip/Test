@@ -59,7 +59,7 @@
   "slug": "pme-corp-chicago",
   "id": "422a7826ad3d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

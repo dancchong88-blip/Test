@@ -59,7 +59,7 @@
   "slug": "atlas-transmission-mableton",
   "id": "fe36e93354b3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

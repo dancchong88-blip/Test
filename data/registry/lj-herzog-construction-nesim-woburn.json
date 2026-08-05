@@ -59,7 +59,7 @@
   "slug": "lj-herzog-construction-nesim-woburn",
   "id": "82a049f8a37b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

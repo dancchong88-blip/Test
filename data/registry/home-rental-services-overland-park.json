@@ -59,7 +59,7 @@
   "slug": "home-rental-services-overland-park",
   "id": "f139de2bcc77",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

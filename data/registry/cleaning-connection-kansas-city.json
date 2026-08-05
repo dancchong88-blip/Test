@@ -59,7 +59,7 @@
   "slug": "cleaning-connection-kansas-city",
   "id": "cc701637cf15",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

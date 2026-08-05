@@ -59,7 +59,7 @@
   "slug": "hughes-auto-body-st-louis",
   "id": "b3409e4c1143",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

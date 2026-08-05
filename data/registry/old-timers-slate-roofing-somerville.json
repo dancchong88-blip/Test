@@ -59,7 +59,7 @@
   "slug": "old-timers-slate-roofing-somerville",
   "id": "c2859bb6ebc5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cedar-crest",

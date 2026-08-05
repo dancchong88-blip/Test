@@ -59,7 +59,7 @@
   "slug": "triangle-radiator-auto-repair-chicago-irving-park-il",
   "id": "ad2a52f43550",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

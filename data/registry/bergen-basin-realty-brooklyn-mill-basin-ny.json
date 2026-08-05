@@ -59,7 +59,7 @@
   "slug": "bergen-basin-realty-brooklyn-mill-basin-ny",
   "id": "0bde02d1cad3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

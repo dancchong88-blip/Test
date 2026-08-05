@@ -59,7 +59,7 @@
   "slug": "wdr-automotive-services-baytown",
   "id": "78df26993b9f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

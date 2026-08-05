@@ -59,7 +59,7 @@
   "slug": "mesa-auto-works-mesa",
   "id": "18d5c8e5d32a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

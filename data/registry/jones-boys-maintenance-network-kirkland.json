@@ -59,7 +59,7 @@
   "slug": "jones-boys-maintenance-network-kirkland",
   "id": "fa3df8c4b8a0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

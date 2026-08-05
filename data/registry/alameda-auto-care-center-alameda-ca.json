@@ -59,7 +59,7 @@
   "slug": "alameda-auto-care-center-alameda-ca",
   "id": "8ccb1338501b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

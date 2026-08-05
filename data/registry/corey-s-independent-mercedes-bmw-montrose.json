@@ -59,7 +59,7 @@
   "slug": "corey-s-independent-mercedes-bmw-montrose",
   "id": "aa27bceb5ba8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

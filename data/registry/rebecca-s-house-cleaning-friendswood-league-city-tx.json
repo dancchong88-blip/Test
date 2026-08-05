@@ -59,7 +59,7 @@
   "slug": "rebecca-s-house-cleaning-friendswood-league-city-tx",
   "id": "eae15e07a2be",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

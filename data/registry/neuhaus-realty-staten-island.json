@@ -59,7 +59,7 @@
   "slug": "neuhaus-realty-staten-island",
   "id": "2319f35e0081",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

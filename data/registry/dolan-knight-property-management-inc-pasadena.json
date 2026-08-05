@@ -59,7 +59,7 @@
   "slug": "dolan-knight-property-management-inc-pasadena",
   "id": "06bee1429edd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

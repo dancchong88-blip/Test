@@ -61,7 +61,7 @@
   "slug": "fuller-electric-inc-federal-way-wa",
   "id": "003a3a2f839b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ampere",

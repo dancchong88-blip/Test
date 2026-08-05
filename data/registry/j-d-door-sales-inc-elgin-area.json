@@ -59,7 +59,7 @@
   "slug": "j-d-door-sales-inc-elgin-area",
   "id": "00d6f0a18541",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

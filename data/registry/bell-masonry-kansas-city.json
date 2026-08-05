@@ -59,7 +59,7 @@
   "slug": "bell-masonry-kansas-city",
   "id": "cefe9d3964ba",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

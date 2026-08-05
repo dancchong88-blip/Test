@@ -59,7 +59,7 @@
   "slug": "splash-power-cleaning-atlanta",
   "id": "6f8544cf9f37",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

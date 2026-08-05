@@ -59,7 +59,7 @@
   "slug": "d-j-cleaning-service-manhattan-serves-nyc",
   "id": "3df386083b57",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

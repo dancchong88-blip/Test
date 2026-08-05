@@ -59,7 +59,7 @@
   "slug": "neal-s-overhead-door-long-beach",
   "id": "5c83e1f89579",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

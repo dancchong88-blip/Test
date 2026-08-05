@@ -59,7 +59,7 @@
   "slug": "burdi-motorworks-schiller-park",
   "id": "53417d675c6e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

@@ -59,7 +59,7 @@
   "slug": "chet-s-roofing-kent",
   "id": "fc45d7a59eec",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

@@ -59,7 +59,7 @@
   "slug": "james-thompson-plumbing-and-heating-woburn-ma",
   "id": "ad12c98fb377",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

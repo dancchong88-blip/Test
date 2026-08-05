@@ -59,7 +59,7 @@
   "slug": "kevin-ginnings-plumbing-service-inc-raytown",
   "id": "17ae0dd09d98",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

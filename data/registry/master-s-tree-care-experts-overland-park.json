@@ -59,7 +59,7 @@
   "slug": "master-s-tree-care-experts-overland-park",
   "id": "a4e9ee90fe4a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

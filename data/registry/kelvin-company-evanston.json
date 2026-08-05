@@ -59,7 +59,7 @@
   "slug": "kelvin-company-evanston",
   "id": "b34b28700100",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

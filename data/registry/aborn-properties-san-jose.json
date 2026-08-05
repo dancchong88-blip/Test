@@ -59,7 +59,7 @@
   "slug": "aborn-properties-san-jose",
   "id": "4c80977a2ffb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

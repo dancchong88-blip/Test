@@ -59,7 +59,7 @@
   "slug": "the-desert-root-outdoor-environments-mesa",
   "id": "882ce381f46a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

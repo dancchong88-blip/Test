@@ -59,7 +59,7 @@
   "slug": "beckman-bros-inc-heating-air-waukegan",
   "id": "d3b30298cb25",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

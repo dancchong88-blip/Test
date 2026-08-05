@@ -59,7 +59,7 @@
   "slug": "dukane-contract-services-batavia",
   "id": "dd6ee156911f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

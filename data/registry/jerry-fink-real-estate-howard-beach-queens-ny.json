@@ -59,7 +59,7 @@
   "slug": "jerry-fink-real-estate-howard-beach-queens-ny",
   "id": "5c87904da0cf",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

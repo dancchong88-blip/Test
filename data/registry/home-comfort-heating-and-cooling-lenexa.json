@@ -59,7 +59,7 @@
   "slug": "home-comfort-heating-and-cooling-lenexa",
   "id": "51788018521d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

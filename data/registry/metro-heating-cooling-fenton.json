@@ -59,7 +59,7 @@
   "slug": "metro-heating-cooling-fenton",
   "id": "746b589932f3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "hearth",

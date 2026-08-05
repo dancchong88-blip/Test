@@ -59,7 +59,7 @@
   "slug": "n-v-heathorn-co-las-vegas",
   "id": "195f8d3004ba",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

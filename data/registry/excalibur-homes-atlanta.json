@@ -59,7 +59,7 @@
   "slug": "excalibur-homes-atlanta",
   "id": "4add502aecfc",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

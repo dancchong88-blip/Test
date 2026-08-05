@@ -59,7 +59,7 @@
   "slug": "stan-s-roofing-siding-llc-orland-park",
   "id": "282483085550",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "slate-ember",

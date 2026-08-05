@@ -59,7 +59,7 @@
   "slug": "jacob-s-overhead-door-cypress",
   "id": "5313448f7261",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

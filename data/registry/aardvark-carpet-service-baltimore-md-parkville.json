@@ -59,7 +59,7 @@
   "slug": "aardvark-carpet-service-baltimore-md-parkville",
   "id": "14c1cc2b5d80",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

@@ -59,7 +59,7 @@
   "slug": "michels-plumbing-inc-aurora",
   "id": "c739599b83f8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

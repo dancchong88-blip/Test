@@ -59,7 +59,7 @@
   "slug": "atlanta-s-best-gutter-cleaners-norcross",
   "id": "98b87c5ac690",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

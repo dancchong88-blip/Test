@@ -59,7 +59,7 @@
   "slug": "colorado-garage-door-service-inc-denver",
   "id": "32b9b362f234",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

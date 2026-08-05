@@ -59,7 +59,7 @@
   "slug": "sturdy-fence-co-san-jose",
   "id": "fa503007ae97",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

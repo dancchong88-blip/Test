@@ -59,7 +59,7 @@
   "slug": "robert-defalco-realty-staten-island",
   "id": "e5d69e24c78a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

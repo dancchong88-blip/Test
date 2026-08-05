@@ -59,7 +59,7 @@
   "slug": "atlas-fence-railing-co-inc-whitestone",
   "id": "3c5fc07e6b08",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

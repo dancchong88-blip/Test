@@ -59,7 +59,7 @@
   "slug": "house-painting-inc-glendale",
   "id": "a366b6f3d93b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "primer",

@@ -59,7 +59,7 @@
   "slug": "all-pro-auto-repair-denver-co",
   "id": "408b53274c44",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

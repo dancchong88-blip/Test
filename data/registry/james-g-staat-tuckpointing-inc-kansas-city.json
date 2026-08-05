@@ -59,7 +59,7 @@
   "slug": "james-g-staat-tuckpointing-inc-kansas-city",
   "id": "6b2c6470bbc8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

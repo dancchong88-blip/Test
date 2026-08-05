@@ -59,7 +59,7 @@
   "slug": "providence-pest-control-conyers",
   "id": "7be255842ae3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

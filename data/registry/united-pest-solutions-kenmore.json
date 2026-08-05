@@ -59,7 +59,7 @@
   "slug": "united-pest-solutions-kenmore",
   "id": "231af246671a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

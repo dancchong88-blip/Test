@@ -59,7 +59,7 @@
   "slug": "gary-s-five-star-fence-aurora",
   "id": "464653ee114d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

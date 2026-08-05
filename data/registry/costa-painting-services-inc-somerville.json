@@ -59,7 +59,7 @@
   "slug": "costa-painting-services-inc-somerville",
   "id": "3d378fc9c8ab",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

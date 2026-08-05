@@ -59,7 +59,7 @@
   "slug": "your-family-realty-center-fremont-ca",
   "id": "288d3eddf87c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

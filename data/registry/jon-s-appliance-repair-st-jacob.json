@@ -59,7 +59,7 @@
   "slug": "jon-s-appliance-repair-st-jacob",
   "id": "eaae1dde743e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

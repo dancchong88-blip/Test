@@ -59,7 +59,7 @@
   "slug": "sullivan-s-trucks-auto-collision-houston-kingwood-area",
   "id": "a3f41e024f4f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

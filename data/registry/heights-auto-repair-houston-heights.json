@@ -59,7 +59,7 @@
   "slug": "heights-auto-repair-houston-heights",
   "id": "295a6b0c27c5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

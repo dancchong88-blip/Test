@@ -59,7 +59,7 @@
   "slug": "dial-one-schilling-plumbing-heating-air-lakewood",
   "id": "0b631439eeac",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

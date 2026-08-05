@@ -59,7 +59,7 @@
   "slug": "de-anza-appliance-san-jose",
   "id": "f17e73ed280a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

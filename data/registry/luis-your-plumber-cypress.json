@@ -59,7 +59,7 @@
   "slug": "luis-your-plumber-cypress",
   "id": "36ce8e446721",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

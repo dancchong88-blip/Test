@@ -59,7 +59,7 @@
   "slug": "duffy-real-estate-narberth-pa",
   "id": "fc64c27ce87d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

@@ -59,7 +59,7 @@
   "slug": "all-safe-pest-termite-magnolia",
   "id": "8981befeb43c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

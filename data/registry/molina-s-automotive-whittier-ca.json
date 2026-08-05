@@ -59,7 +59,7 @@
   "slug": "molina-s-automotive-whittier-ca",
   "id": "b2bfa1c4ce53",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

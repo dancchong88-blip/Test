@@ -59,7 +59,7 @@
   "slug": "belco-electric-stone-mountain",
   "id": "930d6a2c2783",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ampere",

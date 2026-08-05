@@ -59,7 +59,7 @@
   "slug": "goodservice-appliance-repair-hawaiian-gardens",
   "id": "93ca0c151177",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

@@ -59,7 +59,7 @@
   "slug": "marke-son-roofing-contractors-staten-island",
   "id": "ae4023b221de",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "slate-ember",

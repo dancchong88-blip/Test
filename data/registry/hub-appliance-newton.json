@@ -59,7 +59,7 @@
   "slug": "hub-appliance-newton",
   "id": "fb40de1648d1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

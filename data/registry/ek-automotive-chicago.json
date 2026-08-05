@@ -59,7 +59,7 @@
   "slug": "ek-automotive-chicago",
   "id": "04bf9270b238",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

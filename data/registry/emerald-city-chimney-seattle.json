@@ -59,7 +59,7 @@
   "slug": "emerald-city-chimney-seattle",
   "id": "86c494cac202",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

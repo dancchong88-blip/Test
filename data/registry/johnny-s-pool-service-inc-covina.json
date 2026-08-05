@@ -59,7 +59,7 @@
   "slug": "johnny-s-pool-service-inc-covina",
   "id": "61e339705668",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

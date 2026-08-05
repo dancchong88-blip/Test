@@ -59,7 +59,7 @@
   "slug": "kurt-s-iron-pool-fencing-mesa",
   "id": "c072e8b6e536",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

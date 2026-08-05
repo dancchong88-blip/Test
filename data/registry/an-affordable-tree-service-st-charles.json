@@ -59,7 +59,7 @@
   "slug": "an-affordable-tree-service-st-charles",
   "id": "8c698dae6c1a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

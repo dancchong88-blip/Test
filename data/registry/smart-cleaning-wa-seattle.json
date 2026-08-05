@@ -59,7 +59,7 @@
   "slug": "smart-cleaning-wa-seattle",
   "id": "62248bd7243f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

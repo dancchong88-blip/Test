@@ -59,7 +59,7 @@
   "slug": "star-flooring-overland-park",
   "id": "af1b23d33787",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

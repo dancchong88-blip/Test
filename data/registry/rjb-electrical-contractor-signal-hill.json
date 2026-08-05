@@ -59,7 +59,7 @@
   "slug": "rjb-electrical-contractor-signal-hill",
   "id": "7f64ebb00788",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gridiron",

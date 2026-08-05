@@ -59,7 +59,7 @@
   "slug": "salem-boys-auto-tempe",
   "id": "b61de15f9114",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

@@ -59,7 +59,7 @@
   "slug": "tony-and-helen-cleaning-boston",
   "id": "6dbed35f2e8c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

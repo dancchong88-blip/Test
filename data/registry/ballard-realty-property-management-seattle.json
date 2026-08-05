@@ -59,7 +59,7 @@
   "slug": "ballard-realty-property-management-seattle",
   "id": "c6a346467fd6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

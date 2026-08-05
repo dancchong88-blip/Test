@@ -59,7 +59,7 @@
   "slug": "galvan-s-lawn-landscape-llc-blue-springs",
   "id": "4f4a430c5fda",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

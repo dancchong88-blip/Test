@@ -59,7 +59,7 @@
   "slug": "beven-brock-property-management-co-inc-pasadena",
   "id": "23e926f3ab2c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

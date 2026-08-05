@@ -59,7 +59,7 @@
   "slug": "danilchuk-auto-body-boston-east-boston",
   "id": "2f9698a2a6d9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

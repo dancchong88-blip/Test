@@ -59,7 +59,7 @@
   "slug": "peters-body-shop-reisterstown-md",
   "id": "29e5ebcd1a49",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

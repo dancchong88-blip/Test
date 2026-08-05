@@ -59,7 +59,7 @@
   "slug": "daisy-electrician-service-ridgewood",
   "id": "f8470044511f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "conduit",

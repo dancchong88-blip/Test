@@ -59,7 +59,7 @@
   "slug": "timberline-landscapes-webster-groves",
   "id": "593cb88637a9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

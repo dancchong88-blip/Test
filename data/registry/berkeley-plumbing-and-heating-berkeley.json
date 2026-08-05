@@ -59,7 +59,7 @@
   "slug": "berkeley-plumbing-and-heating-berkeley",
   "id": "59b59128a2b9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

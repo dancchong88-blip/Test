@@ -59,7 +59,7 @@
   "slug": "squeegee-clean-maplewood",
   "id": "b01f5894a5d7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

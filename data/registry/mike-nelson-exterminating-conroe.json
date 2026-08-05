@@ -59,7 +59,7 @@
   "slug": "mike-nelson-exterminating-conroe",
   "id": "545fe116ed8a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

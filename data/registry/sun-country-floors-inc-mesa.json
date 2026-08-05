@@ -59,7 +59,7 @@
   "slug": "sun-country-floors-inc-mesa",
   "id": "1606000d1d11",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

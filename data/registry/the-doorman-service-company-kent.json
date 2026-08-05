@@ -59,7 +59,7 @@
   "slug": "the-doorman-service-company-kent",
   "id": "f925bcf4db18",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

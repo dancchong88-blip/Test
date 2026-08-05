@@ -59,7 +59,7 @@
   "slug": "goodwin-garage-door-shawnee",
   "id": "71b821ff821b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

@@ -59,7 +59,7 @@
   "slug": "seatac-transmission-automotive-kent",
   "id": "c77bc19f8ef9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

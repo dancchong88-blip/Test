@@ -59,7 +59,7 @@
   "slug": "houston-concrete-solutions-houston",
   "id": "efeea73aa93f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

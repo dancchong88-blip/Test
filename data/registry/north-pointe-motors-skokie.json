@@ -59,7 +59,7 @@
   "slug": "north-pointe-motors-skokie",
   "id": "9df90793e162",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

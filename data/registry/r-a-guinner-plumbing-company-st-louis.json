@@ -59,7 +59,7 @@
   "slug": "r-a-guinner-plumbing-company-st-louis",
   "id": "6dec3b16e292",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

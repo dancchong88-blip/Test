@@ -59,7 +59,7 @@
   "slug": "r-r-auto-systems-las-vegas-nv",
   "id": "60e15f86c52f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

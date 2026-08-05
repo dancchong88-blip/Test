@@ -59,7 +59,7 @@
   "slug": "isabel-lopez-realty-houston-east-end-gulfgate-tx",
   "id": "8b8d200717d6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

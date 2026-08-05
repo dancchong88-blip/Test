@@ -59,7 +59,7 @@
   "slug": "desert-oasis-pools-las-vegas",
   "id": "04fdf98ac684",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

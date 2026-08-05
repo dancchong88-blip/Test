@@ -59,7 +59,7 @@
   "slug": "five-star-cleaning-services-and-supplies-inc-philadelphia-pa",
   "id": "b9f88dbd5c44",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

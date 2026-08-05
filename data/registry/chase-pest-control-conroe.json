@@ -59,7 +59,7 @@
   "slug": "chase-pest-control-conroe",
   "id": "8327b97444b7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

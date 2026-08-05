@@ -59,7 +59,7 @@
   "slug": "fence-city-hatfield",
   "id": "8f8fc21b60d4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

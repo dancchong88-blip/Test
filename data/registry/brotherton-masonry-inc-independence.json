@@ -59,7 +59,7 @@
   "slug": "brotherton-masonry-inc-independence",
   "id": "a9f0593d24c2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

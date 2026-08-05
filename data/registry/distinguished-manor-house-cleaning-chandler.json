@@ -59,7 +59,7 @@
   "slug": "distinguished-manor-house-cleaning-chandler",
   "id": "82817ef89570",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

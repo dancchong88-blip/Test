@@ -59,7 +59,7 @@
   "slug": "area-utility-service-staten-island",
   "id": "a8855d3f105b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

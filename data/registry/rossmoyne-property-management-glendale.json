@@ -59,7 +59,7 @@
   "slug": "rossmoyne-property-management-glendale",
   "id": "01743d7372c4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

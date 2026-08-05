@@ -59,7 +59,7 @@
   "slug": "blanco-brothers-plumbing-and-drain-cypress",
   "id": "ac735418e9af",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

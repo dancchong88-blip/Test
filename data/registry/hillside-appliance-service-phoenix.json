@@ -59,7 +59,7 @@
   "slug": "hillside-appliance-service-phoenix",
   "id": "d668b739f8c7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

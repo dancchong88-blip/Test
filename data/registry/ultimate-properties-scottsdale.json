@@ -59,7 +59,7 @@
   "slug": "ultimate-properties-scottsdale",
   "id": "fcf86ce3b1bb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

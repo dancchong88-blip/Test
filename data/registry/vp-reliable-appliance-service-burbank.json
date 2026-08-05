@@ -59,7 +59,7 @@
   "slug": "vp-reliable-appliance-service-burbank",
   "id": "3acb31e9a263",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

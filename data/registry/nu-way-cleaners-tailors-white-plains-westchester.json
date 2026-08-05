@@ -59,7 +59,7 @@
   "slug": "nu-way-cleaners-tailors-white-plains-westchester",
   "id": "44b5c655769c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

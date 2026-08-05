@@ -59,7 +59,7 @@
   "slug": "scottsdale-muffler-automotive-tempe",
   "id": "9e15c040efaf",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

@@ -59,7 +59,7 @@
   "slug": "magic-wand-carpet-cleaning-denver",
   "id": "25275f13f629",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

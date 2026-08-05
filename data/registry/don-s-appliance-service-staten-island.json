@@ -59,7 +59,7 @@
   "slug": "don-s-appliance-service-staten-island",
   "id": "7b8af1ae437d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

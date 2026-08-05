@@ -59,7 +59,7 @@
   "slug": "dome-property-management-staten-island",
   "id": "96ff811666e2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

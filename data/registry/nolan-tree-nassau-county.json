@@ -59,7 +59,7 @@
   "slug": "nolan-tree-nassau-county",
   "id": "63f3483e6d22",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

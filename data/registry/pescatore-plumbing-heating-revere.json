@@ -59,7 +59,7 @@
   "slug": "pescatore-plumbing-heating-revere",
   "id": "a6a3923fa74e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

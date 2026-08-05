@@ -59,7 +59,7 @@
   "slug": "wolff-properties-mary-r-wolff-real-estate-management-kirkwood",
   "id": "7c9192fb87ec",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

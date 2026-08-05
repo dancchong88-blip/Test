@@ -59,7 +59,7 @@
   "slug": "meadowlark-handyman-service-overland-park",
   "id": "7a7c8d965efb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

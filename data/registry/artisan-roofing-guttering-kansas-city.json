@@ -59,7 +59,7 @@
   "slug": "artisan-roofing-guttering-kansas-city",
   "id": "e155acc36360",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

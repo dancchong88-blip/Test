@@ -59,7 +59,7 @@
   "slug": "garage-door-pasadena-tx-pasadena",
   "id": "fb824e28392b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

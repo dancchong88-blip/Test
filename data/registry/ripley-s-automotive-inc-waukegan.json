@@ -59,7 +59,7 @@
   "slug": "ripley-s-automotive-inc-waukegan",
   "id": "e0685877401b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

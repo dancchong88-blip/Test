@@ -59,7 +59,7 @@
   "slug": "mts-tree-landscape-lynnwood",
   "id": "8f32273e34f9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "evergreen",

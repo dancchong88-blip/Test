@@ -59,7 +59,7 @@
   "slug": "extreme-cleaning-co-denver",
   "id": "c1b973a56c03",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

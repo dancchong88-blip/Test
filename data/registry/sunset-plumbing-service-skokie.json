@@ -59,7 +59,7 @@
   "slug": "sunset-plumbing-service-skokie",
   "id": "8dc43b2856e4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

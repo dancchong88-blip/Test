@@ -59,7 +59,7 @@
   "slug": "webster-groves-complete-auto-repair-webster-groves",
   "id": "85ab85565249",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

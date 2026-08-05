@@ -59,7 +59,7 @@
   "slug": "vegas-transmission-repair-las-vegas",
   "id": "cbdfb53ecc01",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

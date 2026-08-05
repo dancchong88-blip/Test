@@ -59,7 +59,7 @@
   "slug": "henry-s-auto-repair-whittier",
   "id": "1f7cd5a8fd07",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

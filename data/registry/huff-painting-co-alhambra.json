@@ -59,7 +59,7 @@
   "slug": "huff-painting-co-alhambra",
   "id": "6718bb901349",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

@@ -59,7 +59,7 @@
   "slug": "chantis-cleaning-solutions-olathe",
   "id": "ccf9bea9e194",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

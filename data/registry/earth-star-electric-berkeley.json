@@ -59,7 +59,7 @@
   "slug": "earth-star-electric-berkeley",
   "id": "6994f9d7f0d5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gridiron",

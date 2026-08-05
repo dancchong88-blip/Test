@@ -59,7 +59,7 @@
   "slug": "colorado-realty-and-property-management-inc-aurora",
   "id": "c3b00b41d95e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

@@ -59,7 +59,7 @@
   "slug": "windy-city-realty-corp-chicago",
   "id": "30343ca29fbe",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

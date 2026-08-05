@@ -59,7 +59,7 @@
   "slug": "integrity-automotive-whittier",
   "id": "a6ec7f64173f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

@@ -59,7 +59,7 @@
   "slug": "smithco-development-houston",
   "id": "55bac471f80e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

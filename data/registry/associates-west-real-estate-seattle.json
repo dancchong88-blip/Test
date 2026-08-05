@@ -59,7 +59,7 @@
   "slug": "associates-west-real-estate-seattle",
   "id": "6c6ca869903b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

@@ -59,7 +59,7 @@
   "slug": "e-r-electric-cambridge",
   "id": "286a26678a58",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ampere",

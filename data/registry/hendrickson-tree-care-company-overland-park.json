@@ -59,7 +59,7 @@
   "slug": "hendrickson-tree-care-company-overland-park",
   "id": "e67ec9bc0039",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "evergreen",

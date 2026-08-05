@@ -59,7 +59,7 @@
   "slug": "totta-hardwoods-kansas-city",
   "id": "b54c4b721ce1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

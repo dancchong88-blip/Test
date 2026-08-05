@@ -59,7 +59,7 @@
   "slug": "clark-floor-co-st-louis",
   "id": "5fe43366e2bd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

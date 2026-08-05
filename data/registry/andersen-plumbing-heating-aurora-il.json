@@ -61,7 +61,7 @@
   "slug": "andersen-plumbing-heating-aurora-il",
   "id": "f09a4b85db26",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "hearth",

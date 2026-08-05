@@ -59,7 +59,7 @@
   "slug": "green-team-carpet-cleaning-naperville",
   "id": "bcce4cf6b5a6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

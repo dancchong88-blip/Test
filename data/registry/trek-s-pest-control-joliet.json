@@ -59,7 +59,7 @@
   "slug": "trek-s-pest-control-joliet",
   "id": "f6046f94628c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

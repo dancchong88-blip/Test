@@ -59,7 +59,7 @@
   "slug": "adam-s-flooring-adam-fuhrman-llc-bel-air",
   "id": "c3036e7177ee",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "cornell-roofing-co-inc-concord",
   "id": "7893f8dc7b62",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "terracina",

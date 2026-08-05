@@ -59,7 +59,7 @@
   "slug": "norhill-realty-houston-heights",
   "id": "a725f36ab649",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

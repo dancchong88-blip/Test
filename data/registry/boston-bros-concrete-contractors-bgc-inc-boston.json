@@ -59,7 +59,7 @@
   "slug": "boston-bros-concrete-contractors-bgc-inc-boston",
   "id": "dd9a05908e57",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

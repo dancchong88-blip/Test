@@ -59,7 +59,7 @@
   "slug": "able-pest-control-service-brockton",
   "id": "f0d4d036eeda",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

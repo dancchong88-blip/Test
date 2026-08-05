@@ -59,7 +59,7 @@
   "slug": "felix-tree-service-long-island",
   "id": "37df96e08094",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

@@ -59,7 +59,7 @@
   "slug": "door-systems-inc-blue-springs",
   "id": "cfbdca6044fe",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "super-handyman-service-north-hollywood",
   "id": "8c02f221c0db",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

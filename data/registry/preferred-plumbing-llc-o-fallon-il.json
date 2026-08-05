@@ -59,7 +59,7 @@
   "slug": "preferred-plumbing-llc-o-fallon-il",
   "id": "b0c0ea01d7d3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

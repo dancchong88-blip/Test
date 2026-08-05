@@ -59,7 +59,7 @@
   "slug": "djs-auto-service-tucker",
   "id": "dd331733b8c7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

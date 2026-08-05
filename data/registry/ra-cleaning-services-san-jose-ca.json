@@ -59,7 +59,7 @@
   "slug": "ra-cleaning-services-san-jose-ca",
   "id": "9dae61295538",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

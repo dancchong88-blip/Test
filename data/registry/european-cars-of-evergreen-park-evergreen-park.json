@@ -59,7 +59,7 @@
   "slug": "european-cars-of-evergreen-park-evergreen-park",
   "id": "f4759b19937a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

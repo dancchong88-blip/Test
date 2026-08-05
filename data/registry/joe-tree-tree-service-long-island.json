@@ -59,7 +59,7 @@
   "slug": "joe-tree-tree-service-long-island",
   "id": "7a2ee3ddb636",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "evergreen",

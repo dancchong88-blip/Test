@@ -59,7 +59,7 @@
   "slug": "executive-standard-sanitation-raytown",
   "id": "9ff313eb9b78",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

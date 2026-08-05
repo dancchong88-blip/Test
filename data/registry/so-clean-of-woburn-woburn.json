@@ -59,7 +59,7 @@
   "slug": "so-clean-of-woburn-woburn",
   "id": "0989e0f40bb4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

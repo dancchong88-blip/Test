@@ -59,7 +59,7 @@
   "slug": "abeln-floor-systems-st-louis",
   "id": "ea14c934f9c8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "b-m-smith-associates-arlington-va",
   "id": "fc3bed5a98f5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

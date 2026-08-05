@@ -59,7 +59,7 @@
   "slug": "monteiro-sons-framingham",
   "id": "049a3634c9a8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

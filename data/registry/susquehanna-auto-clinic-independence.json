@@ -59,7 +59,7 @@
   "slug": "susquehanna-auto-clinic-independence",
   "id": "1e9384b79d1c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

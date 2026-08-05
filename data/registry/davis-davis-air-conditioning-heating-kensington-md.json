@@ -59,7 +59,7 @@
   "slug": "davis-davis-air-conditioning-heating-kensington-md",
   "id": "cad65327cf7d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

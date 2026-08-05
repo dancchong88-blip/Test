@@ -59,7 +59,7 @@
   "slug": "shepherd-sons-inc-baltimore-md",
   "id": "588f9869c0b6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

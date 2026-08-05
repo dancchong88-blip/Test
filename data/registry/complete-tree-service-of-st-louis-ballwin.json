@@ -59,7 +59,7 @@
   "slug": "complete-tree-service-of-st-louis-ballwin",
   "id": "a8f0c3f16ab6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

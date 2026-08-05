@@ -59,7 +59,7 @@
   "slug": "interior-motives-flooring-federal-way",
   "id": "75dd1c067be5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

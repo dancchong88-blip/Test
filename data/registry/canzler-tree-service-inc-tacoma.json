@@ -59,7 +59,7 @@
   "slug": "canzler-tree-service-inc-tacoma",
   "id": "b8a62352a537",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

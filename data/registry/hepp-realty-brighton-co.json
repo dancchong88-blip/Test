@@ -59,7 +59,7 @@
   "slug": "hepp-realty-brighton-co",
   "id": "0f568b993358",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

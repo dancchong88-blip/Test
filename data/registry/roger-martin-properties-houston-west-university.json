@@ -59,7 +59,7 @@
   "slug": "roger-martin-properties-houston-west-university",
   "id": "c8f488f9c097",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

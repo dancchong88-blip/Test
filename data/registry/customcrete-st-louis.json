@@ -59,7 +59,7 @@
   "slug": "customcrete-st-louis",
   "id": "6941f1b90a04",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

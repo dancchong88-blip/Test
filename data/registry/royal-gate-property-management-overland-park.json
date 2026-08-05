@@ -59,7 +59,7 @@
   "slug": "royal-gate-property-management-overland-park",
   "id": "cc70f7883216",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

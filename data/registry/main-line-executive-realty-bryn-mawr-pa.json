@@ -59,7 +59,7 @@
   "slug": "main-line-executive-realty-bryn-mawr-pa",
   "id": "6c9c7bf813cc",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

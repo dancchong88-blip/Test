@@ -59,7 +59,7 @@
   "slug": "ks-complete-auto-glendale",
   "id": "b043f899e0d6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

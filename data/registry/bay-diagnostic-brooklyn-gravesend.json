@@ -59,7 +59,7 @@
   "slug": "bay-diagnostic-brooklyn-gravesend",
   "id": "59472d8ae282",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

@@ -61,7 +61,7 @@
   "slug": "waterman-builders-brockton-ma",
   "id": "97de64605bab",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cedar-crest",

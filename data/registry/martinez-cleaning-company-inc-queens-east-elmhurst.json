@@ -59,7 +59,7 @@
   "slug": "martinez-cleaning-company-inc-queens-east-elmhurst",
   "id": "7efcfc9c0991",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

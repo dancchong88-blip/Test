@@ -59,7 +59,7 @@
   "slug": "dbk-hvac-brooklyn",
   "id": "585706e39230",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "hearth",

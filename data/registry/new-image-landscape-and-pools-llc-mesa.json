@@ -59,7 +59,7 @@
   "slug": "new-image-landscape-and-pools-llc-mesa",
   "id": "e3c68789a288",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

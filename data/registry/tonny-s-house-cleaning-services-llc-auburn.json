@@ -59,7 +59,7 @@
   "slug": "tonny-s-house-cleaning-services-llc-auburn",
   "id": "10e08fe31b05",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

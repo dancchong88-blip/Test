@@ -59,7 +59,7 @@
   "slug": "residential-realty-group-towson-md",
   "id": "611f0189e4b1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

@@ -59,7 +59,7 @@
   "slug": "naturalcare-cleaning-service-houston",
   "id": "a59ddf99880d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

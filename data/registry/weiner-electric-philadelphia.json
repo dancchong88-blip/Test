@@ -59,7 +59,7 @@
   "slug": "weiner-electric-philadelphia",
   "id": "01a31f9e7ef7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "voltage",

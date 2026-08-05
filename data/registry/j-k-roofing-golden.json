@@ -59,7 +59,7 @@
   "slug": "j-k-roofing-golden",
   "id": "d8bee545db53",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "slate-ember",

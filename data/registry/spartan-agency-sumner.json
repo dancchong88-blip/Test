@@ -59,7 +59,7 @@
   "slug": "spartan-agency-sumner",
   "id": "9f629d906581",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

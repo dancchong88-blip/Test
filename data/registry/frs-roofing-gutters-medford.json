@@ -59,7 +59,7 @@
   "slug": "frs-roofing-gutters-medford",
   "id": "40c225efad08",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

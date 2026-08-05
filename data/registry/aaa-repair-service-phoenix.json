@@ -59,7 +59,7 @@
   "slug": "aaa-repair-service-phoenix",
   "id": "31d36454efce",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

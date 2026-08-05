@@ -59,7 +59,7 @@
   "slug": "h-a-janitorial-services-huntington-park",
   "id": "e2ac25b82e84",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

@@ -59,7 +59,7 @@
   "slug": "cleanstart-janitorial-company-fife",
   "id": "7b53bff15184",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

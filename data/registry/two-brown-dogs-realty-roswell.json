@@ -59,7 +59,7 @@
   "slug": "two-brown-dogs-realty-roswell",
   "id": "450b7fe3b82f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

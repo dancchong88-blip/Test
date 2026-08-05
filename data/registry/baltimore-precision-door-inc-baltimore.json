@@ -59,7 +59,7 @@
   "slug": "baltimore-precision-door-inc-baltimore",
   "id": "ffce2cf9b527",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

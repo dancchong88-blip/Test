@@ -59,7 +59,7 @@
   "slug": "honey-do-handyman-glendale",
   "id": "d53e8dae9556",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

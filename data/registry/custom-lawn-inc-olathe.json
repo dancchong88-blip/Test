@@ -59,7 +59,7 @@
   "slug": "custom-lawn-inc-olathe",
   "id": "8db3db84e599",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

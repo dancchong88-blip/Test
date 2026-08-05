@@ -59,7 +59,7 @@
   "slug": "sierra-electric-san-francisco",
   "id": "c3099304bad6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "voltage",

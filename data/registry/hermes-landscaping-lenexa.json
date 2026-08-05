@@ -59,7 +59,7 @@
   "slug": "hermes-landscaping-lenexa",
   "id": "4af4a20d70b0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

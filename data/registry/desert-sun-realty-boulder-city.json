@@ -59,7 +59,7 @@
   "slug": "desert-sun-realty-boulder-city",
   "id": "774389ac782d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

@@ -59,7 +59,7 @@
   "slug": "staten-island-carpet-staten-island",
   "id": "2d7393784048",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

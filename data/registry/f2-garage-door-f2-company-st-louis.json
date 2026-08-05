@@ -59,7 +59,7 @@
   "slug": "f2-garage-door-f2-company-st-louis",
   "id": "7b76fc4d6abd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

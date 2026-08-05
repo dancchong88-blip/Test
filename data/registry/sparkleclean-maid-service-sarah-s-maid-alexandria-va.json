@@ -59,7 +59,7 @@
   "slug": "sparkleclean-maid-service-sarah-s-maid-alexandria-va",
   "id": "1d65e4e24a6e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

@@ -59,7 +59,7 @@
   "slug": "durrett-poolscapes-pearland",
   "id": "8e8a27e3f4d7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

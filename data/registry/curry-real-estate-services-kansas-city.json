@@ -59,7 +59,7 @@
   "slug": "curry-real-estate-services-kansas-city",
   "id": "fe4f3cffd644",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

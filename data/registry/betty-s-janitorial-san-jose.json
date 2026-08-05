@@ -59,7 +59,7 @@
   "slug": "betty-s-janitorial-san-jose",
   "id": "507ae9dce9b9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

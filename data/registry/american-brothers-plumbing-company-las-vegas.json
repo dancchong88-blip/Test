@@ -59,7 +59,7 @@
   "slug": "american-brothers-plumbing-company-las-vegas",
   "id": "830240be788b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

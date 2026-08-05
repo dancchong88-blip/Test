@@ -59,7 +59,7 @@
   "slug": "aire-central-heating-cooling-snellville",
   "id": "e8f96a1e8cba",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "hearth",

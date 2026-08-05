@@ -59,7 +59,7 @@
   "slug": "bickimer-electric-olathe",
   "id": "94c91f7249ca",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "conduit",

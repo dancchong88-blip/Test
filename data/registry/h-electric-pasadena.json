@@ -59,7 +59,7 @@
   "slug": "h-electric-pasadena",
   "id": "1bc6dfa33326",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "voltage",

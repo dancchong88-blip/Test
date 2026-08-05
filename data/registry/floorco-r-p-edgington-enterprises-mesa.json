@@ -59,7 +59,7 @@
   "slug": "floorco-r-p-edgington-enterprises-mesa",
   "id": "b8e261f74804",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

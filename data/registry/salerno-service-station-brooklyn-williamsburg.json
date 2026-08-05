@@ -59,7 +59,7 @@
   "slug": "salerno-service-station-brooklyn-williamsburg",
   "id": "97b5bea1584f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

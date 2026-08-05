@@ -59,7 +59,7 @@
   "slug": "all-seasons-pest-control-federal-way",
   "id": "3841eab8eccd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

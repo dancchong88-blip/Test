@@ -59,7 +59,7 @@
   "slug": "buckingham-pest-control-st-charles",
   "id": "43411d5cac5d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

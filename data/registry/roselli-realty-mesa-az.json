@@ -59,7 +59,7 @@
   "slug": "roselli-realty-mesa-az",
   "id": "b8a0a5ddd526",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

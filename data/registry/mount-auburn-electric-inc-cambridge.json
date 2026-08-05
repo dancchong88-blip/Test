@@ -59,7 +59,7 @@
   "slug": "mount-auburn-electric-inc-cambridge",
   "id": "5f6a75a4eab0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "conduit",

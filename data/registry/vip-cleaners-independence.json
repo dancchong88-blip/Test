@@ -59,7 +59,7 @@
   "slug": "vip-cleaners-independence",
   "id": "6d8edf953f2d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

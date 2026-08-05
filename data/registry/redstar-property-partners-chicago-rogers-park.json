@@ -59,7 +59,7 @@
   "slug": "redstar-property-partners-chicago-rogers-park",
   "id": "2ab37eb68432",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

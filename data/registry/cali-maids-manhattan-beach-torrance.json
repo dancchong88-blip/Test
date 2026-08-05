@@ -59,7 +59,7 @@
   "slug": "cali-maids-manhattan-beach-torrance",
   "id": "59765d8300aa",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

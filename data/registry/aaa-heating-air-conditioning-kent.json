@@ -59,7 +59,7 @@
   "slug": "aaa-heating-air-conditioning-kent",
   "id": "c66db506c6f8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

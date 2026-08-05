@@ -1536,7 +1536,7 @@
   "overall": 89.8,
   "build_type": "new",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -3426,7 +3426,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -3580,7 +3580,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -5232,7 +5232,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -5512,7 +5512,7 @@
   "overall": 85.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6282,7 +6282,7 @@
   "overall": 92,
   "build_type": "new",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6296,7 +6296,7 @@
   "overall": 90.5,
   "build_type": "new",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6310,7 +6310,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6324,7 +6324,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6338,7 +6338,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6352,7 +6352,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6366,7 +6366,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6380,7 +6380,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6394,7 +6394,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6408,7 +6408,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -6422,7 +6422,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "contractor-leads"
  },
  {
@@ -9138,7 +9138,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9152,7 +9152,7 @@
   "overall": 91.4,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9166,7 +9166,7 @@
   "overall": 91,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9180,7 +9180,7 @@
   "overall": 89.2,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9194,7 +9194,7 @@
   "overall": 88.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9208,7 +9208,7 @@
   "overall": 87.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9222,7 +9222,7 @@
   "overall": 88.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9236,7 +9236,7 @@
   "overall": 70.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9250,7 +9250,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9264,7 +9264,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9278,7 +9278,7 @@
   "overall": 67.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9292,7 +9292,7 @@
   "overall": 67.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9306,7 +9306,7 @@
   "overall": 70.1,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9320,7 +9320,7 @@
   "overall": 77.5,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9334,7 +9334,7 @@
   "overall": 75.7,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9348,7 +9348,7 @@
   "overall": 92.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9362,7 +9362,7 @@
   "overall": 91.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9376,7 +9376,7 @@
   "overall": 91.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9390,7 +9390,7 @@
   "overall": 90.8,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9404,7 +9404,7 @@
   "overall": 90.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9418,7 +9418,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9432,7 +9432,7 @@
   "overall": 90.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9446,7 +9446,7 @@
   "overall": 90.8,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9460,7 +9460,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9474,7 +9474,7 @@
   "overall": 77.4,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9488,7 +9488,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9502,7 +9502,7 @@
   "overall": 67.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9516,7 +9516,7 @@
   "overall": 66.5,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9530,7 +9530,7 @@
   "overall": 63.4,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9544,7 +9544,7 @@
   "overall": 61.7,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9558,7 +9558,7 @@
   "overall": 73.7,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9572,7 +9572,7 @@
   "overall": 73.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9586,7 +9586,7 @@
   "overall": 73.1,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9600,7 +9600,7 @@
   "overall": 75.2,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9614,7 +9614,7 @@
   "overall": 78.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9628,7 +9628,7 @@
   "overall": 89.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9642,7 +9642,7 @@
   "overall": 88.6,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9656,7 +9656,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9670,7 +9670,7 @@
   "overall": 87,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9684,7 +9684,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9698,7 +9698,7 @@
   "overall": 73.4,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9712,7 +9712,7 @@
   "overall": 88.2,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9726,7 +9726,7 @@
   "overall": 71.5,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9740,7 +9740,7 @@
   "overall": 87.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9754,7 +9754,7 @@
   "overall": 86.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9768,7 +9768,7 @@
   "overall": 80.1,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9782,7 +9782,7 @@
   "overall": 73.8,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9796,7 +9796,7 @@
   "overall": 73.7,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9810,7 +9810,7 @@
   "overall": 73.5,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9824,7 +9824,7 @@
   "overall": 71.8,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9838,7 +9838,7 @@
   "overall": 87.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9852,7 +9852,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9866,7 +9866,7 @@
   "overall": 73.3,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9880,7 +9880,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9894,7 +9894,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9908,7 +9908,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9922,7 +9922,7 @@
   "overall": 75,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9936,7 +9936,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9950,7 +9950,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9964,7 +9964,7 @@
   "overall": 81.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9978,7 +9978,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -9992,7 +9992,7 @@
   "overall": 73.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10006,7 +10006,7 @@
   "overall": 73.8,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10020,7 +10020,7 @@
   "overall": 68.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10034,7 +10034,7 @@
   "overall": 67,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10048,7 +10048,7 @@
   "overall": 73.7,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10062,7 +10062,7 @@
   "overall": 68.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10076,7 +10076,7 @@
   "overall": 82.4,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10090,7 +10090,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10104,7 +10104,7 @@
   "overall": 68.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10118,7 +10118,7 @@
   "overall": 67.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10132,7 +10132,7 @@
   "overall": 67.2,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10146,7 +10146,7 @@
   "overall": 66,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10160,7 +10160,7 @@
   "overall": 80.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10174,7 +10174,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10188,7 +10188,7 @@
   "overall": 80,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10202,7 +10202,7 @@
   "overall": 68.3,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10216,7 +10216,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10230,7 +10230,7 @@
   "overall": 65.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10244,7 +10244,7 @@
   "overall": 65.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10258,7 +10258,7 @@
   "overall": 68.5,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10272,7 +10272,7 @@
   "overall": 77.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10286,7 +10286,7 @@
   "overall": 67.2,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10300,7 +10300,7 @@
   "overall": 65.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10314,7 +10314,7 @@
   "overall": 64.3,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10328,7 +10328,7 @@
   "overall": 61.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10342,7 +10342,7 @@
   "overall": 61,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10356,7 +10356,7 @@
   "overall": 60.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10370,7 +10370,7 @@
   "overall": 60.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10384,7 +10384,7 @@
   "overall": 60.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10398,7 +10398,7 @@
   "overall": 59.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10412,7 +10412,7 @@
   "overall": 59.6,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10426,7 +10426,7 @@
   "overall": 64.1,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10440,7 +10440,7 @@
   "overall": 64.1,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10454,7 +10454,7 @@
   "overall": 64,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10468,7 +10468,7 @@
   "overall": 60.9,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10482,7 +10482,7 @@
   "overall": 74.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10496,7 +10496,7 @@
   "overall": 73.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10510,7 +10510,7 @@
   "overall": 71.8,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10524,7 +10524,7 @@
   "overall": 73.3,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10538,7 +10538,7 @@
   "overall": 61,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10552,7 +10552,7 @@
   "overall": 72.3,
   "build_type": "new",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10566,7 +10566,7 @@
   "overall": 64.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10580,7 +10580,7 @@
   "overall": 90.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10594,7 +10594,7 @@
   "overall": 90.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10608,7 +10608,7 @@
   "overall": 90.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10622,7 +10622,7 @@
   "overall": 90.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10636,7 +10636,7 @@
   "overall": 88.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10650,7 +10650,7 @@
   "overall": 88.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10664,7 +10664,7 @@
   "overall": 87.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10678,7 +10678,7 @@
   "overall": 87.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10692,7 +10692,7 @@
   "overall": 89.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10706,7 +10706,7 @@
   "overall": 89.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10720,7 +10720,7 @@
   "overall": 89.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10734,7 +10734,7 @@
   "overall": 75.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10748,7 +10748,7 @@
   "overall": 75.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10762,7 +10762,7 @@
   "overall": 75.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10776,7 +10776,7 @@
   "overall": 75.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10790,7 +10790,7 @@
   "overall": 75,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10804,7 +10804,7 @@
   "overall": 73.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10818,7 +10818,7 @@
   "overall": 73.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10832,7 +10832,7 @@
   "overall": 73.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10846,7 +10846,7 @@
   "overall": 73.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10860,7 +10860,7 @@
   "overall": 73.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10874,7 +10874,7 @@
   "overall": 73.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10888,7 +10888,7 @@
   "overall": 74.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10902,7 +10902,7 @@
   "overall": 72.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10916,7 +10916,7 @@
   "overall": 88.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10930,7 +10930,7 @@
   "overall": 88.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10944,7 +10944,7 @@
   "overall": 88.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10958,7 +10958,7 @@
   "overall": 88.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10972,7 +10972,7 @@
   "overall": 88.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -10986,7 +10986,7 @@
   "overall": 88,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11000,7 +11000,7 @@
   "overall": 87.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11014,7 +11014,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11028,7 +11028,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11042,7 +11042,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11056,7 +11056,7 @@
   "overall": 87.4,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11070,7 +11070,7 @@
   "overall": 87.1,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11084,7 +11084,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11098,7 +11098,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11112,7 +11112,7 @@
   "overall": 86.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11140,7 +11140,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11154,7 +11154,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11168,7 +11168,7 @@
   "overall": 87.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11182,7 +11182,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11196,7 +11196,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11210,7 +11210,7 @@
   "overall": 86.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11224,7 +11224,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11238,7 +11238,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11252,7 +11252,7 @@
   "overall": 86.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11266,7 +11266,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11280,7 +11280,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11294,7 +11294,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11308,7 +11308,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11322,7 +11322,7 @@
   "overall": 86.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11336,7 +11336,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11350,7 +11350,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11364,7 +11364,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11378,7 +11378,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11392,7 +11392,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11406,7 +11406,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11420,7 +11420,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11434,7 +11434,7 @@
   "overall": 81.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11448,7 +11448,7 @@
   "overall": 80.7,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11462,7 +11462,7 @@
   "overall": 79.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11476,7 +11476,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11490,7 +11490,7 @@
   "overall": 80.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11504,7 +11504,7 @@
   "overall": 73.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11518,7 +11518,7 @@
   "overall": 73.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11532,7 +11532,7 @@
   "overall": 73.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11546,7 +11546,7 @@
   "overall": 72.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11560,7 +11560,7 @@
   "overall": 72.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11574,7 +11574,7 @@
   "overall": 72.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11588,7 +11588,7 @@
   "overall": 72.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11602,7 +11602,7 @@
   "overall": 72.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11616,7 +11616,7 @@
   "overall": 72.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11630,7 +11630,7 @@
   "overall": 72.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11644,7 +11644,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11658,7 +11658,7 @@
   "overall": 71.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11672,7 +11672,7 @@
   "overall": 70.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11686,7 +11686,7 @@
   "overall": 69.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11700,7 +11700,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11714,7 +11714,7 @@
   "overall": 70.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11728,7 +11728,7 @@
   "overall": 66.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11742,7 +11742,7 @@
   "overall": 65.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11756,7 +11756,7 @@
   "overall": 64.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11770,7 +11770,7 @@
   "overall": 63.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11784,7 +11784,7 @@
   "overall": 88.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11798,7 +11798,7 @@
   "overall": 88.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11812,7 +11812,7 @@
   "overall": 88.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11826,7 +11826,7 @@
   "overall": 88.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11840,7 +11840,7 @@
   "overall": 88.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11854,7 +11854,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11868,7 +11868,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11882,7 +11882,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11896,7 +11896,7 @@
   "overall": 87.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11910,7 +11910,7 @@
   "overall": 87.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11924,7 +11924,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11938,7 +11938,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11952,7 +11952,7 @@
   "overall": 87.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11966,7 +11966,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11980,7 +11980,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -11994,7 +11994,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12008,7 +12008,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12022,7 +12022,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12036,7 +12036,7 @@
   "overall": 87.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12050,7 +12050,7 @@
   "overall": 86.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12064,7 +12064,7 @@
   "overall": 86.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12078,7 +12078,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12092,7 +12092,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12106,7 +12106,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12120,7 +12120,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12134,7 +12134,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12148,7 +12148,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12162,7 +12162,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12176,7 +12176,7 @@
   "overall": 86.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12190,7 +12190,7 @@
   "overall": 86.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12204,7 +12204,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12218,7 +12218,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12232,7 +12232,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12246,7 +12246,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12260,7 +12260,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12274,7 +12274,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12288,7 +12288,7 @@
   "overall": 86.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12302,7 +12302,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12316,7 +12316,7 @@
   "overall": 85.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12330,7 +12330,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12344,7 +12344,7 @@
   "overall": 84.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12358,7 +12358,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12372,7 +12372,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12386,7 +12386,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12400,7 +12400,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12414,7 +12414,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12428,7 +12428,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12442,7 +12442,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12456,7 +12456,7 @@
   "overall": 86.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12470,7 +12470,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12484,7 +12484,7 @@
   "overall": 86.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12498,7 +12498,7 @@
   "overall": 86.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12512,7 +12512,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12526,7 +12526,7 @@
   "overall": 85.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12540,7 +12540,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12554,7 +12554,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12568,7 +12568,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12582,7 +12582,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12596,7 +12596,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12610,7 +12610,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12624,7 +12624,7 @@
   "overall": 87,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12638,7 +12638,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12652,7 +12652,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12666,7 +12666,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12680,7 +12680,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12694,7 +12694,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12708,7 +12708,7 @@
   "overall": 86.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12722,7 +12722,7 @@
   "overall": 83.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12736,7 +12736,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12750,7 +12750,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12764,7 +12764,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12778,7 +12778,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12792,7 +12792,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12806,7 +12806,7 @@
   "overall": 85,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12820,7 +12820,7 @@
   "overall": 85,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12834,7 +12834,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12848,7 +12848,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12862,7 +12862,7 @@
   "overall": 84.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12876,7 +12876,7 @@
   "overall": 84.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12890,7 +12890,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12904,7 +12904,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12918,7 +12918,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12932,7 +12932,7 @@
   "overall": 88.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12946,7 +12946,7 @@
   "overall": 88.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12960,7 +12960,7 @@
   "overall": 88.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12974,7 +12974,7 @@
   "overall": 87.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -12988,7 +12988,7 @@
   "overall": 87.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13002,7 +13002,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13016,7 +13016,7 @@
   "overall": 87.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13030,7 +13030,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13044,7 +13044,7 @@
   "overall": 86.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13058,7 +13058,7 @@
   "overall": 86.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13072,7 +13072,7 @@
   "overall": 86.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13086,7 +13086,7 @@
   "overall": 86.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13100,7 +13100,7 @@
   "overall": 86.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13114,7 +13114,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13128,7 +13128,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13142,7 +13142,7 @@
   "overall": 85.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13156,7 +13156,7 @@
   "overall": 84.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13170,7 +13170,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13184,7 +13184,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13198,7 +13198,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13212,7 +13212,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13226,7 +13226,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13240,7 +13240,7 @@
   "overall": 73.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13254,7 +13254,7 @@
   "overall": 73.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13268,7 +13268,7 @@
   "overall": 73.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13282,7 +13282,7 @@
   "overall": 73,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13296,7 +13296,7 @@
   "overall": 72.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13310,7 +13310,7 @@
   "overall": 72.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13324,7 +13324,7 @@
   "overall": 72.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13338,7 +13338,7 @@
   "overall": 72.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13352,7 +13352,7 @@
   "overall": 72.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13366,7 +13366,7 @@
   "overall": 72.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13380,7 +13380,7 @@
   "overall": 72.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13394,7 +13394,7 @@
   "overall": 72.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13408,7 +13408,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13422,7 +13422,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13436,7 +13436,7 @@
   "overall": 71.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13450,7 +13450,7 @@
   "overall": 71.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13464,7 +13464,7 @@
   "overall": 71.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13478,7 +13478,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13492,7 +13492,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13506,7 +13506,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13520,7 +13520,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13534,7 +13534,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13548,7 +13548,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13562,7 +13562,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13576,7 +13576,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13590,7 +13590,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13604,7 +13604,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13618,7 +13618,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13632,7 +13632,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13646,7 +13646,7 @@
   "overall": 71.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13660,7 +13660,7 @@
   "overall": 71,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13674,7 +13674,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13688,7 +13688,7 @@
   "overall": 70.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13702,7 +13702,7 @@
   "overall": 69.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13716,7 +13716,7 @@
   "overall": 69.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13730,7 +13730,7 @@
   "overall": 69.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13744,7 +13744,7 @@
   "overall": 69.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13758,7 +13758,7 @@
   "overall": 69.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13772,7 +13772,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13786,7 +13786,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13800,7 +13800,7 @@
   "overall": 71.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13814,7 +13814,7 @@
   "overall": 71.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13828,7 +13828,7 @@
   "overall": 70.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13842,7 +13842,7 @@
   "overall": 69.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13856,7 +13856,7 @@
   "overall": 68.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13870,7 +13870,7 @@
   "overall": 71.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13884,7 +13884,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13898,7 +13898,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13912,7 +13912,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13926,7 +13926,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13940,7 +13940,7 @@
   "overall": 71.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13954,7 +13954,7 @@
   "overall": 66.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13968,7 +13968,7 @@
   "overall": 70.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13982,7 +13982,7 @@
   "overall": 73.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -13996,7 +13996,7 @@
   "overall": 73,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14010,7 +14010,7 @@
   "overall": 72.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14024,7 +14024,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14038,7 +14038,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14052,7 +14052,7 @@
   "overall": 71.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14066,7 +14066,7 @@
   "overall": 70.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14080,7 +14080,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14094,7 +14094,7 @@
   "overall": 69.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14108,7 +14108,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14122,7 +14122,7 @@
   "overall": 67.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14136,7 +14136,7 @@
   "overall": 85,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14150,7 +14150,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14164,7 +14164,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14178,7 +14178,7 @@
   "overall": 86.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14192,7 +14192,7 @@
   "overall": 85.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14206,7 +14206,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14220,7 +14220,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14234,7 +14234,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14248,7 +14248,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14262,7 +14262,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14276,7 +14276,7 @@
   "overall": 86,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14290,7 +14290,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14304,7 +14304,7 @@
   "overall": 85.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14318,7 +14318,7 @@
   "overall": 85.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14332,7 +14332,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14346,7 +14346,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14360,7 +14360,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14374,7 +14374,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14388,7 +14388,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14402,7 +14402,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14416,7 +14416,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14430,7 +14430,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14444,7 +14444,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14458,7 +14458,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14472,7 +14472,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14486,7 +14486,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14500,7 +14500,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14514,7 +14514,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14528,7 +14528,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14542,7 +14542,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14556,7 +14556,7 @@
   "overall": 85.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14570,7 +14570,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14584,7 +14584,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14598,7 +14598,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14612,7 +14612,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14626,7 +14626,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14640,7 +14640,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14654,7 +14654,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14668,7 +14668,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14682,7 +14682,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14696,7 +14696,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14710,7 +14710,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14724,7 +14724,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14738,7 +14738,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14752,7 +14752,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14766,7 +14766,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14780,7 +14780,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14794,7 +14794,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14808,7 +14808,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14822,7 +14822,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14836,7 +14836,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14850,7 +14850,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14864,7 +14864,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14878,7 +14878,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14892,7 +14892,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14906,7 +14906,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14920,7 +14920,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14934,7 +14934,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14948,7 +14948,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14962,7 +14962,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14976,7 +14976,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -14990,7 +14990,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15004,7 +15004,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15018,7 +15018,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15032,7 +15032,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15046,7 +15046,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15060,7 +15060,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15074,7 +15074,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15088,7 +15088,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15102,7 +15102,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15116,7 +15116,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15130,7 +15130,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15144,7 +15144,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15158,7 +15158,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15172,7 +15172,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15186,7 +15186,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15200,7 +15200,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15214,7 +15214,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15228,7 +15228,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15242,7 +15242,7 @@
   "overall": 83.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15256,7 +15256,7 @@
   "overall": 82.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15270,7 +15270,7 @@
   "overall": 82.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15284,7 +15284,7 @@
   "overall": 82.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15298,7 +15298,7 @@
   "overall": 82.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15312,7 +15312,7 @@
   "overall": 82.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15326,7 +15326,7 @@
   "overall": 82.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15340,7 +15340,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15354,7 +15354,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15368,7 +15368,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15382,7 +15382,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15396,7 +15396,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15410,7 +15410,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15424,7 +15424,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15438,7 +15438,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15452,7 +15452,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15466,7 +15466,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15480,7 +15480,7 @@
   "overall": 81.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15494,7 +15494,7 @@
   "overall": 84.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15508,7 +15508,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15522,7 +15522,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15536,7 +15536,7 @@
   "overall": 84.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15550,7 +15550,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15564,7 +15564,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15578,7 +15578,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15592,7 +15592,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15606,7 +15606,7 @@
   "overall": 84.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15620,7 +15620,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15634,7 +15634,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15648,7 +15648,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15662,7 +15662,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15676,7 +15676,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15690,7 +15690,7 @@
   "overall": 83.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15704,7 +15704,7 @@
   "overall": 83.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15718,7 +15718,7 @@
   "overall": 83.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15732,7 +15732,7 @@
   "overall": 83,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15746,7 +15746,7 @@
   "overall": 83,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15760,7 +15760,7 @@
   "overall": 82.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15774,7 +15774,7 @@
   "overall": 82.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15788,7 +15788,7 @@
   "overall": 82.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15802,7 +15802,7 @@
   "overall": 82.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15816,7 +15816,7 @@
   "overall": 82.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15830,7 +15830,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15844,7 +15844,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15858,7 +15858,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15872,7 +15872,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15886,7 +15886,7 @@
   "overall": 82.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15900,7 +15900,7 @@
   "overall": 82.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15914,7 +15914,7 @@
   "overall": 82.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15928,7 +15928,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15942,7 +15942,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15956,7 +15956,7 @@
   "overall": 81.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15970,7 +15970,7 @@
   "overall": 81.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15984,7 +15984,7 @@
   "overall": 81.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -15998,7 +15998,7 @@
   "overall": 81,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16012,7 +16012,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16026,7 +16026,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16040,7 +16040,7 @@
   "overall": 84.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16054,7 +16054,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16068,7 +16068,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16082,7 +16082,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16096,7 +16096,7 @@
   "overall": 83.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16110,7 +16110,7 @@
   "overall": 82.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16124,7 +16124,7 @@
   "overall": 82.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16138,7 +16138,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16152,7 +16152,7 @@
   "overall": 82.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16166,7 +16166,7 @@
   "overall": 82.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16180,7 +16180,7 @@
   "overall": 82.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16194,7 +16194,7 @@
   "overall": 81.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16208,7 +16208,7 @@
   "overall": 81.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16222,7 +16222,7 @@
   "overall": 80.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16236,7 +16236,7 @@
   "overall": 88.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16250,7 +16250,7 @@
   "overall": 85.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16264,7 +16264,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16278,7 +16278,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16292,7 +16292,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16306,7 +16306,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16320,7 +16320,7 @@
   "overall": 85.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16334,7 +16334,7 @@
   "overall": 85.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16348,7 +16348,7 @@
   "overall": 85.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16362,7 +16362,7 @@
   "overall": 85.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16376,7 +16376,7 @@
   "overall": 85.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16390,7 +16390,7 @@
   "overall": 85.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16404,7 +16404,7 @@
   "overall": 85.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16418,7 +16418,7 @@
   "overall": 84.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16432,7 +16432,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16446,7 +16446,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16460,7 +16460,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16474,7 +16474,7 @@
   "overall": 84.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16488,7 +16488,7 @@
   "overall": 84,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16502,7 +16502,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16516,7 +16516,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16530,7 +16530,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16544,7 +16544,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16558,7 +16558,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16572,7 +16572,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16586,7 +16586,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16600,7 +16600,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16614,7 +16614,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16628,7 +16628,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16642,7 +16642,7 @@
   "overall": 83.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16656,7 +16656,7 @@
   "overall": 83.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16670,7 +16670,7 @@
   "overall": 82.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16684,7 +16684,7 @@
   "overall": 82.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16698,7 +16698,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16712,7 +16712,7 @@
   "overall": 81.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16726,7 +16726,7 @@
   "overall": 81.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16740,7 +16740,7 @@
   "overall": 81.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16754,7 +16754,7 @@
   "overall": 81.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16768,7 +16768,7 @@
   "overall": 79,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16782,7 +16782,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16796,7 +16796,7 @@
   "overall": 79.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16810,7 +16810,7 @@
   "overall": 74.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16824,7 +16824,7 @@
   "overall": 79.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16838,7 +16838,7 @@
   "overall": 79.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16852,7 +16852,7 @@
   "overall": 79.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16866,7 +16866,7 @@
   "overall": 79.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16880,7 +16880,7 @@
   "overall": 79,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16894,7 +16894,7 @@
   "overall": 78.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16908,7 +16908,7 @@
   "overall": 78.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16922,7 +16922,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16936,7 +16936,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16950,7 +16950,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16964,7 +16964,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16978,7 +16978,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -16992,7 +16992,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17006,7 +17006,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17020,7 +17020,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17034,7 +17034,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17048,7 +17048,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17062,7 +17062,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17076,7 +17076,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17090,7 +17090,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17104,7 +17104,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17118,7 +17118,7 @@
   "overall": 78.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17132,7 +17132,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17146,7 +17146,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17160,7 +17160,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17174,7 +17174,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17188,7 +17188,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17202,7 +17202,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17216,7 +17216,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17230,7 +17230,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17244,7 +17244,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17258,7 +17258,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17272,7 +17272,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17286,7 +17286,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17300,7 +17300,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17314,7 +17314,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17328,7 +17328,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17342,7 +17342,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17356,7 +17356,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17370,7 +17370,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17384,7 +17384,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17398,7 +17398,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17412,7 +17412,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17426,7 +17426,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17440,7 +17440,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17454,7 +17454,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17468,7 +17468,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17482,7 +17482,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17496,7 +17496,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17510,7 +17510,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17524,7 +17524,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17538,7 +17538,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17552,7 +17552,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17566,7 +17566,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17580,7 +17580,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17594,7 +17594,7 @@
   "overall": 77.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17608,7 +17608,7 @@
   "overall": 77.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17622,7 +17622,7 @@
   "overall": 77.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17636,7 +17636,7 @@
   "overall": 77,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17650,7 +17650,7 @@
   "overall": 76.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17664,7 +17664,7 @@
   "overall": 76.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17678,7 +17678,7 @@
   "overall": 76.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17692,7 +17692,7 @@
   "overall": 75.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17706,7 +17706,7 @@
   "overall": 75.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17720,7 +17720,7 @@
   "overall": 75.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17734,7 +17734,7 @@
   "overall": 75.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17748,7 +17748,7 @@
   "overall": 75.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17762,7 +17762,7 @@
   "overall": 75.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17776,7 +17776,7 @@
   "overall": 75.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17790,7 +17790,7 @@
   "overall": 75.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17804,7 +17804,7 @@
   "overall": 75.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17818,7 +17818,7 @@
   "overall": 75.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17832,7 +17832,7 @@
   "overall": 78.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17846,7 +17846,7 @@
   "overall": 78,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17860,7 +17860,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17874,7 +17874,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17888,7 +17888,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17902,7 +17902,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17916,7 +17916,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17930,7 +17930,7 @@
   "overall": 73.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17944,7 +17944,7 @@
   "overall": 76.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17958,7 +17958,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17972,7 +17972,7 @@
   "overall": 76.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -17986,7 +17986,7 @@
   "overall": 76.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18000,7 +18000,7 @@
   "overall": 75.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18014,7 +18014,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18028,7 +18028,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18042,7 +18042,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18056,7 +18056,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18070,7 +18070,7 @@
   "overall": 76.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18084,7 +18084,7 @@
   "overall": 76.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18098,7 +18098,7 @@
   "overall": 76,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18112,7 +18112,7 @@
   "overall": 75.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18126,7 +18126,7 @@
   "overall": 75.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18140,7 +18140,7 @@
   "overall": 75.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18154,7 +18154,7 @@
   "overall": 74.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18168,7 +18168,7 @@
   "overall": 74.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18182,7 +18182,7 @@
   "overall": 74,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18196,7 +18196,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18210,7 +18210,7 @@
   "overall": 77.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18224,7 +18224,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18238,7 +18238,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18252,7 +18252,7 @@
   "overall": 76.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18266,7 +18266,7 @@
   "overall": 75.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18280,7 +18280,7 @@
   "overall": 66.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18294,7 +18294,7 @@
   "overall": 85.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18308,7 +18308,7 @@
   "overall": 82.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18322,7 +18322,7 @@
   "overall": 82.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18336,7 +18336,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18350,7 +18350,7 @@
   "overall": 70.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18364,7 +18364,7 @@
   "overall": 70.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18378,7 +18378,7 @@
   "overall": 70.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18392,7 +18392,7 @@
   "overall": 70.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18406,7 +18406,7 @@
   "overall": 70.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18420,7 +18420,7 @@
   "overall": 70.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18434,7 +18434,7 @@
   "overall": 70.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18448,7 +18448,7 @@
   "overall": 69.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18462,7 +18462,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18476,7 +18476,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18490,7 +18490,7 @@
   "overall": 69.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18504,7 +18504,7 @@
   "overall": 69,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18518,7 +18518,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18532,7 +18532,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18546,7 +18546,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18560,7 +18560,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18574,7 +18574,7 @@
   "overall": 68.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18588,7 +18588,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18602,7 +18602,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18616,7 +18616,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18630,7 +18630,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18644,7 +18644,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18658,7 +18658,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18672,7 +18672,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18686,7 +18686,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18700,7 +18700,7 @@
   "overall": 68.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18714,7 +18714,7 @@
   "overall": 68.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18728,7 +18728,7 @@
   "overall": 68.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18742,7 +18742,7 @@
   "overall": 68.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18756,7 +18756,7 @@
   "overall": 68.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18770,7 +18770,7 @@
   "overall": 67.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18784,7 +18784,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18798,7 +18798,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18812,7 +18812,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18826,7 +18826,7 @@
   "overall": 69.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18840,7 +18840,7 @@
   "overall": 69.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18854,7 +18854,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18868,7 +18868,7 @@
   "overall": 81.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18882,7 +18882,7 @@
   "overall": 67.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18896,7 +18896,7 @@
   "overall": 67.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18910,7 +18910,7 @@
   "overall": 69.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18924,7 +18924,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18938,7 +18938,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18952,7 +18952,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18966,7 +18966,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18980,7 +18980,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -18994,7 +18994,7 @@
   "overall": 69.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19008,7 +19008,7 @@
   "overall": 67.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19022,7 +19022,7 @@
   "overall": 66.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19036,7 +19036,7 @@
   "overall": 66.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19050,7 +19050,7 @@
   "overall": 66.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19064,7 +19064,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19078,7 +19078,7 @@
   "overall": 70.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19092,7 +19092,7 @@
   "overall": 70.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19106,7 +19106,7 @@
   "overall": 70.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19120,7 +19120,7 @@
   "overall": 70.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19134,7 +19134,7 @@
   "overall": 70.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19148,7 +19148,7 @@
   "overall": 69.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19162,7 +19162,7 @@
   "overall": 69,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19176,7 +19176,7 @@
   "overall": 69,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19190,7 +19190,7 @@
   "overall": 69,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19204,7 +19204,7 @@
   "overall": 68.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19218,7 +19218,7 @@
   "overall": 68.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19232,7 +19232,7 @@
   "overall": 68.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19246,7 +19246,7 @@
   "overall": 67.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19260,7 +19260,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19274,7 +19274,7 @@
   "overall": 82.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19288,7 +19288,7 @@
   "overall": 80.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19302,7 +19302,7 @@
   "overall": 62.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19316,7 +19316,7 @@
   "overall": 83.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19330,7 +19330,7 @@
   "overall": 82.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19344,7 +19344,7 @@
   "overall": 81.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19358,7 +19358,7 @@
   "overall": 81.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19372,7 +19372,7 @@
   "overall": 84.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19386,7 +19386,7 @@
   "overall": 83.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19400,7 +19400,7 @@
   "overall": 64.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19414,7 +19414,7 @@
   "overall": 64,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19428,7 +19428,7 @@
   "overall": 64,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19442,7 +19442,7 @@
   "overall": 63.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19456,7 +19456,7 @@
   "overall": 63.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19470,7 +19470,7 @@
   "overall": 63.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19484,7 +19484,7 @@
   "overall": 63.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19498,7 +19498,7 @@
   "overall": 63.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19512,7 +19512,7 @@
   "overall": 63.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19526,7 +19526,7 @@
   "overall": 63.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19540,7 +19540,7 @@
   "overall": 63.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19554,7 +19554,7 @@
   "overall": 62.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19568,7 +19568,7 @@
   "overall": 62.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19582,7 +19582,7 @@
   "overall": 62.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19596,7 +19596,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19610,7 +19610,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19624,7 +19624,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19638,7 +19638,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19652,7 +19652,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19666,7 +19666,7 @@
   "overall": 62.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19680,7 +19680,7 @@
   "overall": 62.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19694,7 +19694,7 @@
   "overall": 62.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19708,7 +19708,7 @@
   "overall": 62.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19722,7 +19722,7 @@
   "overall": 62.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19736,7 +19736,7 @@
   "overall": 62.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19750,7 +19750,7 @@
   "overall": 60.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19764,7 +19764,7 @@
   "overall": 60.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19778,7 +19778,7 @@
   "overall": 60.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19792,7 +19792,7 @@
   "overall": 60.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19806,7 +19806,7 @@
   "overall": 60.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19820,7 +19820,7 @@
   "overall": 62.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19834,7 +19834,7 @@
   "overall": 62.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19848,7 +19848,7 @@
   "overall": 61.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19862,7 +19862,7 @@
   "overall": 61.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19876,7 +19876,7 @@
   "overall": 61.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19890,7 +19890,7 @@
   "overall": 61.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19904,7 +19904,7 @@
   "overall": 61,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19918,7 +19918,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19932,7 +19932,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19946,7 +19946,7 @@
   "overall": 59.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19960,7 +19960,7 @@
   "overall": 62.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19974,7 +19974,7 @@
   "overall": 62.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -19988,7 +19988,7 @@
   "overall": 62.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20002,7 +20002,7 @@
   "overall": 62.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20016,7 +20016,7 @@
   "overall": 61.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20030,7 +20030,7 @@
   "overall": 61,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20044,7 +20044,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20058,7 +20058,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20072,7 +20072,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20086,7 +20086,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20100,7 +20100,7 @@
   "overall": 60.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20114,7 +20114,7 @@
   "overall": 59.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20128,7 +20128,7 @@
   "overall": 59.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20142,7 +20142,7 @@
   "overall": 59.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20156,7 +20156,7 @@
   "overall": 63.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20170,7 +20170,7 @@
   "overall": 63.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20184,7 +20184,7 @@
   "overall": 63.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20198,7 +20198,7 @@
   "overall": 63.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20212,7 +20212,7 @@
   "overall": 62.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20226,7 +20226,7 @@
   "overall": 62.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20240,7 +20240,7 @@
   "overall": 58.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20254,7 +20254,7 @@
   "overall": 84.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20268,7 +20268,7 @@
   "overall": 83.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20282,7 +20282,7 @@
   "overall": 83.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20296,7 +20296,7 @@
   "overall": 80.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20310,7 +20310,7 @@
   "overall": 69.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20324,7 +20324,7 @@
   "overall": 68,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20338,7 +20338,7 @@
   "overall": 66.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20352,7 +20352,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20366,7 +20366,7 @@
   "overall": 80.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20380,7 +20380,7 @@
   "overall": 80.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20394,7 +20394,7 @@
   "overall": 80.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20408,7 +20408,7 @@
   "overall": 79.7,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20422,7 +20422,7 @@
   "overall": 80.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20436,7 +20436,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20450,7 +20450,7 @@
   "overall": 79.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20464,7 +20464,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20478,7 +20478,7 @@
   "overall": 75.1,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20492,7 +20492,7 @@
   "overall": 74.9,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20506,7 +20506,7 @@
   "overall": 74,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20520,7 +20520,7 @@
   "overall": 73.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20534,7 +20534,7 @@
   "overall": 72.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20548,7 +20548,7 @@
   "overall": 72,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20562,7 +20562,7 @@
   "overall": 82.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20576,7 +20576,7 @@
   "overall": 82,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20590,7 +20590,7 @@
   "overall": 81.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20604,7 +20604,7 @@
   "overall": 81.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20618,7 +20618,7 @@
   "overall": 81.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20632,7 +20632,7 @@
   "overall": 80.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20646,7 +20646,7 @@
   "overall": 80.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20660,7 +20660,7 @@
   "overall": 80.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20674,7 +20674,7 @@
   "overall": 80.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20688,7 +20688,7 @@
   "overall": 80.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20702,7 +20702,7 @@
   "overall": 80.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20716,7 +20716,7 @@
   "overall": 80.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20730,7 +20730,7 @@
   "overall": 80.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20744,7 +20744,7 @@
   "overall": 80.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20758,7 +20758,7 @@
   "overall": 80.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20772,7 +20772,7 @@
   "overall": 80.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20786,7 +20786,7 @@
   "overall": 80.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20800,7 +20800,7 @@
   "overall": 80.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20814,7 +20814,7 @@
   "overall": 80.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20828,7 +20828,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20842,7 +20842,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20856,7 +20856,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20870,7 +20870,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20884,7 +20884,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20898,7 +20898,7 @@
   "overall": 78.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20912,7 +20912,7 @@
   "overall": 77.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20926,7 +20926,7 @@
   "overall": 81.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20940,7 +20940,7 @@
   "overall": 81,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20954,7 +20954,7 @@
   "overall": 80.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20968,7 +20968,7 @@
   "overall": 79.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20982,7 +20982,7 @@
   "overall": 79.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -20996,7 +20996,7 @@
   "overall": 78,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21010,7 +21010,7 @@
   "overall": 81,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21024,7 +21024,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21038,7 +21038,7 @@
   "overall": 81.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21052,7 +21052,7 @@
   "overall": 80.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21066,7 +21066,7 @@
   "overall": 80.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21080,7 +21080,7 @@
   "overall": 64.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21094,7 +21094,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21108,7 +21108,7 @@
   "overall": 66.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21122,7 +21122,7 @@
   "overall": 65.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21136,7 +21136,7 @@
   "overall": 65.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21150,7 +21150,7 @@
   "overall": 65.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21164,7 +21164,7 @@
   "overall": 65.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21178,7 +21178,7 @@
   "overall": 65.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21192,7 +21192,7 @@
   "overall": 65.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21206,7 +21206,7 @@
   "overall": 65.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21220,7 +21220,7 @@
   "overall": 63.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21234,7 +21234,7 @@
   "overall": 66.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21248,7 +21248,7 @@
   "overall": 65.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21262,7 +21262,7 @@
   "overall": 66.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21276,7 +21276,7 @@
   "overall": 65.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21290,7 +21290,7 @@
   "overall": 65.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21304,7 +21304,7 @@
   "overall": 65.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21318,7 +21318,7 @@
   "overall": 64.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21332,7 +21332,7 @@
   "overall": 67.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21346,7 +21346,7 @@
   "overall": 67.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21360,7 +21360,7 @@
   "overall": 66.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21374,7 +21374,7 @@
   "overall": 66.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21388,7 +21388,7 @@
   "overall": 65.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21402,7 +21402,7 @@
   "overall": 63.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21416,7 +21416,7 @@
   "overall": 63.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21430,7 +21430,7 @@
   "overall": 78.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21444,7 +21444,7 @@
   "overall": 66.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21458,7 +21458,7 @@
   "overall": 64.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21472,7 +21472,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21486,7 +21486,7 @@
   "overall": 78.9,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21500,7 +21500,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21514,7 +21514,7 @@
   "overall": 78.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21528,7 +21528,7 @@
   "overall": 78.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21542,7 +21542,7 @@
   "overall": 78.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21556,7 +21556,7 @@
   "overall": 78.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21570,7 +21570,7 @@
   "overall": 78.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21584,7 +21584,7 @@
   "overall": 78.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21598,7 +21598,7 @@
   "overall": 78.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21612,7 +21612,7 @@
   "overall": 78.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21626,7 +21626,7 @@
   "overall": 78.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21640,7 +21640,7 @@
   "overall": 78.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21654,7 +21654,7 @@
   "overall": 78,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21668,7 +21668,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21682,7 +21682,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21696,7 +21696,7 @@
   "overall": 77.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21710,7 +21710,7 @@
   "overall": 77,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21724,7 +21724,7 @@
   "overall": 76.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21738,7 +21738,7 @@
   "overall": 76.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21752,7 +21752,7 @@
   "overall": 76.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21766,7 +21766,7 @@
   "overall": 76.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21780,7 +21780,7 @@
   "overall": 76.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21794,7 +21794,7 @@
   "overall": 79,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21808,7 +21808,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21822,7 +21822,7 @@
   "overall": 78.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21836,7 +21836,7 @@
   "overall": 78.6,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21850,7 +21850,7 @@
   "overall": 77.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21864,7 +21864,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21878,7 +21878,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21892,7 +21892,7 @@
   "overall": 77.2,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21906,7 +21906,7 @@
   "overall": 77.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21920,7 +21920,7 @@
   "overall": 77.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21934,7 +21934,7 @@
   "overall": 76,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21948,7 +21948,7 @@
   "overall": 75.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21962,7 +21962,7 @@
   "overall": 78.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21976,7 +21976,7 @@
   "overall": 78.5,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -21990,7 +21990,7 @@
   "overall": 78.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22004,7 +22004,7 @@
   "overall": 77.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22018,7 +22018,7 @@
   "overall": 77,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22032,7 +22032,7 @@
   "overall": 76.9,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22046,7 +22046,7 @@
   "overall": 76.7,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22060,7 +22060,7 @@
   "overall": 75.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22074,7 +22074,7 @@
   "overall": 75.3,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22088,7 +22088,7 @@
   "overall": 80.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22102,7 +22102,7 @@
   "overall": 79.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22116,7 +22116,7 @@
   "overall": 79.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22130,7 +22130,7 @@
   "overall": 79.4,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22144,7 +22144,7 @@
   "overall": 78.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22158,7 +22158,7 @@
   "overall": 78,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22172,7 +22172,7 @@
   "overall": 77.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22186,7 +22186,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22200,7 +22200,7 @@
   "overall": 77.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22214,7 +22214,7 @@
   "overall": 77,
   "build_type": "rebuild",
   "package_usd": 10000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22228,7 +22228,7 @@
   "overall": 76.8,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22242,7 +22242,7 @@
   "overall": 76.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22256,7 +22256,7 @@
   "overall": 73.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22270,7 +22270,7 @@
   "overall": 72.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22284,7 +22284,7 @@
   "overall": 72.3,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22298,7 +22298,7 @@
   "overall": 71.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22312,7 +22312,7 @@
   "overall": 71.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22326,7 +22326,7 @@
   "overall": 71.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22340,7 +22340,7 @@
   "overall": 71.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22354,7 +22354,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22368,7 +22368,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22382,7 +22382,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22396,7 +22396,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22410,7 +22410,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22424,7 +22424,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22438,7 +22438,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22452,7 +22452,7 @@
   "overall": 71.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22466,7 +22466,7 @@
   "overall": 70.2,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22480,7 +22480,7 @@
   "overall": 70.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22494,7 +22494,7 @@
   "overall": 70,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22508,7 +22508,7 @@
   "overall": 70,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22522,7 +22522,7 @@
   "overall": 70,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22536,7 +22536,7 @@
   "overall": 69.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22550,7 +22550,7 @@
   "overall": 69.9,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22564,7 +22564,7 @@
   "overall": 69.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22578,7 +22578,7 @@
   "overall": 69.8,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22592,7 +22592,7 @@
   "overall": 69.7,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22606,7 +22606,7 @@
   "overall": 69.6,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22620,7 +22620,7 @@
   "overall": 72.1,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22634,7 +22634,7 @@
   "overall": 68.1,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22648,7 +22648,7 @@
   "overall": 70.4,
   "build_type": "rebuild",
   "package_usd": 5000,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  },
  {
@@ -22662,7 +22662,7 @@
   "overall": 71.5,
   "build_type": "rebuild",
   "package_usd": 7500,
-  "status": "queued",
+  "status": "built",
   "list": "curated-trades"
  }
 ]

@@ -59,7 +59,7 @@
   "slug": "hillcrest-properties-waltham",
   "id": "6cfb459b15f5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

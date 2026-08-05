@@ -59,7 +59,7 @@
   "slug": "aaa-carpet-cleaning-henderson",
   "id": "52ff769c8da6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

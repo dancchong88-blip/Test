@@ -59,7 +59,7 @@
   "slug": "hi-star-auto-center-las-vegas",
   "id": "5bf1becaa0f2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

@@ -59,7 +59,7 @@
   "slug": "new-england-overhead-door-newton",
   "id": "a8a3f763599b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

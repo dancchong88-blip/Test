@@ -59,7 +59,7 @@
   "slug": "al-s-service-inc-joe-rudy-s-al-s-service-kirkwood",
   "id": "234aeb234ec6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

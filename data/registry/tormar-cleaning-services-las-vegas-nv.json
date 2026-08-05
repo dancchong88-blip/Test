@@ -59,7 +59,7 @@
   "slug": "tormar-cleaning-services-las-vegas-nv",
   "id": "73f67a0fdc5e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

@@ -59,7 +59,7 @@
   "slug": "williamson-partners-llc-boston",
   "id": "71c9fbb9e76e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

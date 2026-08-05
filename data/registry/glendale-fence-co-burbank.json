@@ -59,7 +59,7 @@
   "slug": "glendale-fence-co-burbank",
   "id": "4c9a9a011af9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

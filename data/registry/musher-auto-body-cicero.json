@@ -59,7 +59,7 @@
   "slug": "musher-auto-body-cicero",
   "id": "b9be2ceb0375",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

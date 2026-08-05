@@ -59,7 +59,7 @@
   "slug": "rainier-pacific-garage-doors-inc-kent",
   "id": "118bc856badb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

@@ -59,7 +59,7 @@
   "slug": "fast-local-garage-doors-gates-inc-brooklyn",
   "id": "40cc246f6220",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

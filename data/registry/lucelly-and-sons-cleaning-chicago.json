@@ -59,7 +59,7 @@
   "slug": "lucelly-and-sons-cleaning-chicago",
   "id": "00d9f43b63f0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

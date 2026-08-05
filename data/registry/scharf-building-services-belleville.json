@@ -59,7 +59,7 @@
   "slug": "scharf-building-services-belleville",
   "id": "b2b776a2294a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

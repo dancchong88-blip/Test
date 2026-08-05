@@ -59,7 +59,7 @@
   "slug": "mcdaniel-service-inc-alexandria-lorton",
   "id": "23d13e72c7c1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

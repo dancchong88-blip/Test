@@ -59,7 +59,7 @@
   "slug": "roy-neilson-plumbing-northridge-la",
   "id": "2a13c0acbb35",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

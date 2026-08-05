@@ -59,7 +59,7 @@
   "slug": "mathewson-s-automotive-tire-renton",
   "id": "caf810e96466",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

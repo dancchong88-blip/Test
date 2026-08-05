@@ -59,7 +59,7 @@
   "slug": "sugarland-property-management-group-sugar-land",
   "id": "9e23ad37b3cf",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

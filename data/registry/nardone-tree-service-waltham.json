@@ -59,7 +59,7 @@
   "slug": "nardone-tree-service-waltham",
   "id": "6a2cad498a4c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "evergreen",

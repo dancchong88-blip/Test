@@ -59,7 +59,7 @@
   "slug": "john-mcdonald-painting-katy",
   "id": "887c8c79dc04",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

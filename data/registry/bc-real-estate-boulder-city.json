@@ -59,7 +59,7 @@
   "slug": "bc-real-estate-boulder-city",
   "id": "12343161c6cb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

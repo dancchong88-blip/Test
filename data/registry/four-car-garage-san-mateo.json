@@ -59,7 +59,7 @@
   "slug": "four-car-garage-san-mateo",
   "id": "0b94ce94e9ca",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

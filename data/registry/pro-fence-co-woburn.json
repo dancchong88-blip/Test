@@ -59,7 +59,7 @@
   "slug": "pro-fence-co-woburn",
   "id": "90cddea8bc32",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

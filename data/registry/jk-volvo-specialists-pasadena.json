@@ -59,7 +59,7 @@
   "slug": "jk-volvo-specialists-pasadena",
   "id": "6e24992f36e9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

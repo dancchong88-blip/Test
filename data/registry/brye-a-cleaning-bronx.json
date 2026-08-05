@@ -59,7 +59,7 @@
   "slug": "brye-a-cleaning-bronx",
   "id": "ca8c3e82f94a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

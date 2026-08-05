@@ -59,7 +59,7 @@
   "slug": "mckenna-property-management-henderson",
   "id": "145b9f59d077",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

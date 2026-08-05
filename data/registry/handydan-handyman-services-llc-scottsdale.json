@@ -59,7 +59,7 @@
   "slug": "handydan-handyman-services-llc-scottsdale",
   "id": "0edc62a732f9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

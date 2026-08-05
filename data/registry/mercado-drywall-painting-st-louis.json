@@ -59,7 +59,7 @@
   "slug": "mercado-drywall-painting-st-louis",
   "id": "af933fc54073",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

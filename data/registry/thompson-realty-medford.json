@@ -59,7 +59,7 @@
   "slug": "thompson-realty-medford",
   "id": "d58c83cdd206",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

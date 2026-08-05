@@ -59,7 +59,7 @@
   "slug": "maguire-company-inc-newton",
   "id": "cb6b61e74969",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

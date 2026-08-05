@@ -59,7 +59,7 @@
   "slug": "outdoor-escapes-olathe",
   "id": "6dddd224ddd1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

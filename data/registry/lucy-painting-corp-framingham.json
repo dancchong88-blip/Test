@@ -59,7 +59,7 @@
   "slug": "lucy-painting-corp-framingham",
   "id": "4b92adcdc081",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "primer",

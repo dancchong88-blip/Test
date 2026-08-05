@@ -59,7 +59,7 @@
   "slug": "altadena-handyman-llc-altadena",
   "id": "1ac0e3ac0a45",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

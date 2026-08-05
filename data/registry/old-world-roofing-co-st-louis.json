@@ -59,7 +59,7 @@
   "slug": "old-world-roofing-co-st-louis",
   "id": "e08cb783ca2d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cedar-crest",

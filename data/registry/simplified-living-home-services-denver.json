@@ -59,7 +59,7 @@
   "slug": "simplified-living-home-services-denver",
   "id": "809c7605dcdb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

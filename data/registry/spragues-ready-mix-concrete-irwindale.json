@@ -59,7 +59,7 @@
   "slug": "spragues-ready-mix-concrete-irwindale",
   "id": "329efd555f5d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

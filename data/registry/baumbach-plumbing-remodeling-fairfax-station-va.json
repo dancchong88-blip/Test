@@ -59,7 +59,7 @@
   "slug": "baumbach-plumbing-remodeling-fairfax-station-va",
   "id": "ee9e278a36db",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

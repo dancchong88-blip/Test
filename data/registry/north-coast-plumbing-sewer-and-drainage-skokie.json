@@ -59,7 +59,7 @@
   "slug": "north-coast-plumbing-sewer-and-drainage-skokie",
   "id": "4c63fabf8624",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

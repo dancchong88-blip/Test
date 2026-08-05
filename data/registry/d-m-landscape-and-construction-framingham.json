@@ -59,7 +59,7 @@
   "slug": "d-m-landscape-and-construction-framingham",
   "id": "cc9230c27fb1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

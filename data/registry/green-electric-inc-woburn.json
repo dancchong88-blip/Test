@@ -59,7 +59,7 @@
   "slug": "green-electric-inc-woburn",
   "id": "59ff9b8454c9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "voltage",

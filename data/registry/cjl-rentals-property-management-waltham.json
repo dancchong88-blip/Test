@@ -59,7 +59,7 @@
   "slug": "cjl-rentals-property-management-waltham",
   "id": "4706a18f1179",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

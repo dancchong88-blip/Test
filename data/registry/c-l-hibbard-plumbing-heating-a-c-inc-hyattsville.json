@@ -59,7 +59,7 @@
   "slug": "c-l-hibbard-plumbing-heating-a-c-inc-hyattsville",
   "id": "7a5f3c679ca1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

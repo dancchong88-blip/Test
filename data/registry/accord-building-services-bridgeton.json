@@ -59,7 +59,7 @@
   "slug": "accord-building-services-bridgeton",
   "id": "53b684280c73",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

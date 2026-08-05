@@ -59,7 +59,7 @@
   "slug": "key-management-co-peoria",
   "id": "d20b1b4bbd52",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

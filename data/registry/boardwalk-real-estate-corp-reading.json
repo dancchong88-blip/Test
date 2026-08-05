@@ -59,7 +59,7 @@
   "slug": "boardwalk-real-estate-corp-reading",
   "id": "47b939509bfb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

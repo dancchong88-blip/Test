@@ -59,7 +59,7 @@
   "slug": "restore-n-refresh-smyrna",
   "id": "54fa3b4d1e82",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

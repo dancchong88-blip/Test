@@ -59,7 +59,7 @@
   "slug": "jp-concrete-construction-arvada",
   "id": "572df5873381",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "evergreen",

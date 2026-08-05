@@ -59,7 +59,7 @@
   "slug": "mcfarland-s-carpet-service-phoenix",
   "id": "d0e2bed64d6a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

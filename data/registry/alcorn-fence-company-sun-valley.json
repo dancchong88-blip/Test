@@ -59,7 +59,7 @@
   "slug": "alcorn-fence-company-sun-valley",
   "id": "ec3936242864",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

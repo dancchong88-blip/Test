@@ -59,7 +59,7 @@
   "slug": "showcase-auto-rebuild-kirkland",
   "id": "1d4881823143",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

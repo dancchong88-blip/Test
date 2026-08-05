@@ -59,7 +59,7 @@
   "slug": "fence-right-denver",
   "id": "f937518b81e7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

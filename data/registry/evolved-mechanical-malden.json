@@ -59,7 +59,7 @@
   "slug": "evolved-mechanical-malden",
   "id": "bce0be1aff14",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

@@ -59,7 +59,7 @@
   "slug": "p-w-waterworks-inc-shawnee",
   "id": "d2abfd19ea48",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

@@ -59,7 +59,7 @@
   "slug": "rsb-electrical-inc-mesa",
   "id": "86f9ea51cf36",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gridiron",

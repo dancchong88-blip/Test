@@ -59,7 +59,7 @@
   "slug": "judd-black-everett",
   "id": "b16910046fe2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

@@ -59,7 +59,7 @@
   "slug": "kmac-roofing-st-peters",
   "id": "9fb74837ea95",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "summit-green",

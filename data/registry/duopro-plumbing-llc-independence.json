@@ -59,7 +59,7 @@
   "slug": "duopro-plumbing-llc-independence",
   "id": "605346325399",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

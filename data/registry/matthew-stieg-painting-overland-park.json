@@ -59,7 +59,7 @@
   "slug": "matthew-stieg-painting-overland-park",
   "id": "6a9d1fe1f66d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

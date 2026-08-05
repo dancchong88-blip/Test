@@ -59,7 +59,7 @@
   "slug": "maggiano-s-auto-repairs-philadelphia-pa",
   "id": "0678bce7ea04",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

@@ -59,7 +59,7 @@
   "slug": "fusion-painting-framingham",
   "id": "4677514cb04f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "primer",

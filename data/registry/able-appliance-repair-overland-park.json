@@ -59,7 +59,7 @@
   "slug": "able-appliance-repair-overland-park",
   "id": "221b56d54304",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

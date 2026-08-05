@@ -59,7 +59,7 @@
   "slug": "penntech-inc-blue-springs",
   "id": "90572016e402",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

@@ -59,7 +59,7 @@
   "slug": "turner-realty-properties-longmont",
   "id": "1b45a4764809",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

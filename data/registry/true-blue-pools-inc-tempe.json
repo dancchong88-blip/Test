@@ -59,7 +59,7 @@
   "slug": "true-blue-pools-inc-tempe",
   "id": "a017035c2bca",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

@@ -59,7 +59,7 @@
   "slug": "nlb-heating-cooling-inc-plainfield",
   "id": "926b345ab875",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

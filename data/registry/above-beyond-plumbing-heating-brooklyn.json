@@ -59,7 +59,7 @@
   "slug": "above-beyond-plumbing-heating-brooklyn",
   "id": "2a9da64d6d64",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

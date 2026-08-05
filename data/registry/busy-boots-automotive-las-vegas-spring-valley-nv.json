@@ -59,7 +59,7 @@
   "slug": "busy-boots-automotive-las-vegas-spring-valley-nv",
   "id": "b20f3012346a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

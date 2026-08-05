@@ -59,7 +59,7 @@
   "slug": "o-bannon-plumbing-sewer-chicago-hegewisch-il",
   "id": "b7526cca09c3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

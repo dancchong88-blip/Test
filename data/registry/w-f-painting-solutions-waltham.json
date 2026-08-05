@@ -59,7 +59,7 @@
   "slug": "w-f-painting-solutions-waltham",
   "id": "0121e8c891c5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

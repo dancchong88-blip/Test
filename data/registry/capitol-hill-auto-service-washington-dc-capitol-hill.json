@@ -59,7 +59,7 @@
   "slug": "capitol-hill-auto-service-washington-dc-capitol-hill",
   "id": "1027acf01115",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

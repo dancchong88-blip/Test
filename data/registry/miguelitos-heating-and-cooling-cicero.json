@@ -59,7 +59,7 @@
   "slug": "miguelitos-heating-and-cooling-cicero",
   "id": "cfee95c4a71a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "thermostat",

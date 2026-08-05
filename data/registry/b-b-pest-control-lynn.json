@@ -59,7 +59,7 @@
   "slug": "b-b-pest-control-lynn",
   "id": "cce4634f839b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

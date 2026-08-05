@@ -59,7 +59,7 @@
   "slug": "hernandez-tree-care-service-corp-long-island",
   "id": "fddce7aff233",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

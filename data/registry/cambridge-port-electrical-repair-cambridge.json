@@ -59,7 +59,7 @@
   "slug": "cambridge-port-electrical-repair-cambridge",
   "id": "f373deed1202",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gridiron",

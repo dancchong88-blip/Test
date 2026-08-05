@@ -59,7 +59,7 @@
   "slug": "e-i-real-estate-property-management-buckeye",
   "id": "56b62957e2d3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

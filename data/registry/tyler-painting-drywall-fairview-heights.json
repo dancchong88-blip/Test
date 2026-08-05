@@ -59,7 +59,7 @@
   "slug": "tyler-painting-drywall-fairview-heights",
   "id": "db3f445b87fe",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

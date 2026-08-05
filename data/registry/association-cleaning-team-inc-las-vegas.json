@@ -59,7 +59,7 @@
   "slug": "association-cleaning-team-inc-las-vegas",
   "id": "71643b35fd70",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

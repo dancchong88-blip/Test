@@ -59,7 +59,7 @@
   "slug": "pann-home-services-and-remodeling-cambridge",
   "id": "18db0bf4a719",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

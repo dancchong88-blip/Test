@@ -59,7 +59,7 @@
   "slug": "accent-fence-tucker",
   "id": "d83a21827ab2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

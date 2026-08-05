@@ -59,7 +59,7 @@
   "slug": "mark-westfall-roofing-san-pedro",
   "id": "33627a5dedfe",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "terracina",

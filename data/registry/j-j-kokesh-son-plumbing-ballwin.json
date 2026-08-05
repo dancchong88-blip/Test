@@ -59,7 +59,7 @@
   "slug": "j-j-kokesh-son-plumbing-ballwin",
   "id": "620b45e6bbd8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

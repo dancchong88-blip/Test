@@ -59,7 +59,7 @@
   "slug": "deluxe-cleaning-service-st-louis",
   "id": "8f84eef6bd4f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

@@ -59,7 +59,7 @@
   "slug": "coakley-realty-rockville-md",
   "id": "189699db04ff",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

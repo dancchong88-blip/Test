@@ -59,7 +59,7 @@
   "slug": "the-clean-team-inc-denver",
   "id": "fc5885316961",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "building-butlers-inc-st-louis",
   "id": "639aede9711e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

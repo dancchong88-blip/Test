@@ -59,7 +59,7 @@
   "slug": "glenn-s-mg-british-car-repair-arvada",
   "id": "395cf2a05ac4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

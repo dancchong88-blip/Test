@@ -59,7 +59,7 @@
   "slug": "general-fence-company-llc-glendale",
   "id": "884ffc301d14",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

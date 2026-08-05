@@ -59,7 +59,7 @@
   "slug": "teresa-s-family-cleaning-rocky-point",
   "id": "61b3d6934256",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

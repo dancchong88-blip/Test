@@ -59,7 +59,7 @@
   "slug": "poor-john-s-plumbing-kansas-city",
   "id": "007a4b8e6a9a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

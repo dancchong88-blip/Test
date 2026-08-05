@@ -59,7 +59,7 @@
   "slug": "gelineau-associates-r-e-waltham",
   "id": "1e81f3066829",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

@@ -59,7 +59,7 @@
   "slug": "scott-s-half-price-plumbing-and-repair-las-vegas",
   "id": "3dad65790a8f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

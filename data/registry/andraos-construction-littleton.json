@@ -59,7 +59,7 @@
   "slug": "andraos-construction-littleton",
   "id": "ad7b5e6fcc1d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

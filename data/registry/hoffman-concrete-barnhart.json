@@ -59,7 +59,7 @@
   "slug": "hoffman-concrete-barnhart",
   "id": "59beb8232ca0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

@@ -59,7 +59,7 @@
   "slug": "terra-residential-services-inc-crmc-houston",
   "id": "e3539f0f441a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

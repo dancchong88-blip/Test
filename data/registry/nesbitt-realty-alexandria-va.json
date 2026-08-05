@@ -59,7 +59,7 @@
   "slug": "nesbitt-realty-alexandria-va",
   "id": "485b76486c70",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

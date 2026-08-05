@@ -59,7 +59,7 @@
   "slug": "john-jackson-neighborhood-real-estate-kirkwood",
   "id": "10aa1d28ff03",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

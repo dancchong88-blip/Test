@@ -59,7 +59,7 @@
   "slug": "bergan-company-centennial",
   "id": "15f5e50891c7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

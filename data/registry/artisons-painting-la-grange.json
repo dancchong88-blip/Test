@@ -59,7 +59,7 @@
   "slug": "artisons-painting-la-grange",
   "id": "ea8363623652",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

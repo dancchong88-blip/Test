@@ -59,7 +59,7 @@
   "slug": "denver-snow-removals-denver",
   "id": "7d2f110e7a9c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

@@ -59,7 +59,7 @@
   "slug": "auburn-collision-center-auburn-collision-1-auburn",
   "id": "5b0ad2386ddd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

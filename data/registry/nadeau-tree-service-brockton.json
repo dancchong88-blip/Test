@@ -59,7 +59,7 @@
   "slug": "nadeau-tree-service-brockton",
   "id": "f36d5cd115fe",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

@@ -59,7 +59,7 @@
   "slug": "sheila-s-cleaning-services-everett",
   "id": "6f4339885b58",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

@@ -59,7 +59,7 @@
   "slug": "a-s-garage-monterey-park-ca",
   "id": "3c340bac196b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

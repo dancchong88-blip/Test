@@ -59,7 +59,7 @@
   "slug": "anacostia-river-realty-washington-anacostia-dc",
   "id": "a3bb33967f4e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

@@ -59,7 +59,7 @@
   "slug": "griffin-plumbing-heating-alexandria-va",
   "id": "e6fb474ee0c0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

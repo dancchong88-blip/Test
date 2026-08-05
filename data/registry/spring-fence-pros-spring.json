@@ -59,7 +59,7 @@
   "slug": "spring-fence-pros-spring",
   "id": "f14a94256fdb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

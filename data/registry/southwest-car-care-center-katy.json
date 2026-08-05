@@ -59,7 +59,7 @@
   "slug": "southwest-car-care-center-katy",
   "id": "719431d5012e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

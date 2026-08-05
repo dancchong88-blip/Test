@@ -59,7 +59,7 @@
   "slug": "penny-electric-las-vegas",
   "id": "ebbeeefc50c6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "conduit",

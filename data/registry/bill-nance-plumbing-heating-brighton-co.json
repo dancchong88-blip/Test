@@ -59,7 +59,7 @@
   "slug": "bill-nance-plumbing-heating-brighton-co",
   "id": "ee5ba19579c3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

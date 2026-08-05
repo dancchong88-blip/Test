@@ -59,7 +59,7 @@
   "slug": "alliance-auto-repair-burien",
   "id": "1497795c1eef",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

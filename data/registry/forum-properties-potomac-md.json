@@ -59,7 +59,7 @@
   "slug": "forum-properties-potomac-md",
   "id": "5d70b6ae23a0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

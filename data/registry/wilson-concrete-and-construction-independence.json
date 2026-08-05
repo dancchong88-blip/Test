@@ -59,7 +59,7 @@
   "slug": "wilson-concrete-and-construction-independence",
   "id": "57a2a9206e69",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

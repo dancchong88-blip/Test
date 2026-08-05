@@ -59,7 +59,7 @@
   "slug": "dempsey-family-electric-spring",
   "id": "6ac4e77ed4bb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "conduit",

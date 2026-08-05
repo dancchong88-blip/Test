@@ -59,7 +59,7 @@
   "slug": "leone-landscape-construction-newton",
   "id": "df1067d810d2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

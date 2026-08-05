@@ -59,7 +59,7 @@
   "slug": "bamford-realty-bamford-companies-arvada",
   "id": "0d62c7203af3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

@@ -59,7 +59,7 @@
   "slug": "ranch-realty-scottsdale",
   "id": "966e6df54372",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

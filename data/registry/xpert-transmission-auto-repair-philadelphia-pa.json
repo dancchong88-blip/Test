@@ -59,7 +59,7 @@
   "slug": "xpert-transmission-auto-repair-philadelphia-pa",
   "id": "65df7ff385a8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

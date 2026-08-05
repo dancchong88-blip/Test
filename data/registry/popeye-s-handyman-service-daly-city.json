@@ -59,7 +59,7 @@
   "slug": "popeye-s-handyman-service-daly-city",
   "id": "9abe13e8d4b1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

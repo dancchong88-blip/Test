@@ -59,7 +59,7 @@
   "slug": "roberts-loading-dock-door-st-louis",
   "id": "3fc20035bed0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

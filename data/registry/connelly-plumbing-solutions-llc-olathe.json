@@ -59,7 +59,7 @@
   "slug": "connelly-plumbing-solutions-llc-olathe",
   "id": "7c1cd1d71985",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

@@ -59,7 +59,7 @@
   "slug": "st-louis-slate-tile-roofing-co-st-louis",
   "id": "5eac26166772",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "slate-ember",

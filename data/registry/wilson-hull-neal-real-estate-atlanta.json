@@ -59,7 +59,7 @@
   "slug": "wilson-hull-neal-real-estate-atlanta",
   "id": "2ebbb3dc663c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

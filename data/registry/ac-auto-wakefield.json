@@ -59,7 +59,7 @@
   "slug": "ac-auto-wakefield",
   "id": "e3e412e08f25",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

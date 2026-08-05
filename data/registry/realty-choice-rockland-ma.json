@@ -59,7 +59,7 @@
   "slug": "realty-choice-rockland-ma",
   "id": "85051bb1a3d3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

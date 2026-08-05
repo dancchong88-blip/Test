@@ -59,7 +59,7 @@
   "slug": "automatic-gate-systems-inc-phoenix",
   "id": "4eb72e49c222",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

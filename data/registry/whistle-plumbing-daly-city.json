@@ -59,7 +59,7 @@
   "slug": "whistle-plumbing-daly-city",
   "id": "61f5b29b38d4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

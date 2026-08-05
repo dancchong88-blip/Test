@@ -59,7 +59,7 @@
   "slug": "pacificland-constructors-inc-lakewood",
   "id": "f57abc1c0ff3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

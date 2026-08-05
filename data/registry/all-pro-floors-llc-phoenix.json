@@ -59,7 +59,7 @@
   "slug": "all-pro-floors-llc-phoenix",
   "id": "472df2cf3eac",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

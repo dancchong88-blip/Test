@@ -59,7 +59,7 @@
   "slug": "fountain-city-property-solutions-gladstone",
   "id": "3e9434c8b9ca",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

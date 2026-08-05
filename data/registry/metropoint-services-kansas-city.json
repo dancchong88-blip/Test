@@ -59,7 +59,7 @@
   "slug": "metropoint-services-kansas-city",
   "id": "16f8481cfdc6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

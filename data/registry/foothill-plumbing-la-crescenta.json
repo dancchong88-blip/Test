@@ -59,7 +59,7 @@
   "slug": "foothill-plumbing-la-crescenta",
   "id": "744a8c1b3001",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

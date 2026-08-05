@@ -59,7 +59,7 @@
   "slug": "karol-s-cleaning-services-north-reading-ma",
   "id": "c86cf523b62a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

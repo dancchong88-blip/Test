@@ -59,7 +59,7 @@
   "slug": "four-seasons-cleaning-services-seattle",
   "id": "43925a322a0d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

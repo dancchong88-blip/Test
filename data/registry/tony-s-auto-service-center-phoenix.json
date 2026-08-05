@@ -59,7 +59,7 @@
   "slug": "tony-s-auto-service-center-phoenix",
   "id": "3280e1e426d4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

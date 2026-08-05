@@ -59,7 +59,7 @@
   "slug": "morrissey-family-plumbing-glendale",
   "id": "a91543dcde5c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

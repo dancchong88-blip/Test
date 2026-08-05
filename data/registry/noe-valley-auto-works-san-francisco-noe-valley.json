@@ -59,7 +59,7 @@
   "slug": "noe-valley-auto-works-san-francisco-noe-valley",
   "id": "f0667438dbae",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

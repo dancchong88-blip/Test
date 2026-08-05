@@ -59,7 +59,7 @@
   "slug": "cerda-electric-grandview",
   "id": "60809116b3a4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gridiron",

@@ -59,7 +59,7 @@
   "slug": "community-realty-property-management-crpm-oakland",
   "id": "3fedb05c9fb7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

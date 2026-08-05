@@ -59,7 +59,7 @@
   "slug": "dave-s-plumbing-dynamics-long-beach",
   "id": "701421d531f1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

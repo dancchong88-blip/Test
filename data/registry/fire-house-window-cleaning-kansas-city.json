@@ -59,7 +59,7 @@
   "slug": "fire-house-window-cleaning-kansas-city",
   "id": "d601d5a67b4e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

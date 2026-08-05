@@ -59,7 +59,7 @@
   "slug": "denver-concierge-lakewood",
   "id": "16a2507e4cf0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

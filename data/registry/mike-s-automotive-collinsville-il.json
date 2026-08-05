@@ -59,7 +59,7 @@
   "slug": "mike-s-automotive-collinsville-il",
   "id": "49759b76c06e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

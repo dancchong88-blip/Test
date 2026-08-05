@@ -59,7 +59,7 @@
   "slug": "european-car-specialist-pasadena-ca",
   "id": "668a1fd823db",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

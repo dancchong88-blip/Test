@@ -59,7 +59,7 @@
   "slug": "houlihan-parnes-realtors-white-plains",
   "id": "a554a188ec59",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

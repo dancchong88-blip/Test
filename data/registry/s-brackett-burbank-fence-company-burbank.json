@@ -59,7 +59,7 @@
   "slug": "s-brackett-burbank-fence-company-burbank",
   "id": "4ac7c19e115b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

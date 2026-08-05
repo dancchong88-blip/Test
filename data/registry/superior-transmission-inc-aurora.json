@@ -59,7 +59,7 @@
   "slug": "superior-transmission-inc-aurora",
   "id": "e0df8335619d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

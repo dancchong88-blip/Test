@@ -59,7 +59,7 @@
   "slug": "boston-wood-floor-supply-malden",
   "id": "faa1a70c170b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

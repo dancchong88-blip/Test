@@ -59,7 +59,7 @@
   "slug": "artisan-home-services-morton-grove",
   "id": "fe538f585ada",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "master-fence-corp-newton",
   "id": "9e27caefdf07",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

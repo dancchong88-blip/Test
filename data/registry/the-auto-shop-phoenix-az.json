@@ -59,7 +59,7 @@
   "slug": "the-auto-shop-phoenix-az",
   "id": "21b86d520f03",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

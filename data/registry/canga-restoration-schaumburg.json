@@ -59,7 +59,7 @@
   "slug": "canga-restoration-schaumburg",
   "id": "464784b36f0b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

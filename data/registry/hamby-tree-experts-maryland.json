@@ -59,7 +59,7 @@
   "slug": "hamby-tree-experts-maryland",
   "id": "db5106c95515",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

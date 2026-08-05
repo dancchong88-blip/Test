@@ -59,7 +59,7 @@
   "slug": "newcomb-s-tree-service-brockton",
   "id": "a20ef6c17d12",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "prairie",

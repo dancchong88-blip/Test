@@ -59,7 +59,7 @@
   "slug": "overland-concrete-construction-olathe",
   "id": "690de9a268e2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

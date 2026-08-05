@@ -59,7 +59,7 @@
   "slug": "my-cleaning-lady-marietta",
   "id": "47468eecad3f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

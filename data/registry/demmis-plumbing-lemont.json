@@ -59,7 +59,7 @@
   "slug": "demmis-plumbing-lemont",
   "id": "6d01beb05c84",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

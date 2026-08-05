@@ -59,7 +59,7 @@
   "slug": "bella-custom-cleaning-ltd-westchester",
   "id": "da36583d5585",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

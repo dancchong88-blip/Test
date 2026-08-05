@@ -59,7 +59,7 @@
   "slug": "akiki-auto-repair-boston-hyde-park",
   "id": "98ebf9229b42",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

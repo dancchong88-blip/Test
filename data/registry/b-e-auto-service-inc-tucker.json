@@ -59,7 +59,7 @@
   "slug": "b-e-auto-service-inc-tucker",
   "id": "1b01d92ba9f2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

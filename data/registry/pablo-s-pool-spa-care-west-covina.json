@@ -59,7 +59,7 @@
   "slug": "pablo-s-pool-spa-care-west-covina",
   "id": "bd0bfae7132f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

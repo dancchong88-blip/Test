@@ -59,7 +59,7 @@
   "slug": "sal-s-plumbing-inc-torrance-ca",
   "id": "38722cc0645c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

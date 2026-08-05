@@ -59,7 +59,7 @@
   "slug": "advance-transmission-complete-auto-care-lake-st-louis",
   "id": "dad1bd2a1fa9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

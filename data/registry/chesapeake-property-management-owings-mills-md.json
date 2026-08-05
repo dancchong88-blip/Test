@@ -59,7 +59,7 @@
   "slug": "chesapeake-property-management-owings-mills-md",
   "id": "1b304ce564be",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

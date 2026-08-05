@@ -59,7 +59,7 @@
   "slug": "everett-transmission-auto-repair-everett",
   "id": "92b4f5557933",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

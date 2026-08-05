@@ -59,7 +59,7 @@
   "slug": "hung-rite-garage-doors-phoenix",
   "id": "afba928e6c4f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

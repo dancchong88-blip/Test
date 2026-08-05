@@ -59,7 +59,7 @@
   "slug": "carroll-s-brake-service-alhambra",
   "id": "f343cda09f92",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

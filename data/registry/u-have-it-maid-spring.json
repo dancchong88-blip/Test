@@ -59,7 +59,7 @@
   "slug": "u-have-it-maid-spring",
   "id": "a27bbef2e773",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

@@ -59,7 +59,7 @@
   "slug": "sav-on-plumbing-glendale-az",
   "id": "56b4b0d508af",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

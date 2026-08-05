@@ -59,7 +59,7 @@
   "slug": "kent-the-handyman-gilbert",
   "id": "5d51b8e47b92",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

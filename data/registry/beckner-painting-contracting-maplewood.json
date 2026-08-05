@@ -59,7 +59,7 @@
   "slug": "beckner-painting-contracting-maplewood",
   "id": "f3a5cebc6e13",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

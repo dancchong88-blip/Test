@@ -59,7 +59,7 @@
   "slug": "bright-side-plumbing-overland-park",
   "id": "f28532cd4a51",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

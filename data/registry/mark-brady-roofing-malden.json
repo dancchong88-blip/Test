@@ -59,7 +59,7 @@
   "slug": "mark-brady-roofing-malden",
   "id": "85ea5e5a2af0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ironline",

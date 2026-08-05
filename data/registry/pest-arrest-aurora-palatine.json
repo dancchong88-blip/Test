@@ -59,7 +59,7 @@
   "slug": "pest-arrest-aurora-palatine",
   "id": "aff3af84546e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

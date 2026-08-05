@@ -59,7 +59,7 @@
   "slug": "at-the-shop-auto-repair-san-mateo",
   "id": "d87674fbef28",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

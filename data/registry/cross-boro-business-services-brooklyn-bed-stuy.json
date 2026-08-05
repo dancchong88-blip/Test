@@ -59,7 +59,7 @@
   "slug": "cross-boro-business-services-brooklyn-bed-stuy",
   "id": "308012616cf2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

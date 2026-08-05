@@ -59,7 +59,7 @@
   "slug": "the-pool-boys-league-city",
   "id": "c46d44d4129c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

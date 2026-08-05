@@ -59,7 +59,7 @@
   "slug": "belknap-plumbing-systems-pasadena",
   "id": "4e71e7482349",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

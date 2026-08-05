@@ -59,7 +59,7 @@
   "slug": "latta-real-estate-services-inc-blue-springs",
   "id": "a417584ca558",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

@@ -59,7 +59,7 @@
   "slug": "horizon-realty-group-chicago-uptown",
   "id": "0feb69e7f620",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

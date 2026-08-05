@@ -59,7 +59,7 @@
   "slug": "barbagelata-real-estate-san-francisco",
   "id": "61c6304a384f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

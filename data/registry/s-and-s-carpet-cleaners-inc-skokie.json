@@ -59,7 +59,7 @@
   "slug": "s-and-s-carpet-cleaners-inc-skokie",
   "id": "74175ae31e98",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

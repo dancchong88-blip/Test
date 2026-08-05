@@ -59,7 +59,7 @@
   "slug": "rentlife-property-management-houston",
   "id": "4c386b00c77b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

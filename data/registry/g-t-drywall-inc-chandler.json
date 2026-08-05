@@ -59,7 +59,7 @@
   "slug": "g-t-drywall-inc-chandler",
   "id": "16da49d1ab08",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

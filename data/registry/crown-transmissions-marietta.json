@@ -59,7 +59,7 @@
   "slug": "crown-transmissions-marietta",
   "id": "22a3a9a8274c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

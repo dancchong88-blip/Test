@@ -59,7 +59,7 @@
   "slug": "brownstone-heating-ac-brooklyn",
   "id": "6a28fbf692f8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

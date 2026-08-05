@@ -59,7 +59,7 @@
   "slug": "window-cleaning-company-houston-houston",
   "id": "e27bb06d5d72",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

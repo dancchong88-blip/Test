@@ -59,7 +59,7 @@
   "slug": "flaherty-plumbing-hvac-framingham",
   "id": "aad46059230f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

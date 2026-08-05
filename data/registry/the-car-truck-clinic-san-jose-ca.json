@@ -59,7 +59,7 @@
   "slug": "the-car-truck-clinic-san-jose-ca",
   "id": "17385622562d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

@@ -59,7 +59,7 @@
   "slug": "complete-drywall-painting-valley-park",
   "id": "16d38db2bd18",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "primer",

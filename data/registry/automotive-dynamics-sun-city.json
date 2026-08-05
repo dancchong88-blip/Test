@@ -59,7 +59,7 @@
   "slug": "automotive-dynamics-sun-city",
   "id": "abc71af0f9e0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

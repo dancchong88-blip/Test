@@ -59,7 +59,7 @@
   "slug": "reynolds-janitorial-services-inc-malden",
   "id": "a250e549e77c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

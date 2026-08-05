@@ -59,7 +59,7 @@
   "slug": "longwood-real-estate-company-oak-lawn-il",
   "id": "fd3be4845fc5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

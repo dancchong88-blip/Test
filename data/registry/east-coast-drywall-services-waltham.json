@@ -59,7 +59,7 @@
   "slug": "east-coast-drywall-services-waltham",
   "id": "423c26988449",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "matte",

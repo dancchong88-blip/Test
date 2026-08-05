@@ -59,7 +59,7 @@
   "slug": "r-j-till-sons-plumbing-southwest-sewerage-burbank",
   "id": "8ea60c055c58",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

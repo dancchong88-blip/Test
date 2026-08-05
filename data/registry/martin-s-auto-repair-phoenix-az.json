@@ -59,7 +59,7 @@
   "slug": "martin-s-auto-repair-phoenix-az",
   "id": "c009de0ca653",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

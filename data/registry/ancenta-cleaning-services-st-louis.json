@@ -59,7 +59,7 @@
   "slug": "ancenta-cleaning-services-st-louis",
   "id": "f7f911bd2a1a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

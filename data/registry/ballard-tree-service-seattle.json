@@ -59,7 +59,7 @@
   "slug": "ballard-tree-service-seattle",
   "id": "a117566cd1ff",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

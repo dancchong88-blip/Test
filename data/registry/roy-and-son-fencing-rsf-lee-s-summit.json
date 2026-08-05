@@ -59,7 +59,7 @@
   "slug": "roy-and-son-fencing-rsf-lee-s-summit",
   "id": "c59c57212576",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

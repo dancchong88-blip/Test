@@ -59,7 +59,7 @@
   "slug": "appliance-911-appliance-repair-heating-and-cooling-overland-park",
   "id": "1879c9ade329",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "thermostat",

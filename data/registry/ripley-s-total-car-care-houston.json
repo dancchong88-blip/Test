@@ -59,7 +59,7 @@
   "slug": "ripley-s-total-car-care-houston",
   "id": "d1b6b610dceb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

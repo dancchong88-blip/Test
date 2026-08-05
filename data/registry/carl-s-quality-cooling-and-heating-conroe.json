@@ -59,7 +59,7 @@
   "slug": "carl-s-quality-cooling-and-heating-conroe",
   "id": "3adc65331fbf",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "thermostat",

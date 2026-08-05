@@ -59,7 +59,7 @@
   "slug": "door-specialties-denver",
   "id": "93e09ab98f06",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

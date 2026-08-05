@@ -59,7 +59,7 @@
   "slug": "sooper-lube-joliet",
   "id": "32be90816f1d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

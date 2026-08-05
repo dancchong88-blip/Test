@@ -59,7 +59,7 @@
   "slug": "stl-fenceworks-wright-city",
   "id": "a62c21ada37f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

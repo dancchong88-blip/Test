@@ -59,7 +59,7 @@
   "slug": "canyon-state-roofing-consulting-gilbert",
   "id": "129dbb244ada",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

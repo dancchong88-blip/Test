@@ -59,7 +59,7 @@
   "slug": "handyman-experts-inc-naperville",
   "id": "76b87c74936d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

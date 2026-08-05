@@ -59,7 +59,7 @@
   "slug": "craig-s-auto-service-center-lisle",
   "id": "4e7250ed5094",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

@@ -59,7 +59,7 @@
   "slug": "tharling-ac-air-by-tharling-la-porte",
   "id": "4d871735e44d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

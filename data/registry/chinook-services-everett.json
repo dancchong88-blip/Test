@@ -59,7 +59,7 @@
   "slug": "chinook-services-everett",
   "id": "ecb5b6859f94",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

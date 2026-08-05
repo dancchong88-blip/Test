@@ -59,7 +59,7 @@
   "slug": "faith-works-automotive-mesa",
   "id": "00aa9f91d289",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

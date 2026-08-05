@@ -59,7 +59,7 @@
   "slug": "discount-tree-services-west-covina",
   "id": "8dd677d3e276",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

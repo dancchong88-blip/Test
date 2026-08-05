@@ -59,7 +59,7 @@
   "slug": "ny-home-cleaning-service-bronx",
   "id": "375e564e2c20",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

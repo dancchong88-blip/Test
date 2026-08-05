@@ -59,7 +59,7 @@
   "slug": "eli-s-tree-service-company-independence",
   "id": "f5672cefc6c2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

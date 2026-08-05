@@ -59,7 +59,7 @@
   "slug": "nick-dolinic-heating-cooling-st-louis",
   "id": "b75a31234216",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "thermostat",

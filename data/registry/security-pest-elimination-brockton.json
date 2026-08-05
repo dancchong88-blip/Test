@@ -59,7 +59,7 @@
   "slug": "security-pest-elimination-brockton",
   "id": "0f661423b6a0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

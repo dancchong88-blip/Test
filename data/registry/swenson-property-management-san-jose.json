@@ -59,7 +59,7 @@
   "slug": "swenson-property-management-san-jose",
   "id": "8af3138d797c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

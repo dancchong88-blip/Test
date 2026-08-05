@@ -59,7 +59,7 @@
   "slug": "wayne-s-garage-philadelphia-pa-university-city",
   "id": "9349f8b3d5ce",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

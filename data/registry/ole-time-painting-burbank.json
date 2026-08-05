@@ -59,7 +59,7 @@
   "slug": "ole-time-painting-burbank",
   "id": "01012dfd84ed",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

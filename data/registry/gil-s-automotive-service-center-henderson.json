@@ -59,7 +59,7 @@
   "slug": "gil-s-automotive-service-center-henderson",
   "id": "b01364226bb6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

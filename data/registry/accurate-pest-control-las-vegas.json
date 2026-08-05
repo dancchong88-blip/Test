@@ -59,7 +59,7 @@
   "slug": "accurate-pest-control-las-vegas",
   "id": "e9c3e86a8ef2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

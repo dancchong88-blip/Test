@@ -59,7 +59,7 @@
   "slug": "protek-painters-newton",
   "id": "249e23e027a1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ochre",

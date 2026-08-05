@@ -59,7 +59,7 @@
   "slug": "mar-ii-concrete-wentzville",
   "id": "b78e6ad15270",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

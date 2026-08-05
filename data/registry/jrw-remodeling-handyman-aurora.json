@@ -59,7 +59,7 @@
   "slug": "jrw-remodeling-handyman-aurora",
   "id": "16a6fc27755d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

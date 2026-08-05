@@ -59,7 +59,7 @@
   "slug": "wilkinson-property-management-alexandria-va",
   "id": "9dfcb4278f40",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

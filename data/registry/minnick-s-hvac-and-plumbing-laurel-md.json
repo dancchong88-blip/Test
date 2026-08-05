@@ -61,7 +61,7 @@
   "slug": "minnick-s-hvac-and-plumbing-laurel-md",
   "id": "2ca8fdabb021",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "hearth",

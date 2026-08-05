@@ -59,7 +59,7 @@
   "slug": "burbank-motor-works-burbank",
   "id": "73ac1fbe8e6b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

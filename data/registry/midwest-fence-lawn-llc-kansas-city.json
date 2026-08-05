@@ -59,7 +59,7 @@
   "slug": "midwest-fence-lawn-llc-kansas-city",
   "id": "649e305270e2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "arbor",

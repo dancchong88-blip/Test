@@ -59,7 +59,7 @@
   "slug": "moon-valley-plumbing-phoenix",
   "id": "c0da865c5aa9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

@@ -59,7 +59,7 @@
   "slug": "arbor-pro-inc-nassau-county",
   "id": "cd4a30df7314",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

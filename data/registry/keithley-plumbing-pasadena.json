@@ -59,7 +59,7 @@
   "slug": "keithley-plumbing-pasadena",
   "id": "86be35b7bc84",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

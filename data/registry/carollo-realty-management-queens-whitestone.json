@@ -59,7 +59,7 @@
   "slug": "carollo-realty-management-queens-whitestone",
   "id": "16c21635f467",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "veranda",

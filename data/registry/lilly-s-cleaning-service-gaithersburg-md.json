@@ -59,7 +59,7 @@
   "slug": "lilly-s-cleaning-service-gaithersburg-md",
   "id": "54a9142e3cea",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

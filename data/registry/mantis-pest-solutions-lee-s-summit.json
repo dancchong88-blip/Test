@@ -59,7 +59,7 @@
   "slug": "mantis-pest-solutions-lee-s-summit",
   "id": "92f7968d40b2",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

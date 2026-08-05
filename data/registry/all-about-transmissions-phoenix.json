@@ -59,7 +59,7 @@
   "slug": "all-about-transmissions-phoenix",
   "id": "8ce9bb52f7f0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

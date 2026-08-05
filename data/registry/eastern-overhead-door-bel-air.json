@@ -59,7 +59,7 @@
   "slug": "eastern-overhead-door-bel-air",
   "id": "6a268a46a115",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

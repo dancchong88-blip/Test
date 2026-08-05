@@ -59,7 +59,7 @@
   "slug": "in-a-flash-heating-and-plumbing-medford",
   "id": "8712100b2766",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brasswork",

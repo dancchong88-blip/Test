@@ -59,7 +59,7 @@
   "slug": "velasquez-tree-service-waltham",
   "id": "4db49bc5ee1e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "fern",

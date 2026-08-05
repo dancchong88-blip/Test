@@ -59,7 +59,7 @@
   "slug": "bellevue-motor-works-bellevue",
   "id": "82350ab97ccb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

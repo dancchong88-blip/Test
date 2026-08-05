@@ -59,7 +59,7 @@
   "slug": "ladue-handyman-st-louis",
   "id": "190f8c39c369",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

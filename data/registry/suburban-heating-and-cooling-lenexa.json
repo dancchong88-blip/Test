@@ -59,7 +59,7 @@
   "slug": "suburban-heating-and-cooling-lenexa",
   "id": "1857662582ea",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

@@ -59,7 +59,7 @@
   "slug": "advantage-pro-services-inc-houston",
   "id": "bb867e118c18",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "lagoon",

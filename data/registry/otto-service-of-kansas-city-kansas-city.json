@@ -59,7 +59,7 @@
   "slug": "otto-service-of-kansas-city-kansas-city",
   "id": "63b9ac2ea678",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

@@ -59,7 +59,7 @@
   "slug": "cechinel-siding-windows-somerville",
   "id": "9c7a1878426e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

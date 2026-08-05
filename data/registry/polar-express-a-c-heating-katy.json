@@ -59,7 +59,7 @@
   "slug": "polar-express-a-c-heating-katy",
   "id": "88a5f713d116",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

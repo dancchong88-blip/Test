@@ -59,7 +59,7 @@
   "slug": "j-griffin-heating-plumbing-cambridge",
   "id": "7066c8ab83aa",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

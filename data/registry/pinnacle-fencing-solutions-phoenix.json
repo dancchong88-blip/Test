@@ -59,7 +59,7 @@
   "slug": "pinnacle-fencing-solutions-phoenix",
   "id": "51ace618eea0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "anvil",

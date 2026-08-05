@@ -59,7 +59,7 @@
   "slug": "auto-systems-waltham",
   "id": "a20dc6992fef",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

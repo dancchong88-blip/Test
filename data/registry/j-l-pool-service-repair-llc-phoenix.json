@@ -59,7 +59,7 @@
   "slug": "j-l-pool-service-repair-llc-phoenix",
   "id": "95c1c04d2af9",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workbench",

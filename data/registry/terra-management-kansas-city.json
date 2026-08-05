@@ -59,7 +59,7 @@
   "slug": "terra-management-kansas-city",
   "id": "55b230deab2f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

@@ -59,7 +59,7 @@
   "slug": "e-j-appliance-service-company-tempe",
   "id": "3eaa3090deb5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

@@ -59,7 +59,7 @@
   "slug": "don-s-garage-automotive-transmission-denver",
   "id": "b3437b1f35ac",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

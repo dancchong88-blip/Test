@@ -59,7 +59,7 @@
   "slug": "james-branch-cleaning-services-inc-philadelphia-pa-west-philly",
   "id": "c3e6cec69bfb",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

@@ -59,7 +59,7 @@
   "slug": "louis-l-buttermark-sons-staten-island-new-dorp-ny",
   "id": "10e4460a656d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

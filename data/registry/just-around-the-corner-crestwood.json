@@ -59,7 +59,7 @@
   "slug": "just-around-the-corner-crestwood",
   "id": "5d3a4647b22d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

@@ -59,7 +59,7 @@
   "slug": "hoff-heating-ac-o-fallon",
   "id": "43af63dc564b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

@@ -59,7 +59,7 @@
   "slug": "bill-s-auto-service-woburn-ma",
   "id": "122fba64cadf",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

@@ -59,7 +59,7 @@
   "slug": "danny-mufflers-auto-repair-levittown-nassau",
   "id": "70db97d5cd20",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

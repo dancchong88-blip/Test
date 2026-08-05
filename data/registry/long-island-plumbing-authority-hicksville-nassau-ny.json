@@ -59,7 +59,7 @@
   "slug": "long-island-plumbing-authority-hicksville-nassau-ny",
   "id": "92ad569b49e4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

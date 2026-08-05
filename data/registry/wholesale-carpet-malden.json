@@ -59,7 +59,7 @@
   "slug": "wholesale-carpet-malden",
   "id": "f54b7550e6fa",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

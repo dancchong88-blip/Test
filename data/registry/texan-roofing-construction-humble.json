@@ -59,7 +59,7 @@
   "slug": "texan-roofing-construction-humble",
   "id": "a2259344d328",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "stormwatch",

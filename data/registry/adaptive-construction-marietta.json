@@ -59,7 +59,7 @@
   "slug": "adaptive-construction-marietta",
   "id": "107e558f5c43",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "timber",

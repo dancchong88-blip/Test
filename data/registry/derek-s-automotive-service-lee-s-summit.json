@@ -59,7 +59,7 @@
   "slug": "derek-s-automotive-service-lee-s-summit",
   "id": "5aea5964337f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

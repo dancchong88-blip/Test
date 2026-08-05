@@ -59,7 +59,7 @@
   "slug": "kyne-roofing-construction-quincy",
   "id": "75dd8a2f2b0a",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "terracina",

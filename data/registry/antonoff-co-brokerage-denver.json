@@ -59,7 +59,7 @@
   "slug": "antonoff-co-brokerage-denver",
   "id": "3ce2c9f6cd2b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

@@ -59,7 +59,7 @@
   "slug": "true-blue-maids-pasadena",
   "id": "bc0060dcb815",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

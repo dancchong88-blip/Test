@@ -59,7 +59,7 @@
   "slug": "m-hughes-plumbing-heating-cooling-inc-philadelphia",
   "id": "6af1a5ed44df",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

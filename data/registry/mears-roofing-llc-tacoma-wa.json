@@ -61,7 +61,7 @@
   "slug": "mears-roofing-llc-tacoma-wa",
   "id": "342ef705ba0d",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "terracina",

@@ -59,7 +59,7 @@
   "slug": "three-sons-window-door-waltham",
   "id": "a0d40fa2bf16",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "drafting",

@@ -59,7 +59,7 @@
   "slug": "asap-appliance-repair-service-st-charles",
   "id": "9d7989c58cb4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "brushed",

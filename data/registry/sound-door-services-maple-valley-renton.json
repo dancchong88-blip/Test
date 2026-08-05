@@ -59,7 +59,7 @@
   "slug": "sound-door-services-maple-valley-renton",
   "id": "077f8c2bbdd3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

@@ -59,7 +59,7 @@
   "slug": "doc-holloway-s-auto-repair-st-louis",
   "id": "89e65f2c0f61",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

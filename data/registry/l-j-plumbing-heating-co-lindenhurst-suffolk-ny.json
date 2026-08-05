@@ -59,7 +59,7 @@
   "slug": "l-j-plumbing-heating-co-lindenhurst-suffolk-ny",
   "id": "8d22a8db4916",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

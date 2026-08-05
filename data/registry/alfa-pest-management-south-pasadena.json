@@ -59,7 +59,7 @@
   "slug": "alfa-pest-management-south-pasadena",
   "id": "01c740fdd177",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

@@ -59,7 +59,7 @@
   "slug": "asa-plumbing-inc-burbank",
   "id": "28beeb8e24ad",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "copperline",

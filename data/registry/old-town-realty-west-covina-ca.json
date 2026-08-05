@@ -59,7 +59,7 @@
   "slug": "old-town-realty-west-covina-ca",
   "id": "1f346b733ae3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

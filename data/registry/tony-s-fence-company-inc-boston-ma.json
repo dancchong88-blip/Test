@@ -61,7 +61,7 @@
   "slug": "tony-s-fence-company-inc-boston-ma",
   "id": "b8c1891cf306",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

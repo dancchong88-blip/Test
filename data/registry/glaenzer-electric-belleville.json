@@ -59,7 +59,7 @@
   "slug": "glaenzer-electric-belleville",
   "id": "b514eddb08a6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "ampere",

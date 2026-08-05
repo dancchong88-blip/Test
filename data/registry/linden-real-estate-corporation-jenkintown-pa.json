@@ -59,7 +59,7 @@
   "slug": "linden-real-estate-corporation-jenkintown-pa",
   "id": "b81e1c111a24",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "manor",

@@ -59,7 +59,7 @@
   "slug": "michael-p-mccarthy-painting-cambridge",
   "id": "3dc75019d3cd",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "primer",

@@ -59,7 +59,7 @@
   "slug": "speed-world-collision-elmhurst-queens-ny",
   "id": "e636da5c3bd1",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

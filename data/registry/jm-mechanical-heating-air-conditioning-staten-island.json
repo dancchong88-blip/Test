@@ -59,7 +59,7 @@
   "slug": "jm-mechanical-heating-air-conditioning-staten-island",
   "id": "5b34273762c7",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "glacier",

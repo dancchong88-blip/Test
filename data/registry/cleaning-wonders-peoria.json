@@ -59,7 +59,7 @@
   "slug": "cleaning-wonders-peoria",
   "id": "4d6adb7ac149",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

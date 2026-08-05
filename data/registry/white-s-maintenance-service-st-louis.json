@@ -59,7 +59,7 @@
   "slug": "white-s-maintenance-service-st-louis",
   "id": "948b4bd0dc59",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

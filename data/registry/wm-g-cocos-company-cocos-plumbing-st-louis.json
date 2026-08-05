@@ -59,7 +59,7 @@
   "slug": "wm-g-cocos-company-cocos-plumbing-st-louis",
   "id": "fb65907ea94e",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "deepwater",

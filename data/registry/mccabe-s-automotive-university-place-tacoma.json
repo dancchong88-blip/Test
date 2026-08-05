@@ -59,7 +59,7 @@
   "slug": "mccabe-s-automotive-university-place-tacoma",
   "id": "eb2da261c3d0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

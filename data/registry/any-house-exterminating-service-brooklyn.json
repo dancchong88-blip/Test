@@ -59,7 +59,7 @@
   "slug": "any-house-exterminating-service-brooklyn",
   "id": "ca4a8a4799f6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sentinel",

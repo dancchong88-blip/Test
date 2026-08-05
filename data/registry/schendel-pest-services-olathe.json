@@ -59,7 +59,7 @@
   "slug": "schendel-pest-services-olathe",
   "id": "31182c716806",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "midnight",

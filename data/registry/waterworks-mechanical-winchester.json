@@ -59,7 +59,7 @@
   "slug": "waterworks-mechanical-winchester",
   "id": "175049d92958",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blueprint",

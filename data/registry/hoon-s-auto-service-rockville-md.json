@@ -59,7 +59,7 @@
   "slug": "hoon-s-auto-service-rockville-md",
   "id": "a46fe01f4e1f",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "workshop",

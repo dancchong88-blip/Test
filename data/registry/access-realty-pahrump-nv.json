@@ -59,7 +59,7 @@
   "slug": "access-realty-pahrump-nv",
   "id": "2bd98ed4c047",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "metropolitan",

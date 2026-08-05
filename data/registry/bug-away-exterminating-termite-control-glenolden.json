@@ -59,7 +59,7 @@
   "slug": "bug-away-exterminating-termite-control-glenolden",
   "id": "9c3dbdd96052",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meadowsafe",

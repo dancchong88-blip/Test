@@ -59,7 +59,7 @@
   "slug": "advanced-transmission-center-westminster",
   "id": "9c996682c350",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "chrome",

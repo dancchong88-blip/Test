@@ -59,7 +59,7 @@
   "slug": "dad-s-heating-and-cooling-blue-springs",
   "id": "7079e5ac98af",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "meridian",

@@ -59,7 +59,7 @@
   "slug": "desert-vista-window-washing-las-vegas",
   "id": "430f19906ee6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "nightshift",

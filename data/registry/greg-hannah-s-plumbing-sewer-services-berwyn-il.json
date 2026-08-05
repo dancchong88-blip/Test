@@ -59,7 +59,7 @@
   "slug": "greg-hannah-s-plumbing-sewer-services-berwyn-il",
   "id": "ae60cc1febe3",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "porcelain",

@@ -59,7 +59,7 @@
   "slug": "duct-masters-inc-chicago-suburbs",
   "id": "b424e872953c",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",

@@ -59,7 +59,7 @@
   "slug": "archway-window-cleaning-st-louis",
   "id": "f4cc7ffe786b",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",
