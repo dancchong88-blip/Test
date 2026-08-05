@@ -4,7 +4,9 @@
     {
       "id": "slate-ember",
       "label": "Slate & Ember",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": false,
       "fonts": {
         "display": "'Archivo Variable', sans-serif",
@@ -34,7 +36,9 @@
     {
       "id": "stormwatch",
       "label": "Stormwatch",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": true,
       "fonts": {
         "display": "'Oswald Variable', sans-serif",
@@ -64,7 +68,9 @@
     {
       "id": "cedar-crest",
       "label": "Cedar Crest",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": false,
       "fonts": {
         "display": "'Bitter Variable', serif",
@@ -94,7 +100,9 @@
     {
       "id": "ironline",
       "label": "Ironline",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": false,
       "fonts": {
         "display": "'Barlow Condensed', sans-serif",
@@ -124,7 +132,9 @@
     {
       "id": "summit-green",
       "label": "Summit Green",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": false,
       "fonts": {
         "display": "'Fraunces Variable', serif",
@@ -154,7 +164,9 @@
     {
       "id": "terracina",
       "label": "Terracina",
-      "families": ["roofing-exteriors"],
+      "families": [
+        "roofing-exteriors"
+      ],
       "dark": false,
       "fonts": {
         "display": "'Karla Variable', sans-serif",
@@ -180,6 +192,518 @@
       "radius": "8px",
       "hero_variant": "split",
       "motif": "shingle"
+    },
+    {
+      "id": "glacier",
+      "label": "Glacier",
+      "families": [
+        "hvac"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Archivo Variable', sans-serif",
+        "body": "'Source Sans 3 Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.02em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#F2F5F7",
+        "surface": "#FFFFFF",
+        "ink": "#16323E",
+        "ink_soft": "#4A5E68",
+        "primary": "#12505E",
+        "on_primary": "#FFFFFF",
+        "accent": "#B84E14",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#9C4210",
+        "line": "#D9E0E4",
+        "line_strong": "#B4C0C7",
+        "wash": "#E7EDF0"
+      },
+      "radius": "4px",
+      "hero_variant": "ledger",
+      "motif": "airflow"
+    },
+    {
+      "id": "thermostat",
+      "label": "Thermostat",
+      "families": [
+        "hvac"
+      ],
+      "dark": true,
+      "fonts": {
+        "display": "'Oswald Variable', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "0.01em",
+        "display_transform": "uppercase"
+      },
+      "palette": {
+        "bg": "#0E1B21",
+        "surface": "#16262E",
+        "ink": "#E7EEF1",
+        "ink_soft": "#9BACB5",
+        "primary": "#E7EEF1",
+        "on_primary": "#0E1B21",
+        "accent": "#E8963A",
+        "on_accent": "#14100A",
+        "accent_ink": "#E8963A",
+        "line": "#263640",
+        "line_strong": "#3A4E5A",
+        "wash": "#182933"
+      },
+      "radius": "2px",
+      "hero_variant": "banner",
+      "motif": "airflow"
+    },
+    {
+      "id": "hearth",
+      "label": "Hearth",
+      "families": [
+        "hvac"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Bitter Variable', serif",
+        "body": "'Karla Variable', sans-serif",
+        "display_weight": 700,
+        "display_tracking": "-0.01em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#FAF6F0",
+        "surface": "#FFFFFF",
+        "ink": "#2E2A24",
+        "ink_soft": "#5F584C",
+        "primary": "#7A3E22",
+        "on_primary": "#FFFFFF",
+        "accent": "#17635A",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#135249",
+        "line": "#E3DBCC",
+        "line_strong": "#C2B7A2",
+        "wash": "#F0E9DD"
+      },
+      "radius": "6px",
+      "hero_variant": "split",
+      "motif": "airflow"
+    },
+    {
+      "id": "meridian",
+      "label": "Meridian",
+      "families": [
+        "hvac"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Fraunces Variable', serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "-0.015em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#FFFFFF",
+        "surface": "#F3F6F9",
+        "ink": "#1A2B3C",
+        "ink_soft": "#4A5B6C",
+        "primary": "#1C3B5A",
+        "on_primary": "#FFFFFF",
+        "accent": "#2762A8",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#22568F",
+        "line": "#DCE3E9",
+        "line_strong": "#B3C0CC",
+        "wash": "#EAF0F5"
+      },
+      "radius": "5px",
+      "hero_variant": "ledger",
+      "motif": "airflow"
+    },
+    {
+      "id": "copperline",
+      "label": "Copperline",
+      "families": [
+        "plumbing"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Archivo Variable', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.02em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#F6F4F1",
+        "surface": "#FFFFFF",
+        "ink": "#1E2B33",
+        "ink_soft": "#4E5C66",
+        "primary": "#173A4D",
+        "on_primary": "#FFFFFF",
+        "accent": "#9C5C22",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#854E1D",
+        "line": "#DFD9D0",
+        "line_strong": "#BCB2A4",
+        "wash": "#ECE7DF"
+      },
+      "radius": "4px",
+      "hero_variant": "ledger",
+      "motif": "pipe"
+    },
+    {
+      "id": "deepwater",
+      "label": "Deepwater",
+      "families": [
+        "plumbing"
+      ],
+      "dark": true,
+      "fonts": {
+        "display": "'Oswald Variable', sans-serif",
+        "body": "'Source Sans 3 Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "0.01em",
+        "display_transform": "uppercase"
+      },
+      "palette": {
+        "bg": "#0C161E",
+        "surface": "#14222C",
+        "ink": "#E4EDF2",
+        "ink_soft": "#93A7B4",
+        "primary": "#E4EDF2",
+        "on_primary": "#0C161E",
+        "accent": "#35B5C1",
+        "on_accent": "#0A1418",
+        "accent_ink": "#35B5C1",
+        "line": "#24333E",
+        "line_strong": "#37505F",
+        "wash": "#1A2A35"
+      },
+      "radius": "2px",
+      "hero_variant": "banner",
+      "motif": "pipe"
+    },
+    {
+      "id": "porcelain",
+      "label": "Porcelain",
+      "families": [
+        "plumbing"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Karla Variable', sans-serif",
+        "body": "'Karla Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.025em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#F8FAFB",
+        "surface": "#FFFFFF",
+        "ink": "#223038",
+        "ink_soft": "#52626C",
+        "primary": "#135E6B",
+        "on_primary": "#FFFFFF",
+        "accent": "#B84E14",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#9C4210",
+        "line": "#DDE4E8",
+        "line_strong": "#B6C3CB",
+        "wash": "#EBF0F3"
+      },
+      "radius": "8px",
+      "hero_variant": "split",
+      "motif": "pipe"
+    },
+    {
+      "id": "brasswork",
+      "label": "Brasswork",
+      "families": [
+        "plumbing"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Bitter Variable', serif",
+        "body": "'Source Sans 3 Variable', sans-serif",
+        "display_weight": 700,
+        "display_tracking": "-0.01em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#FBF7EE",
+        "surface": "#FFFFFF",
+        "ink": "#27342C",
+        "ink_soft": "#57645B",
+        "primary": "#24483A",
+        "on_primary": "#FFFFFF",
+        "accent": "#7D6222",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#6B531D",
+        "line": "#E5DEC9",
+        "line_strong": "#C4BA9D",
+        "wash": "#F1EBD9"
+      },
+      "radius": "5px",
+      "hero_variant": "ledger",
+      "motif": "pipe"
+    },
+    {
+      "id": "voltage",
+      "label": "Voltage",
+      "families": [
+        "electrical"
+      ],
+      "dark": true,
+      "fonts": {
+        "display": "'Archivo Variable', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.015em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#131519",
+        "surface": "#1C1F26",
+        "ink": "#EAECEF",
+        "ink_soft": "#A0A7B1",
+        "primary": "#EAECEF",
+        "on_primary": "#131519",
+        "accent": "#E9C222",
+        "on_accent": "#171303",
+        "accent_ink": "#E9C222",
+        "line": "#2A2E37",
+        "line_strong": "#414653",
+        "wash": "#1E222A"
+      },
+      "radius": "3px",
+      "hero_variant": "banner",
+      "motif": "circuit"
+    },
+    {
+      "id": "conduit",
+      "label": "Conduit",
+      "families": [
+        "electrical"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Barlow Condensed', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "0.015em",
+        "display_transform": "uppercase"
+      },
+      "palette": {
+        "bg": "#F4F5F7",
+        "surface": "#FFFFFF",
+        "ink": "#191D24",
+        "ink_soft": "#4C525C",
+        "primary": "#23262E",
+        "on_primary": "#FFFFFF",
+        "accent": "#1F5EC2",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#1F5EC2",
+        "line": "#DBDEE3",
+        "line_strong": "#B4BAC4",
+        "wash": "#E8EAEE"
+      },
+      "radius": "0px",
+      "hero_variant": "ledger",
+      "motif": "circuit"
+    },
+    {
+      "id": "ampere",
+      "label": "Ampere",
+      "families": [
+        "electrical"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Fraunces Variable', serif",
+        "body": "'Source Sans 3 Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "-0.015em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#FFFFFF",
+        "surface": "#F4F4F9",
+        "ink": "#24263E",
+        "ink_soft": "#545670",
+        "primary": "#32357A",
+        "on_primary": "#FFFFFF",
+        "accent": "#C7302B",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#A82824",
+        "line": "#E0E0EA",
+        "line_strong": "#B9B9CC",
+        "wash": "#ECECF4"
+      },
+      "radius": "6px",
+      "hero_variant": "split",
+      "motif": "circuit"
+    },
+    {
+      "id": "gridiron",
+      "label": "Grid Iron",
+      "families": [
+        "electrical"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Karla Variable', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.02em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#F5F3EF",
+        "surface": "#FFFFFF",
+        "ink": "#26282A",
+        "ink_soft": "#565A5E",
+        "primary": "#33383D",
+        "on_primary": "#FFFFFF",
+        "accent": "#B23A2E",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#9C3328",
+        "line": "#DEDAD2",
+        "line_strong": "#BBB5A9",
+        "wash": "#EAE6DF"
+      },
+      "radius": "4px",
+      "hero_variant": "ledger",
+      "motif": "circuit"
+    },
+    {
+      "id": "blacktop",
+      "label": "Blacktop",
+      "families": [
+        "auto-services"
+      ],
+      "dark": true,
+      "fonts": {
+        "display": "'Oswald Variable', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "0.01em",
+        "display_transform": "uppercase"
+      },
+      "palette": {
+        "bg": "#131313",
+        "surface": "#1D1D1F",
+        "ink": "#ECECEC",
+        "ink_soft": "#A6A6A9",
+        "primary": "#ECECEC",
+        "on_primary": "#131313",
+        "accent": "#E4572E",
+        "on_accent": "#191008",
+        "accent_ink": "#E4572E",
+        "line": "#2B2B2E",
+        "line_strong": "#444448",
+        "wash": "#1E1E21"
+      },
+      "radius": "2px",
+      "hero_variant": "banner",
+      "motif": "tread"
+    },
+    {
+      "id": "chrome",
+      "label": "Chrome",
+      "families": [
+        "auto-services"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Barlow Condensed', sans-serif",
+        "body": "'Public Sans Variable', sans-serif",
+        "display_weight": 600,
+        "display_tracking": "0.015em",
+        "display_transform": "uppercase"
+      },
+      "palette": {
+        "bg": "#F4F5F6",
+        "surface": "#FFFFFF",
+        "ink": "#191C1F",
+        "ink_soft": "#4B5157",
+        "primary": "#232A31",
+        "on_primary": "#FFFFFF",
+        "accent": "#B84E14",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#9C4210",
+        "line": "#DBDEE0",
+        "line_strong": "#B5BABF",
+        "wash": "#E8EAEC"
+      },
+      "radius": "0px",
+      "hero_variant": "ledger",
+      "motif": "tread"
+    },
+    {
+      "id": "workshop",
+      "label": "Workshop",
+      "families": [
+        "auto-services"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Bitter Variable', serif",
+        "body": "'Karla Variable', sans-serif",
+        "display_weight": 700,
+        "display_tracking": "-0.01em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#F8F4EC",
+        "surface": "#FFFFFF",
+        "ink": "#2C2E26",
+        "ink_soft": "#5C5E52",
+        "primary": "#41523F",
+        "on_primary": "#FFFFFF",
+        "accent": "#A34E24",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#8A421E",
+        "line": "#E2DCCB",
+        "line_strong": "#C1B9A1",
+        "wash": "#EFE9DA"
+      },
+      "radius": "6px",
+      "hero_variant": "split",
+      "motif": "tread"
+    },
+    {
+      "id": "gauge",
+      "label": "Gauge",
+      "families": [
+        "auto-services"
+      ],
+      "dark": false,
+      "fonts": {
+        "display": "'Archivo Variable', sans-serif",
+        "body": "'Source Sans 3 Variable', sans-serif",
+        "display_weight": 800,
+        "display_tracking": "-0.02em",
+        "display_transform": "none"
+      },
+      "palette": {
+        "bg": "#FFFFFF",
+        "surface": "#F4F6F8",
+        "ink": "#1B2635",
+        "ink_soft": "#4C5765",
+        "primary": "#21354E",
+        "on_primary": "#FFFFFF",
+        "accent": "#C7302B",
+        "on_accent": "#FFFFFF",
+        "accent_ink": "#A82824",
+        "line": "#DFE4E9",
+        "line_strong": "#B8C1CA",
+        "wash": "#EBEFF3"
+      },
+      "radius": "4px",
+      "hero_variant": "ledger",
+      "motif": "tread"
     }
   ]
 }

@@ -3,10 +3,13 @@ import Base from '../layouts/Base.astro';
 import { site } from '../lib/config';
 import ServiceAreaPanel from '../components/ServiceAreaPanel.astro';
 import ServicesGrid from '../components/ServicesGrid.astro';
+import { clampDescription } from '../lib/text';
 
 const e = site.entity;
 const title = `Service area — ${site.brand.short_name}, ${e.city}`;
-const description = `${e.name} serves ${site.service_area.localities_line}. ${site.services.map((s) => s.nav_label).join(', ')}.`;
+const description = clampDescription(
+  `${e.name} serves ${site.service_area.localities_line}. ${site.services.map((s) => s.nav_label).join(', ')}.`,
+);
 ---
 
 <Base title={title} description={description}>

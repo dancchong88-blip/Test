@@ -2,21 +2,21 @@
 import Base from '../../layouts/Base.astro';
 import { site } from '../../lib/config';
 import ServicesGrid from '../../components/ServicesGrid.astro';
+import { clampDescription } from '../../lib/text';
 
 const e = site.entity;
 const title = `Services — ${site.brand.short_name}, ${e.city}`;
-const description = `${e.name} services in ${e.city}: ${site.services.map((s) => s.title.toLowerCase()).join(', ')}.`;
+const description = clampDescription(
+  `${e.name} services in ${e.city}: ${site.services.map((s) => s.title.toLowerCase()).join(', ')}.`,
+);
 ---
 
 <Base title={title} description={description}>
   <section class="page-head">
     <div class="wrap">
       <p class="eyebrow">{site.brand.short_name} — {e.city}</p>
-      <h1>Everything a roof needs.</h1>
-      <p class="lede">
-        One accountable crew for the full system — surface, flashing, ventilation, and drainage.
-        Every job starts with an honest assessment and a written scope.
-      </p>
+      <h1>{site.ui.services_page.headline}</h1>
+      <p class="lede">{site.ui.services_page.lede}</p>
     </div>
   </section>
   <ServicesGrid heading="All services" />

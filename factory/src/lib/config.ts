@@ -66,6 +66,13 @@ export interface SiteConfig {
   about: { heading: string; paragraphs: string[]; owner_line: string | null };
   contact: { form_intro: string; endpoint: string | null; hours_note: string };
   cta_band: { heading: string; sub: string };
+  ui: {
+    services_lede: string;
+    services_page: { headline: string; lede: string };
+    panel_caption: string;
+    form_message_label: string;
+    form_placeholder: string;
+  };
   seo: { title: string; description: string; schema_type: string };
   footer: { line: string };
 }

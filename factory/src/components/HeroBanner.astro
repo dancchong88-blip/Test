@@ -3,13 +3,15 @@
    service strip along the base. Built for the storm-response voice. */
 import { site } from '../lib/config';
 import Motif from './Motif.astro';
+import { motifShape } from '../lib/motifs';
 
 const { hero, entity: e } = site;
 const strip = site.services.map((s) => s.nav_label);
+const shape = motifShape(site.theme.motif);
 ---
 
 <section class="hero">
-  <div class="bg-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+  <div class:list={['bg-motif', `is-${shape}`]} aria-hidden="true"><Motif kind={site.theme.motif} /></div>
   <div class="wrap inner">
     <p class="eyebrow">{hero.eyebrow}</p>
     <h1>{hero.headline}</h1>
@@ -44,14 +46,24 @@ const strip = site.services.map((s) => s.nav_label);
     padding-top: clamp(3.5rem, 9vw, 6.5rem);
   }
   .bg-motif {
+    pointer-events: none;
+    color: var(--c-line);
+  }
+  .bg-motif.is-tile {
     position: absolute;
     right: -6rem;
     top: -4rem;
     width: min(46rem, 75vw);
-    color: var(--c-line);
     opacity: 0.55;
-    pointer-events: none;
     mask-image: linear-gradient(215deg, black 30%, transparent 78%);
+  }
+  .bg-motif.is-strip {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    opacity: 0.7;
+    color: var(--c-line-strong);
+    mask-image: linear-gradient(90deg, transparent 8%, black 45%);
   }
   .bg-motif :global(svg) { width: 100%; height: auto; display: block; }
   .inner { position: relative; z-index: 1; }

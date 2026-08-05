@@ -1,11 +1,13 @@
 ---
 /* "Split" hero — craftsman voice. Right panel is a material-swatch card
-   built from the shingle/grid motif, with an establishment badge. A photo
+   built from the family motif, with an establishment badge. A photo
    drops into the panel at production without changing the layout. */
 import { site } from '../lib/config';
 import Motif from './Motif.astro';
+import { motifShape } from '../lib/motifs';
 
 const { hero, entity: e } = site;
+const shape = motifShape(site.theme.motif);
 ---
 
 <section class="hero">
@@ -31,7 +33,10 @@ const { hero, entity: e } = site;
 
     <div class="panel-frame">
       <div class="panel">
-        <div class="panel-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+        <div class:list={['panel-motif', `is-${shape}`]} aria-hidden="true">
+          {shape === 'strip' && <Motif kind={site.theme.motif} class="echo" />}
+          <Motif kind={site.theme.motif} />
+        </div>
         {e.est_year ? (
           <div class="badge">
             <span class="badge-est">Est.</span>
@@ -44,7 +49,7 @@ const { hero, entity: e } = site;
           </div>
         )}
       </div>
-      <p class="panel-caption">Asphalt · metal · flat systems — {e.metro}</p>
+      <p class="panel-caption">{site.ui.panel_caption}</p>
     </div>
   </div>
 </section>
@@ -97,7 +102,7 @@ const { hero, entity: e } = site;
   .panel {
     position: relative;
     aspect-ratio: 4 / 3.4;
-    background: var(--c-surface);
+    background: linear-gradient(170deg, var(--c-surface) 30%, var(--c-wash));
     border: 1px solid var(--c-line);
     border-radius: calc(var(--radius) * 2);
     overflow: hidden;
@@ -109,7 +114,22 @@ const { hero, entity: e } = site;
     color: var(--c-line-strong);
     opacity: 0.75;
   }
-  .panel-motif :global(svg) { width: 100%; height: 100%; display: block; }
+  .panel-motif.is-tile :global(svg) { width: 100%; height: 100%; display: block; }
+  .panel-motif.is-strip { color: var(--c-accent); opacity: 0.55; }
+  .panel-motif.is-strip :global(svg) {
+    position: absolute;
+    bottom: -4%;
+    left: -18%;
+    width: 140%;
+    height: auto;
+    display: block;
+  }
+  .panel-motif.is-strip :global(svg.echo) {
+    bottom: 30%;
+    left: -8%;
+    opacity: 0.45;
+    transform: scaleX(-1);
+  }
   .badge {
     position: absolute;
     right: 1.1rem;

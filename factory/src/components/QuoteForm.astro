@@ -42,8 +42,8 @@ const endpoint = site.contact.endpoint;
   </div>
 
   <div class="field">
-    <label for="qf-message">What's the roof doing? <span class="opt">(optional)</span></label>
-    <textarea id="qf-message" name="message" rows="4" placeholder="e.g. water stain on the upstairs ceiling after last week's rain"></textarea>
+    <label for="qf-message">{site.ui.form_message_label} <span class="opt">(optional)</span></label>
+    <textarea id="qf-message" name="message" rows="4" placeholder={site.ui.form_placeholder}></textarea>
   </div>
 
   <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />

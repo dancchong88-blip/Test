@@ -19,7 +19,7 @@ const homeFaq = site.services.slice(0, 3).flatMap((s) => s.faq.slice(0, 1));
 <Base>
   <Hero />
   <TrustBar />
-  <ServicesGrid lede={`Repair to full replacement — one crew accountable for the whole roof system.`} />
+  <ServicesGrid lede={site.ui.services_lede} />
   <AboutBlock />
   <ServiceAreaPanel />
   <FAQ items={homeFaq} />

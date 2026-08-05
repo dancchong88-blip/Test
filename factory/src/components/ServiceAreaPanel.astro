@@ -1,14 +1,16 @@
 ---
 import { site } from '../lib/config';
 import Motif from './Motif.astro';
+import { motifShape } from '../lib/motifs';
 const e = site.entity;
 const sa = site.service_area;
+const shape = motifShape(site.theme.motif);
 ---
 
 <section class="section">
   <div class="wrap">
     <div class="panel card">
-      <div class="panel-motif" aria-hidden="true"><Motif kind="ridge" /></div>
+      <div class:list={['panel-motif', `is-${shape}`]} aria-hidden="true"><Motif kind={site.theme.motif} /></div>
       <div class="inner">
         <p class="eyebrow">{sa.heading}</p>
         <h2>Based in {e.city}.<br />Working across {e.metro === e.city ? 'the surrounding area' : `the ${e.metro} area`}.</h2>
@@ -26,13 +28,24 @@ const sa = site.service_area;
 <style>
   .panel { position: relative; overflow: hidden; }
   .panel-motif {
-    position: absolute;
-    inset-inline: 0;
-    bottom: -0.25rem;
     color: var(--c-line);
     pointer-events: none;
   }
-  .panel-motif :global(svg) { width: 100%; height: auto; display: block; }
+  .panel-motif.is-strip {
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.25rem;
+  }
+  .panel-motif.is-strip :global(svg) { width: 100%; height: auto; display: block; }
+  .panel-motif.is-tile {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(30rem, 55%);
+    mask-image: linear-gradient(90deg, transparent 5%, black 60%);
+  }
+  .panel-motif.is-tile :global(svg) { width: 100%; height: 100%; display: block; }
   .inner {
     position: relative;
     z-index: 1;

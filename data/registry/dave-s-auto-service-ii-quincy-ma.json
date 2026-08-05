@@ -59,10 +59,10 @@
   "slug": "dave-s-auto-service-ii-quincy-ma",
   "id": "528a13f9bc60",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

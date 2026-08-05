@@ -4,8 +4,10 @@
    true facts (est., crew, license, territory), not decoration. */
 import { site } from '../lib/config';
 import Motif from './Motif.astro';
+import { motifShape } from '../lib/motifs';
 
 const { hero, entity: e } = site;
+const shape = motifShape(site.theme.motif);
 const rows: { label: string; value: string }[] = hero.facts.map((f) => ({
   label: f.label,
   value: f.value,
@@ -46,7 +48,7 @@ if (rows.length < 4) rows.push({ label: 'estimates', value: 'Free, in writing' }
       </div>
     </aside>
   </div>
-  <div class="hero-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+  <div class:list={['hero-motif', `is-${shape}`]} aria-hidden="true"><Motif kind={site.theme.motif} /></div>
 </section>
 
 <style>
@@ -151,12 +153,24 @@ if (rows.length < 4) rows.push({ label: 'estimates', value: 'Free, in writing' }
   .ledger-foot a { font-weight: 700; text-decoration: none; color: var(--c-accent-ink); }
 
   .hero-motif {
-    position: absolute;
-    inset-inline: 0;
-    bottom: -0.35rem;
     color: var(--c-line-strong);
     opacity: 0.5;
     pointer-events: none;
   }
-  .hero-motif :global(svg) { width: 100%; height: auto; display: block; }
+  .hero-motif.is-strip {
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.35rem;
+  }
+  .hero-motif.is-strip :global(svg) { width: 100%; height: auto; display: block; }
+  .hero-motif.is-tile {
+    position: absolute;
+    top: 0;
+    right: -4rem;
+    bottom: 0;
+    width: min(38rem, 60vw);
+    opacity: 0.4;
+    mask-image: linear-gradient(250deg, black 20%, transparent 70%);
+  }
+  .hero-motif.is-tile :global(svg) { width: 100%; height: 100%; display: block; }
 </style>

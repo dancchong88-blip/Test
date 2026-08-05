@@ -258,6 +258,16 @@
     "heading": "Ready when your roof isn't.",
     "sub": "Free written estimates across the San Francisco area."
   },
+  "ui": {
+    "services_lede": "Repair to full replacement — one crew accountable for the whole roof system.",
+    "services_page": {
+      "headline": "Everything a roof needs.",
+      "lede": "One accountable crew for the full system — surface, flashing, ventilation, and drainage. Every job starts with an honest assessment and a written scope."
+    },
+    "panel_caption": "Asphalt · metal · flat systems — San Francisco",
+    "form_message_label": "What's the roof doing?",
+    "form_placeholder": "e.g. water stain on the upstairs ceiling after last week's rain"
+  },
   "seo": {
     "title": "Excelsior Roofing Co. — Roofing in San Francisco | Repair, Replacement & Storm Damage",
     "description": "Excelsior Roofing Co.: San Francisco roofing company for repair, replacement, storm damage, inspections, and gutters across the San Francisco area. Free estimates.",

@@ -61,10 +61,10 @@
   "slug": "custom-plumbing-of-arizona-the-drain-whisperers-phoenix-az",
   "id": "895dab6968c8",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

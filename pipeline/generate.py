@@ -288,6 +288,16 @@ def build_config(entity, mode):
             "heading": fill(framework["cta_band"]["heading"], facts),
             "sub": fill(framework["cta_band"]["sub"], facts),
         },
+        "ui": {
+            "services_lede": fill(framework["ui"]["services_lede"], facts),
+            "services_page": {
+                "headline": fill(framework["ui"]["services_page"]["headline"], facts),
+                "lede": fill(framework["ui"]["services_page"]["lede"], facts),
+            },
+            "panel_caption": fill(framework["ui"]["panel_caption"], facts),
+            "form_message_label": framework["ui"]["form_message_label"],
+            "form_placeholder": framework["ui"]["form_placeholder"],
+        },
         "seo": {
             "title": fill(framework["seo"]["title"], facts),
             "description": seo_description(framework, facts),

@@ -59,10 +59,10 @@
   "slug": "k-e-auto-body-collision-center-richmond-hill-queens-ny",
   "id": "dfae662b0288",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

@@ -61,10 +61,10 @@
   "slug": "plumbtree-plumbing-rooter-san-jose-ca",
   "id": "084cddb56f35",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }
