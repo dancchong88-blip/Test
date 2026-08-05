@@ -59,7 +59,7 @@
   "slug": "a-1-cleaning-farmingdale-nassau",
   "id": "222f75aea368",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "cotton",

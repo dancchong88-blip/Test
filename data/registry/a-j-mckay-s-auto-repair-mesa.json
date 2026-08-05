@@ -59,7 +59,7 @@
   "slug": "a-j-mckay-s-auto-repair-mesa",
   "id": "f465ad453af0",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "gauge",

@@ -59,7 +59,7 @@
   "slug": "a-1-stump-removal-service-llc-arvada",
   "id": "e77424721da6",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

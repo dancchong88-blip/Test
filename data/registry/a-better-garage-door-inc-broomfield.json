@@ -59,7 +59,7 @@
   "slug": "a-better-garage-door-inc-broomfield",
   "id": "8c553004ac80",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "sitework",

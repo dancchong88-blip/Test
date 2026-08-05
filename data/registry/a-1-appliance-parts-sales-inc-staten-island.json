@@ -59,7 +59,7 @@
   "slug": "a-1-appliance-parts-sales-inc-staten-island",
   "id": "79e7a8d623f8",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "graphite",

@@ -59,7 +59,7 @@
   "slug": "25th-street-automotive-phoenix",
   "id": "2fca7de95bb5",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "blacktop",

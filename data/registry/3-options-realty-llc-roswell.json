@@ -59,7 +59,7 @@
   "slug": "3-options-realty-llc-roswell",
   "id": "0566a8c233a4",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "atlas",

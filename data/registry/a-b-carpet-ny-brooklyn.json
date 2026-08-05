@@ -59,7 +59,7 @@
   "slug": "a-b-carpet-ny-brooklyn",
   "id": "5145d0281c53",
   "pipeline": {
-    "status": "generated",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
     "theme": "springline",
