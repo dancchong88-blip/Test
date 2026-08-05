@@ -182,6 +182,15 @@ def assign_themes(family):
     return assignment
 
 
+def seo_description(framework, facts, limit=165):
+    desc = fill(framework["seo"]["description"], facts)
+    if len(desc) > limit and facts.get("license_suffix"):
+        desc = fill(framework["seo"]["description"], {**facts, "license_suffix": ""})
+    if len(desc) > limit:
+        desc = desc[:limit].rsplit(" ", 1)[0].rstrip(",;: ") + "…"
+    return desc
+
+
 def pick_voice(framework, theme, facts):
     voices = framework["hero_voices"]
     if facts.get("years") and facts["years"] >= 25 and facts.get("est_year") and "heritage" in voices:
@@ -281,7 +290,7 @@ def build_config(entity, mode):
         },
         "seo": {
             "title": fill(framework["seo"]["title"], facts),
-            "description": fill(framework["seo"]["description"], facts),
+            "description": seo_description(framework, facts),
             "schema_type": framework["schema_type"],
         },
         "footer": {"line": fill(framework["footer_line"], facts)},

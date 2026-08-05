@@ -1,0 +1,76 @@
+name: factory
+
+on:
+  push:
+    paths:
+      - 'factory/**'
+      - 'sites/**'
+      - 'themes/**'
+      - 'content/**'
+      - 'pipeline/**'
+      - 'qa/**'
+      - '.github/workflows/factory.yml'
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Space-separated slugs to build (empty = affected/all)'
+        required: false
+        default: ''
+
+jobs:
+  build-and-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: factory/package-lock.json
+
+      - name: Install factory dependencies
+        working-directory: factory
+        run: npm ci --no-audit --no-fund
+
+      - name: Determine build set
+        id: slugs
+        run: |
+          if [ -n "${{ github.event.inputs.slugs }}" ]; then
+            SLUGS="${{ github.event.inputs.slugs }}"
+          elif git diff --name-only HEAD^ HEAD | grep -qE '^(factory|themes|content|pipeline|qa)/'; then
+            # Shared code changed — rebuild every generated site.
+            SLUGS=$(ls sites 2>/dev/null || true)
+          else
+            # Only entity configs changed — rebuild just those.
+            SLUGS=$(git diff --name-only HEAD^ HEAD | grep -oE '^sites/[^/]+' | sort -u | cut -d/ -f2)
+          fi
+          echo "list=$(echo $SLUGS | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          echo "Building: $SLUGS"
+
+      - name: Build affected sites
+        if: steps.slugs.outputs.list != ''
+        run: |
+          for slug in ${{ steps.slugs.outputs.list }}; do
+            [ -f "sites/$slug/config.json" ] || continue
+            python3 pipeline/build_batch.py "$slug"
+          done
+
+      - name: QA gates
+        if: steps.slugs.outputs.list != ''
+        run: |
+          BUILT=""
+          for slug in ${{ steps.slugs.outputs.list }}; do
+            [ -f "sites/$slug/config.json" ] && BUILT="$BUILT $slug"
+          done
+          [ -n "$BUILT" ] && python3 qa/check.py $BUILT
+
+      - name: Upload built sites
+        if: steps.slugs.outputs.list != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          retention-days: 7

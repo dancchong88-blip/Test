@@ -1,0 +1,176 @@
+{
+  "criteria": {
+    "wave": 1,
+    "families": {
+      "roofing-exteriors": 4,
+      "hvac": 3,
+      "plumbing": 3,
+      "electrical": 3,
+      "auto-services": 3
+    },
+    "min_metros": 6,
+    "min_new_builds": 3
+  },
+  "metro_spread": {
+    "St. Louis": 3,
+    "San Francisco": 2,
+    "New York": 2,
+    "Seattle": 2,
+    "Houston": 2,
+    "Chicago": 1,
+    "Denver": 1,
+    "Phoenix": 1,
+    "Boston": 1,
+    "DC–Philly–Baltimore": 1
+  },
+  "build_types": {
+    "rebuild": 5,
+    "new": 11
+  },
+  "entities": [
+    {
+      "slug": "dave-s-auto-service-ii-quincy-ma",
+      "name": "Dave's Auto Service II",
+      "family": "auto-services",
+      "metro": "Boston",
+      "overall": 92.7,
+      "build_type": "rebuild",
+      "tier": "A"
+    },
+    {
+      "slug": "k-e-auto-body-collision-center-richmond-hill-queens-ny",
+      "name": "K & E Auto Body & Collision Center",
+      "family": "auto-services",
+      "metro": "New York",
+      "overall": 91.4,
+      "build_type": "rebuild",
+      "tier": "A"
+    },
+    {
+      "slug": "kenilworth-66-inc-hyattsville-md-dc",
+      "name": "Kenilworth 66 Inc",
+      "family": "auto-services",
+      "metro": "DC–Philly–Baltimore",
+      "overall": 91.4,
+      "build_type": "rebuild",
+      "tier": "A"
+    },
+    {
+      "slug": "mcl-electric-solar-san-jose-ca",
+      "name": "MCL Electric & Solar",
+      "family": "electrical",
+      "metro": "San Francisco",
+      "overall": 92,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "kirchner-electric-cypress-tx",
+      "name": "Kirchner Electric",
+      "family": "electrical",
+      "metro": "Houston",
+      "overall": 91.7,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "west-seattle-electric-and-solar-seattle-wa",
+      "name": "West Seattle Electric and Solar",
+      "family": "electrical",
+      "metro": "Seattle",
+      "overall": 91.1,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "economy-wiring-company-inc-burien-wa",
+      "name": "Economy Wiring Company Inc",
+      "family": "hvac",
+      "metro": "Seattle",
+      "overall": 93.7,
+      "build_type": "rebuild",
+      "tier": "A"
+    },
+    {
+      "slug": "kirkwood-heating-air-conditioning-kirkwood-mo",
+      "name": "Kirkwood Heating & Air Conditioning",
+      "family": "hvac",
+      "metro": "St. Louis",
+      "overall": 93.4,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "aaark-heating-air-conditioning-electrical-arvada-co",
+      "name": "Aaark Heating Air Conditioning & Electrical",
+      "family": "hvac",
+      "metro": "Denver",
+      "overall": 92.6,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "custom-plumbing-of-arizona-the-drain-whisperers-phoenix-az",
+      "name": "Custom Plumbing of Arizona - The Drain Whisperers",
+      "family": "plumbing",
+      "metro": "Phoenix",
+      "overall": 93.1,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "mock-plumbing-repairs-sugar-land-tx",
+      "name": "Mock Plumbing Repairs",
+      "family": "plumbing",
+      "metro": "Houston",
+      "overall": 92.5,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "mixen-plumbing-o-fallon-mo",
+      "name": "Mixen Plumbing",
+      "family": "plumbing",
+      "metro": "St. Louis",
+      "overall": 92.5,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "excelsior-roofing-co-san-francisco-ca",
+      "name": "Excelsior Roofing Co.",
+      "family": "roofing-exteriors",
+      "metro": "San Francisco",
+      "overall": 94.6,
+      "build_type": "rebuild",
+      "tier": "A"
+    },
+    {
+      "slug": "dardon-exteriors-inc-chicago-il",
+      "name": "Dardon Exteriors Inc.",
+      "family": "roofing-exteriors",
+      "metro": "Chicago",
+      "overall": 92.5,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "sas-roofing-waterproofing-brooklyn-ny",
+      "name": "SAS Roofing & Waterproofing",
+      "family": "roofing-exteriors",
+      "metro": "New York",
+      "overall": 92.5,
+      "build_type": "new",
+      "tier": "A"
+    },
+    {
+      "slug": "martin-sons-llc-florissant-mo",
+      "name": "Martin & Sons LLC",
+      "family": "roofing-exteriors",
+      "metro": "St. Louis",
+      "overall": 92.5,
+      "build_type": "new",
+      "tier": "A"
+    }
+  ]
+}
