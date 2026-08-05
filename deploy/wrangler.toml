@@ -1,0 +1,21 @@
+# Preview router — deploy with:  npx wrangler deploy  (from this directory)
+# Prereqs and full steps: deploy/SETUP.md
+
+name = "factory-previews"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[[r2_buckets]]
+binding = "PREVIEWS"
+bucket_name = "factory-previews"
+
+[vars]
+# Set to your wildcard preview host (e.g. "preview.yourdomain.com") once the
+# domain is on Cloudflare and a *.preview.yourdomain.com route points at this
+# worker. Leave empty for path-mode URLs on workers.dev.
+PREVIEW_SUFFIX = ""
+
+# Wildcard routes — uncomment and edit once the domain is attached:
+# routes = [
+#   { pattern = "*.preview.yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]

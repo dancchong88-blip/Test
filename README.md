@@ -67,9 +67,20 @@ python3 pipeline/select_pilot.py
 - **Contrast is enforced**: `generate.py` fails hard if any theme pair drops
   below WCAG 4.5:1.
 
-## Deployment (Phase 0.4 — pending account access)
+## Deployment
 
-Preview hosting targets Cloudflare Pages behind a wildcard preview domain
-(`<slug>.preview.<domain>`); set `PREVIEW_HOST` at build time. Production
-go-live per entity: custom domain + SSL, robots on, form endpoint, analytics —
-see ACTION_PLAN §3 "Production conversion lane".
+Preview hosting: one R2 bucket + one Worker router (`deploy/worker.js`) —
+scales to the full registry with no per-site projects. Two modes from the
+same builds: path URLs on `workers.dev` immediately, wildcard
+`https://<slug>.preview.<domain>/` once a domain is attached. Account-side
+setup (~10 min) and commands: **`deploy/SETUP.md`**. Then:
+
+```bash
+PREVIEWS_ENDPOINT=... DEPLOY_TOKEN=... python3 pipeline/deploy.py --all-built
+```
+
+The deployer rewrites root-relative URLs per mode, smoke-checks every
+homepage, stamps `preview_url` into the registry, and advances status to
+`preview_live`. The worker adds `X-Robots-Tag: noindex` on every response
+and serves no directory listing. Production go-live per entity stays per
+ACTION_PLAN §3 "Production conversion lane".
