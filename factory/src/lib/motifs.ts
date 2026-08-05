@@ -6,6 +6,13 @@ export const MOTIF_SHAPE: Record<string, 'strip' | 'tile'> = {
   pipe: 'strip',
   circuit: 'strip',
   tread: 'strip',
+  skyline: 'strip',
+  sheen: 'strip',
+  canopy: 'strip',
+  brushline: 'strip',
+  frame: 'strip',
+  shield: 'strip',
+  toolline: 'strip',
   shingle: 'tile',
   grid: 'tile',
 };

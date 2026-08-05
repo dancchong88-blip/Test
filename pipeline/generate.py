@@ -198,11 +198,35 @@ def pick_voice(framework, theme, facts):
     return voices["direct"] if theme["hero_variant"] == "banner" else voices["craft"]
 
 
+# specialty-install is a theme family shared by distinct trades; copy comes
+# from per-trade sub-frameworks resolved off the trade label. First match wins.
+SPECIALTY_FRAMEWORKS = [
+    (("garage",), "garage-door"),
+    (("appliance",), "appliance-repair"),
+    (("floor",), "flooring"),
+    (("pool",), "pool-services"),
+    (("masonry", "concrete", "foundation", "paving", "tuckpointing"), "masonry-concrete"),
+    (("fenc",), "fencing"),
+]
+
+
+def framework_name_for(entity):
+    family = entity["identity"]["template_family"]
+    if family == "specialty-install":
+        trade = (entity["identity"]["trade_label"] or "").lower()
+        for keys, name in SPECIALTY_FRAMEWORKS:
+            if any(k in trade for k in keys):
+                return name
+    return family
+
+
 def build_config(entity, mode):
     family = entity["identity"]["template_family"]
-    fw_path = ROOT / "content" / "frameworks" / f"{family}.json"
+    fw_name = framework_name_for(entity)
+    fw_path = ROOT / "content" / "frameworks" / f"{fw_name}.json"
     if not fw_path.exists():
-        sys.exit(f"No copy framework yet for family '{family}' ({fw_path.name}). "
+        sys.exit(f"No copy framework yet for '{fw_name}' "
+                 f"(family {family}, trade {entity['identity']['trade_label']!r}). "
                  f"Build it before generating this entity.")
     framework = json.loads(fw_path.read_text(encoding="utf-8"))
 

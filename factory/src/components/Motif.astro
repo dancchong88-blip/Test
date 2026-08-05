@@ -72,6 +72,86 @@ const { kind, class: className = '' } = Astro.props;
   </svg>
 )}
 
+{kind === 'skyline' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 150 H80 V96 L150 52 L220 96 V150 H290 V110 L340 80 L390 110 V150 H460" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M460 150 H560 V70 L650 26 L740 70 V150 H840" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M840 150 H920 V104 L980 68 L1040 104 V150 H1200" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M120 150 v-26 h24 v26 M620 150 v-34 h28 v34 M700 70 v-30 h20 v40" stroke="currentColor" stroke-width="2" stroke-linejoin="round" opacity="0.7"/>
+    <circle cx="1120" cy="122" r="18" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+    <path d="M1120 140 v10" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+  </svg>
+)}
+
+{kind === 'sheen' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 132 C 300 60, 700 60, 1200 118" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M0 152 C 320 90, 720 88, 1200 140" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+    <path d="M0 168 C 340 118, 740 116, 1200 160" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.3"/>
+    <path d="M870 44 v22 M859 55 h22 M330 24 v16 M322 32 h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="1050" cy="70" r="3" fill="currentColor" opacity="0.6"/>
+  </svg>
+)}
+
+{kind === 'canopy' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 156 H1200" stroke="currentColor" stroke-width="2"/>
+    <path d="M220 156 C 216 110, 224 84, 210 44 M210 44 C 190 66, 170 72, 152 70 M210 44 C 226 58, 252 64, 274 58 M216 96 C 198 100, 182 96, 170 88 M218 76 C 236 82, 258 80, 272 70" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="146" cy="66" r="4" fill="currentColor" opacity="0.55"/>
+    <circle cx="280" cy="54" r="4" fill="currentColor" opacity="0.55"/>
+    <circle cx="164" cy="84" r="3" fill="currentColor" opacity="0.4"/>
+    <circle cx="278" cy="68" r="3" fill="currentColor" opacity="0.4"/>
+    <path d="M760 156 C 758 122, 764 100, 756 74 M756 74 C 742 88, 728 92, 716 90 M756 74 C 768 84, 786 88, 800 84" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="712" cy="86" r="3.5" fill="currentColor" opacity="0.45"/>
+    <circle cx="806" cy="80" r="3.5" fill="currentColor" opacity="0.45"/>
+    <path d="M420 156 v-18 M424 138 c 8 -2, 12 -8, 12 -14 M416 138 c -8 -2, -12 -8, -12 -14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+    <path d="M1020 156 v-22 M1026 134 c 10 -2, 14 -10, 14 -16 M1014 134 c -10 -2, -14 -10, -14 -16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+  </svg>
+)}
+
+{kind === 'brushline' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="60" y="88" width="34" height="52" rx="6" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M77 88 V64 H150 a10 10 0 0 1 10 10 v14" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M160 96 H1080 M160 122 H1040" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M1092 96 h28 M1052 122 h44 M1108 122 h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+    <path d="M160 96 V122" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M300 140 v10 M301 158 v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  </svg>
+)}
+
+{kind === 'frame' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 150 H1200 M0 30 H1200" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M90 30 V150 M270 30 V150 M450 30 V150 M630 30 V150 M810 30 V150 M990 30 V150 M1170 30 V150" stroke="currentColor" stroke-width="2"/>
+    <path d="M270 150 L450 30 M450 150 L630 30" stroke="currentColor" stroke-width="1.4" opacity="0.5"/>
+    <path d="M86 60 h8 M266 96 h8 M806 76 h8 M986 116 h8" stroke="currentColor" stroke-width="1.6" opacity="0.6"/>
+  </svg>
+)}
+
+{kind === 'shield' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 152 H1200" stroke="currentColor" stroke-width="2"/>
+    <path d="M170 34 l44 14 v34 c0 26 -18 44 -44 56 -26 -12 -44 -30 -44 -56 V48 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M152 82 l14 14 24 -28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M560 66 l30 10 v22 c0 18 -12 30 -30 38 -18 -8 -30 -20 -30 -38 V76 Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M940 92 l22 7 v16 c0 13 -9 22 -22 28 -13 -6 -22 -15 -22 -28 v-16 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" opacity="0.45"/>
+  </svg>
+)}
+
+{kind === 'toolline' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 150 H1200" stroke="currentColor" stroke-width="2"/>
+    <rect x="180" y="96" width="560" height="40" rx="8" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="460" cy="116" r="13" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M452 116 a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="2"/>
+    <path d="M220 96 v-10 M300 96 v-14 M380 96 v-10 M540 96 v-14 M620 96 v-10 M700 96 v-14" stroke="currentColor" stroke-width="1.8" opacity="0.6"/>
+    <path d="M860 150 l70 -70 M905 150 l50 -50" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="1010" cy="126" r="10" stroke="currentColor" stroke-width="2.2" opacity="0.7"/>
+    <path d="M1010 116 v-16 M1002 100 h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  </svg>
+)}
+
 {kind === 'tread' && (
   <svg class={className} viewBox="0 0 1200 150" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
     <defs>

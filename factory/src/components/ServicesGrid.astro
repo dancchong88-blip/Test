@@ -77,6 +77,153 @@ const ICONS: Record<string, string> = {
     '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.4"/><path d="M12 14.4V20M9.8 11 3.9 9.6M14.2 11l5.9-1.4" stroke-linecap="round"/>',
   'ac-electrical':
     '<path d="M7 3.5v13a3.2 3.2 0 1 0 2.4-3.1V3.5H7Z" stroke-linejoin="round"/><path d="M8.2 8.5H11" stroke-linecap="round"/><path d="m17 4-2.4 3.6h2.8L15 11.2" stroke-linejoin="round"/>',
+  // real-estate
+  'sell-your-home':
+    '<path d="M3.5 11 12 4l8.5 7" stroke-linejoin="round"/><path d="M6 9.5V19h12V9.5" stroke-linejoin="round"/><path d="m10 14.5 2-2 2 2M12 12.5V17" stroke-linecap="round" stroke-linejoin="round"/>',
+  'buy-a-home':
+    '<circle cx="8" cy="9" r="4.5"/><circle cx="8" cy="9" r="1.4"/><path d="M11.5 12.5 20 21M16 17.5l2.4-2.4M13.6 15.1l1.8-1.8" stroke-linecap="round"/>',
+  'home-valuation':
+    '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5" stroke-linecap="round"/><path d="M7.8 11.2 10.5 9l2.7 2.2" stroke-linejoin="round"/><path d="M8.8 13v-1.2M12.2 13v-1.2" stroke-linecap="round"/>',
+  'first-time-buyers':
+    '<path d="M5 20V4.5h9V20M14 4.5l5 2V20" stroke-linejoin="round"/><circle cx="11.2" cy="12.5" r="1" fill="currentColor"/><path d="M3.5 20h17" stroke-linecap="round"/>',
+  'investment-properties':
+    '<path d="M4 20h16M6 20v-6h3v6M11 20V9h3v11M16 20v-8.5h3V20" stroke-linejoin="round"/><path d="m5.5 6.5 4-2.5 3 2 5-3" stroke-linecap="round" stroke-linejoin="round"/>',
+  'relocation':
+    '<path d="M4 8.5h10v11H4zM14 12h4.5l2 3v4.5H14" stroke-linejoin="round"/><circle cx="8" cy="19.5" r="0"/><path d="M7 12.5h4" stroke-linecap="round"/>',
+  // cleaning
+  'recurring-cleaning':
+    '<path d="M12 3.5v6M12 14.5v6M3.5 12h6M14.5 12h6" stroke-linecap="round"/><path d="M6.5 6.5 10 10M14 14l3.5 3.5M17.5 6.5 14 10M10 14l-3.5 3.5" stroke-linecap="round" opacity="0.6"/>',
+  'deep-cleaning':
+    '<path d="M6 9.5h12l-1.4 10H7.4Z" stroke-linejoin="round"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0" stroke-linecap="round"/><path d="M18.5 4.5v3M17 6h3" stroke-linecap="round"/>',
+  'move-in-out':
+    '<path d="M4.5 9h9v10.5h-9zM13.5 12.5H20l-1.5 7h-5" stroke-linejoin="round"/><path d="M7 12h4" stroke-linecap="round"/>',
+  'office-cleaning': BUILDING,
+  'windows-exterior':
+    '<rect x="4.5" y="4.5" width="15" height="15" rx="1"/><path d="M12 4.5v15M4.5 12h15" stroke-linecap="round"/><path d="m7 9 2-2" stroke-linecap="round" opacity="0.6"/>',
+  'one-time-events':
+    '<rect x="4" y="5.5" width="16" height="14" rx="1.5"/><path d="M4 9.5h16M8.5 3.5v4M15.5 3.5v4" stroke-linecap="round"/><path d="m12 12 1 2h2l-1.6 1.3.6 2-2-1.2-2 1.2.6-2L9 14h2Z" stroke-linejoin="round"/>',
+  // landscaping-tree
+  'lawn-maintenance':
+    '<path d="M4 20c1.5-4 1-8 .5-11 2.5 2 3.5 5 3.5 7M10 20c0-5 .5-9 2-13 1.5 4 2 8 2 13M17 20c0-3 .8-5.5 2.5-7.5-.3 2.7-.3 5-.5 7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 20h18" stroke-linecap="round"/>',
+  'tree-trimming-removal':
+    '<path d="M12 20v-5M12 15c-4 0-6.5-2.5-6.5-5.5C5.5 6 8 3.5 12 3.5s6.5 2.5 6.5 6c0 3-2.5 5.5-6.5 5.5Z" stroke-linejoin="round"/><path d="M9 20h6" stroke-linecap="round"/>',
+  'landscape-design-install':
+    '<path d="M12 20v-7M12 13c-3 0-5-2-5-4.5 1.8 0 3.6.7 5 2V7c0-1.8 1.5-3.5 3.5-3.5 0 2-1 4-3.5 5v4.5Z" stroke-linejoin="round"/><path d="M5 20h14" stroke-linecap="round"/>',
+  'hardscaping':
+    '<path d="M4 20V9h16v11" stroke-linejoin="round"/><path d="M4 14.5h16M9.5 9v5.5M14.5 14.5V20M7 14.5V20M17 9v5.5" stroke-linecap="round"/>',
+  'irrigation':
+    '<path d="M8 20v-8M5.5 12h5" stroke-linecap="round"/><path d="M8 9c0-2 .8-3.5 2-4.5M8 9c0-1.4-.6-2.6-1.6-3.4M8 9c.2-1 .8-2 1.8-2.6" stroke-linecap="round" opacity="0"/><path d="M12 6.5c1.5 1.5 2.5 3 2.5 4.5a2.5 2.5 0 1 1-5 0c0-1.5 1-3 2.5-4.5Z" stroke-linejoin="round"/><path d="M17.5 12.5c1 1 1.7 2 1.7 3a1.7 1.7 0 1 1-3.4 0c0-1 .7-2 1.7-3Z" stroke-linejoin="round" opacity="0.7"/>',
+  'seasonal-cleanup':
+    '<path d="M14 4.5c-4.5 1-7.5 4-8.5 8.5 3-.5 5-.5 7 .5-1 1.5-1.5 3-1.5 5 4-1.5 6.5-4.5 7-9 .2-1.8 0-3.5-.5-5-1.2 0-2.4 0-3.5 0Z" stroke-linejoin="round" transform="rotate(8 12 12)"/><path d="M6 19c3-3 6-6 10-9" stroke-linecap="round"/>',
+  // painting-finishes
+  'interior-painting':
+    '<rect x="9" y="10.5" width="4" height="6" rx="1" transform="rotate(0 11 13)" stroke-linejoin="round"/><path d="M11 10.5V8a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 0 19 5V4" stroke-linecap="round"/><rect x="3.5" y="4" width="4.5" height="12" rx="2.2"/><path d="M11 16.5V20" stroke-linecap="round"/>',
+  'exterior-painting':
+    '<path d="M4.5 8.5v-3h13v3z" stroke-linejoin="round"/><path d="M11 8.5v3.5h2V19a1 1 0 0 1-2 0" stroke-linejoin="round"/><path d="M17.5 5.5H20v3" stroke-linecap="round"/>',
+  'cabinet-refinishing':
+    '<rect x="4.5" y="4" width="15" height="16" rx="1.5"/><path d="M12 4v16M4.5 9h15" stroke-linecap="round"/><circle cx="10" cy="14" r="0.8" fill="currentColor"/><circle cx="14" cy="14" r="0.8" fill="currentColor"/>',
+  'drywall-repair':
+    '<rect x="4" y="4" width="16" height="16" rx="1"/><path d="M9 9h6v6H9Z" stroke-linejoin="round"/><path d="M9 12h6M12 9v6" opacity="0.5"/>',
+  'commercial-painting': BUILDING,
+  'trim-carpentry-finish':
+    '<path d="M4 20V8a4 4 0 0 1 4-4h12" stroke-linecap="round"/><path d="M8 20V10a2 2 0 0 1 2-2h10" stroke-linecap="round" opacity="0.6"/><path d="m4 20 4-4" stroke-linecap="round"/>',
+  // build-remodel
+  'kitchen-remodeling':
+    '<rect x="4.5" y="10" width="15" height="9.5" rx="1"/><path d="M4.5 14h15M9.5 10v9.5" stroke-linecap="round"/><path d="M7 6.5h10M9 4v2.5M15 4v2.5" stroke-linecap="round"/>',
+  'bathroom-remodeling':
+    '<path d="M5 12.5h14v2a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 14.5Z" stroke-linejoin="round"/><path d="M7 12.5V6a2 2 0 0 1 4 0" stroke-linecap="round"/><path d="M8.5 19.5 7.5 21M15.5 19.5l1 1.5" stroke-linecap="round"/><path d="M13 8.5v.5M15 10v.5M16.5 8v.5" stroke-linecap="round"/>',
+  'basements-additions':
+    '<path d="M3.5 11.5 12 4.5l8.5 7" stroke-linejoin="round"/><path d="M6 10v9.5h12V10" stroke-linejoin="round"/><path d="M12 12v5M9.5 14.5h5" stroke-linecap="round"/>',
+  'home-repairs': WRENCH,
+  'exterior-projects':
+    '<path d="M4 11h16M4 15h16M4 19h16" stroke-linecap="round"/><path d="M6.5 11V8M12 11V8M17.5 11V8M4.5 8h15" stroke-linecap="round"/>',
+  'commercial-ti': BUILDING,
+  // pest-control
+  'general-pest':
+    '<ellipse cx="12" cy="13.5" rx="4.5" ry="6"/><path d="M12 7.5V4.5M9.5 5.5 8 4M14.5 5.5 16 4" stroke-linecap="round"/><path d="M7.5 11H4.5M7.5 15H5M16.5 11h3M16.5 15H19M12 8v11" stroke-linecap="round"/>',
+  'rodent-control':
+    '<path d="M5 15.5a6.5 5.5 0 0 1 12.6-2A2.4 2.4 0 0 1 20 15.9c0 1.3-1 2.1-2.4 2.1H8.5A3.5 3.5 0 0 1 5 15.5Z" stroke-linejoin="round"/><circle cx="16.6" cy="13.4" r="0.8" fill="currentColor"/><path d="M13.5 9.5c.4-1.6 1.8-2.6 3.3-2.4" stroke-linecap="round"/><path d="M5 18c-1 .3-1.6 1-1.6 2" stroke-linecap="round"/>',
+  'termite-control':
+    '<path d="M3.5 9h17v6h-17z" stroke-linejoin="round"/><path d="M7 9v6M11 9v6M15 9v6" opacity="0.5"/><path d="M17.5 12a2.7 2.7 0 1 0 3-2.6" stroke-linecap="round"/><circle cx="20" cy="8.5" r="1.6"/>',
+  'bed-bugs':
+    '<path d="M3.5 17.5V13a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v4.5" stroke-linejoin="round"/><path d="M3.5 17.5h17M5.5 17.5v2M18.5 17.5v2" stroke-linecap="round"/><path d="M6 11V8.5a2 2 0 0 1 2-2h3v4.5" stroke-linejoin="round"/>',
+  'mosquito-tick':
+    '<circle cx="12" cy="13" r="3"/><path d="M12 10V6.5M10.8 6.5h2.4" stroke-linecap="round"/><path d="M9.5 11.5 5 8M14.5 11.5 19 8M9.5 14.5 5.5 17M14.5 14.5l4 2.5" stroke-linecap="round" opacity="0.7"/><path d="M12 16v3" stroke-linecap="round"/>',
+  'commercial-pest': BUILDING,
+  // garage-door
+  'spring-replacement':
+    '<path d="M4 12c1-2.5 3-2.5 4 0s3 2.5 4 0 3-2.5 4 0 3 2.5 4 0" stroke-linecap="round"/><path d="M3.5 8.5v7M20.5 8.5v7" stroke-linecap="round"/>',
+  'opener-repair':
+    '<rect x="7.5" y="9" width="9" height="11" rx="2"/><circle cx="12" cy="13" r="1.6"/><path d="M8.5 5.5a5 5 0 0 1 7 0M10.2 7.4a2.6 2.6 0 0 1 3.6 0" stroke-linecap="round"/>',
+  'door-replacement':
+    '<rect x="4.5" y="6" width="15" height="14" rx="1"/><path d="M4.5 10.5h15M4.5 15h15" stroke-linecap="round"/><path d="M3.5 6 12 3l8.5 3" stroke-linejoin="round"/>',
+  'track-roller-repair':
+    '<path d="M5.5 3.5v17M18.5 3.5v17" stroke-linecap="round"/><circle cx="5.5" cy="9" r="2"/><circle cx="18.5" cy="14" r="2"/><path d="M7.5 9h9M7.5 14h9" opacity="0.5"/>',
+  'tune-up-safety':
+    '<path d="M12 3.5 19 6v5.5c0 4.2-2.9 7.2-7 9-4.1-1.8-7-4.8-7-9V6Z" stroke-linejoin="round"/><path d="m8.8 11.6 2.3 2.3 4.2-4.7" stroke-linecap="round" stroke-linejoin="round"/>',
+  'commercial-doors': BUILDING,
+  // fencing
+  'wood-fencing':
+    '<path d="M5 20V8l1.75-2L8.5 8v12zM10.25 20V8L12 6l1.75 2v12zM15.5 20V8l1.75-2L19 8v12z" stroke-linejoin="round"/><path d="M3.5 12h17M3.5 17h17" opacity="0.5"/>',
+  'vinyl-composite':
+    '<path d="M4.5 20V5.5h15V20" stroke-linejoin="round"/><path d="M4.5 9h15M4.5 12.5h15M4.5 16h15" stroke-linecap="round"/><path d="M3.5 20h17" stroke-linecap="round"/>',
+  'chain-link':
+    '<path d="M4 4.5 12 12M12 4.5 4 12M12 4.5l8 7.5M20 4.5 12 12M4 12l8 7.5M12 12l8-7.5" opacity="0"/><path d="m8 4.5 8 8M16 4.5l-8 8M8 12.5l8 8M16 12.5l-8 8" stroke-linecap="round"/><path d="M4 4.5v16M20 4.5v16" stroke-linecap="round" opacity="0.6"/>',
+  'aluminum-steel':
+    '<path d="M6 20V6.5L6 5M12 20V6.5L12 5M18 20V6.5V5" stroke-linecap="round"/><path d="m6 5 0 0M6 6.5 6 5M12 6.5V5M18 6.5V5" stroke-linecap="round"/><path d="M6 5l-1 2h2zM12 5l-1 2h2zM18 5l-1 2h2z" stroke-linejoin="round"/><path d="M3.5 10h17M3.5 16h17" stroke-linecap="round" opacity="0.6"/>',
+  'gates-repair':
+    '<path d="M4.5 20V6M19.5 20V6" stroke-linecap="round"/><path d="M4.5 8h15M4.5 17h15M8 8v9M12 8v9M16 8v9" opacity="0.6"/><circle cx="4.5" cy="11" r="1.2" fill="currentColor"/>',
+  'commercial-fencing': BUILDING,
+  // masonry-concrete
+  'driveways-flatwork':
+    '<path d="M4 19.5 8 5h8l4 14.5" stroke-linejoin="round"/><path d="M12 5v14.5M8.8 9.5h6.4M7.6 14h8.8" opacity="0.6"/>',
+  'steps-porches':
+    '<path d="M4 20v-4h5v-4h5V8h6" stroke-linejoin="round"/><path d="M4 20h16" stroke-linecap="round"/>',
+  'tuckpointing-repair':
+    '<path d="M4 6h16v12H4z"/><path d="M4 10h16M4 14h16M9 6v4M15 6v4M12 10v4M7 14v4M17 14v4" opacity="0.6"/>',
+  'chimney-masonry':
+    '<path d="M9 20V6.5h6V20" stroke-linejoin="round"/><path d="M7.5 6.5v-2h9v2z" stroke-linejoin="round"/><path d="M9 11h6M9 15.5h6M12 6.5V11M12 15.5V20" opacity="0.6"/><path d="M6 20h12" stroke-linecap="round"/>',
+  'retaining-walls':
+    '<path d="M4 20v-4h16v4zM6 16v-4h12v4zM8 12V8h8v4z" stroke-linejoin="round"/><path d="M3.5 20h17" stroke-linecap="round"/>',
+  'patios-hardscape':
+    '<path d="M4 20V9h16v11" stroke-linejoin="round"/><path d="M4 14.5h16M9.5 9v5.5M14.5 14.5V20M7 14.5V20M17 9v5.5" stroke-linecap="round"/>',
+  // flooring
+  'hardwood':
+    '<path d="M4 5.5h16M4 10h16M4 14.5h16M4 19h16" stroke-linecap="round"/><path d="M9 5.5V10M15 10v4.5M8 14.5V19M16 5.5V10" opacity="0.6"/>',
+  'refinishing':
+    '<path d="M4 12h16M4 16.5h16" stroke-linecap="round"/><path d="M10 12v4.5M15 16.5V21" opacity="0.6"/><path d="M15 4.5v4M13 6.5h4M8 6v2M7 7h2" stroke-linecap="round"/>',
+  'lvp-laminate':
+    '<path d="M4 9.5h16v5H4z"/><path d="M4 14.5c2 0 2-2 4-2M20 9.5c-2 0-2 2-4 2" opacity="0.7"/><path d="M4 6h16M4 18h16" stroke-linecap="round" opacity="0.5"/>',
+  'tile':
+    '<rect x="4.5" y="4.5" width="6.5" height="6.5"/><rect x="13" y="4.5" width="6.5" height="6.5"/><rect x="4.5" y="13" width="6.5" height="6.5"/><rect x="13" y="13" width="6.5" height="6.5"/>',
+  'carpet':
+    '<path d="M4 16c1-1.5 2-1.5 3 0s2 1.5 3 0 2-1.5 3 0 2 1.5 3 0 2-1.5 3 0" stroke-linecap="round"/><path d="M4 11c1-1.5 2-1.5 3 0s2 1.5 3 0 2-1.5 3 0 2 1.5 3 0 2-1.5 3 0" stroke-linecap="round" opacity="0.6"/>',
+  'commercial-flooring': BUILDING,
+  // appliance-repair
+  'refrigerator-repair':
+    '<rect x="6.5" y="3.5" width="11" height="17" rx="1.5"/><path d="M6.5 10h11" stroke-linecap="round"/><path d="M9.5 6.5v1.5M9.5 13v3" stroke-linecap="round"/>',
+  'washer-repair':
+    '<rect x="4.5" y="3.5" width="15" height="17" rx="1.5"/><circle cx="12" cy="13" r="4.5"/><path d="M8.5 13a3.5 3.5 0 0 0 7 0" opacity="0.6"/><circle cx="7.5" cy="6" r="0.8" fill="currentColor"/>',
+  'dryer-repair':
+    '<rect x="4.5" y="3.5" width="15" height="17" rx="1.5"/><circle cx="12" cy="13" r="4.5"/><path d="M10.5 11.5c.5 1 .5 2 0 3M13.5 11.5c.5 1 .5 2 0 3" stroke-linecap="round"/><circle cx="7.5" cy="6" r="0.8" fill="currentColor"/>',
+  'oven-range-repair':
+    '<rect x="4.5" y="4.5" width="15" height="15" rx="1.5"/><path d="M4.5 9h15" stroke-linecap="round"/><rect x="7.5" y="11.5" width="9" height="5" rx="0.5"/><circle cx="7.5" cy="6.75" r="0.8" fill="currentColor"/><circle cx="12" cy="6.75" r="0.8" fill="currentColor"/><circle cx="16.5" cy="6.75" r="0.8" fill="currentColor"/>',
+  'dishwasher-repair':
+    '<path d="M7 4.5h10l1.5 4H5.5Z" stroke-linejoin="round"/><path d="M6 8.5 7 20h10l1-11.5" stroke-linejoin="round"/><path d="M9.5 12c0 1.5 1 2.5 2.5 2.5s2.5-1 2.5-2.5" stroke-linecap="round"/>',
+  'appliance-installation':
+    '<path d="M14.2 6.3a4 4 0 0 1 5-5L16.6 4l.7 2.7 2.7.7 2.6-2.6a4 4 0 0 1-5 5L8.4 19a2.1 2.1 0 0 1-3-3Z" transform="scale(0.92) translate(1 1)" stroke-linejoin="round"/>',
+  // pool-services
+  'weekly-service':
+    '<path d="M3.5 9.5c1.4-2 2.8-2 4.2 0s2.8 2 4.2 0 2.8-2 4.2 0 2.9 2 4.4 0" stroke-linecap="round"/><path d="M3.5 15c1.4-2 2.8-2 4.2 0s2.8 2 4.2 0 2.8-2 4.2 0 2.9 2 4.4 0" stroke-linecap="round" opacity="0.6"/>',
+  'green-cleanups':
+    '<path d="M3.5 15c1.4-2 2.8-2 4.2 0s2.8 2 4.2 0 2.8-2 4.2 0 2.9 2 4.4 0" stroke-linecap="round"/><path d="M15.5 5v4M13.5 7h4M7.5 6.5v2.5M6.2 7.75h2.6" stroke-linecap="round"/>',
+  'equipment-repair':
+    '<circle cx="10" cy="13" r="4"/><circle cx="10" cy="13" r="1.4"/><path d="M14 13h4.5a2 2 0 0 0 2-2V9" stroke-linecap="round"/><path d="M10 4.5v2.4M10 19.1v1.4M4.5 13H3M15.7 8.3l1.2-1.2M4.3 18.7l1.2-1.2M4.3 7.3l1.2 1.2" stroke-linecap="round" opacity="0.7"/>',
+  'openings-closings':
+    '<circle cx="8" cy="8.5" r="3.5"/><path d="M8 3v1M8 13v1M2.5 8.5h1M12.5 8.5h1M4.4 4.9l.8.8M10.8 11.3l.8.8M11.6 4.9l-.8.8" stroke-linecap="round"/><path d="M14.5 15.5h6M15.5 18h4M16.5 20.5h2" stroke-linecap="round" opacity="0.8"/>',
+  'liners-surfaces':
+    '<path d="M4 5.5h16v9a5.5 5.5 0 0 1-5.5 5.5h-5A5.5 5.5 0 0 1 4 14.5Z" stroke-linejoin="round"/><path d="M7 8.5c1.2-1.3 2.4-1.3 3.6 0s2.4 1.3 3.6 0 2-1.2 3-0.4" stroke-linecap="round" opacity="0.7"/>',
+  'commercial-pools': BUILDING,
 };
 ---
 

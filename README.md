@@ -48,7 +48,7 @@ python3 pipeline/select_pilot.py
 | `data/registry/` | Canonical per-entity JSON — the single source of truth |
 | `data/pilot-16.json` | Phase-1 pilot selection |
 | `themes/themes.json` | Theme matrix (palette + type + hero variant + motif) |
-| `content/frameworks/` | Per-family copy frameworks (slot-filled, facts-only) |
+| `content/frameworks/` | Per-family copy frameworks (slot-filled, facts-only). The `specialty-install` theme family resolves copy per trade — garage-door, fencing, masonry-concrete, flooring, appliance-repair, pool-services — via `SPECIALTY_FRAMEWORKS` in `pipeline/generate.py`; solar and windows/doors have no framework yet and fail loudly by design |
 | `factory/` | Astro project; `SITE_SLUG=<slug> npm run build` → `dist/<slug>/` |
 | `sites/` | Generated per-entity configs (committed pipeline state) |
 | `qa/check.py` | Post-build gates: links, schema, a11y, NAP, robots, weight |

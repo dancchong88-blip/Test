@@ -59,10 +59,10 @@
   "slug": "best-values-real-estate-bvre-bettercasa-denver",
   "id": "7d15497d45aa",
   "pipeline": {
-    "status": "queued",
+    "status": "built",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }
