@@ -1,0 +1,126 @@
+---
+/* "Banner" hero — full-bleed block, oversized stacked display type, and a
+   service strip along the base. Built for the storm-response voice. */
+import { site } from '../lib/config';
+import Motif from './Motif.astro';
+
+const { hero, entity: e } = site;
+const strip = site.services.map((s) => s.nav_label);
+---
+
+<section class="hero">
+  <div class="bg-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+  <div class="wrap inner">
+    <p class="eyebrow">{hero.eyebrow}</p>
+    <h1>{hero.headline}</h1>
+    <p class="subhead">{hero.subhead}</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="/contact/">{hero.cta_primary}</a>
+      {hero.cta_secondary && <a class="btn btn-inverse" href={e.phone_href}>{hero.cta_secondary}</a>}
+    </div>
+    {hero.facts.length >= 2 && (
+      <dl class="facts">
+        {hero.facts.map((f) => (
+          <div class="fact">
+            <dd>{f.value}</dd>
+            <dt>{f.label}</dt>
+          </div>
+        ))}
+      </dl>
+    )}
+  </div>
+  <div class="strip" aria-hidden="true">
+    {strip.map((label) => (
+      <span>{label}</span>
+    ))}
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--c-bg);
+    padding-top: clamp(3.5rem, 9vw, 6.5rem);
+  }
+  .bg-motif {
+    position: absolute;
+    right: -6rem;
+    top: -4rem;
+    width: min(46rem, 75vw);
+    color: var(--c-line);
+    opacity: 0.55;
+    pointer-events: none;
+    mask-image: linear-gradient(215deg, black 30%, transparent 78%);
+  }
+  .bg-motif :global(svg) { width: 100%; height: auto; display: block; }
+  .inner { position: relative; z-index: 1; }
+  h1 {
+    font-size: clamp(3rem, 8.5vw, 6.2rem);
+    max-width: 14ch;
+    margin-block: 1.2rem;
+  }
+  .subhead {
+    color: var(--c-ink-soft);
+    font-size: 1.15rem;
+    max-width: 50ch;
+    margin-bottom: 2rem;
+  }
+  .ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 2.5rem; }
+  .btn-inverse {
+    background: transparent;
+    color: var(--c-ink);
+    border-color: var(--c-line-strong);
+  }
+  .btn-inverse:hover { border-color: var(--c-ink); }
+
+  .facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin-bottom: 3rem;
+    border-block: 1px solid var(--c-line);
+    width: fit-content;
+  }
+  .fact {
+    padding: 1rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .fact + .fact { border-left: 1px solid var(--c-line); }
+  .fact:first-child { padding-left: 0; }
+  dd {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    font-size: 1.9rem;
+    line-height: 1.1;
+  }
+  dt { font-size: 0.82rem; color: var(--c-ink-soft); font-weight: 600; }
+
+  .strip {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0;
+    background: var(--c-accent);
+    color: var(--c-on-accent);
+    padding: 0.8rem 1.25rem;
+    font-family: var(--ff-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+  }
+  .strip span { display: flex; align-items: center; }
+  .strip span + span::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    background: currentColor;
+    margin-inline: 1.1rem;
+    transform: rotate(45deg);
+    opacity: 0.7;
+  }
+</style>

@@ -1,0 +1,132 @@
+@import 'tailwindcss';
+
+/* Font pool — @font-face declarations only; browsers download only families
+   actually used by the active theme's tokens. */
+@import '@fontsource-variable/archivo';
+@import '@fontsource-variable/bitter';
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/karla';
+@import '@fontsource-variable/oswald';
+@import '@fontsource-variable/public-sans';
+@import '@fontsource-variable/source-sans-3';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+
+/* Theme tokens (--c-*, --ff-*, --radius) are injected per-site by Base.astro
+   from the entity's resolved theme. Everything below derives from them. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--ff-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--ff-display);
+  font-weight: var(--fw-display);
+  letter-spacing: var(--ls-display);
+  text-transform: var(--tt-display);
+  line-height: 1.08;
+  color: var(--c-ink);
+  text-wrap: balance;
+}
+
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.25; }
+
+p { text-wrap: pretty; }
+
+a { color: inherit; }
+
+::selection {
+  background: var(--c-accent);
+  color: var(--c-on-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Shared primitives used across sections */
+.wrap {
+  width: min(100% - 2.5rem, 72rem);
+  margin-inline: auto;
+}
+
+.eyebrow {
+  font-family: var(--ff-body);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-accent-ink, var(--c-accent));
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.eyebrow::before {
+  content: '';
+  width: 1.75rem;
+  height: 2px;
+  background: var(--c-accent);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radius);
+  font-weight: 650;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+  cursor: pointer;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  background: var(--c-accent);
+  color: var(--c-on-accent);
+}
+.btn-primary:hover { box-shadow: 0 6px 18px -6px var(--c-accent); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--c-ink);
+  border-color: var(--c-line-strong, var(--c-line));
+}
+.btn-ghost:hover { border-color: var(--c-ink); }
+
+.section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.section-wash { background: var(--c-wash); }
+
+.card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+}

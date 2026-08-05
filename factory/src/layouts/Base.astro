@@ -1,0 +1,118 @@
+---
+import '../styles/global.css';
+import { site } from '../lib/config';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import StickyCall from '../components/StickyCall.astro';
+import CTABand from '../components/CTABand.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  hideCta?: boolean;
+}
+const { title = site.seo.title, description = site.seo.description, hideCta = false } = Astro.props;
+
+const t = site.theme;
+const p = t.palette;
+const tokens = [
+  `--c-bg:${p.bg}`, `--c-surface:${p.surface}`, `--c-ink:${p.ink}`,
+  `--c-ink-soft:${p.ink_soft}`, `--c-primary:${p.primary}`, `--c-on-primary:${p.on_primary}`,
+  `--c-accent:${p.accent}`, `--c-on-accent:${p.on_accent}`, `--c-accent-ink:${p.accent_ink}`,
+  `--c-line:${p.line}`, `--c-line-strong:${p.line_strong}`, `--c-wash:${p.wash}`,
+  `--ff-display:${t.fonts.display}`, `--ff-body:${t.fonts.body}`,
+  `--fw-display:${t.fonts.display_weight}`, `--ls-display:${t.fonts.display_tracking}`,
+  `--tt-display:${t.fonts.display_transform}`, `--radius:${t.radius}`,
+].join(';');
+
+const e = site.entity;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const robots = site.mode === 'preview' ? 'noindex, nofollow' : 'index, follow';
+
+const schema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': site.seo.schema_type,
+  name: e.name,
+  url: Astro.site?.toString(),
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: e.city,
+    ...(e.state ? { addressRegion: e.state } : {}),
+  },
+  areaServed: e.metro,
+  ...(e.phone ? { telephone: e.phone } : {}),
+  ...(e.est_year ? { foundingDate: e.est_year } : {}),
+};
+
+const favicon =
+  `data:image/svg+xml,` +
+  encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="${p.primary}"/><text x="32" y="42" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="${p.on_primary}" text-anchor="middle">${site.brand.initials}</text></svg>`,
+  );
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={favicon} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <style is:inline set:html={`:root{${tokens}}`} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Nav />
+    <main id="main">
+      <slot />
+    </main>
+    {!hideCta && <CTABand />}
+    <Footer />
+    <StickyCall />
+    {site.mode === 'preview' && <div class="preview-badge" aria-hidden="true">Design preview</div>}
+  </body>
+</html>
+
+<style>
+  .skip {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    z-index: 100;
+    background: var(--c-ink);
+    color: var(--c-bg);
+    padding: 0.6rem 1rem;
+    border-radius: 0 0 var(--radius) 0;
+  }
+  .skip:focus { left: 0; }
+
+  .preview-badge {
+    position: fixed;
+    bottom: 0.9rem;
+    left: 0.9rem;
+    z-index: 60;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--c-ink-soft);
+    background: var(--c-surface);
+    border: 1px solid var(--c-line-strong);
+    border-radius: 999px;
+    padding: 0.3rem 0.75rem;
+    opacity: 0.85;
+    pointer-events: none;
+  }
+  @media (max-width: 767px) {
+    .preview-badge { display: none; }
+  }
+
+  main { display: block; }
+</style>

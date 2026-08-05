@@ -1,0 +1,199 @@
+{
+  "family": "roofing-exteriors",
+  "schema_type": "RoofingContractor",
+  "trade_noun": "roofing",
+  "tagline": "Roofing & exteriors",
+  "hero_voices": {
+    "craft": {
+      "eyebrow": "{city} roofing, done right",
+      "headline": "A roof should be the last thing you worry about.",
+      "subhead": "{name} handles replacement, repair, and storm work for {metro} homes and businesses — straight answers, tidy job sites, and workmanship that holds."
+    },
+    "direct": {
+      "eyebrow": "Roof repair & replacement — {city}",
+      "headline": "Solid roofs. Straight answers.",
+      "subhead": "From a missing shingle to a full tear-off, {name} shows up, quotes it plainly, and builds it to last {metro}'s weather."
+    },
+    "heritage": {
+      "eyebrow": "Roofing {city} since {est_year}",
+      "headline": "Keeping {city} under a good roof since {est_year}.",
+      "subhead": "{name} has protected {metro} homes for {years} years — repair, replacement, and storm response, built on workmanship that earns the next referral."
+    }
+  },
+  "cta_primary": "Request a free estimate",
+  "cta_secondary": "Call {phone}",
+  "trust_templates": [
+    { "requires": ["years"], "text": "{years} years serving {metro}" },
+    { "requires": ["license_display"], "text": "Licensed — {license_display}" },
+    { "requires": ["owner_short"], "text": "Owner-run by {owner_short}" },
+    { "requires": ["employees"], "text": "{employees}-person local crew" },
+    { "requires": ["metro_differs"], "text": "Serving {city} & the {metro} area" },
+    { "requires": ["!metro_differs"], "text": "Serving {city} & nearby communities" },
+    { "requires": [], "text": "Free, no-pressure estimates" }
+  ],
+  "hero_facts": [
+    { "requires": ["years"], "value": "{years}", "label": "years on {metro} roofs" },
+    { "requires": ["est_year"], "value": "{est_year}", "label": "established" },
+    { "requires": ["employees"], "value": "{employees}", "label": "person crew" },
+    { "requires": ["license_display"], "value": "Licensed", "label": "{license_display}" }
+  ],
+  "services": [
+    {
+      "slug": "roof-replacement",
+      "title": "Roof replacement",
+      "nav_label": "Replacement",
+      "summary": "Full tear-off and re-roof with materials matched to {metro}'s weather — quoted plainly, scheduled tightly, cleaned up completely.",
+      "body": [
+        "When repairs stop making financial sense, {name} gives you a straight assessment and a line-item quote — tear-off, decking condition, underlayment, ventilation, and the finished roof system.",
+        "Crews protect landscaping and siding, magnet-sweep for nails, and haul every scrap of the old roof away. You get a roof built for the next few decades, not the next inspection."
+      ],
+      "bullets": [
+        "Asphalt shingle, metal, and flat systems",
+        "Deck inspection and rot replacement before covering",
+        "Ridge and soffit ventilation balanced to the attic",
+        "Manufacturer-spec installation for valid warranties",
+        "Full site cleanup with magnetic nail sweep"
+      ],
+      "faq": [
+        { "q": "How long does a roof replacement take?", "a": "Most single-family homes take one to three days once material is on site, depending on size, pitch, and how many layers come off. Weather can shift the schedule — you'll know the plan before we start." },
+        { "q": "How do I know it's time to replace instead of repair?", "a": "Widespread granule loss, curling or brittle shingles, soft decking, or repairs that keep recurring in new spots usually point to replacement. An honest inspection settles it — and if a repair will genuinely buy you years, that's what we'll recommend." }
+      ]
+    },
+    {
+      "slug": "roof-repair",
+      "title": "Roof repair",
+      "nav_label": "Repair",
+      "summary": "Leaks, missing shingles, flashing failures, and storm damage — diagnosed at the source and fixed properly the first time.",
+      "body": [
+        "Water rarely enters where the stain shows. {name} traces leaks to their actual source — flashing, penetrations, valleys, fasteners — and repairs the failure rather than caulking over the symptom.",
+        "Small problems on a roof compound quickly. A prompt, correct repair is the cheapest work a roof will ever need."
+      ],
+      "bullets": [
+        "Leak tracing and targeted repair",
+        "Shingle, ridge cap, and flashing replacement",
+        "Pipe boot, chimney, and skylight resealing",
+        "Valley and penetration repairs",
+        "Post-repair water test on request"
+      ],
+      "faq": [
+        { "q": "My ceiling has a water stain — how urgent is it?", "a": "Treat it as active until proven otherwise. Even a slow leak saturates insulation and framing between rains. Getting eyes on it within days, not weeks, usually keeps the fix small." },
+        { "q": "Do you repair roofs you didn't install?", "a": "Yes. Most repair calls are on roofs installed by someone else. We assess what's there and work with it." }
+      ]
+    },
+    {
+      "slug": "storm-damage",
+      "title": "Storm damage response",
+      "nav_label": "Storm damage",
+      "summary": "Wind, hail, and fallen-limb damage documented properly, tarped fast, and repaired to pre-storm condition or better.",
+      "body": [
+        "After a storm, the order of operations matters: stop the water, document everything, then repair. {name} tarps and stabilizes first, photographs the damage thoroughly, and gives you a clear written scope you can hand to your insurer.",
+        "You'll get a realistic read on whether the damage justifies a claim — not pressure toward one."
+      ],
+      "bullets": [
+        "Emergency tarping and stabilization",
+        "Photo documentation of all damage",
+        "Written repair scope for insurance review",
+        "Wind, hail, and impact repairs",
+        "Full replacement when damage warrants it"
+      ],
+      "faq": [
+        { "q": "Should I file an insurance claim for roof damage?", "a": "Only when the documented damage clearly exceeds your deductible and the repair scope supports it. We document honestly and tell you what we see; the claim decision stays yours." },
+        { "q": "How fast can someone look at storm damage?", "a": "Call and we'll triage by severity — active leaks and open decking come first. Tarping typically happens the same or next day." }
+      ]
+    },
+    {
+      "slug": "roof-inspections",
+      "title": "Roof inspections",
+      "nav_label": "Inspections",
+      "summary": "A documented, no-pressure condition report — for maintenance planning, a real-estate transaction, or peace of mind after weather.",
+      "body": [
+        "A good inspection tells you what the roof needs now, what it will need in a few years, and what it doesn't need at all. {name} checks the surface, flashing, penetrations, drainage, and attic-side ventilation, then writes it up plainly with photos.",
+        "If the roof is sound, the report says so. If it isn't, you'll know exactly what to budget and when."
+      ],
+      "bullets": [
+        "Surface, flashing, and penetration check",
+        "Attic-side ventilation and moisture review",
+        "Photo-documented written report",
+        "Maintenance and budget recommendations",
+        "Pre-sale and pre-purchase inspections"
+      ],
+      "faq": [
+        { "q": "How often should a roof be inspected?", "a": "Every two to three years for a roof mid-life, annually past year fifteen, and after any storm severe enough to make the news. Catching flashing wear early is dramatically cheaper than chasing the leak later." }
+      ]
+    },
+    {
+      "slug": "gutters-drainage",
+      "title": "Gutters & drainage",
+      "nav_label": "Gutters",
+      "summary": "Gutters, downspouts, and drainage that move water off the roof and away from the foundation — sized and pitched correctly.",
+      "body": [
+        "A roof system ends where the water lands. Undersized or badly pitched gutters back water under the eaves, rot fascia, and dump runoff at the foundation. {name} installs and repairs gutter runs sized to the actual roof area feeding them.",
+        "Where trees are part of the picture, guards that actually match the debris load save you the ladder."
+      ],
+      "bullets": [
+        "Seamless gutter installation and replacement",
+        "Downspout sizing and extension",
+        "Fascia and drip-edge repair",
+        "Gutter guard fitting matched to tree cover",
+        "Cleaning and re-pitching of existing runs"
+      ],
+      "faq": [
+        { "q": "Do gutters really matter for the roof itself?", "a": "Yes — backed-up water works under the first shingle courses and rots the fascia the gutter hangs on. Drainage failures show up as roof-edge and foundation problems, both more expensive than the gutter fix." }
+      ]
+    },
+    {
+      "slug": "commercial-roofing",
+      "title": "Commercial & flat roofing",
+      "nav_label": "Commercial",
+      "summary": "Low-slope and flat systems for {metro} commercial buildings — membrane repair, restoration, and replacement with minimal disruption to operations.",
+      "body": [
+        "Flat roofs fail differently: ponding, seam separation, flashing at parapets and units. {name} maintains, repairs, and replaces low-slope systems with scheduling built around your business hours, not ours.",
+        "Documented maintenance extends membrane life by years — often the difference between a restoration and a full replacement."
+      ],
+      "bullets": [
+        "TPO, EPDM, and modified bitumen systems",
+        "Leak repair at seams, drains, and penetrations",
+        "Scheduled maintenance programs",
+        "Coating and restoration where the deck allows",
+        "Work windows planned around your operations"
+      ],
+      "faq": [
+        { "q": "Can a flat roof be restored instead of replaced?", "a": "Often, yes — if the insulation is dry and the membrane is fundamentally sound, a coating system can add years at a fraction of replacement cost. A core sample tells the truth; that's where we start." }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": [
+      { "requires": ["metro_differs"], "text": "{name} is based in {city} and works across the {metro} area. If you're nearby but unsure, call — if it's not our territory, we'll say so." },
+      { "requires": ["!metro_differs"], "text": "{name} is based in {city} and works across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so." }
+    ],
+    "localities_line": [
+      { "requires": ["metro_differs"], "text": "{city} and surrounding {metro} communities" },
+      { "requires": ["!metro_differs"], "text": "{city} and surrounding communities" }
+    ]
+  },
+  "about": {
+    "heading": "About {name}",
+    "paragraphs": [
+      { "requires": ["est_year", "years"], "text": "{name} has been roofing in {city} since {est_year} — {years} years of tear-offs, repairs, and storm seasons on {metro} homes. That kind of tenure in a referral trade means the work holds up after the truck leaves." },
+      { "requires": ["!est_year"], "text": "{name} is a {city} roofing company serving the {metro} area — repair, replacement, and storm response for homes and commercial buildings." },
+      { "requires": ["owner_short"], "text": "The company is run by {owner_short}, and it shows in the way jobs are quoted and crews are held to spec: the person whose name is on the business is the one answerable for the roof." },
+      { "requires": [], "text": "The approach is simple: diagnose honestly, quote in writing, protect the property while the work happens, and leave the site cleaner than we found it. No surprise line items, no pressure toward work the roof doesn't need." }
+    ],
+    "owner_line_template": { "requires": ["owner_short"], "text": "{owner_short}, {name}" }
+  },
+  "contact": {
+    "form_intro": "Tell us what the roof is doing and where you are — we'll come back with a time and a straight answer.",
+    "hours_note": "Calls answered during business hours; storm emergencies triaged first."
+  },
+  "cta_band": {
+    "heading": "Ready when your roof isn't.",
+    "sub": "Free written estimates across the {metro} area."
+  },
+  "seo": {
+    "title": "{name} — Roofing in {city} | Repair, Replacement & Storm Damage",
+    "description": "{name}: {city} roofing company for repair, replacement, storm damage, inspections, and gutters across the {metro} area. Free estimates{license_suffix}."
+  },
+  "footer_line": "Roof repair, replacement & storm response — {city}, {metro} area."
+}

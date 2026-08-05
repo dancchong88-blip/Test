@@ -1,0 +1,119 @@
+---
+import { site } from '../lib/config';
+const e = site.entity;
+const endpoint = site.contact.endpoint;
+---
+
+<form
+  class="card form"
+  method="post"
+  action={endpoint || '#'}
+  data-demo={endpoint ? undefined : 'true'}
+  data-phone={e.phone}
+  data-name={site.brand.short_name}
+>
+  <p class="intro">{site.contact.form_intro}</p>
+
+  <div class="row two">
+    <div class="field">
+      <label for="qf-name">Your name</label>
+      <input id="qf-name" name="name" type="text" required autocomplete="name" />
+    </div>
+    <div class="field">
+      <label for="qf-phone">Phone</label>
+      <input id="qf-phone" name="phone" type="tel" required autocomplete="tel" />
+    </div>
+  </div>
+
+  <div class="row two">
+    <div class="field">
+      <label for="qf-address">Street address <span class="opt">(optional)</span></label>
+      <input id="qf-address" name="address" type="text" autocomplete="street-address" />
+    </div>
+    <div class="field">
+      <label for="qf-service">What do you need?</label>
+      <select id="qf-service" name="service">
+        {site.services.map((svc) => (
+          <option value={svc.slug}>{svc.title}</option>
+        ))}
+        <option value="other">Something else / not sure</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="qf-message">What's the roof doing? <span class="opt">(optional)</span></label>
+    <textarea id="qf-message" name="message" rows="4" placeholder="e.g. water stain on the upstairs ceiling after last week's rain"></textarea>
+  </div>
+
+  <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+  <button class="btn btn-primary submit" type="submit">Send request</button>
+  <p class="note">{site.contact.hours_note}</p>
+
+  <div class="done card" hidden>
+    <h3>Request noted — thank you.</h3>
+    <p class="done-copy"></p>
+  </div>
+</form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('form[data-demo]');
+  if (form) {
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const hp = form.querySelector<HTMLInputElement>('.hp');
+      if (hp && hp.value) return;
+      const first = (form.querySelector<HTMLInputElement>('#qf-name')?.value || '').split(' ')[0];
+      const done = form.querySelector<HTMLElement>('.done');
+      const copy = form.querySelector<HTMLElement>('.done-copy');
+      const phone = form.dataset.phone;
+      const name = form.dataset.name;
+      if (done && copy) {
+        copy.textContent =
+          `${first ? first + ', this' : 'This'} page is a design preview, so the form isn't wired up yet — ` +
+          `it goes live with the site. ${phone ? `To reach ${name} today, call ${phone}.` : ''}`;
+        for (const el of Array.from(form.children)) {
+          if (!(el as HTMLElement).classList.contains('done')) (el as HTMLElement).setAttribute('hidden', '');
+        }
+        done.removeAttribute('hidden');
+        done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+  }
+</script>
+
+<style>
+  .form { padding: clamp(1.5rem, 4vw, 2.25rem); }
+  .intro { color: var(--c-ink-soft); margin-bottom: 1.5rem; max-width: 52ch; }
+  .row.two {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) { .row.two { grid-template-columns: 1fr 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  label { font-weight: 650; font-size: 0.92rem; }
+  .opt { font-weight: 500; color: var(--c-ink-soft); }
+  input, select, textarea {
+    font: inherit;
+    color: inherit;
+    background: var(--c-bg);
+    border: 1.5px solid var(--c-line-strong);
+    border-radius: var(--radius);
+    padding: 0.65rem 0.8rem;
+    min-height: 44px;
+    transition: border-color 150ms ease;
+  }
+  textarea { min-height: auto; resize: vertical; }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--c-accent);
+  }
+  .hp { position: absolute; left: -9999px; height: 0; width: 0; border: 0; padding: 0; }
+  .submit { width: 100%; margin-top: 0.4rem; }
+  .note { font-size: 0.88rem; color: var(--c-ink-soft); margin-top: 0.9rem; text-align: center; }
+  .done { padding: 1.5rem; background: var(--c-wash); border-style: dashed; }
+  .done h3 { margin-bottom: 0.5rem; }
+  .done-copy { color: var(--c-ink-soft); }
+</style>

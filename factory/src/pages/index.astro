@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/config';
+import HeroLedger from '../components/HeroLedger.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import HeroSplit from '../components/HeroSplit.astro';
+import TrustBar from '../components/TrustBar.astro';
+import ServicesGrid from '../components/ServicesGrid.astro';
+import ServiceAreaPanel from '../components/ServiceAreaPanel.astro';
+import AboutBlock from '../components/AboutBlock.astro';
+import FAQ from '../components/FAQ.astro';
+
+const Hero = { ledger: HeroLedger, banner: HeroBanner, split: HeroSplit }[
+  site.theme.hero_variant
+];
+const homeFaq = site.services.slice(0, 3).flatMap((s) => s.faq.slice(0, 1));
+---
+
+<Base>
+  <Hero />
+  <TrustBar />
+  <ServicesGrid lede={`Repair to full replacement — one crew accountable for the whole roof system.`} />
+  <AboutBlock />
+  <ServiceAreaPanel />
+  <FAQ items={homeFaq} />
+</Base>

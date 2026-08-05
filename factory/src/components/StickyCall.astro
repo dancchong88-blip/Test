@@ -1,0 +1,36 @@
+---
+import { site } from '../lib/config';
+const e = site.entity;
+---
+
+{e.phone && (
+  <div class="sticky-call">
+    <a class="btn btn-primary" href={e.phone_href}>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M6.6 3h3l1.5 4.2-2 1.4a12.5 12.5 0 0 0 5.3 5.3l1.4-2L20 13.4v3A2.6 2.6 0 0 1 17.4 19 14.4 14.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+      Call now
+    </a>
+    <a class="btn btn-ghost" href="/contact/">Free estimate</a>
+  </div>
+)}
+
+<style>
+  .sticky-call {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 55;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+    padding: 0.65rem 0.9rem calc(0.65rem + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--c-bg) 92%, transparent);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--c-line);
+  }
+  .sticky-call .btn-ghost { background: var(--c-surface); }
+  @media (min-width: 768px) {
+    .sticky-call { display: none; }
+  }
+</style>

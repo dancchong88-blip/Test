@@ -1,0 +1,42 @@
+---
+/* Trade-grounded decorative motifs. Pure stroke SVG in currentColor so each
+   theme tints them via CSS. All decorative: aria-hidden. */
+interface Props {
+  kind: string;
+  class?: string;
+}
+const { kind, class: className = '' } = Astro.props;
+---
+
+{kind === 'ridge' && (
+  <svg class={className} viewBox="0 0 1200 170" fill="none" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <path d="M0 150 L140 46 L280 150 L430 66 L580 150 L760 34 L940 150 L1070 78 L1200 150" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M0 166 L140 62 L280 166 L430 82 L580 166 L760 50 L940 166 L1070 94 L1200 166" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M760 34 L760 14 L790 14 L790 56" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </svg>
+)}
+
+{kind === 'shingle' && (
+  <svg class={className} viewBox="0 0 400 300" fill="none" aria-hidden="true">
+    <defs>
+      <pattern id="shingle-p" width="80" height="56" patternUnits="userSpaceOnUse">
+        <path d="M0 28 H80 M0 56 H80" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M20 0 V28 M60 0 V28 M40 28 V56 M0 28 V56 M80 28 V56" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M0 26 Q10 30 20 26 M20 26 Q30 30 40 26 M40 26 Q50 30 60 26 M60 26 Q70 30 80 26" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+      </pattern>
+    </defs>
+    <rect width="400" height="300" fill="url(#shingle-p)"/>
+  </svg>
+)}
+
+{kind === 'grid' && (
+  <svg class={className} viewBox="0 0 400 300" fill="none" aria-hidden="true">
+    <defs>
+      <pattern id="grid-p" width="56" height="56" patternUnits="userSpaceOnUse">
+        <path d="M56 0 H0 V56" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M0 0 L56 56" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+      </pattern>
+    </defs>
+    <rect width="400" height="300" fill="url(#grid-p)"/>
+  </svg>
+)}

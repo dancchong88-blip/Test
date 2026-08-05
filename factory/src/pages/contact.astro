@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/config';
+import QuoteForm from '../components/QuoteForm.astro';
+
+const e = site.entity;
+const title = `Contact — ${site.brand.short_name}, ${e.city}`;
+const description = `Request a free estimate from ${e.name}${e.phone ? ` or call ${e.phone}` : ''}. Serving the ${e.metro} area.`;
+---
+
+<Base title={title} description={description} hideCta>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Get a straight answer.</h1>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <div class="info">
+      {e.phone && (
+        <a class="card direct" href={e.phone_href}>
+          <span class="direct-label">Fastest — call now</span>
+          <span class="direct-value">{e.phone}</span>
+          <span class="direct-sub">{site.contact.hours_note}</span>
+        </a>
+      )}
+      <div class="card place">
+        <h2>{e.name}</h2>
+        <p>{e.city_state}</p>
+        <p class="muted">{site.service_area.localities_line}</p>
+        {e.license_display && <p class="muted">License {e.license_display}</p>}
+      </div>
+    </div>
+    <QuoteForm />
+  </div>
+</Base>
+
+<style>
+  .page-head { padding-block: clamp(3rem, 7vw, 4.5rem) clamp(1.5rem, 3vw, 2.5rem); }
+  h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); margin-top: 1rem; }
+
+  .layout {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    padding-bottom: clamp(3.5rem, 8vw, 6rem);
+  }
+  @media (min-width: 900px) {
+    .layout { grid-template-columns: 5fr 7fr; gap: 2.5rem; align-items: start; }
+  }
+  .info { display: flex; flex-direction: column; gap: 1.1rem; }
+  .direct {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 1.5rem;
+    text-decoration: none;
+    background: var(--c-primary);
+    border-color: var(--c-primary);
+    transition: transform 150ms ease, box-shadow 150ms ease;
+  }
+  .direct:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -20px rgb(0 0 0 / 0.45); }
+  .direct-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--c-on-primary);
+    opacity: 0.8;
+  }
+  .direct-value {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    font-size: 1.9rem;
+    color: var(--c-on-primary);
+  }
+  .direct-sub { font-size: 0.9rem; color: var(--c-on-primary); opacity: 0.8; }
+  .place { padding: 1.5rem; }
+  .place h2 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+  .muted { color: var(--c-ink-soft); font-size: 0.95rem; margin-top: 0.3rem; }
+</style>

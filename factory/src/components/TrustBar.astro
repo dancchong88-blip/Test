@@ -1,0 +1,37 @@
+---
+import { site } from '../lib/config';
+---
+
+{site.trust_points.length > 0 && (
+  <section class="trust" aria-label="Why choose us">
+    <div class="wrap row">
+      {site.trust_points.map((point) => (
+        <span class="chip">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4.5 12.5 10 18 19.5 6.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          {point}
+        </span>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .trust { border-block: 1px solid var(--c-line); background: var(--c-surface); }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.2rem;
+    padding-block: 0.95rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--c-ink-soft);
+  }
+  .chip svg { color: var(--c-accent-ink); flex-shrink: 0; }
+</style>

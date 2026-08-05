@@ -1,0 +1,121 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site } from '../../lib/config';
+import FAQ from '../../components/FAQ.astro';
+
+export function getStaticPaths() {
+  return site.services.map((svc) => ({ params: { service: svc.slug }, props: { svc } }));
+}
+
+const { svc } = Astro.props;
+const e = site.entity;
+const others = site.services.filter((s) => s.slug !== svc.slug);
+const title = `${svc.title} — ${site.brand.short_name}, ${e.city}`;
+---
+
+<Base title={title} description={svc.summary}>
+  <article>
+    <header class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/services/">Services</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{svc.title}</span>
+        </nav>
+        <h1>{svc.title}</h1>
+        <p class="lede">{svc.summary}</p>
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <div class="body">
+        {svc.body.map((para) => <p>{para}</p>)}
+
+        <section class="scope card" aria-label="What's included">
+          <h2>Scope of work</h2>
+          <ul>
+            {svc.bullets.map((b) => (
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4.5 12.5 10 18 19.5 6.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                {b}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+
+      <aside class="rail">
+        <div class="card cta-card">
+          <h2>Get it looked at</h2>
+          <p>Free written estimate — no pressure, no surprise line items.</p>
+          <a class="btn btn-primary" href="/contact/">Request an estimate</a>
+          {e.phone && <a class="btn btn-ghost" href={e.phone_href}>Call {e.phone}</a>}
+        </div>
+        <nav class="card other" aria-label="Other services">
+          <h2>Other services</h2>
+          {others.map((o) => (
+            <a href={`/services/${o.slug}/`}>{o.title}</a>
+          ))}
+        </nav>
+      </aside>
+    </div>
+
+    <FAQ items={svc.faq} eyebrow={svc.title} heading="Common questions" />
+  </article>
+</Base>
+
+<style>
+  .page-head { padding-block: clamp(3rem, 7vw, 4.5rem) clamp(1.5rem, 3vw, 2.5rem); }
+  .crumbs {
+    display: flex;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    color: var(--c-ink-soft);
+    margin-bottom: 1rem;
+  }
+  .crumbs a { color: var(--c-accent-ink); font-weight: 600; text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); margin-bottom: 1rem; }
+  .lede { color: var(--c-ink-soft); font-size: 1.15rem; max-width: 54ch; }
+
+  .layout {
+    display: grid;
+    gap: 2.5rem;
+    grid-template-columns: 1fr;
+    padding-bottom: 1rem;
+  }
+  @media (min-width: 900px) {
+    .layout { grid-template-columns: 7fr 5fr; gap: 4rem; }
+  }
+  .body > p { margin-bottom: 1.1rem; color: var(--c-ink-soft); font-size: 1.05rem; }
+  .body > p:first-child { color: var(--c-ink); font-size: 1.12rem; }
+
+  .scope { padding: 1.5rem; margin-top: 1.5rem; }
+  .scope h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+  .scope ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+  .scope li { display: flex; gap: 0.7rem; align-items: baseline; }
+  .scope svg { color: var(--c-accent-ink); flex-shrink: 0; transform: translateY(2px); }
+
+  .rail { display: flex; flex-direction: column; gap: 1.1rem; }
+  @media (min-width: 900px) {
+    .rail { position: sticky; top: 6rem; align-self: start; }
+  }
+  .cta-card { padding: 1.5rem; background: var(--c-wash); }
+  .cta-card h2 { font-size: 1.15rem; }
+  .cta-card p { color: var(--c-ink-soft); margin-block: 0.5rem 1.1rem; }
+  .cta-card .btn { width: 100%; margin-bottom: 0.6rem; }
+  .cta-card .btn-ghost { background: var(--c-surface); }
+
+  .other { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.15rem; }
+  .other h2 { font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-ink-soft); margin-bottom: 0.75rem; font-family: var(--ff-body); font-weight: 700; }
+  .other a {
+    text-decoration: none;
+    font-weight: 600;
+    padding-block: 0.45rem;
+    border-bottom: 1px solid var(--c-line);
+  }
+  .other a:last-child { border-bottom: 0; }
+  .other a:hover { color: var(--c-accent-ink); }
+</style>

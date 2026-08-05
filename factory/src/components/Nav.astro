@@ -1,0 +1,155 @@
+---
+import { site } from '../lib/config';
+const e = site.entity;
+const links = [
+  { href: '/services/', label: 'Services' },
+  { href: '/service-area/', label: 'Service area' },
+  { href: '/about/', label: 'About' },
+  { href: '/contact/', label: 'Contact' },
+];
+const path = Astro.url.pathname;
+---
+
+<header class="nav-shell">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label={`${e.name} — home`}>
+      <span class="mark" aria-hidden="true">{site.brand.initials}</span>
+      <span class="brand-text">
+        <span class="brand-name">{site.brand.short_name}</span>
+        <span class="brand-tag">{site.brand.tagline}</span>
+      </span>
+    </a>
+
+    <nav class="links" aria-label="Main">
+      {links.map((l) => (
+        <a href={l.href} aria-current={path.startsWith(l.href) ? 'page' : undefined}>{l.label}</a>
+      ))}
+    </nav>
+
+    <div class="actions">
+      {e.phone && <a class="btn btn-primary phone" href={e.phone_href}>{e.phone}</a>}
+      <details class="menu">
+        <summary aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="sheet" aria-label="Mobile">
+          {links.map((l) => (
+            <a href={l.href}>{l.label}</a>
+          ))}
+          {e.phone && <a class="sheet-phone" href={e.phone_href}>Call {e.phone}</a>}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<style>
+  .nav-shell {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--c-bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--c-line);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    min-height: 4.25rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-decoration: none;
+    margin-right: auto;
+  }
+  .mark {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: var(--radius);
+    letter-spacing: 0.02em;
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+  .brand-name {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    font-size: 1.05rem;
+    letter-spacing: var(--ls-display);
+    text-transform: var(--tt-display);
+  }
+  .brand-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-ink-soft);
+  }
+  .links { display: flex; gap: 1.6rem; }
+  .links a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--c-ink-soft);
+    padding-block: 0.4rem;
+    border-bottom: 2px solid transparent;
+    transition: color 150ms ease, border-color 150ms ease;
+  }
+  .links a:hover { color: var(--c-ink); }
+  .links a[aria-current='page'] {
+    color: var(--c-ink);
+    border-bottom-color: var(--c-accent);
+  }
+  .actions { display: flex; align-items: center; gap: 0.75rem; }
+  .phone { min-height: 2.5rem; padding: 0.45rem 1rem; font-size: 0.92rem; }
+
+  .menu { display: none; position: relative; }
+  .menu summary {
+    list-style: none;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--c-line-strong);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .sheet {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.5rem);
+    display: flex;
+    flex-direction: column;
+    min-width: 14rem;
+    background: var(--c-surface);
+    border: 1px solid var(--c-line);
+    border-radius: var(--radius);
+    box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.35);
+    padding: 0.5rem;
+  }
+  .sheet a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.7rem 0.9rem;
+    border-radius: calc(var(--radius) / 1.5);
+  }
+  .sheet a:hover { background: var(--c-wash); }
+  .sheet-phone { color: var(--c-accent-ink); }
+
+  @media (max-width: 860px) {
+    .links { display: none; }
+    .menu { display: block; }
+    .phone { display: none; }
+  }
+</style>

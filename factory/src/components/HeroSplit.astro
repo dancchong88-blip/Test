@@ -1,0 +1,148 @@
+---
+/* "Split" hero — craftsman voice. Right panel is a material-swatch card
+   built from the shingle/grid motif, with an establishment badge. A photo
+   drops into the panel at production without changing the layout. */
+import { site } from '../lib/config';
+import Motif from './Motif.astro';
+
+const { hero, entity: e } = site;
+---
+
+<section class="hero">
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <h1>{hero.headline}</h1>
+      <p class="subhead">{hero.subhead}</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="/contact/">{hero.cta_primary}</a>
+        {hero.cta_secondary && <a class="btn btn-ghost" href={e.phone_href}>{hero.cta_secondary}</a>}
+      </div>
+      {hero.facts.length > 0 && (
+        <ul class="fact-chips">
+          {hero.facts.map((f) => (
+            <li>
+              <strong>{f.value}</strong> {f.label}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+
+    <div class="panel-frame">
+      <div class="panel">
+        <div class="panel-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+        {e.est_year ? (
+          <div class="badge">
+            <span class="badge-est">Est.</span>
+            <span class="badge-year">{e.est_year}</span>
+          </div>
+        ) : (
+          <div class="badge">
+            <span class="badge-year">{site.brand.initials}</span>
+            <span class="badge-est">{e.city}</span>
+          </div>
+        )}
+      </div>
+      <p class="panel-caption">Asphalt · metal · flat systems — {e.metro}</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    padding-block: clamp(3.5rem, 8vw, 6.5rem);
+    background: linear-gradient(var(--c-bg), var(--c-wash));
+  }
+  .grid {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 900px) {
+    .grid { grid-template-columns: 6.5fr 5.5fr; gap: 4.5rem; }
+  }
+  h1 {
+    font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+    margin-block: 1.1rem 1.2rem;
+    max-width: 17ch;
+  }
+  .subhead {
+    color: var(--c-ink-soft);
+    font-size: 1.15rem;
+    max-width: 46ch;
+    margin-bottom: 1.8rem;
+  }
+  .ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+  .fact-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.8rem;
+    padding: 0;
+    list-style: none;
+  }
+  .fact-chips li {
+    border: 1px solid var(--c-line-strong);
+    background: var(--c-surface);
+    border-radius: 999px;
+    padding: 0.4rem 0.95rem;
+    font-size: 0.9rem;
+    color: var(--c-ink-soft);
+  }
+  .fact-chips strong { color: var(--c-ink); font-weight: 750; }
+
+  .panel-frame { justify-self: center; width: min(100%, 26rem); }
+  .panel {
+    position: relative;
+    aspect-ratio: 4 / 3.4;
+    background: var(--c-surface);
+    border: 1px solid var(--c-line);
+    border-radius: calc(var(--radius) * 2);
+    overflow: hidden;
+    box-shadow: 0 26px 60px -30px rgb(0 0 0 / 0.3);
+  }
+  .panel-motif {
+    position: absolute;
+    inset: 0;
+    color: var(--c-line-strong);
+    opacity: 0.75;
+  }
+  .panel-motif :global(svg) { width: 100%; height: 100%; display: block; }
+  .badge {
+    position: absolute;
+    right: 1.1rem;
+    bottom: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 5.4rem;
+    min-height: 5.4rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+    transform: rotate(6deg);
+  }
+  .badge-est {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+  .badge-year {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    font-size: 1.45rem;
+    line-height: 1.1;
+  }
+  .panel-caption {
+    margin-top: 0.8rem;
+    font-size: 0.85rem;
+    color: var(--c-ink-soft);
+    text-align: center;
+    letter-spacing: 0.04em;
+  }
+</style>

@@ -1,0 +1,162 @@
+---
+/* "Ledger" hero — editorial left column + a job-record card styled like a
+   work order. The ledger card is the signature element: structure encoding
+   true facts (est., crew, license, territory), not decoration. */
+import { site } from '../lib/config';
+import Motif from './Motif.astro';
+
+const { hero, entity: e } = site;
+const rows: { label: string; value: string }[] = hero.facts.map((f) => ({
+  label: f.label,
+  value: f.value,
+}));
+if (rows.length < 4) rows.push({ label: 'service area', value: e.metro });
+if (rows.length < 4) rows.push({ label: 'estimates', value: 'Free, in writing' });
+---
+
+<section class="hero">
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <h1>{hero.headline}</h1>
+      <p class="subhead">{hero.subhead}</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="/contact/">{hero.cta_primary}</a>
+        {hero.cta_secondary && <a class="btn btn-ghost" href={e.phone_href}>{hero.cta_secondary}</a>}
+      </div>
+    </div>
+
+    <aside class="ledger card" aria-label="Company record">
+      <div class="ledger-head">
+        <span class="stamp" aria-hidden="true">{site.brand.initials}</span>
+        <span class="ledger-title">Job record</span>
+        <span class="ledger-no" aria-hidden="true">№ 001</span>
+      </div>
+      <dl class="ledger-rows">
+        {rows.slice(0, 4).map((r) => (
+          <div class="row">
+            <dt>{r.label}</dt>
+            <dd>{r.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <div class="ledger-foot">
+        <span>{e.city_state}</span>
+        {e.phone && <a href={e.phone_href}>{e.phone}</a>}
+      </div>
+    </aside>
+  </div>
+  <div class="hero-motif" aria-hidden="true"><Motif kind={site.theme.motif} /></div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(3.5rem, 9vw, 7rem) clamp(4.5rem, 10vw, 8rem);
+  }
+  .grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 900px) {
+    .grid { grid-template-columns: 7fr 5fr; gap: 4rem; }
+  }
+  h1 {
+    font-size: clamp(2.5rem, 5.6vw, 4.1rem);
+    margin-block: 1.1rem 1.2rem;
+    max-width: 16ch;
+  }
+  .subhead {
+    color: var(--c-ink-soft);
+    font-size: 1.15rem;
+    max-width: 46ch;
+    margin-bottom: 1.8rem;
+  }
+  .ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+  .ledger {
+    justify-self: center;
+    width: min(100%, 24rem);
+    box-shadow: 0 24px 60px -28px rgb(0 0 0 / 0.35);
+  }
+  .ledger-head {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1.5px dashed var(--c-line-strong);
+  }
+  .stamp {
+    display: grid;
+    place-items: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border: 2px solid var(--c-accent);
+    color: var(--c-accent-ink);
+    font-family: var(--ff-display);
+    font-weight: 700;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    transform: rotate(-6deg);
+  }
+  .ledger-title {
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .ledger-no {
+    margin-left: auto;
+    color: var(--c-ink-soft);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+  .ledger-rows { padding: 0.5rem 1.25rem; }
+  .row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.7rem;
+  }
+  .row + .row { border-top: 1px solid var(--c-line); }
+  dt {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-ink-soft);
+  }
+  dd {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    font-size: 1.15rem;
+    text-align: right;
+  }
+  .ledger-foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1.25rem;
+    background: var(--c-wash);
+    border-top: 1.5px dashed var(--c-line-strong);
+    font-size: 0.92rem;
+    border-radius: 0 0 var(--radius) var(--radius);
+  }
+  .ledger-foot a { font-weight: 700; text-decoration: none; color: var(--c-accent-ink); }
+
+  .hero-motif {
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.35rem;
+    color: var(--c-line-strong);
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .hero-motif :global(svg) { width: 100%; height: auto; display: block; }
+</style>

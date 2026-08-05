@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../lib/config';
+import AboutBlock from '../components/AboutBlock.astro';
+import TrustBar from '../components/TrustBar.astro';
+import ServiceAreaPanel from '../components/ServiceAreaPanel.astro';
+
+const e = site.entity;
+const title = `About — ${site.brand.short_name}, ${e.city}`;
+const description = `Who's behind ${e.name}: a ${e.city} ${site.brand.tagline.toLowerCase()} company serving the ${e.metro} area.`;
+---
+
+<Base title={title} description={description}>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>The company behind the roof.</h1>
+    </div>
+  </section>
+  <TrustBar />
+  <AboutBlock />
+  <ServiceAreaPanel />
+</Base>
+
+<style>
+  .page-head { padding-block: clamp(3rem, 7vw, 5rem) clamp(1.5rem, 3vw, 2.5rem); }
+  h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); margin-top: 1rem; }
+</style>

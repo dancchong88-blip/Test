@@ -1,0 +1,42 @@
+---
+import { site } from '../lib/config';
+const about = site.about;
+---
+
+<section class="section section-wash">
+  <div class="wrap grid">
+    <div class="rail">
+      <p class="eyebrow">Who you're hiring</p>
+      <h2>{about.heading}</h2>
+    </div>
+    <div class="body">
+      {about.paragraphs.map((para) => <p>{para}</p>)}
+      {about.owner_line && <p class="sig">— {about.owner_line}</p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  @media (min-width: 860px) {
+    .grid { grid-template-columns: 5fr 7fr; gap: 4rem; }
+    .rail { position: sticky; top: 6rem; }
+  }
+  h2 { margin-top: 0.9rem; max-width: 14ch; }
+  .body p { margin-bottom: 1.1rem; color: var(--c-ink-soft); font-size: 1.05rem; }
+  .body p:first-child { color: var(--c-ink); font-size: 1.15rem; }
+  .sig {
+    font-family: var(--ff-display);
+    font-weight: var(--fw-display);
+    letter-spacing: var(--ls-display);
+    color: var(--c-ink) !important;
+    border-top: 2px solid var(--c-accent);
+    padding-top: 1rem;
+    width: fit-content;
+  }
+</style>
