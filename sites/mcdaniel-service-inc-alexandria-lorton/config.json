@@ -1,0 +1,271 @@
+{
+  "slug": "mcdaniel-service-inc-alexandria-lorton",
+  "mode": "preview",
+  "family": "hvac",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "McDaniel Service Inc.",
+    "phone": null,
+    "phone_href": null,
+    "city": "Alexandria/Lorton",
+    "state": null,
+    "city_state": "Alexandria/Lorton",
+    "metro": "DC–Philly–Baltimore",
+    "owner": "Bob McDaniel (Owner/President)",
+    "owner_short": "Bob McDaniel",
+    "years": 20,
+    "est_year": null,
+    "employees": 8,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "mcdanielservice.com"
+  },
+  "brand": {
+    "display_name": "McDaniel Service Inc.",
+    "short_name": "McDaniel Service",
+    "initials": "MS",
+    "tagline": "Heating & cooling"
+  },
+  "theme": {
+    "id": "meridian",
+    "label": "Meridian",
+    "dark": false,
+    "fonts": {
+      "display": "'Fraunces Variable', serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "-0.015em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F3F6F9",
+      "ink": "#1A2B3C",
+      "ink_soft": "#4A5B6C",
+      "primary": "#1C3B5A",
+      "on_primary": "#FFFFFF",
+      "accent": "#2762A8",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#22568F",
+      "line": "#DCE3E9",
+      "line_strong": "#B3C0CC",
+      "wash": "#EAF0F5"
+    },
+    "radius": "5px",
+    "hero_variant": "ledger",
+    "motif": "airflow"
+  },
+  "hero": {
+    "eyebrow": "Alexandria/Lorton heating & cooling",
+    "headline": "Comfortable should be the default.",
+    "subhead": "McDaniel Service Inc. keeps DC–Philly–Baltimore homes and businesses heated, cooled, and breathing right — honest diagnostics, clear pricing, and systems tuned to last.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "20",
+        "label": "years keeping DC–Philly–Baltimore comfortable"
+      },
+      {
+        "value": "8",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "20 years serving DC–Philly–Baltimore",
+    "Owner-run by Bob McDaniel",
+    "8-person local crew",
+    "Serving Alexandria/Lorton & the DC–Philly–Baltimore area"
+  ],
+  "services": [
+    {
+      "slug": "ac-repair",
+      "title": "AC repair",
+      "nav_label": "AC repair",
+      "summary": "Diagnosis and repair for systems that won't cool, won't start, or won't stop running — fixed at the fault, not patched at the symptom.",
+      "body": [
+        "A struggling air conditioner usually announces itself: warm air, short cycling, ice on the lines, a breaker that keeps tripping. McDaniel Service Inc. runs the system, reads what it's actually doing, and quotes the repair before touching a wrench.",
+        "If a repair is throwing good money after a failing compressor, you'll hear that plainly — with numbers, so the repair-or-replace call is yours to make."
+      ],
+      "bullets": [
+        "Full-system diagnostic, not a parts guess",
+        "Refrigerant leak detection and repair",
+        "Compressor, capacitor, and fan motor replacement",
+        "Coil cleaning and airflow correction",
+        "Written quote before work begins"
+      ],
+      "faq": [
+        {
+          "q": "My AC runs but the house won't cool — what's wrong?",
+          "a": "Common culprits are low refrigerant from a leak, a dirty or frozen coil, a weak capacitor, or ductwork losing conditioned air. A proper diagnostic pins it down; guessing at parts gets expensive."
+        },
+        {
+          "q": "Is it worth repairing an older AC unit?",
+          "a": "Depends on the failure and the unit's age. A cheap part on a 9-year-old system, yes. A compressor on a 15-year-old system, usually no — and we'll show you the math either way."
+        }
+      ]
+    },
+    {
+      "slug": "heating-repair",
+      "title": "Heating & furnace repair",
+      "nav_label": "Heating",
+      "summary": "Furnaces, heat pumps, and boilers diagnosed and repaired properly — with safety checks that catch what a quick fix misses.",
+      "body": [
+        "Heat that quits on the coldest night is not a coincidence — that's when systems work hardest and weak parts fail. McDaniel Service Inc. diagnoses ignition, airflow, and control failures at the source and repairs them to spec.",
+        "Every furnace repair includes the safety side: heat exchanger condition, venting, and carbon monoxide checks. A furnace that runs isn't automatically a furnace that's safe."
+      ],
+      "bullets": [
+        "Furnace, heat pump, and boiler repair",
+        "Ignition and pilot system faults",
+        "Blower and airflow problems",
+        "Thermostat and control wiring",
+        "Heat exchanger and CO safety checks included"
+      ],
+      "faq": [
+        {
+          "q": "Why does my furnace start, then shut off after a few minutes?",
+          "a": "Short cycling is usually overheating from restricted airflow, a failing flame sensor, or an oversized system. It wastes fuel and wears parts fast — worth diagnosing before it becomes a no-heat call."
+        }
+      ]
+    },
+    {
+      "slug": "hvac-installation",
+      "title": "System replacement & installation",
+      "nav_label": "Installation",
+      "summary": "Right-sized heating and cooling systems installed to manufacturer spec — load-calculated for the building, not guessed from the old unit's sticker.",
+      "body": [
+        "Most comfort problems trace back to installation shortcuts: oversized equipment, starved ductwork, refrigerant charged by feel. McDaniel Service Inc. sizes replacements against the building's actual load and commissions the system so it performs the way its ratings promise.",
+        "You get options quoted in writing — good, better, best — with operating-cost differences explained, not just price tags."
+      ],
+      "bullets": [
+        "Load calculation before equipment selection",
+        "Furnaces, heat pumps, ACs, and mini-splits",
+        "Ductwork corrections where the system needs them",
+        "Full commissioning: charge, airflow, and controls verified",
+        "Manufacturer-spec installation for valid warranties"
+      ],
+      "faq": [
+        {
+          "q": "How long does a system replacement take?",
+          "a": "A straightforward changeout runs one to two days. Add time for duct corrections or electrical upgrades — you'll know the schedule with the quote."
+        },
+        {
+          "q": "Should I replace both the AC and furnace together?",
+          "a": "If both are past mid-life, usually yes — matched systems perform better and the combined labor is cheaper than two separate installs. If one is young, we'll say so."
+        }
+      ]
+    },
+    {
+      "slug": "maintenance-plans",
+      "title": "Tune-ups & maintenance",
+      "nav_label": "Maintenance",
+      "summary": "Seasonal tune-ups that catch small failures before they take the system down in July or January.",
+      "body": [
+        "Heating and cooling equipment fails on the days it works hardest. Seasonal maintenance — spring for cooling, fall for heat — keeps efficiency where it should be and finds weak capacitors, dirty burners, and slipping motors while they're cheap fixes.",
+        "McDaniel Service Inc. documents each visit: what was checked, what's wearing, what to budget for. No mystery upsells."
+      ],
+      "bullets": [
+        "Spring cooling and fall heating tune-ups",
+        "Coil, burner, and blower cleaning",
+        "Electrical and refrigerant checks",
+        "Filter and airflow review",
+        "Written condition report every visit"
+      ],
+      "faq": [
+        {
+          "q": "Is annual maintenance actually worth it?",
+          "a": "For equipment you plan to keep, yes — clean coils and correct charge protect efficiency, and most breakdowns start as small measurable faults months earlier. It also keeps most manufacturer warranties valid."
+        }
+      ]
+    },
+    {
+      "slug": "indoor-air-quality",
+      "title": "Indoor air quality",
+      "nav_label": "Air quality",
+      "summary": "Filtration, ventilation, and humidity control matched to the actual problem — dust, allergies, dryness, or stale air.",
+      "body": [
+        "Air quality fixes only work when they match the complaint. Better filtration for dust and allergens, ventilation for stale tight houses, humidity control for dry winters and clammy summers. McDaniel Service Inc. starts with what's bothering you, not with a product catalog.",
+        "Everything installs into the system you already have, sized so it doesn't choke airflow — the most common IAQ installation mistake."
+      ],
+      "bullets": [
+        "Media and HEPA-grade filtration upgrades",
+        "Whole-home humidifiers and dehumidifiers",
+        "Ventilation for tight, stale houses",
+        "Duct sealing and cleaning where warranted",
+        "Airflow-safe sizing on every install"
+      ],
+      "faq": [
+        {
+          "q": "Will a better filter fix the dust in my house?",
+          "a": "Often — but only if the duct returns are sized for it. A dense filter on starved returns just chokes the blower. We check that first, then recommend the filter your system can actually handle."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-hvac",
+      "title": "Commercial HVAC",
+      "nav_label": "Commercial",
+      "summary": "Rooftop units, split systems, and maintenance programs for DC–Philly–Baltimore commercial spaces — scheduled around your operating hours.",
+      "body": [
+        "Commercial comfort failures cost more than comfort — they cost customers and staff. McDaniel Service Inc. services rooftop units and commercial splits with response prioritized by how hard the failure hits your operation.",
+        "Planned maintenance keeps units off the emergency list and gives you a documented history for budgeting replacements before they choose their own timing."
+      ],
+      "bullets": [
+        "Rooftop unit repair and replacement",
+        "Commercial split and ductless systems",
+        "Planned maintenance programs",
+        "After-hours and weekend scheduling",
+        "Documented service history per unit"
+      ],
+      "faq": [
+        {
+          "q": "Can you work around business hours?",
+          "a": "Yes — replacements and noisy work schedule for closed hours where the building allows it. Emergency response is triaged by operational impact."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "McDaniel Service Inc. is based in Alexandria/Lorton and runs service calls across the DC–Philly–Baltimore area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Alexandria/Lorton and surrounding DC–Philly–Baltimore communities"
+  },
+  "about": {
+    "heading": "About McDaniel Service Inc.",
+    "paragraphs": [
+      "McDaniel Service Inc. is a Alexandria/Lorton heating and cooling company serving the DC–Philly–Baltimore area — repair, replacement, and maintenance for homes and commercial buildings.",
+      "The company is run by Bob McDaniel, which shows up where it matters: diagnostics you can trust, quotes that hold, and a crew accountable to the name on the truck.",
+      "The approach is simple: measure before recommending, quote in writing, install to spec, and stand behind the work. No scare tactics, no equipment you don't need."
+    ],
+    "owner_line": "Bob McDaniel, McDaniel Service Inc."
+  },
+  "contact": {
+    "form_intro": "Tell us what the system is doing — or not doing — and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; no-heat and no-cool emergencies triaged first."
+  },
+  "cta_band": {
+    "heading": "Comfort shouldn't be a gamble.",
+    "sub": "Free written estimates across the DC–Philly–Baltimore area."
+  },
+  "ui": {
+    "services_lede": "Repair to full replacement — one crew accountable for heat, cooling, and air.",
+    "services_page": {
+      "headline": "Everything comfort runs on.",
+      "lede": "Cooling, heating, air quality, and the maintenance that keeps them off the emergency list. Every job starts with a real diagnostic and a written scope."
+    },
+    "panel_caption": "Furnaces · heat pumps · AC — DC–Philly–Baltimore",
+    "form_message_label": "What's the system doing?",
+    "form_placeholder": "e.g. AC runs all afternoon but upstairs never cools below 78"
+  },
+  "seo": {
+    "title": "McDaniel Service Inc. — Heating & Cooling in Alexandria/Lorton | AC Repair, Furnace & Installation",
+    "description": "McDaniel Service Inc.: Alexandria/Lorton HVAC company for AC repair, heating repair, system replacement, and maintenance across the DC–Philly–Baltimore area. Free…",
+    "schema_type": "HVACBusiness"
+  },
+  "footer": {
+    "line": "AC repair, heating & system replacement — Alexandria/Lorton, DC–Philly–Baltimore area."
+  }
+}

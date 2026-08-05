@@ -59,10 +59,10 @@
   "slug": "donald-duct-steam-houston",
   "id": "2c0008ca300f",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

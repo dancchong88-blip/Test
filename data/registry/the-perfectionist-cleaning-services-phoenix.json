@@ -59,10 +59,10 @@
   "slug": "the-perfectionist-cleaning-services-phoenix",
   "id": "b853fbdd4af9",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

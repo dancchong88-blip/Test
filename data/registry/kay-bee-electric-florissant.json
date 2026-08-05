@@ -59,10 +59,10 @@
   "slug": "kay-bee-electric-florissant",
   "id": "465ca4291eb8",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "voltage",
     "updated_at": "2026-08-05"
   }
 }

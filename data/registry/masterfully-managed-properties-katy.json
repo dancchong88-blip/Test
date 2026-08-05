@@ -59,10 +59,10 @@
   "slug": "masterfully-managed-properties-katy",
   "id": "7a8ebf0a3b34",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

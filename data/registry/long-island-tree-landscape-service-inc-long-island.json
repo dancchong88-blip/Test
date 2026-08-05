@@ -59,10 +59,10 @@
   "slug": "long-island-tree-landscape-service-inc-long-island",
   "id": "4ad06303f4da",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

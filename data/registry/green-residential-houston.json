@@ -59,10 +59,10 @@
   "slug": "green-residential-houston",
   "id": "ab105481cafb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "holda-construction-inc-palatine",
   "id": "cbfd06454420",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cedar-crest",
     "updated_at": "2026-08-05"
   }
 }

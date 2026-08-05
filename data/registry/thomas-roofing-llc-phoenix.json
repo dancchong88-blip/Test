@@ -59,10 +59,10 @@
   "slug": "thomas-roofing-llc-phoenix",
   "id": "2ecda0616f65",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cedar-crest",
     "updated_at": "2026-08-05"
   }
 }

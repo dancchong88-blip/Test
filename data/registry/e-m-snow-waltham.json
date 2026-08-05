@@ -59,10 +59,10 @@
   "slug": "e-m-snow-waltham",
   "id": "d6c24d0a34fb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

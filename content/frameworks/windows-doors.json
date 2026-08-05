@@ -1,0 +1,207 @@
+{
+  "family": "specialty-install",
+  "framework": "windows-doors",
+  "schema_type": "LocalBusiness",
+  "trade_noun": "windows & doors",
+  "tagline": "Windows & doors",
+  "hero_voices": {
+    "craft": {
+      "eyebrow": "{city} windows & doors",
+      "headline": "The parts of the house you touch every day.",
+      "subhead": "{name} replaces and installs windows and doors across {metro} — measured right, flashed right, and sealed so the weather stays where it belongs."
+    },
+    "direct": {
+      "eyebrow": "Windows & doors — {city}",
+      "headline": "Measured. Sealed. Done right.",
+      "subhead": "Replacement windows, entry doors, and patio sliders from {name} — installed square, insulated, and finished clean, with a written quote first."
+    },
+    "heritage": {
+      "eyebrow": "Serving {city} since {est_year}",
+      "headline": "Framing {city}'s views since {est_year}.",
+      "subhead": "{years} years of windows and doors across {metro} — {name} lasts because its installs don't leak, stick, or whistle."
+    }
+  },
+  "cta_primary": "Request a free estimate",
+  "cta_secondary": "Call {phone}",
+  "trust_templates": [
+    { "requires": ["years"], "text": "{years} years serving {metro}" },
+    { "requires": ["license_display"], "text": "Licensed — {license_display}" },
+    { "requires": ["owner_short"], "text": "Owner-run by {owner_short}" },
+    { "requires": ["employees"], "text": "{employees}-person crew" },
+    { "requires": ["metro_differs"], "text": "Serving {city} & the {metro} area" },
+    { "requires": ["!metro_differs"], "text": "Serving {city} & nearby communities" },
+    { "requires": [], "text": "In-home measure, written quote" }
+  ],
+  "hero_facts": [
+    { "requires": ["years"], "value": "{years}", "label": "years in {metro} openings" },
+    { "requires": ["est_year"], "value": "{est_year}", "label": "established" },
+    { "requires": ["employees"], "value": "{employees}", "label": "person crew" }
+  ],
+  "services": [
+    {
+      "slug": "window-replacement",
+      "title": "Window replacement",
+      "nav_label": "Windows",
+      "summary": "Drafty, fogged, or painted-shut windows replaced with units measured to the opening and installed square, insulated, and flashed.",
+      "body": [
+        "Replacement windows earn their price at the install: measured to the actual opening, set square and plumb, insulated at the gaps, and flashed so water sheds out — not in. {name} installs vinyl, fiberglass, and wood-clad units with the care the manufacturer's warranty quietly assumes.",
+        "Full-frame or insert replacement gets decided by the condition of what's there, and you'll hear the honest case for each."
+      ],
+      "bullets": [
+        "Vinyl, fiberglass, and wood-clad units",
+        "Insert and full-frame replacement",
+        "Squared, shimmed, insulated installs",
+        "Proper flashing and exterior sealing",
+        "Interior trim finished clean"
+      ],
+      "faq": [
+        { "q": "My windows fog between the panes — repair or replace?", "a": "Fogging means the sealed unit has failed. On common sizes, replacing just the glass unit can make sense; on aging frames it's usually the window's retirement notice. We'll quote the honest option for each opening." },
+        { "q": "Do new windows really cut energy bills?", "a": "They help — most where the old units are single-pane or leaking air. The honest framing: comfort and drafts improve immediately; payback arrives over years. We'll tell you which openings matter most." }
+      ]
+    },
+    {
+      "slug": "entry-doors",
+      "title": "Entry doors",
+      "nav_label": "Entry doors",
+      "summary": "Front and side doors that close with a solid thunk — hung square, sealed tight, and locked properly.",
+      "body": [
+        "An entry door is security, weather, and first impression in one slab. {name} installs fiberglass, steel, and wood entries hung square in reinforced frames — so they latch without lifting, seal without slamming, and look right from the curb.",
+        "Existing doors that stick, whistle, or daylight at the corners can often be re-hung and re-sealed; you'll get that option when it's real."
+      ],
+      "bullets": [
+        "Fiberglass, steel, and wood entry systems",
+        "Reinforced strike and deadbolt installation",
+        "Square hang: no stick, no slam",
+        "Weatherstripping and threshold sealing",
+        "Sidelites and transoms"
+      ],
+      "faq": [
+        { "q": "Why does my new door still leak air?", "a": "Because doors seal at the fit, not the slab — an out-of-square hang defeats the best weatherstripping. The fix is a proper re-hang and adjustment, which is exactly the part careful installers don't skip." }
+      ]
+    },
+    {
+      "slug": "patio-sliding-doors",
+      "title": "Patio & sliding doors",
+      "nav_label": "Patio doors",
+      "summary": "Sliders and French doors that glide, latch, and keep the weather out — the hardest-working openings in the house.",
+      "body": [
+        "Patio doors carry big glass, daily cycles, and direct weather — and show their install quality fastest. {name} sets sliders and French doors dead level (the difference between gliding and grinding), flashes the sill like the exterior wall it is, and tunes rollers and locks before calling it done.",
+        "Dragging older sliders can often be revived with new rollers and track service; worth asking before replacing."
+      ],
+      "bullets": [
+        "Sliding, French, and multi-panel doors",
+        "Dead-level installation for smooth glide",
+        "Sill flashing and drainage done right",
+        "Roller and track service on existing doors",
+        "Screens fitted and aligned"
+      ],
+      "faq": [
+        { "q": "Can a dragging slider be fixed without replacement?", "a": "Often, yes — worn rollers and dirty or dented track cause most dragging. New rollers and track service cost a fraction of a new door; when the frame itself has failed, we'll show you why." }
+      ]
+    },
+    {
+      "slug": "window-door-repair",
+      "title": "Repair & glass service",
+      "nav_label": "Repair",
+      "summary": "Failed glass units, broken hardware, sticking sashes, rotten sills — repaired where repair is honest, quoted for replacement where it isn't.",
+      "body": [
+        "Not every failed window is a replacement sale. {name} replaces fogged glass units, repairs balances and cranks, frees painted-shut sashes, and rebuilds weathered sills and brickmould — the repairs that buy good frames another decade.",
+        "Where rot or frame failure makes repair a bad investment, the replacement quote comes with the evidence."
+      ],
+      "bullets": [
+        "Sealed glass unit replacement",
+        "Balance, crank, and lock hardware",
+        "Sash and slider operation service",
+        "Sill and brickmould repair",
+        "Honest repair-vs-replace assessment"
+      ],
+      "faq": [
+        { "q": "One window fogged — do I have to replace the whole thing?", "a": "Usually not. If the frame is sound, a new sealed glass unit restores clarity and function for far less than a full replacement. That's the first option we quote when it's honest." }
+      ]
+    },
+    {
+      "slug": "energy-upgrades",
+      "title": "Energy & comfort upgrades",
+      "nav_label": "Energy",
+      "summary": "Air sealing, low-E glass choices, and the upgrade order that actually moves comfort and bills — with straight talk about what won't.",
+      "body": [
+        "The drafty-house fix has an honest order: seal the leaks first, then upgrade the worst openings, then the rest as budget allows. {name} assesses where your envelope actually loses — and matches glass packages and frame materials to your climate, not to the priciest line on the brochure.",
+        "You'll get the plan in priority order, so every dollar goes where the draft is."
+      ],
+      "bullets": [
+        "Draft and air-seal assessment",
+        "Low-E and gas-fill glass guidance by climate",
+        "Worst-first upgrade sequencing",
+        "Weatherstripping and threshold refresh",
+        "Straight talk on payback timelines"
+      ],
+      "faq": [
+        { "q": "Which matters more — the glass package or the install?", "a": "The install. A mid-grade window installed square and sealed beats a premium unit in a leaky opening every time. Buy good glass, but budget for the craftsmanship around it." }
+      ]
+    },
+    {
+      "slug": "commercial-glazing",
+      "title": "Commercial doors & storefront",
+      "nav_label": "Commercial",
+      "summary": "Storefront doors, commercial windows, and glass replacement for {metro} businesses — scheduled around your hours, documented for your landlord.",
+      "body": [
+        "Commercial openings work harder and fail more publicly: a storefront door that won't latch is a security problem with a schedule. {name} services and replaces commercial doors, closers, and glazing with response triaged by exposure and work planned around operating hours.",
+        "Documentation runs landlord-grade — scopes, compliance, and the paper trail your lease asks for."
+      ],
+      "bullets": [
+        "Storefront door and closer service",
+        "Commercial window and glass replacement",
+        "Panic hardware and ADA operators",
+        "Board-up and rapid response",
+        "After-hours scheduling available"
+      ],
+      "faq": [
+        { "q": "Our storefront door won't close right — urgent?", "a": "Treat it as urgent — a door that doesn't latch is a security and liability issue, and closers that slam damage the frame fast. Closer adjustment or replacement is a quick visit; call it in." }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": [
+      { "requires": ["metro_differs"], "text": "{name} is based in {city} and installs across the {metro} area. If you're nearby but unsure, call — if it's not our territory, we'll say so." },
+      { "requires": ["!metro_differs"], "text": "{name} is based in {city} and installs across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so." }
+    ],
+    "localities_line": [
+      { "requires": ["metro_differs"], "text": "{city} and surrounding {metro} communities" },
+      { "requires": ["!metro_differs"], "text": "{city} and surrounding communities" }
+    ]
+  },
+  "about": {
+    "heading": "About {name}",
+    "paragraphs": [
+      { "requires": ["est_year", "years"], "text": "{name} has installed windows and doors in {city} since {est_year} — {years} years of openings across {metro} that still close the way they did on day one. In this trade, callbacks are the report card; ours is quiet." },
+      { "requires": ["!est_year"], "text": "{name} is a {city} window and door company serving the {metro} area — replacement, installation, and repair for homes and storefronts." },
+      { "requires": ["owner_short"], "text": "The company is run by {owner_short}, and it measures like it: twice, in person, with the quote in writing before anything is ordered." },
+      { "requires": [], "text": "The approach is simple: measure in person, quote in writing, install square and sealed, and leave the trim looking like nothing ever happened — except the draft is gone." }
+    ],
+    "owner_line_template": { "requires": ["owner_short"], "text": "{owner_short}, {name}" }
+  },
+  "contact": {
+    "form_intro": "Tell us about the openings — how many, what's wrong, what you have in mind — and we'll come back with a time and a written estimate.",
+    "hours_note": "Calls answered during business hours; broken-glass and security calls triaged first."
+  },
+  "cta_band": {
+    "heading": "That draft has been on the list long enough.",
+    "sub": "Free in-home estimates across the {metro} area."
+  },
+  "ui": {
+    "services_lede": "Windows, entries, and sliders — measured right, sealed tight, finished clean.",
+    "services_page": {
+      "headline": "Every opening in the envelope.",
+      "lede": "Replacement windows, entry and patio doors, repair, and energy upgrades — measured in person and quoted in writing."
+    },
+    "panel_caption": "Windows · entries · sliders — {metro}",
+    "form_message_label": "What needs attention?",
+    "form_placeholder": "e.g. two fogged living-room windows, and the front door sticks every winter"
+  },
+  "seo": {
+    "title": "{name} — Windows & Doors in {city} | Replacement, Entry & Patio",
+    "description": "{name}: {city} window and door company for replacement windows, entry doors, patio sliders, and repair across the {metro} area. Free estimates{license_suffix}."
+  },
+  "footer_line": "Window & door replacement, repair & installation — {city}, {metro} area."
+}

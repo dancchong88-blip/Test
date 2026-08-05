@@ -59,10 +59,10 @@
   "slug": "greenscapes-lawn-and-landscape-league-city",
   "id": "0d086b55eb48",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "prairie",
     "updated_at": "2026-08-05"
   }
 }

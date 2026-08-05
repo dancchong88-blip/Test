@@ -59,10 +59,10 @@
   "slug": "blue-ribbon-carpet-sales-burbank",
   "id": "b0853a6c064a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

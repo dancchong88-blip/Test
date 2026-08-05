@@ -59,10 +59,10 @@
   "slug": "lion-gate-pest-control-tujunga",
   "id": "e326cba7f388",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sentinel",
     "updated_at": "2026-08-05"
   }
 }

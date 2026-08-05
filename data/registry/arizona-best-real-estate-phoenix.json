@@ -59,10 +59,10 @@
   "slug": "arizona-best-real-estate-phoenix",
   "id": "68badfed0801",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

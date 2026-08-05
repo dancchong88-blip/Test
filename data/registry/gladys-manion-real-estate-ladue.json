@@ -59,10 +59,10 @@
   "slug": "gladys-manion-real-estate-ladue",
   "id": "d855c9d0927c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

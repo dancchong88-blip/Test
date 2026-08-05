@@ -59,10 +59,10 @@
   "slug": "bernstein-realty-houston",
   "id": "d33bbc31e303",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "the-cutting-edge-lawn-tree-landscape-sprinkler-blue-springs",
   "id": "2ca481d80791",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "arbor",
     "updated_at": "2026-08-05"
   }
 }

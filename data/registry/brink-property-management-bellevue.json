@@ -59,10 +59,10 @@
   "slug": "brink-property-management-bellevue",
   "id": "9d3f1551483c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "bender-s-auto-care-covina",
   "id": "0e4a71a22f38",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

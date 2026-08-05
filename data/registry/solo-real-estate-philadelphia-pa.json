@@ -59,10 +59,10 @@
   "slug": "solo-real-estate-philadelphia-pa",
   "id": "52335eeb5c49",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

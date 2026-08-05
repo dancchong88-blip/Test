@@ -1,0 +1,263 @@
+{
+  "slug": "masterfully-managed-properties-katy",
+  "mode": "preview",
+  "family": "real-estate",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Masterfully Managed Properties",
+    "phone": null,
+    "phone_href": null,
+    "city": "Katy",
+    "state": null,
+    "city_state": "Katy",
+    "metro": "Houston",
+    "owner": "Jennifer Godwin",
+    "owner_short": "Jennifer Godwin",
+    "years": 25,
+    "est_year": null,
+    "employees": 7,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "masterfullymanagedproperties.com"
+  },
+  "brand": {
+    "display_name": "Masterfully Managed Properties",
+    "short_name": "Masterfully Managed Properties",
+    "initials": "MM",
+    "tagline": "Real estate"
+  },
+  "theme": {
+    "id": "atlas",
+    "label": "Atlas",
+    "dark": true,
+    "fonts": {
+      "display": "'Archivo Variable', sans-serif",
+      "body": "'Source Sans 3 Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.015em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#131720",
+      "surface": "#1C222E",
+      "ink": "#EAEDF2",
+      "ink_soft": "#A2ABB8",
+      "primary": "#EAEDF2",
+      "on_primary": "#131720",
+      "accent": "#E9C222",
+      "on_accent": "#171303",
+      "accent_ink": "#E9C222",
+      "line": "#272E3C",
+      "line_strong": "#3D4759",
+      "wash": "#1D2431"
+    },
+    "radius": "3px",
+    "hero_variant": "banner",
+    "motif": "skyline"
+  },
+  "hero": {
+    "eyebrow": "Buy · Sell — Katy",
+    "headline": "Priced right. Sold well.",
+    "subhead": "Masterfully Managed Properties works Houston like a local — honest valuations, sharp negotiation, and communication you never have to chase.",
+    "cta_primary": "Get a free home valuation",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "25",
+        "label": "years in Houston real estate"
+      }
+    ]
+  },
+  "trust_points": [
+    "25 years in Houston real estate",
+    "Led by Jennifer Godwin",
+    "Serving Katy & the Houston area",
+    "No-obligation valuations"
+  ],
+  "services": [
+    {
+      "slug": "sell-your-home",
+      "title": "Sell your home",
+      "nav_label": "Sell",
+      "summary": "Pricing built from real comparables, preparation that pays for itself, and marketing that reaches the buyers who close.",
+      "body": [
+        "A listing succeeds or fails in its first two weeks, and pricing decides it. Masterfully Managed Properties builds your price from what actually closed nearby — not from what wins the listing appointment — and tells you plainly which preparations return more than they cost.",
+        "From photography to offer negotiation to the closing table, you'll know what's happening and why, before it happens."
+      ],
+      "bullets": [
+        "Comparable-based pricing analysis",
+        "Preparation and staging guidance that pays back",
+        "Professional listing marketing",
+        "Offer negotiation and terms strategy",
+        "Communication through every stage of closing"
+      ],
+      "faq": [
+        {
+          "q": "What does it cost to find out what my home is worth?",
+          "a": "Nothing. A valuation is how we earn the conversation — you get the number and the reasoning behind it, with no obligation to list."
+        },
+        {
+          "q": "Should I renovate before selling?",
+          "a": "Usually less than you'd think. Paint, light fixes, and presentation routinely pay back; major remodels rarely return their cost at sale. We'll walk the house and tell you which is which."
+        }
+      ]
+    },
+    {
+      "slug": "buy-a-home",
+      "title": "Buy a home",
+      "nav_label": "Buy",
+      "summary": "Search, tour, offer, and close with someone who knows what Houston homes are actually worth — and when to walk away.",
+      "body": [
+        "Buying well is mostly discipline: knowing the neighborhoods, reading the disclosure, writing an offer that's strong where it matters and protected where it counts. Masterfully Managed Properties keeps your budget the boss and your contingencies intact.",
+        "You'll hear the honest read on every house — including the ones to walk away from. The right house is the one you're glad you bought a year later."
+      ],
+      "bullets": [
+        "Neighborhood-level market knowledge",
+        "Showings on your schedule",
+        "Offer strategy for competitive situations",
+        "Inspection and disclosure review guidance",
+        "Negotiation through repairs and closing"
+      ],
+      "faq": [
+        {
+          "q": "Do I pay my buyer's agent?",
+          "a": "Compensation is negotiated and disclosed up front in the buyer agreement, and often factors into the offer itself. You'll see exactly how it works in writing before we tour a single home."
+        }
+      ]
+    },
+    {
+      "slug": "home-valuation",
+      "title": "Free home valuation",
+      "nav_label": "Valuation",
+      "summary": "What your home would actually sell for in today's Houston market — from closed sales, not an algorithm's guess.",
+      "body": [
+        "Online estimates miss what moves a real sale: condition, layout, light, the street itself. Masterfully Managed Properties walks the property, pulls what genuinely compares, and gives you a number with the reasoning attached.",
+        "Whether you're selling this spring or just planning, you'll know where you stand — no strings on the answer."
+      ],
+      "bullets": [
+        "In-person walkthrough and assessment",
+        "Closed-sale comparable analysis",
+        "Value-adding preparation recommendations",
+        "Timing guidance for your market window",
+        "No obligation, no follow-up pressure"
+      ],
+      "faq": [
+        {
+          "q": "How is this different from the online estimate?",
+          "a": "The algorithm has never been inside your house. Condition, layout, and updates move real prices by tens of thousands — a walkthrough valuation accounts for what the model can't see."
+        }
+      ]
+    },
+    {
+      "slug": "first-time-buyers",
+      "title": "First-time buyers",
+      "nav_label": "First-timers",
+      "summary": "The whole process explained in plain English — financing, offers, inspections, closing — with no question too basic.",
+      "body": [
+        "The first purchase is a vocabulary lesson wrapped in the biggest check of your life. Masterfully Managed Properties walks you through pre-approval, what payments actually include, how offers and contingencies protect you, and what happens week by week to closing day.",
+        "You'll never be the person nodding along without knowing — the questions are the job."
+      ],
+      "bullets": [
+        "Pre-approval and lender guidance",
+        "True-monthly-cost budgeting",
+        "Step-by-step offer and escrow walkthrough",
+        "Inspection expectations set honestly",
+        "First-time program awareness where available"
+      ],
+      "faq": [
+        {
+          "q": "How much do I really need for a down payment?",
+          "a": "Often less than the 20% folklore — many buyers close with far less, traded against mortgage insurance and rate. The right lender conversation settles your real number; we'll point you to good ones."
+        }
+      ]
+    },
+    {
+      "slug": "investment-properties",
+      "title": "Investment properties",
+      "nav_label": "Investors",
+      "summary": "Rentals and small multifamily bought on the numbers — cash flow, condition, and tenant reality, not the brochure.",
+      "body": [
+        "Investment property is arithmetic with a roof on it. Masterfully Managed Properties runs acquisitions against real rents, real expenses, and the condition items that eat first-year returns — then negotiates like the margin matters, because it does.",
+        "If a deal only works in the optimistic spreadsheet, you'll hear that before you're the one holding it."
+      ],
+      "bullets": [
+        "Cash-flow and cap-rate analysis on real numbers",
+        "Condition risks priced into the offer",
+        "Neighborhood rent and vacancy knowledge",
+        "1031 and portfolio timing awareness",
+        "Straight talk on deals that don't pencil"
+      ],
+      "faq": [
+        {
+          "q": "Is Houston still a good rental market?",
+          "a": "Block by block, it depends — purchase price against achievable rent decides, not the metro headline. We'll run your target properties honestly and show the math."
+        }
+      ]
+    },
+    {
+      "slug": "relocation",
+      "title": "Relocation",
+      "nav_label": "Relocation",
+      "summary": "Moving into or out of Houston — coordinated remotely, with neighborhood guidance you can trust from a distance.",
+      "body": [
+        "Relocating compresses every hard part of a move into a timeline you don't control. Masterfully Managed Properties handles the ground game: honest neighborhood guidance, video tours that show the flaws too, and coordination with your dates, lender, and — when needed — the sale behind you.",
+        "You get a local's read without being local yet."
+      ],
+      "bullets": [
+        "Video tours that show the whole truth",
+        "Neighborhood fit guidance for your life",
+        "Remote-friendly paperwork and closing",
+        "Timeline coordination with your move",
+        "Sell-and-buy sequencing help"
+      ],
+      "faq": [
+        {
+          "q": "Can we really buy a house we've only seen on video?",
+          "a": "People do it every week — safely, when the tour is honest, the inspection is thorough, and the contingencies stay in the contract. That's exactly how we run remote purchases."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Masterfully Managed Properties is based in Katy and works across the Houston area. If your neighborhood's on the edge of that, call — if we're not the right fit for your area, we'll say so and point you well.",
+    "localities_line": "Katy and surrounding Houston communities"
+  },
+  "about": {
+    "heading": "About Masterfully Managed Properties",
+    "paragraphs": [
+      "Masterfully Managed Properties is a Katy real estate practice serving buyers and sellers across the Houston area.",
+      "The practice is led by Jennifer Godwin — which means the person whose name is on the sign is the one accountable for your outcome, from pricing to closing table.",
+      "The approach is simple: price from evidence, advise like it's our own money, negotiate hard, and communicate before you have to ask. The transaction ends; the reputation doesn't."
+    ],
+    "owner_line": "Jennifer Godwin, Masterfully Managed Properties"
+  },
+  "contact": {
+    "form_intro": "Tell us where you are in the process — just curious, ready to list, or somewhere between — and we'll come back with a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls and messages returned same business day."
+  },
+  "cta_band": {
+    "heading": "Wondering what your place is worth?",
+    "sub": "Free, no-obligation valuations across the Houston area."
+  },
+  "ui": {
+    "services_lede": "Buying, selling, or just doing the math — one accountable guide through the whole move.",
+    "services_page": {
+      "headline": "Every side of the move.",
+      "lede": "Selling, buying, valuations, and the honest advice between them — with communication you never have to chase."
+    },
+    "panel_caption": "Homes · condos · small multifamily — Houston",
+    "form_message_label": "What's the situation?",
+    "form_placeholder": "e.g. thinking about selling in the spring — curious what the house would list for"
+  },
+  "seo": {
+    "title": "Masterfully Managed Properties — Katy Real Estate | Sell, Buy & Free Home Valuations",
+    "description": "Masterfully Managed Properties: Katy real estate for sellers and buyers — honest valuations, sharp negotiation, and local Houston market knowledge.",
+    "schema_type": "RealEstateAgent"
+  },
+  "footer": {
+    "line": "Buying, selling & valuations — Katy, Houston area."
+  }
+}

@@ -59,10 +59,10 @@
   "slug": "powers-chimney-and-masonry-seattle",
   "id": "0d143122b20d",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "graphite",
     "updated_at": "2026-08-05"
   }
 }

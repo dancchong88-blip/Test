@@ -59,10 +59,10 @@
   "slug": "b-e-auto-body-brighton-co",
   "id": "a1a874b713ba",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

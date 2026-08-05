@@ -59,10 +59,10 @@
   "slug": "realty-station-inc-bremerton-wa",
   "id": "59344b77ac39",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

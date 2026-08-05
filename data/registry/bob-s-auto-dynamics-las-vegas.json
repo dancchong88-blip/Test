@@ -59,10 +59,10 @@
   "slug": "bob-s-auto-dynamics-las-vegas",
   "id": "4d6ddeb39af8",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

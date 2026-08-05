@@ -1,0 +1,267 @@
+{
+  "slug": "bug-away-exterminating-termite-control-glenolden",
+  "mode": "preview",
+  "family": "pest-control",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Bug Away Exterminating & Termite Control",
+    "phone": null,
+    "phone_href": null,
+    "city": "Glenolden",
+    "state": null,
+    "city_state": "Glenolden",
+    "metro": "DC–Philly–Baltimore",
+    "owner": "Kenny Naulty",
+    "owner_short": "Kenny Naulty",
+    "years": 31,
+    "est_year": "1995",
+    "employees": 8,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "bugawayexterminating.com"
+  },
+  "brand": {
+    "display_name": "Bug Away Exterminating & Termite Control",
+    "short_name": "Bug Away Exterminating & Termite Control",
+    "initials": "BA",
+    "tagline": "Pest control"
+  },
+  "theme": {
+    "id": "meadowsafe",
+    "label": "Meadowsafe",
+    "dark": false,
+    "fonts": {
+      "display": "'Karla Variable', sans-serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.025em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#FAF8F0",
+      "surface": "#FFFFFF",
+      "ink": "#2C2C22",
+      "ink_soft": "#5D5C4C",
+      "primary": "#3F5A33",
+      "on_primary": "#FFFFFF",
+      "accent": "#8A6B26",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#75591F",
+      "line": "#E3DFCB",
+      "line_strong": "#C2BCA1",
+      "wash": "#F0ECDC"
+    },
+    "radius": "8px",
+    "hero_variant": "split",
+    "motif": "shield"
+  },
+  "hero": {
+    "eyebrow": "Protecting Glenolden since 1995",
+    "headline": "Keeping Glenolden pest-free since 1995.",
+    "subhead": "31 years of DC–Philly–Baltimore homes and businesses protected — Bug Away Exterminating & Termite Control lasts because the treatments work and the word gets around.",
+    "cta_primary": "Request an inspection",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "31",
+        "label": "years protecting DC–Philly–Baltimore"
+      },
+      {
+        "value": "1995",
+        "label": "established"
+      }
+    ]
+  },
+  "trust_points": [
+    "31 years protecting DC–Philly–Baltimore",
+    "Owner-run by Kenny Naulty",
+    "8-person local team",
+    "Serving Glenolden & the DC–Philly–Baltimore area"
+  ],
+  "services": [
+    {
+      "slug": "general-pest",
+      "title": "General pest control",
+      "nav_label": "General pests",
+      "summary": "Ants, roaches, spiders, wasps — identified correctly, treated at the source, and kept out with barrier and habits that work.",
+      "body": [
+        "Effective pest control starts with which pest, exactly — species decides bait versus barrier versus exclusion. Bug Away Exterminating & Termite Control identifies what you actually have, treats the colony or harborage rather than the sighting, and tells you what's inviting them so it stops.",
+        "Treatments are chosen with the household in mind: kids, pets, and food areas drive product and placement choices, and you'll know what was used and where."
+      ],
+      "bullets": [
+        "Species identification before treatment",
+        "Ant, roach, spider, and wasp programs",
+        "Interior and exterior barrier treatment",
+        "Entry-point and attractant guidance",
+        "Family- and pet-conscious product choices"
+      ],
+      "faq": [
+        {
+          "q": "The ants keep coming back — why?",
+          "a": "Spray-the-trail kills the visible one percent; the colony re-routes. Correct baiting works the colony itself, which is why species ID comes first and why re-treatments taper off instead of becoming a subscription."
+        },
+        {
+          "q": "Is the treatment safe for kids and pets?",
+          "a": "Placement and product are chosen exactly around that — targeted applications, dry times honored, and bait placed where hands and paws can't go. You'll get the specifics for your home in writing."
+        }
+      ]
+    },
+    {
+      "slug": "rodent-control",
+      "title": "Rodent control & exclusion",
+      "nav_label": "Rodents",
+      "summary": "Mice and rats removed — and their doors sealed shut, because trapping without exclusion is a subscription, not a solution.",
+      "body": [
+        "Rodents are a building problem wearing a pest costume. Bug Away Exterminating & Termite Control inspects for the actual entry points — gaps at grade, utility penetrations, vent screens — removes the current population, and seals the routes so the next generation stays outside.",
+        "Attics, crawlspaces, and garages get checked, because that's where the evidence lives."
+      ],
+      "bullets": [
+        "Full-structure entry inspection",
+        "Trapping and removal programs",
+        "Exclusion sealing of entry points",
+        "Attic and crawlspace assessment",
+        "Sanitation and attractant guidance"
+      ],
+      "faq": [
+        {
+          "q": "I heard scratching in the ceiling — mice?",
+          "a": "Mice, rats, or something bigger — the droppings, gnaw marks, and entry size tell us which. Inspection first, then the right removal and sealing plan; guessing treats the wrong animal."
+        }
+      ]
+    },
+    {
+      "slug": "termite-control",
+      "title": "Termite inspection & treatment",
+      "nav_label": "Termites",
+      "summary": "The pest that eats the house — found early with real inspection, treated with proven systems, verified after.",
+      "body": [
+        "Termites do their damage where you don't look, which is why the inspection matters more than the spray. Bug Away Exterminating & Termite Control inspects the structure's vulnerable points — grade lines, sill plates, moisture zones — and treats confirmed activity with proven barrier or bait systems.",
+        "If you don't have termites, that's the report. If you do, you'll see the evidence and get the treatment plan in writing."
+      ],
+      "bullets": [
+        "Structural termite inspections",
+        "Evidence shown, not just claimed",
+        "Barrier and bait treatment systems",
+        "Real-estate transaction inspections",
+        "Post-treatment verification"
+      ],
+      "faq": [
+        {
+          "q": "How do I know if I have termites and not ants?",
+          "a": "Winged swarmers, mud tubes, and hollow-sounding wood point to termites; the wing and waist shape settles it. Bring us a sample or a photo — the ID is quick and the answer changes everything."
+        }
+      ]
+    },
+    {
+      "slug": "bed-bugs",
+      "title": "Bed bug treatment",
+      "nav_label": "Bed bugs",
+      "summary": "Confirmed first, then treated thoroughly — with the follow-up verification that separates gone from quiet.",
+      "body": [
+        "Bed bugs are the pest people panic about, and panic buys bad treatments. Bug Away Exterminating & Termite Control confirms the infestation first — live evidence, not anxiety — then treats thoroughly with the prep, application, and follow-up sequence that actually ends them.",
+        "Discretion is part of the service: unmarked, matter-of-fact, and judgment-free. It happens to clean homes and nice hotels alike."
+      ],
+      "bullets": [
+        "Confirmation inspection before treatment",
+        "Full treatment protocol with prep guidance",
+        "Follow-up verification visits",
+        "Discreet, unmarked service",
+        "Honest all-clear standards"
+      ],
+      "faq": [
+        {
+          "q": "Do I need to throw away my mattress?",
+          "a": "Usually not — encasement and treatment beat disposal, and hauling an infested mattress through the house spreads the problem. Hold that decision until the inspection."
+        }
+      ]
+    },
+    {
+      "slug": "mosquito-tick",
+      "title": "Mosquito & tick reduction",
+      "nav_label": "Mosquito & tick",
+      "summary": "Seasonal yard programs that knock down biting pests where they breed and wait — so the yard is yours in the evening again.",
+      "body": [
+        "Mosquitoes and ticks are habitat problems: standing water, shaded harborage, tall edges. Bug Away Exterminating & Termite Control treats the yard where they actually develop and rest, on a seasonal schedule matched to DC–Philly–Baltimore's biting months, and shows you the habitat fixes that make treatments work harder.",
+        "Event-timed applications are available when the backyard has a date to be pleasant."
+      ],
+      "bullets": [
+        "Seasonal treatment programs",
+        "Breeding and harborage targeting",
+        "Standing-water and habitat guidance",
+        "Event-timed applications",
+        "Pollinator-conscious application practices"
+      ],
+      "faq": [
+        {
+          "q": "How often does the yard need treatment?",
+          "a": "During the season, roughly monthly — the products break down by design. The program schedule covers the biting months and stops when the season does."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-pest",
+      "title": "Commercial pest programs",
+      "nav_label": "Commercial",
+      "summary": "Documented, scheduled pest programs for DC–Philly–Baltimore restaurants, offices, and facilities — audit-ready and inspection-proof.",
+      "body": [
+        "Commercial pest control is documentation with treatments attached: health inspections, audits, and leases all want the paper trail. Bug Away Exterminating & Termite Control runs scheduled programs with monitoring, service logs, and the responsiveness that keeps a sighting from becoming a citation.",
+        "Discreet service, off-hours scheduling, and one accountable contact."
+      ],
+      "bullets": [
+        "Scheduled monitoring and treatment",
+        "Service documentation for audits",
+        "Restaurant and food-service programs",
+        "Discreet, off-hours service",
+        "Rapid response between visits"
+      ],
+      "faq": [
+        {
+          "q": "Can you work around health inspections?",
+          "a": "That's the point of the program — documentation stays current, monitoring stations stay maintained, and when the inspector asks for the log, it's ready."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Bug Away Exterminating & Termite Control is based in Glenolden and runs routes across the DC–Philly–Baltimore area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Glenolden and surrounding DC–Philly–Baltimore communities"
+  },
+  "about": {
+    "heading": "About Bug Away Exterminating & Termite Control",
+    "paragraphs": [
+      "Bug Away Exterminating & Termite Control has protected Glenolden homes and businesses since 1995 — 31 years of DC–Philly–Baltimore seasons, species, and solved problems. Pest control keeps its clients when the pests stay gone; that's the record.",
+      "The company is run by Kenny Naulty, and it operates that way: honest inspections, treatments that match the evidence, and no invented urgency. If you don't have a problem, that's the report.",
+      "The approach is simple: identify before treating, treat the source not the sighting, seal the way in, and put it all in writing. Fear is a sales tactic; results are a business."
+    ],
+    "owner_line": "Kenny Naulty, Bug Away Exterminating & Termite Control"
+  },
+  "contact": {
+    "form_intro": "Tell us what you're seeing — or hearing — and where, and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; active infestations triaged first."
+  },
+  "cta_band": {
+    "heading": "They're not paying rent. Time to go.",
+    "sub": "Honest inspections across the DC–Philly–Baltimore area."
+  },
+  "ui": {
+    "services_lede": "Ants to termites — identified correctly, treated at the source, kept out.",
+    "services_page": {
+      "headline": "Whatever it is, it's leaving.",
+      "lede": "General pests, rodents, termites, and seasonal biters — inspected honestly and treated with what works."
+    },
+    "panel_caption": "Homes · restaurants · facilities — DC–Philly–Baltimore",
+    "form_message_label": "What are you seeing?",
+    "form_placeholder": "e.g. ants in the kitchen every morning; scratching in the attic at night"
+  },
+  "seo": {
+    "title": "Bug Away Exterminating & Termite Control — Pest Control in Glenolden | Ants, Rodents, Termites & More",
+    "description": "Bug Away Exterminating & Termite Control: Glenolden pest control for ants, roaches, rodents, termites, and bed bugs across the DC–Philly–Baltimore area. Honest…",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Pest inspection, treatment & exclusion — Glenolden, DC–Philly–Baltimore area."
+  }
+}

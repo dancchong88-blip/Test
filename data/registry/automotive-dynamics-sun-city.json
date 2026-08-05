@@ -59,10 +59,10 @@
   "slug": "automotive-dynamics-sun-city",
   "id": "abc71af0f9e0",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "monty-malloy-masonry-las-vegas",
   "id": "6377440d5887",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "sesco-electrical-berkeley",
   "id": "4e02533f6c87",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "conduit",
     "updated_at": "2026-08-05"
   }
 }

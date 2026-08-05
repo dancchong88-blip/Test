@@ -1,0 +1,270 @@
+{
+  "slug": "an-affordable-tree-service-st-charles",
+  "mode": "preview",
+  "family": "landscaping-tree",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "An-Affordable Tree Service",
+    "phone": "314-575-4328",
+    "phone_href": "tel:+13145754328",
+    "city": "St. Charles",
+    "state": null,
+    "city_state": "St. Charles",
+    "metro": "St. Louis",
+    "owner": null,
+    "owner_short": null,
+    "years": 27,
+    "est_year": "1998",
+    "employees": 5,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "anaffordabletreeservicestcharles.com"
+  },
+  "brand": {
+    "display_name": "An-Affordable Tree Service",
+    "short_name": "An-Affordable Tree Service",
+    "initials": "AA",
+    "tagline": "Landscape & tree"
+  },
+  "theme": {
+    "id": "arbor",
+    "label": "Arbor",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#12180F",
+      "surface": "#1B2317",
+      "ink": "#E9EEE4",
+      "ink_soft": "#A3AF97",
+      "primary": "#E9EEE4",
+      "on_primary": "#12180F",
+      "accent": "#E8963A",
+      "on_accent": "#14100A",
+      "accent_ink": "#E8963A",
+      "line": "#263021",
+      "line_strong": "#3C4A33",
+      "wash": "#1C2618"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "canopy"
+  },
+  "hero": {
+    "eyebrow": "Tending St. Charles since 1998",
+    "headline": "Tending St. Charles's yards since 1998.",
+    "subhead": "27 years of seasons across St. Louis — An-Affordable Tree Service keeps clients for decades because the work speaks over the fence.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call 314-575-4328",
+    "facts": [
+      {
+        "value": "27",
+        "label": "years on St. Louis yards"
+      },
+      {
+        "value": "1998",
+        "label": "established"
+      },
+      {
+        "value": "5",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "27 years serving St. Louis",
+    "5-person local crew",
+    "Serving St. Charles & the St. Louis area",
+    "Free written estimates"
+  ],
+  "services": [
+    {
+      "slug": "lawn-maintenance",
+      "title": "Lawn & yard maintenance",
+      "nav_label": "Maintenance",
+      "summary": "Weekly and biweekly mowing, edging, and cleanup on a route you can set your watch by.",
+      "body": [
+        "A good maintenance crew is invisible except in the result: cut on schedule, edges crisp, clippings handled, gates closed. An-Affordable Tree Service runs steady routes so your yard never waits on a maybe.",
+        "Season by season the scope shifts with the yard — growth rates, leaf drop, first and last cuts — without you having to manage it."
+      ],
+      "bullets": [
+        "Weekly and biweekly mowing routes",
+        "Edging, trimming, and blowing every visit",
+        "Seasonal scope adjustments",
+        "Bed weeding and upkeep options",
+        "Reliable, communicated scheduling"
+      ],
+      "faq": [
+        {
+          "q": "What happens in the off-season?",
+          "a": "Service tapers to what the yard actually needs — cleanups, leaf work, final cuts — and pauses when growth does. You don't pay for mowing that isn't happening."
+        }
+      ]
+    },
+    {
+      "slug": "tree-trimming-removal",
+      "title": "Tree trimming & removal",
+      "nav_label": "Tree work",
+      "summary": "Pruning that respects the tree and removals that respect everything around it — done with proper rigging, not luck.",
+      "body": [
+        "Tree work is the part of the yard where mistakes get expensive fast. An-Affordable Tree Service prunes for structure and health — not topping, which wrecks both — and takes removals down in controlled sections with rigging matched to the target zone.",
+        "Dead limbs over the roof, storm-damaged leaders, a stump where the patio's going: you'll get an honest read on what's urgent, what's optional, and what the tree just doesn't need."
+      ],
+      "bullets": [
+        "Structural and clearance pruning",
+        "Full removals with controlled rigging",
+        "Storm damage response",
+        "Stump grinding",
+        "Honest triage: urgent vs. cosmetic"
+      ],
+      "faq": [
+        {
+          "q": "My tree hangs over the house — is it a hazard?",
+          "a": "Overhang alone isn't danger; deadwood, cracks, decay, and lean changes are. A ground-level assessment sorts real risk from worry — and if it's fine, we'll say it's fine."
+        },
+        {
+          "q": "Why shouldn't I just top the tree shorter?",
+          "a": "Topping trades one tall healthy tree for a shorter dying one that regrows weakly attached shoots — more hazard, not less. Proper reduction pruning gets you clearance the tree can live with."
+        }
+      ]
+    },
+    {
+      "slug": "landscape-design-install",
+      "title": "Landscape design & installation",
+      "nav_label": "Design & install",
+      "summary": "Beds, plantings, sod, and stone — designed for how you use the yard and planted to survive St. Louis's seasons.",
+      "body": [
+        "Good landscaping starts with two questions: how do you use the space, and what will actually thrive in it? An-Affordable Tree Service designs and installs plantings matched to your light, soil, and appetite for upkeep — then builds it cleanly, bed lines to finish grade.",
+        "You get a plan and a written scope before a shovel moves, and a yard that looks better in year three than on day one."
+      ],
+      "bullets": [
+        "Planting design for light and soil reality",
+        "Bed construction and renovation",
+        "Sod and seeding",
+        "Mulch, rock, and edging installation",
+        "Written scope and plant plan up front"
+      ],
+      "faq": [
+        {
+          "q": "When's the best time to plant?",
+          "a": "Spring and fall carry most planting; summer installs work with irrigation discipline. The honest answer is species-by-species — the plan flags the timing for each."
+        }
+      ]
+    },
+    {
+      "slug": "hardscaping",
+      "title": "Patios & hardscaping",
+      "nav_label": "Hardscape",
+      "summary": "Patios, walks, walls, and edges built on proper base — the difference between five years and twenty-five.",
+      "body": [
+        "Hardscape fails from the bottom up: skip the excavation and base compaction, and the surface tells on you by the second winter. An-Affordable Tree Service builds patios, walkways, and retaining walls on prepared base with the drainage thought through first.",
+        "Materials get chosen for the yard's grade, use, and style — quoted plainly, built cleanly, backfilled and finished like the crew cared."
+      ],
+      "bullets": [
+        "Paver patios and walkways",
+        "Retaining and seating walls",
+        "Proper excavation, base, and compaction",
+        "Drainage planned before surfaces",
+        "Steps, edges, and finish grading"
+      ],
+      "faq": [
+        {
+          "q": "Why do some paver patios heave and sink?",
+          "a": "Base prep, almost always — too little excavation, poor compaction, no drainage plan. The pavers on top are only ever as good as what's under them, which is where our budget goes."
+        }
+      ]
+    },
+    {
+      "slug": "irrigation",
+      "title": "Irrigation & drainage",
+      "nav_label": "Irrigation",
+      "summary": "Sprinkler systems installed, repaired, and tuned — plus drainage that moves water away from where it's doing damage.",
+      "body": [
+        "Water management runs the whole yard: irrigation keeps plantings alive efficiently, drainage keeps water off foundations and out of low spots. An-Affordable Tree Service installs and repairs both — zones matched to plantings, heads tuned to coverage, downspouts and grades sending water where it belongs.",
+        "Seasonal startup and winterization keep the system honest year over year."
+      ],
+      "bullets": [
+        "Sprinkler installation and repair",
+        "Zone design matched to plantings",
+        "Seasonal startup and winterization",
+        "French drains and downspout routing",
+        "Grading and low-spot correction"
+      ],
+      "faq": [
+        {
+          "q": "One zone stopped running — big problem?",
+          "a": "Usually a valve, controller, or wiring fault — a service-call fix. Running it dry all summer is the expensive version; call when the zone quits, not when the plants say so."
+        }
+      ]
+    },
+    {
+      "slug": "seasonal-cleanup",
+      "title": "Seasonal cleanups",
+      "nav_label": "Cleanups",
+      "summary": "Spring and fall resets — leaves, beds, cutbacks, and haul-away — that set the yard up for the season ahead.",
+      "body": [
+        "Twice a year the yard needs a reset, not a mow. An-Affordable Tree Service runs spring and fall cleanups that clear leaves and debris, cut back what winter or summer left, re-edge beds, and haul it all away — the yard gets its lines back in a single visit.",
+        "Book ahead: cleanup season is short and the calendar fills in exactly the weeks everyone wants."
+      ],
+      "bullets": [
+        "Full leaf cleanup and haul-away",
+        "Perennial and shrub cutbacks",
+        "Bed re-edging and mulch refresh",
+        "Gutter-adjacent ground cleanup",
+        "Debris hauled, not hidden"
+      ],
+      "faq": [
+        {
+          "q": "When should fall cleanup happen?",
+          "a": "After the major leaf drop, before sustained freeze — usually one to two visits in late fall. We schedule by your trees, not the calendar's guess."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "An-Affordable Tree Service is based in St. Charles and runs crews across the St. Louis area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "St. Charles and surrounding St. Louis communities"
+  },
+  "about": {
+    "heading": "About An-Affordable Tree Service",
+    "paragraphs": [
+      "An-Affordable Tree Service has tended St. Charles yards since 1998 — 27 years of routes, seasons, and referrals across St. Louis. Yards are public résumés; ours are working all over the neighborhood.",
+      "The approach is simple: quote in writing, show up on schedule, do plant-right work, and leave the property cleaner than we found it. Every yard is a referral standing in the open."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us about the yard and what it needs — we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; storm and hazard-limb calls triaged first."
+  },
+  "cta_band": {
+    "heading": "The yard's not going to tend itself.",
+    "sub": "Free written estimates across the St. Louis area."
+  },
+  "ui": {
+    "services_lede": "Weekly routes to full builds — one crew accountable for the whole property.",
+    "services_page": {
+      "headline": "Everything growing. Everything built around it.",
+      "lede": "Maintenance, tree work, installation, and water management — scoped in writing and done on schedule."
+    },
+    "panel_caption": "Lawns · trees · hardscape — St. Louis",
+    "form_message_label": "What does the yard need?",
+    "form_placeholder": "e.g. biweekly mowing, plus a dead limb over the garage that needs a look"
+  },
+  "seo": {
+    "title": "An-Affordable Tree Service — Landscaping & Tree Service in St. Charles | Maintenance, Design & Removal",
+    "description": "An-Affordable Tree Service: St. Charles landscaping and tree service — maintenance routes, design and installation, trimming, removals, and cleanups across the St.…",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Landscaping, tree work & maintenance — St. Charles, St. Louis area."
+  }
+}

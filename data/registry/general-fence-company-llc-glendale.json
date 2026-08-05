@@ -59,10 +59,10 @@
   "slug": "general-fence-company-llc-glendale",
   "id": "884ffc301d14",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

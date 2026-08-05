@@ -59,10 +59,10 @@
   "slug": "mr-suds-window-cleaning-pressure-washing-kingwood",
   "id": "6a4912cb52f7",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

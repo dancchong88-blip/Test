@@ -59,10 +59,10 @@
   "slug": "the-handyman-man-fenton",
   "id": "7022af65377b",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

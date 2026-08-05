@@ -59,10 +59,10 @@
   "slug": "duffy-properties-waltham",
   "id": "014909d4830a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

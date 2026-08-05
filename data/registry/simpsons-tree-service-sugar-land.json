@@ -59,10 +59,10 @@
   "slug": "simpsons-tree-service-sugar-land",
   "id": "bb9996f9cd87",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "arbor",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "ben-bay-realty-co-brooklyn-bay-ridge",
   "id": "26578bd6a8fe",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

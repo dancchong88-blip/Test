@@ -1,0 +1,255 @@
+{
+  "slug": "fuller-electric-inc-federal-way-wa",
+  "mode": "preview",
+  "family": "electrical",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Fuller Electric Inc.",
+    "phone": "(425) 523-7181",
+    "phone_href": "tel:+14255237181",
+    "city": "Federal Way",
+    "state": "WA",
+    "city_state": "Federal Way, WA",
+    "metro": "Seattle",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": null,
+    "license_display": null,
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": null
+  },
+  "brand": {
+    "display_name": "Fuller Electric Inc.",
+    "short_name": "Fuller Electric",
+    "initials": "FE",
+    "tagline": "Electrical"
+  },
+  "theme": {
+    "id": "ampere",
+    "label": "Ampere",
+    "dark": false,
+    "fonts": {
+      "display": "'Fraunces Variable', serif",
+      "body": "'Source Sans 3 Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "-0.015em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F9",
+      "ink": "#24263E",
+      "ink_soft": "#545670",
+      "primary": "#32357A",
+      "on_primary": "#FFFFFF",
+      "accent": "#C7302B",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#A82824",
+      "line": "#E0E0EA",
+      "line_strong": "#B9B9CC",
+      "wash": "#ECECF4"
+    },
+    "radius": "6px",
+    "hero_variant": "split",
+    "motif": "circuit"
+  },
+  "hero": {
+    "eyebrow": "Federal Way electricians",
+    "headline": "Power you never have to think about.",
+    "subhead": "Fuller Electric Inc. wires, repairs, and upgrades Seattle homes and businesses — to code, to spec, and to the standard an inspection expects.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (425) 523-7181",
+    "facts": []
+  },
+  "trust_points": [
+    "Serving Federal Way & the Seattle area",
+    "Code-first workmanship"
+  ],
+  "services": [
+    {
+      "slug": "panel-upgrades",
+      "title": "Panel upgrades & service changes",
+      "nav_label": "Panels",
+      "summary": "Modern panels sized for how houses actually draw power now — EVs, heat pumps, kitchens — installed and inspected to current code.",
+      "body": [
+        "A 100-amp panel from the eighties wasn't planned for an EV charger, a heat pump, and an induction range. Fuller Electric Inc. calculates your real load, sizes the service properly, and handles the utility coordination, permits, and inspection.",
+        "Fuse boxes, recalled panel brands, and double-tapped breakers get called out plainly — they're the failures insurance adjusters look for."
+      ],
+      "bullets": [
+        "100A to 200A+ service upgrades",
+        "Load calculation before sizing",
+        "Recalled and fuse-box panel replacement",
+        "Permits, utility coordination, and inspection",
+        "Clean labeling — every breaker identified"
+      ],
+      "faq": [
+        {
+          "q": "How do I know if my panel needs upgrading?",
+          "a": "Warm breakers, frequent trips, a fuse box, or brands like FPE and Zinsco are direct signals. So is planning an EV charger or heat pump on a 100-amp service. A load calculation settles it with numbers."
+        },
+        {
+          "q": "How long is the power off during a panel change?",
+          "a": "Typically most of one working day. We coordinate the utility disconnect and reconnect so the outage window is planned, not open-ended."
+        }
+      ]
+    },
+    {
+      "slug": "troubleshooting-repair",
+      "title": "Troubleshooting & repair",
+      "nav_label": "Repair",
+      "summary": "Dead outlets, flickering lights, tripping breakers — traced to the actual fault with proper test equipment, then repaired to code.",
+      "body": [
+        "Electrical faults hide well: a flicker in the kitchen can start at a loose neutral three rooms away. Fuller Electric Inc. traces circuits with test instruments, not guesswork, and repairs the fault where it lives.",
+        "Anything that smells hot, sparks, or trips repeatedly is worth a same-week look. Electrical problems rarely get better on their own — and the failure mode is fire."
+      ],
+      "bullets": [
+        "Dead outlet and circuit tracing",
+        "Flickering and dimming diagnosis",
+        "Breaker and GFCI trip investigation",
+        "Aluminum wiring assessment and remediation",
+        "Burnt connection and junction repair"
+      ],
+      "faq": [
+        {
+          "q": "A breaker keeps tripping — can I just swap it for a bigger one?",
+          "a": "No — the breaker is protecting undersized wire from overheating. A bigger breaker removes the protection, not the problem. The right fix is finding the overload or fault and correcting it."
+        }
+      ]
+    },
+    {
+      "slug": "ev-chargers",
+      "title": "EV charger installation",
+      "nav_label": "EV chargers",
+      "summary": "Level 2 charging installed properly — load-checked, permitted, and wired for the car you have and the one after it.",
+      "body": [
+        "A Level 2 charger is a long, heavy, nightly load — the kind of circuit worth doing right. Fuller Electric Inc. verifies the panel can carry it, runs the circuit to code, and configures the charger for the way you park and drive.",
+        "If the panel can't support charging yet, you'll get the honest sequencing: load management options versus a service upgrade, with numbers for both."
+      ],
+      "bullets": [
+        "Level 2 (240V) charger circuits",
+        "Load calculation and panel verification",
+        "Hardwired and plug-in installations",
+        "Load-management options for full panels",
+        "Permits and inspection included"
+      ],
+      "faq": [
+        {
+          "q": "Can my panel handle an EV charger?",
+          "a": "Many can — with a load calculation to prove it. Full panels have options: a load-management device, a smaller charging circuit, or a service upgrade. The calculation is the honest place to start."
+        }
+      ]
+    },
+    {
+      "slug": "lighting",
+      "title": "Lighting & fixtures",
+      "nav_label": "Lighting",
+      "summary": "Interior, exterior, and landscape lighting installed and wired cleanly — recessed, under-cabinet, security, and everything on a switch.",
+      "body": [
+        "Good lighting is wiring plus restraint: fixtures placed for the room's use, switched where your hand expects, dimmed where it matters. Fuller Electric Inc. installs and wires it cleanly — no orphaned switches, no junctions buried in walls.",
+        "Exterior and security lighting gets the same treatment, weather-rated and photocell- or motion-controlled the way the location calls for."
+      ],
+      "bullets": [
+        "Recessed and under-cabinet lighting",
+        "Fixture, fan, and dimmer installation",
+        "Exterior, security, and landscape lighting",
+        "Switch and control rewiring",
+        "LED retrofits that don't flicker"
+      ],
+      "faq": [
+        {
+          "q": "Why do my new LEDs flicker on the dimmer?",
+          "a": "Old dimmers were built for incandescent loads and mismatch LED drivers. A compatible dimmer — occasionally a neutral at the switch — fixes it. It's a quick, satisfying repair."
+        }
+      ]
+    },
+    {
+      "slug": "generators",
+      "title": "Generators & backup power",
+      "nav_label": "Generators",
+      "summary": "Standby generators and transfer switches sized to keep what matters running — installed, permitted, and exercised properly.",
+      "body": [
+        "Backup power planning starts with one list: what must stay on. Heat, refrigeration, medical equipment, the sump pump. Fuller Electric Inc. sizes the generator and transfer switch to that list — whole-home where it's worth it, essential-loads where it isn't.",
+        "Installation covers fuel, venting clearances, permits, and the automatic transfer testing that proves it will actually take over at 3 a.m."
+      ],
+      "bullets": [
+        "Standby generator sizing and installation",
+        "Automatic and manual transfer switches",
+        "Essential-loads and whole-home designs",
+        "Portable generator inlet connections",
+        "Permits, clearances, and commissioning"
+      ],
+      "faq": [
+        {
+          "q": "Whole-home generator or essential circuits only?",
+          "a": "Essential-loads systems cost meaningfully less and cover what most outages threaten — heat, refrigeration, water, a few circuits. Whole-home earns its price for long outages or medical needs. The load list decides."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-electrical",
+      "title": "Commercial electrical",
+      "nav_label": "Commercial",
+      "summary": "Service, build-outs, and maintenance for Seattle commercial spaces — code-compliant, documented, and scheduled around operations.",
+      "body": [
+        "Commercial electrical runs on documentation and uptime. Fuller Electric Inc. handles tenant build-outs, panel and lighting upgrades, and repair calls with work sequenced to keep your operation running and every change documented for the next inspection.",
+        "Recurring maintenance — panel scans, connection torque checks, exit and emergency lighting tests — keeps small faults from becoming closed-for-business days."
+      ],
+      "bullets": [
+        "Tenant improvements and build-outs",
+        "Panel and distribution upgrades",
+        "Commercial and warehouse lighting",
+        "Code corrections and inspection prep",
+        "After-hours scheduling available"
+      ],
+      "faq": [
+        {
+          "q": "Can you handle the permit and inspection process?",
+          "a": "Yes — permits, drawings where required, and inspection scheduling are part of the scope. Passing the first inspection is the plan, not a hope."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Fuller Electric Inc. is based in Federal Way and runs calls across the Seattle area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Federal Way and surrounding Seattle communities"
+  },
+  "about": {
+    "heading": "About Fuller Electric Inc.",
+    "paragraphs": [
+      "Fuller Electric Inc. is a Federal Way electrical contractor serving the Seattle area — repair, upgrades, and installation for homes and commercial buildings.",
+      "The approach is simple: diagnose with instruments, quote in writing, wire to code, and clean up completely. No shortcuts behind drywall — ever."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what's acting up — or what you're planning — and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; sparking, burning-smell, and no-power calls triaged first."
+  },
+  "cta_band": {
+    "heading": "Electrical problems don't fix themselves.",
+    "sub": "Free written estimates across the Seattle area."
+  },
+  "ui": {
+    "services_lede": "Dead outlets to full panel upgrades — licensed work that passes inspection the first time.",
+    "services_page": {
+      "headline": "Everything on the circuit.",
+      "lede": "Panels, wiring, lighting, EV charging, and backup power — diagnosed with instruments and quoted in writing before work begins."
+    },
+    "panel_caption": "Panels · circuits · EV charging — Seattle",
+    "form_message_label": "What's the electrical doing?",
+    "form_placeholder": "e.g. kitchen lights dim when the microwave runs; one bedroom outlet went dead"
+  },
+  "seo": {
+    "title": "Fuller Electric Inc. — Electrician in Federal Way | Panels, Repair & EV Chargers",
+    "description": "Fuller Electric Inc.: licensed Federal Way electricians for panel upgrades, troubleshooting, lighting, EV chargers, and generators across the Seattle area. Free…",
+    "schema_type": "Electrician"
+  },
+  "footer": {
+    "line": "Panels, wiring & EV charging — Federal Way, Seattle area."
+  }
+}

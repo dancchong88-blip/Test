@@ -59,10 +59,10 @@
   "slug": "northeast-fence-ironworks-inc-philadelphia",
   "id": "b42363ce7ddb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

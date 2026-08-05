@@ -59,10 +59,10 @@
   "slug": "nabors-auto-repair-van-nuys-ca",
   "id": "b194d6ad8694",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

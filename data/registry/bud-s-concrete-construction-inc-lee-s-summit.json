@@ -59,10 +59,10 @@
   "slug": "bud-s-concrete-construction-inc-lee-s-summit",
   "id": "c673b009bdaa",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

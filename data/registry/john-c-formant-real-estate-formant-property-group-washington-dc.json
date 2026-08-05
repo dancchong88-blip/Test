@@ -59,10 +59,10 @@
   "slug": "john-c-formant-real-estate-formant-property-group-washington-dc",
   "id": "e0ab99575cc1",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

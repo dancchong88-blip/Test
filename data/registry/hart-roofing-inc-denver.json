@@ -59,10 +59,10 @@
   "slug": "hart-roofing-inc-denver",
   "id": "632ab6352ea7",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

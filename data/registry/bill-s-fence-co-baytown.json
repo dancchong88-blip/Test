@@ -59,10 +59,10 @@
   "slug": "bill-s-fence-co-baytown",
   "id": "a8c6ef98de5f",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

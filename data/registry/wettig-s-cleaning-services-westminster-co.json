@@ -59,10 +59,10 @@
   "slug": "wettig-s-cleaning-services-westminster-co",
   "id": "7812da81e7d5",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "lagoon",
     "updated_at": "2026-08-05"
   }
 }

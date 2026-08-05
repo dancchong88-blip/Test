@@ -59,10 +59,10 @@
   "slug": "haith-company-inc-overland-park",
   "id": "d60f9bae7e68",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

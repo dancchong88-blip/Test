@@ -59,10 +59,10 @@
   "slug": "weber-flooring-joe-s-carpet-olathe",
   "id": "1e4630871088",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "roses-professional-cleaning-las-vegas",
   "id": "9f9035c7068d",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

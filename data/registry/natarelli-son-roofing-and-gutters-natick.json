@@ -59,10 +59,10 @@
   "slug": "natarelli-son-roofing-and-gutters-natick",
   "id": "c680ee97d363",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "stormwatch",
     "updated_at": "2026-08-05"
   }
 }

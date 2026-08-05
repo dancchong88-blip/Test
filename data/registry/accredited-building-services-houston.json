@@ -59,10 +59,10 @@
   "slug": "accredited-building-services-houston",
   "id": "0b854f472633",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

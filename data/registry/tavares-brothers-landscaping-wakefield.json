@@ -59,10 +59,10 @@
   "slug": "tavares-brothers-landscaping-wakefield",
   "id": "8dfa967f1912",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "evergreen",
     "updated_at": "2026-08-05"
   }
 }

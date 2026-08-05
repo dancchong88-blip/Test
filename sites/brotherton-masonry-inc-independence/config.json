@@ -1,0 +1,271 @@
+{
+  "slug": "brotherton-masonry-inc-independence",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Brotherton Masonry Inc.",
+    "phone": "816-690-5500",
+    "phone_href": "tel:+18166905500",
+    "city": "Independence",
+    "state": null,
+    "city_state": "Independence",
+    "metro": "Kansas City",
+    "owner": "Brotherton family",
+    "owner_short": "Brotherton family",
+    "years": 31,
+    "est_year": "1995",
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "brothertonmasonry.com (basic site)"
+  },
+  "brand": {
+    "display_name": "Brotherton Masonry Inc.",
+    "short_name": "Brotherton Masonry",
+    "initials": "BM",
+    "tagline": "Masonry & concrete"
+  },
+  "theme": {
+    "id": "anvil",
+    "label": "Anvil",
+    "dark": false,
+    "fonts": {
+      "display": "'Archivo Variable', sans-serif",
+      "body": "'Source Sans 3 Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.02em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F4F5F6",
+      "surface": "#FFFFFF",
+      "ink": "#1C2025",
+      "ink_soft": "#4F545B",
+      "primary": "#2A313A",
+      "on_primary": "#FFFFFF",
+      "accent": "#B84E14",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#9C4210",
+      "line": "#DCDEE1",
+      "line_strong": "#B6B9BE",
+      "wash": "#E8EAEC"
+    },
+    "radius": "4px",
+    "hero_variant": "ledger",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Building Independence since 1995",
+    "headline": "Working Independence's brick and concrete since 1995.",
+    "subhead": "31 years of pours, repairs, and restorations across Kansas City — Brotherton Masonry Inc.'s work is easy to inspect: it's been standing in the weather the whole time.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call 816-690-5500",
+    "facts": [
+      {
+        "value": "31",
+        "label": "years in Kansas City masonry"
+      },
+      {
+        "value": "1995",
+        "label": "established"
+      },
+      {
+        "value": "6",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "31 years in Kansas City masonry",
+    "Owner-run by Brotherton family",
+    "6-person crew",
+    "Serving Independence & the Kansas City area"
+  ],
+  "services": [
+    {
+      "slug": "driveways-flatwork",
+      "title": "Driveways & concrete flatwork",
+      "nav_label": "Flatwork",
+      "summary": "Driveways, walks, and slabs poured on compacted base with correct thickness, joints, and drainage — the recipe for crack-resistant concrete.",
+      "body": [
+        "Concrete flatwork is unforgiving: whatever is wrong under it or in it shows up on top within a few winters. Brotherton Masonry Inc. builds from the bottom — excavation, compacted base, correct thickness and reinforcement — and finishes with control joints placed where the slab wants to crack anyway.",
+        "Drainage is planned before the pour, because water under a slab is how good concrete goes bad."
+      ],
+      "bullets": [
+        "Driveways, walkways, and patios",
+        "Excavation and compacted base",
+        "Correct thickness and reinforcement",
+        "Control joints placed properly",
+        "Broom, smooth, and exposed finishes"
+      ],
+      "faq": [
+        {
+          "q": "How soon can we drive on a new driveway?",
+          "a": "Walk in a day or two, drive in about a week — full strength takes roughly a month. The wait is part of the product; driving early is how new driveways get their first cracks."
+        },
+        {
+          "q": "Will my new concrete crack?",
+          "a": "Concrete moves; the craft is controlling where. Proper base, joints, and cure keep cracking inside the control joints where it belongs — invisible instead of diagonal across the middle."
+        }
+      ]
+    },
+    {
+      "slug": "steps-porches",
+      "title": "Steps, stoops & porches",
+      "nav_label": "Steps",
+      "summary": "Settled, spalled, or crumbling entry steps rebuilt safe and square — the handshake of the whole house.",
+      "body": [
+        "Front steps take weather from every side and carry everyone who visits. Brotherton Masonry Inc. rebuilds and repairs concrete and masonry steps with sound footing, correct rise-and-run, and surfaces finished for traction — solid underfoot, square to the eye.",
+        "Where repair is honest — resurfacing, edge rebuilds, re-setting loose units — you'll get that option priced against replacement."
+      ],
+      "bullets": [
+        "Concrete and brick step rebuilds",
+        "Resurfacing and edge repair",
+        "Correct, code-aware rise and run",
+        "Railings coordinated or reset",
+        "Repair-vs-rebuild quoted honestly"
+      ],
+      "faq": [
+        {
+          "q": "My steps are pulling away from the house — serious?",
+          "a": "It's the footing talking — settlement or water movement underneath. Caught early it's a repair; ignored it becomes a rebuild plus drainage work. Worth a look this season, not next."
+        }
+      ]
+    },
+    {
+      "slug": "tuckpointing-repair",
+      "title": "Tuckpointing & brick repair",
+      "nav_label": "Tuckpointing",
+      "summary": "Failing mortar joints cut out and repointed with matched mortar — the maintenance that keeps a brick building a brick building.",
+      "body": [
+        "Mortar is the sacrificial part of a brick wall — it's supposed to wear so the brick doesn't. Tuckpointing cuts failing joints to sound depth and repoints with mortar matched in strength and color; done right it disappears, and the wall is good for decades more.",
+        "The wrong mortar — too hard, too gray, smeared over the face — damages brick permanently. Matching is the whole craft, and Brotherton Masonry Inc. treats it that way."
+      ],
+      "bullets": [
+        "Joint cutting to sound depth",
+        "Mortar matched in strength and color",
+        "Spalled brick replacement",
+        "Crack stitching and lintel attention",
+        "Sample area approval before full runs"
+      ],
+      "faq": [
+        {
+          "q": "How do I know my brick needs tuckpointing?",
+          "a": "Raking a key across joints tells you: powdery, recessed, or missing mortar means it's time. Interior damp spots on chimney or brick walls are the later, more expensive announcement."
+        }
+      ]
+    },
+    {
+      "slug": "chimney-masonry",
+      "title": "Chimney repair & rebuilds",
+      "nav_label": "Chimneys",
+      "summary": "Crowns, caps, flashing-line brick, and full top-down rebuilds — the most weather-beaten masonry on the house, made sound again.",
+      "body": [
+        "Chimneys fail from the top: a cracked crown lets water into the core, freeze-thaw does the rest, and by the time brick faces pop off the repair has grown. Brotherton Masonry Inc. repairs crowns and caps, repoints and replaces damaged courses, and rebuilds from the roofline when the structure calls for it.",
+        "Every job ends water-tight: crown, cap, and joints working together."
+      ],
+      "bullets": [
+        "Crown repair and recasting",
+        "Cap installation",
+        "Repointing and brick replacement",
+        "Partial and full top-down rebuilds",
+        "Water-tight final assembly"
+      ],
+      "faq": [
+        {
+          "q": "Why is chimney brick failing faster than the rest of the house?",
+          "a": "It's the most exposed masonry you own — weather from all four sides, plus heat cycles and a flat top begging water in. That's also why chimney maintenance pays back: small crown repairs prevent big rebuilds."
+        }
+      ]
+    },
+    {
+      "slug": "retaining-walls",
+      "title": "Retaining walls",
+      "nav_label": "Walls",
+      "summary": "Block, stone, and segmental walls engineered for the soil they hold — with the drainage that decides whether they last.",
+      "body": [
+        "A retaining wall is a structure with a job: holding back saturated earth that never stops pushing. Brotherton Masonry Inc. builds walls with proper base, batter, and — the part failures always skipped — drainage behind the wall, so pressure has somewhere to go besides through the face.",
+        "Leaning and bulging walls get an honest read: rebuild what's failed, and fix the water problem that failed it."
+      ],
+      "bullets": [
+        "Segmental block and natural stone",
+        "Base, batter, and geogrid where needed",
+        "Drainage aggregate and outlets behind wall",
+        "Failed-wall rebuilds",
+        "Terracing and grade solutions"
+      ],
+      "faq": [
+        {
+          "q": "Why did my old wall lean?",
+          "a": "Almost always water: no drainage behind it, so saturated soil pushed until the wall gave. The rebuild includes the drainage the original skipped — otherwise it's the same wall on a timer."
+        }
+      ]
+    },
+    {
+      "slug": "patios-hardscape",
+      "title": "Patios & stonework",
+      "nav_label": "Patios",
+      "summary": "Paver and natural-stone patios, walks, and outdoor masonry — built on real base, finished to grade, made to be lived on.",
+      "body": [
+        "Outdoor stonework earns its keep for decades when the invisible parts are right: excavation, compacted base, bedding, and edges that hold the field together. Brotherton Masonry Inc. builds paver and stone surfaces that stay flat and drain away from the house.",
+        "From a straight walkway to a full patio with seat walls — scoped in writing, built clean."
+      ],
+      "bullets": [
+        "Paver and natural stone patios",
+        "Walkways and stoops",
+        "Compacted base and edge restraint",
+        "Seat walls and fire feature bases",
+        "Grading and drainage integration"
+      ],
+      "faq": [
+        {
+          "q": "Pavers or poured concrete for a patio?",
+          "a": "Pavers cost more up front but repair invisibly and shrug off ground movement; concrete is economical and clean-lined but shows its cracks. Site, style, and budget decide — we'll quote both honestly if you're torn."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Brotherton Masonry Inc. is based in Independence and works across the Kansas City area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Independence and surrounding Kansas City communities"
+  },
+  "about": {
+    "heading": "About Brotherton Masonry Inc.",
+    "paragraphs": [
+      "Brotherton Masonry Inc. has worked Independence's brick and concrete since 1995 — 31 years of pours, walls, and restorations across Kansas City. Masonry keeps honest records: the work is outside, in the weather, signed by how it's holding up.",
+      "The company is run by Brotherton family, and the standard is generational: base compacted like it matters, mortar matched like it shows, forms stripped clean. Work you'd put your name on — because it's on it.",
+      "The approach is simple: scope in writing, prep like the surface depends on it (it does), pour and lay to spec, and cure it properly before calling it done. Shortcuts in this trade are just cracks with a delay."
+    ],
+    "owner_line": "Brotherton family, Brotherton Masonry Inc."
+  },
+  "contact": {
+    "form_intro": "Tell us about the project — the pour, the wall, the failing joints — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates walked within days."
+  },
+  "cta_band": {
+    "heading": "Concrete problems only grow.",
+    "sub": "Free written estimates across the Kansas City area."
+  },
+  "ui": {
+    "services_lede": "Driveways to chimneys — proper base, matched mortar, work that outlasts the warranty talk.",
+    "services_page": {
+      "headline": "Everything set in stone. Properly.",
+      "lede": "Flatwork, steps, tuckpointing, chimneys, and walls — prepped right, built to spec, scoped in writing first."
+    },
+    "panel_caption": "Concrete · brick · stone — Kansas City",
+    "form_message_label": "What's the project?",
+    "form_placeholder": "e.g. driveway spalling badly at the apron; front steps pulling from the house"
+  },
+  "seo": {
+    "title": "Brotherton Masonry Inc. — Masonry & Concrete in Independence | Driveways, Tuckpointing & Chimneys",
+    "description": "Brotherton Masonry Inc.: Independence masonry and concrete — driveways, steps, tuckpointing, chimney repair, and retaining walls across the Kansas City area.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Concrete, brickwork & chimney repair — Independence, Kansas City area."
+  }
+}

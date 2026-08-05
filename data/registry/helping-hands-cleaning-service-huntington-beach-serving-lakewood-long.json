@@ -59,10 +59,10 @@
   "slug": "helping-hands-cleaning-service-huntington-beach-serving-lakewood-long",
   "id": "5d0a259cdc8d",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

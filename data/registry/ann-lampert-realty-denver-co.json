@@ -59,10 +59,10 @@
   "slug": "ann-lampert-realty-denver-co",
   "id": "7aa3787a0f8b",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

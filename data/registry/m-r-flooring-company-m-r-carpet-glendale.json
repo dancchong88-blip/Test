@@ -59,10 +59,10 @@
   "slug": "m-r-flooring-company-m-r-carpet-glendale",
   "id": "2affbfc96e58",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "frederic-roofing-company-st-louis",
   "id": "672d900f301c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

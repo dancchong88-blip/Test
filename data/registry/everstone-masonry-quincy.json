@@ -59,10 +59,10 @@
   "slug": "everstone-masonry-quincy",
   "id": "8de188230c93",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

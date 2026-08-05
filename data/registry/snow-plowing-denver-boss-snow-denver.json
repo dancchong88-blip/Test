@@ -59,10 +59,10 @@
   "slug": "snow-plowing-denver-boss-snow-denver",
   "id": "a8a35d01daf0",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

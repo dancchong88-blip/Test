@@ -59,10 +59,10 @@
   "slug": "stanley-painting-woburn",
   "id": "dd142aa4f289",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "primer",
     "updated_at": "2026-08-05"
   }
 }

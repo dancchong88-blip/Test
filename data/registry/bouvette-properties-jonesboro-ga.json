@@ -59,10 +59,10 @@
   "slug": "bouvette-properties-jonesboro-ga",
   "id": "6f65a3db09b8",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

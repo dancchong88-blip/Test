@@ -59,10 +59,10 @@
   "slug": "larry-l-vaught-roofing-liberty",
   "id": "86eac69a7db1",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

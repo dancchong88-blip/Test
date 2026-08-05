@@ -1,0 +1,271 @@
+{
+  "slug": "handydan-handyman-services-llc-scottsdale",
+  "mode": "preview",
+  "family": "build-remodel",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Handydan Handyman Services, LLC",
+    "phone": "(480) 778-1588",
+    "phone_href": "tel:+14807781588",
+    "city": "Scottsdale",
+    "state": null,
+    "city_state": "Scottsdale",
+    "metro": "Phoenix",
+    "owner": "Dan Carlenzoli (owner)",
+    "owner_short": "Dan Carlenzoli",
+    "years": 15,
+    "est_year": "2011",
+    "employees": 2,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "none found (cox.net email)"
+  },
+  "brand": {
+    "display_name": "Handydan Handyman Services, LLC",
+    "short_name": "Handydan Handyman Services",
+    "initials": "HH",
+    "tagline": "Build & remodel"
+  },
+  "theme": {
+    "id": "sitework",
+    "label": "Sitework",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Source Sans 3 Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#14151A",
+      "surface": "#1D1F26",
+      "ink": "#EAEBEF",
+      "ink_soft": "#A2A6B0",
+      "primary": "#EAEBEF",
+      "on_primary": "#14151A",
+      "accent": "#F2A422",
+      "on_accent": "#1A1305",
+      "accent_ink": "#F2A422",
+      "line": "#292B34",
+      "line_strong": "#414450",
+      "wash": "#1F2129"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "frame"
+  },
+  "hero": {
+    "eyebrow": "General contractor — Scottsdale",
+    "headline": "Scoped. Scheduled. Built.",
+    "subhead": "Kitchens, baths, and the repair list that never shrinks — Handydan Handyman Services, LLC quotes it in writing, sequences the trades, and finishes what it starts.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (480) 778-1588",
+    "facts": [
+      {
+        "value": "15",
+        "label": "years building in Phoenix"
+      },
+      {
+        "value": "2011",
+        "label": "established"
+      },
+      {
+        "value": "2",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "15 years building in Phoenix",
+    "Owner-run by Dan Carlenzoli",
+    "2-person crew",
+    "Serving Scottsdale & the Phoenix area"
+  ],
+  "services": [
+    {
+      "slug": "kitchen-remodeling",
+      "title": "Kitchen remodeling",
+      "nav_label": "Kitchens",
+      "summary": "From layout to last cabinet pull — one contractor accountable for the plan, the trades, and the finish date.",
+      "body": [
+        "A kitchen remodel is a dozen trades in a tight room in a house you're still living in. Handydan Handyman Services, LLC runs it as one accountable project: layout and scope settled in writing, plumbing and electrical sequenced properly, cabinets and counters landing when the site is actually ready for them.",
+        "You'll know the schedule, the decision deadlines, and the number — and when something changes, you'll know before it costs anything."
+      ],
+      "bullets": [
+        "Layout and scope development",
+        "Licensed plumbing and electrical coordination",
+        "Cabinet, counter, and tile installation",
+        "Permits and inspections handled",
+        "One written contract, one accountable builder"
+      ],
+      "faq": [
+        {
+          "q": "How long does a kitchen remodel take?",
+          "a": "A pull-and-replace kitchen typically runs four to eight weeks of construction; layout changes add time. The honest variable is decisions and materials — settle those up front and the schedule holds."
+        },
+        {
+          "q": "Can we use the kitchen during the remodel?",
+          "a": "Not the room itself, but we help you plan the temporary setup, keep water and power interruptions short and announced, and seal the dust to the work zone."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-remodeling",
+      "title": "Bathroom remodeling",
+      "nav_label": "Bathrooms",
+      "summary": "Waterproofing-first bathroom builds — because the tile is decoration on top of the part that actually matters.",
+      "body": [
+        "Bathrooms are small rooms where water tries to leave. The remodel that lasts is built inside-out: correct substrate, real waterproofing, sloped pans, sealed penetrations — then the tile and fixtures everyone sees.",
+        "Handydan Handyman Services, LLC builds it in that order, keeps the household's other bathroom mornings in mind, and finishes with a room that stays beautiful because it stays dry."
+      ],
+      "bullets": [
+        "Full gut and pull-and-replace remodels",
+        "Proper waterproofing and shower pans",
+        "Tile, fixture, and vanity installation",
+        "Ventilation done right",
+        "Permits and inspections handled"
+      ],
+      "faq": [
+        {
+          "q": "What does a bathroom remodel cost?",
+          "a": "The honest answer is a range set by scope — fixtures-in-place versus moving walls and plumbing. You'll get a written number for your actual bathroom after a walkthrough, not a teaser rate."
+        }
+      ]
+    },
+    {
+      "slug": "basements-additions",
+      "title": "Basements & additions",
+      "nav_label": "Additions",
+      "summary": "New square footage — finished below or added beside — engineered, permitted, and built to match the house it joins.",
+      "body": [
+        "Adding livable space is the deep end of residential work: structure, egress, insulation, mechanicals, and inspections at every stage. Handydan Handyman Services, LLC manages the full sequence from plans and permits to final walkthrough.",
+        "Done right, the new space reads as if the house always had it — that's the standard, inside and out."
+      ],
+      "bullets": [
+        "Basement finishing with egress compliance",
+        "Room additions and bump-outs",
+        "Structural work engineered and permitted",
+        "Insulation and mechanical integration",
+        "Finish matching to the existing home"
+      ],
+      "faq": [
+        {
+          "q": "Is finishing the basement worth it?",
+          "a": "Per square foot it's usually the cheapest living space you can add, if moisture is addressed first — which is where our scope always starts. A dry basement is a great room; a damp one is an expensive regret."
+        }
+      ]
+    },
+    {
+      "slug": "home-repairs",
+      "title": "Home repairs & handyman work",
+      "nav_label": "Repairs",
+      "summary": "The list on the fridge — doors, drywall, decks, the thing that's been broken since spring — knocked out properly in scheduled visits.",
+      "body": [
+        "Every house accumulates a repair list too small for a contractor and too endless for a weekend. Handydan Handyman Services, LLC runs scheduled repair visits that clear the list properly — fixed right, not just fixed for now.",
+        "One visit, one crew, a written list walked and priced — and a house where everything works again."
+      ],
+      "bullets": [
+        "Door, window, and trim repairs",
+        "Drywall patching and painting",
+        "Deck, stair, and railing repairs",
+        "Caulking, sealing, and weatherproofing",
+        "Punch-list visits, scoped and scheduled"
+      ],
+      "faq": [
+        {
+          "q": "Is my list too small to bother you with?",
+          "a": "No — the repair visit exists exactly for that list. Batch the small things into one scheduled block and they stop being a standing source of guilt."
+        }
+      ]
+    },
+    {
+      "slug": "exterior-projects",
+      "title": "Decks & exterior projects",
+      "nav_label": "Exterior",
+      "summary": "Decks, porches, siding, and exterior structures — built to code, footings first, finished to last outside.",
+      "body": [
+        "Exterior structures live in the weather and carry people — both facts belong in the construction. Handydan Handyman Services, LLC builds decks and porches from proper footings up, flashes every ledger connection like the house depends on it (it does), and finishes with materials matched to the exposure.",
+        "Repairs get the same discipline: the fix addresses the structure, not just the symptom board."
+      ],
+      "bullets": [
+        "Deck and porch construction",
+        "Footings, framing, and ledger flashing done right",
+        "Composite and wood decking systems",
+        "Siding repair and replacement sections",
+        "Railings and stairs to code"
+      ],
+      "faq": [
+        {
+          "q": "Does a new deck need a permit?",
+          "a": "Most attached or elevated decks do, and it protects you at inspection and resale. Permits and inspections are part of our scope, not your homework."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-ti",
+      "title": "Commercial build-outs",
+      "nav_label": "Commercial",
+      "summary": "Tenant improvements and light commercial work for Phoenix spaces — scoped tight, sequenced fast, delivered on the date the lease demands.",
+      "body": [
+        "Commercial timelines are real: rent starts, openings are announced, inspections gate everything. Handydan Handyman Services, LLC runs build-outs with a tight written scope, trades sequenced in parallel where the site allows, and inspection milestones planned instead of discovered.",
+        "You get a space ready for business on a date you can put on a sign."
+      ],
+      "bullets": [
+        "Tenant improvement construction",
+        "Storefront and office build-outs",
+        "Trade coordination under one contract",
+        "Inspection milestones scheduled up front",
+        "After-hours work where operations require"
+      ],
+      "faq": [
+        {
+          "q": "Can you work from our landlord's requirements?",
+          "a": "Yes — TI packages, building rules, and insurance requirements are normal inputs. We build the scope around them so approvals don't stall the schedule."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we build",
+    "blurb": "Handydan Handyman Services, LLC is based in Scottsdale and builds across the Phoenix area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Scottsdale and surrounding Phoenix communities"
+  },
+  "about": {
+    "heading": "About Handydan Handyman Services, LLC",
+    "paragraphs": [
+      "Handydan Handyman Services, LLC has built in Scottsdale since 2011 — 15 years of kitchens, baths, additions, and repairs across Phoenix. Contractors survive that long one way: projects that end well.",
+      "The company is run by Dan Carlenzoli, which means the person who quoted your project is answerable for how it ends — no handoff to a rotating cast between.",
+      "The approach is simple: scope in writing, schedule honestly, communicate changes before they cost anything, and leave a job site every evening that respects the people living with it."
+    ],
+    "owner_line": "Dan Carlenzoli, Handydan Handyman Services, LLC"
+  },
+  "contact": {
+    "form_intro": "Tell us about the project — the room, the list, the idea — and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates scheduled within days."
+  },
+  "cta_band": {
+    "heading": "That project isn't getting younger.",
+    "sub": "Free written estimates across the Phoenix area."
+  },
+  "ui": {
+    "services_lede": "Repair lists to full remodels — one accountable builder from scope to walkthrough.",
+    "services_page": {
+      "headline": "Everything between idea and done.",
+      "lede": "Kitchens, baths, additions, repairs, and build-outs — scoped in writing, scheduled honestly, finished properly."
+    },
+    "panel_caption": "Kitchens · baths · additions — Phoenix",
+    "form_message_label": "What's the project?",
+    "form_placeholder": "e.g. hall bath down to the studs — plus a door list that's been growing all year"
+  },
+  "seo": {
+    "title": "Handydan Handyman Services, LLC — Remodeling Contractor in Scottsdale | Kitchens, Baths & Repairs",
+    "description": "Handydan Handyman Services, LLC: Scottsdale general contractor for kitchen and bath remodels, basements, repairs, and build-outs across the Phoenix area. Written…",
+    "schema_type": "GeneralContractor"
+  },
+  "footer": {
+    "line": "Kitchens, baths, additions & repairs — Scottsdale, Phoenix area."
+  }
+}

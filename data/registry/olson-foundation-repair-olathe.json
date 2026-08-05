@@ -59,10 +59,10 @@
   "slug": "olson-foundation-repair-olathe",
   "id": "3fd586964703",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

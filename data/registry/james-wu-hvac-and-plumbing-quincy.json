@@ -59,10 +59,10 @@
   "slug": "james-wu-hvac-and-plumbing-quincy",
   "id": "266a7d468983",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

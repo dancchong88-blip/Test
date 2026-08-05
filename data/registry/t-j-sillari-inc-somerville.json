@@ -59,10 +59,10 @@
   "slug": "t-j-sillari-inc-somerville",
   "id": "6db9228e0b8c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "timber",
     "updated_at": "2026-08-05"
   }
 }

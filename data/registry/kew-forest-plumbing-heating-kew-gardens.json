@@ -59,10 +59,10 @@
   "slug": "kew-forest-plumbing-heating-kew-gardens",
   "id": "df243acd4d11",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

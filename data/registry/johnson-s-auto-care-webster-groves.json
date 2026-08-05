@@ -59,10 +59,10 @@
   "slug": "johnson-s-auto-care-webster-groves",
   "id": "1527f4e1846e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

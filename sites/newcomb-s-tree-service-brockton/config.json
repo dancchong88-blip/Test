@@ -1,0 +1,267 @@
+{
+  "slug": "newcomb-s-tree-service-brockton",
+  "mode": "preview",
+  "family": "landscaping-tree",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Newcomb's Tree Service",
+    "phone": null,
+    "phone_href": null,
+    "city": "Brockton",
+    "state": null,
+    "city_state": "Brockton",
+    "metro": "Boston",
+    "owner": "Newcomb family",
+    "owner_short": "Newcomb family",
+    "years": 20,
+    "est_year": null,
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "newcombstree.com"
+  },
+  "brand": {
+    "display_name": "Newcomb's Tree Service",
+    "short_name": "Newcomb's Tree Service",
+    "initials": "NS",
+    "tagline": "Landscape & tree"
+  },
+  "theme": {
+    "id": "prairie",
+    "label": "Prairie",
+    "dark": false,
+    "fonts": {
+      "display": "'Bitter Variable', serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 700,
+      "display_tracking": "-0.01em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#FAF6ED",
+      "surface": "#FFFFFF",
+      "ink": "#2D2A20",
+      "ink_soft": "#5E5947",
+      "primary": "#4C5B2F",
+      "on_primary": "#FFFFFF",
+      "accent": "#B23A2E",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#9C3328",
+      "line": "#E4DCC6",
+      "line_strong": "#C3B99E",
+      "wash": "#F0EADA"
+    },
+    "radius": "6px",
+    "hero_variant": "split",
+    "motif": "canopy"
+  },
+  "hero": {
+    "eyebrow": "Brockton landscape & tree care",
+    "headline": "A yard that looks after itself starts with one that's looked after.",
+    "subhead": "Newcomb's Tree Service maintains, builds, and prunes across Boston — steady crews, sharp edges, and plant knowledge that keeps things alive.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "20",
+        "label": "years on Boston yards"
+      },
+      {
+        "value": "6",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "20 years serving Boston",
+    "Owner-run by Newcomb family",
+    "6-person local crew",
+    "Serving Brockton & the Boston area"
+  ],
+  "services": [
+    {
+      "slug": "lawn-maintenance",
+      "title": "Lawn & yard maintenance",
+      "nav_label": "Maintenance",
+      "summary": "Weekly and biweekly mowing, edging, and cleanup on a route you can set your watch by.",
+      "body": [
+        "A good maintenance crew is invisible except in the result: cut on schedule, edges crisp, clippings handled, gates closed. Newcomb's Tree Service runs steady routes so your yard never waits on a maybe.",
+        "Season by season the scope shifts with the yard — growth rates, leaf drop, first and last cuts — without you having to manage it."
+      ],
+      "bullets": [
+        "Weekly and biweekly mowing routes",
+        "Edging, trimming, and blowing every visit",
+        "Seasonal scope adjustments",
+        "Bed weeding and upkeep options",
+        "Reliable, communicated scheduling"
+      ],
+      "faq": [
+        {
+          "q": "What happens in the off-season?",
+          "a": "Service tapers to what the yard actually needs — cleanups, leaf work, final cuts — and pauses when growth does. You don't pay for mowing that isn't happening."
+        }
+      ]
+    },
+    {
+      "slug": "tree-trimming-removal",
+      "title": "Tree trimming & removal",
+      "nav_label": "Tree work",
+      "summary": "Pruning that respects the tree and removals that respect everything around it — done with proper rigging, not luck.",
+      "body": [
+        "Tree work is the part of the yard where mistakes get expensive fast. Newcomb's Tree Service prunes for structure and health — not topping, which wrecks both — and takes removals down in controlled sections with rigging matched to the target zone.",
+        "Dead limbs over the roof, storm-damaged leaders, a stump where the patio's going: you'll get an honest read on what's urgent, what's optional, and what the tree just doesn't need."
+      ],
+      "bullets": [
+        "Structural and clearance pruning",
+        "Full removals with controlled rigging",
+        "Storm damage response",
+        "Stump grinding",
+        "Honest triage: urgent vs. cosmetic"
+      ],
+      "faq": [
+        {
+          "q": "My tree hangs over the house — is it a hazard?",
+          "a": "Overhang alone isn't danger; deadwood, cracks, decay, and lean changes are. A ground-level assessment sorts real risk from worry — and if it's fine, we'll say it's fine."
+        },
+        {
+          "q": "Why shouldn't I just top the tree shorter?",
+          "a": "Topping trades one tall healthy tree for a shorter dying one that regrows weakly attached shoots — more hazard, not less. Proper reduction pruning gets you clearance the tree can live with."
+        }
+      ]
+    },
+    {
+      "slug": "landscape-design-install",
+      "title": "Landscape design & installation",
+      "nav_label": "Design & install",
+      "summary": "Beds, plantings, sod, and stone — designed for how you use the yard and planted to survive Boston's seasons.",
+      "body": [
+        "Good landscaping starts with two questions: how do you use the space, and what will actually thrive in it? Newcomb's Tree Service designs and installs plantings matched to your light, soil, and appetite for upkeep — then builds it cleanly, bed lines to finish grade.",
+        "You get a plan and a written scope before a shovel moves, and a yard that looks better in year three than on day one."
+      ],
+      "bullets": [
+        "Planting design for light and soil reality",
+        "Bed construction and renovation",
+        "Sod and seeding",
+        "Mulch, rock, and edging installation",
+        "Written scope and plant plan up front"
+      ],
+      "faq": [
+        {
+          "q": "When's the best time to plant?",
+          "a": "Spring and fall carry most planting; summer installs work with irrigation discipline. The honest answer is species-by-species — the plan flags the timing for each."
+        }
+      ]
+    },
+    {
+      "slug": "hardscaping",
+      "title": "Patios & hardscaping",
+      "nav_label": "Hardscape",
+      "summary": "Patios, walks, walls, and edges built on proper base — the difference between five years and twenty-five.",
+      "body": [
+        "Hardscape fails from the bottom up: skip the excavation and base compaction, and the surface tells on you by the second winter. Newcomb's Tree Service builds patios, walkways, and retaining walls on prepared base with the drainage thought through first.",
+        "Materials get chosen for the yard's grade, use, and style — quoted plainly, built cleanly, backfilled and finished like the crew cared."
+      ],
+      "bullets": [
+        "Paver patios and walkways",
+        "Retaining and seating walls",
+        "Proper excavation, base, and compaction",
+        "Drainage planned before surfaces",
+        "Steps, edges, and finish grading"
+      ],
+      "faq": [
+        {
+          "q": "Why do some paver patios heave and sink?",
+          "a": "Base prep, almost always — too little excavation, poor compaction, no drainage plan. The pavers on top are only ever as good as what's under them, which is where our budget goes."
+        }
+      ]
+    },
+    {
+      "slug": "irrigation",
+      "title": "Irrigation & drainage",
+      "nav_label": "Irrigation",
+      "summary": "Sprinkler systems installed, repaired, and tuned — plus drainage that moves water away from where it's doing damage.",
+      "body": [
+        "Water management runs the whole yard: irrigation keeps plantings alive efficiently, drainage keeps water off foundations and out of low spots. Newcomb's Tree Service installs and repairs both — zones matched to plantings, heads tuned to coverage, downspouts and grades sending water where it belongs.",
+        "Seasonal startup and winterization keep the system honest year over year."
+      ],
+      "bullets": [
+        "Sprinkler installation and repair",
+        "Zone design matched to plantings",
+        "Seasonal startup and winterization",
+        "French drains and downspout routing",
+        "Grading and low-spot correction"
+      ],
+      "faq": [
+        {
+          "q": "One zone stopped running — big problem?",
+          "a": "Usually a valve, controller, or wiring fault — a service-call fix. Running it dry all summer is the expensive version; call when the zone quits, not when the plants say so."
+        }
+      ]
+    },
+    {
+      "slug": "seasonal-cleanup",
+      "title": "Seasonal cleanups",
+      "nav_label": "Cleanups",
+      "summary": "Spring and fall resets — leaves, beds, cutbacks, and haul-away — that set the yard up for the season ahead.",
+      "body": [
+        "Twice a year the yard needs a reset, not a mow. Newcomb's Tree Service runs spring and fall cleanups that clear leaves and debris, cut back what winter or summer left, re-edge beds, and haul it all away — the yard gets its lines back in a single visit.",
+        "Book ahead: cleanup season is short and the calendar fills in exactly the weeks everyone wants."
+      ],
+      "bullets": [
+        "Full leaf cleanup and haul-away",
+        "Perennial and shrub cutbacks",
+        "Bed re-edging and mulch refresh",
+        "Gutter-adjacent ground cleanup",
+        "Debris hauled, not hidden"
+      ],
+      "faq": [
+        {
+          "q": "When should fall cleanup happen?",
+          "a": "After the major leaf drop, before sustained freeze — usually one to two visits in late fall. We schedule by your trees, not the calendar's guess."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Newcomb's Tree Service is based in Brockton and runs crews across the Boston area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Brockton and surrounding Boston communities"
+  },
+  "about": {
+    "heading": "About Newcomb's Tree Service",
+    "paragraphs": [
+      "Newcomb's Tree Service is a Brockton landscape and tree company serving the Boston area — maintenance, installation, and tree work for homes and commercial properties.",
+      "The company is run by Newcomb family, and it operates accordingly: crews that show up when promised, scopes kept, and a yard treated like the owner drives past it daily — because they do.",
+      "The approach is simple: quote in writing, show up on schedule, do plant-right work, and leave the property cleaner than we found it. Every yard is a referral standing in the open."
+    ],
+    "owner_line": "Newcomb family, Newcomb's Tree Service"
+  },
+  "contact": {
+    "form_intro": "Tell us about the yard and what it needs — we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; storm and hazard-limb calls triaged first."
+  },
+  "cta_band": {
+    "heading": "The yard's not going to tend itself.",
+    "sub": "Free written estimates across the Boston area."
+  },
+  "ui": {
+    "services_lede": "Weekly routes to full builds — one crew accountable for the whole property.",
+    "services_page": {
+      "headline": "Everything growing. Everything built around it.",
+      "lede": "Maintenance, tree work, installation, and water management — scoped in writing and done on schedule."
+    },
+    "panel_caption": "Lawns · trees · hardscape — Boston",
+    "form_message_label": "What does the yard need?",
+    "form_placeholder": "e.g. biweekly mowing, plus a dead limb over the garage that needs a look"
+  },
+  "seo": {
+    "title": "Newcomb's Tree Service — Landscaping & Tree Service in Brockton | Maintenance, Design & Removal",
+    "description": "Newcomb's Tree Service: Brockton landscaping and tree service — maintenance routes, design and installation, trimming, removals, and cleanups across the Boston area.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Landscaping, tree work & maintenance — Brockton, Boston area."
+  }
+}

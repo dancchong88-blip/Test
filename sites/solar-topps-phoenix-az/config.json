@@ -1,0 +1,261 @@
+{
+  "slug": "solar-topps-phoenix-az",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Solar Topps",
+    "phone": "(480) 940-1201",
+    "phone_href": "tel:+14809401201",
+    "city": "Phoenix",
+    "state": "AZ",
+    "city_state": "Phoenix, AZ",
+    "metro": "Phoenix",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": "ACTIVE ROC 270389 KB-1 + ROC 264968 CR-11 (AZ)",
+    "license_display": "ROC 270389",
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "solartopps.com"
+  },
+  "brand": {
+    "display_name": "Solar Topps",
+    "short_name": "Solar Topps",
+    "initials": "ST",
+    "tagline": "Solar energy"
+  },
+  "theme": {
+    "id": "graphite",
+    "label": "Graphite",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#15171A",
+      "surface": "#1E2126",
+      "ink": "#EBECEE",
+      "ink_soft": "#A4A7AC",
+      "primary": "#EBECEE",
+      "on_primary": "#15171A",
+      "accent": "#35B5C1",
+      "on_accent": "#0A1418",
+      "accent_ink": "#35B5C1",
+      "line": "#2A2D33",
+      "line_strong": "#43474F",
+      "wash": "#1F2227"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Solar installation — Phoenix",
+    "headline": "Real numbers. Real production.",
+    "subhead": "Solar Topps sizes systems from your usage history, quotes in writing, and installs to spec — no inflated savings math, no leased fine print surprises.",
+    "cta_primary": "Request a solar assessment",
+    "cta_secondary": "Call (480) 940-1201",
+    "facts": [
+      {
+        "value": "Licensed",
+        "label": "ROC 270389"
+      }
+    ]
+  },
+  "trust_points": [
+    "Licensed — ROC 270389",
+    "Serving Phoenix & nearby communities",
+    "Usage-based sizing, honest math"
+  ],
+  "services": [
+    {
+      "slug": "solar-installation",
+      "title": "Home solar installation",
+      "nav_label": "Home solar",
+      "summary": "Systems sized from twelve months of your actual usage — designed for your roof's real sun, installed to spec, inspected and interconnected.",
+      "body": [
+        "A solar quote is only as honest as its inputs. Solar Topps starts from your utility history and your roof's actual orientation and shading — not a satellite guess — and sizes a system to the production that makes financial sense, which is not always the biggest one that fits.",
+        "Installation runs to manufacturer and code spec: flashed mounts, clean conduit, labeled disconnects, and the inspection and utility interconnection handled through to permission-to-operate."
+      ],
+      "bullets": [
+        "Sizing from real usage history",
+        "Shade and orientation analysis on site",
+        "Flashed, leak-safe roof mounting",
+        "Permits, inspection, and interconnection handled",
+        "Production estimate you can hold us to"
+      ],
+      "faq": [
+        {
+          "q": "Is my roof even right for solar?",
+          "a": "South, east, and west faces with limited shade all work; steep north faces and heavy tree cover usually don't pay. The site assessment answers it with numbers — and if your roof isn't a good candidate, we'll say so plainly."
+        },
+        {
+          "q": "Should I replace my roof before going solar?",
+          "a": "If the roof has under ten years left, yes — removing and re-installing panels later costs real money. We assess roof condition first and sequence honestly; sometimes the right answer is roof now, solar next year."
+        }
+      ]
+    },
+    {
+      "slug": "battery-storage",
+      "title": "Battery storage",
+      "nav_label": "Batteries",
+      "summary": "Backup power and self-consumption sized to what you actually need to keep running — not the biggest box on the price list.",
+      "body": [
+        "Batteries answer two different questions: what stays on in an outage, and how much of your own production you use after sunset. Solar Topps sizes storage from the loads you name — refrigeration, medical equipment, the well pump — and from how your utility prices evening power.",
+        "Whole-home backup is available; essential-loads designs often deliver what families actually want at a fraction of the cost."
+      ],
+      "bullets": [
+        "Load-based backup sizing",
+        "Essential-loads and whole-home designs",
+        "Pairs with new or existing solar",
+        "Outage transition tested at commissioning",
+        "Honest payback math per utility rates"
+      ],
+      "faq": [
+        {
+          "q": "Do I need a battery to go solar?",
+          "a": "No — grid-tied solar works without one, though most systems shut off in outages. Batteries earn their cost where outages matter or where evening rates are steep; we'll show the math for your utility."
+        }
+      ]
+    },
+    {
+      "slug": "ev-charging",
+      "title": "EV charger installation",
+      "nav_label": "EV charging",
+      "summary": "Level 2 charging installed alongside solar or standalone — load-checked, permitted, and ready for the car you have and the next one.",
+      "body": [
+        "An EV pairs naturally with solar: daytime production, overnight charging, and one electrician who understands both sides of the panel. Solar Topps verifies your service capacity, runs the circuit to code, and configures charging around how you actually drive.",
+        "If the panel is already full, you'll get the honest sequencing — load management versus a service upgrade, with numbers for both."
+      ],
+      "bullets": [
+        "Level 2 (240V) charging circuits",
+        "Load calculation and panel verification",
+        "Solar-aware charging configuration",
+        "Load-management options for full panels",
+        "Permits and inspection included"
+      ],
+      "faq": [
+        {
+          "q": "Can my solar directly charge the car?",
+          "a": "Practically, your house uses solar first and the car charges from the blend; smart chargers can favor daytime charging to line up with production. What matters is the total math, and it's usually strongly in your favor."
+        }
+      ]
+    },
+    {
+      "slug": "maintenance-monitoring",
+      "title": "Service, repair & monitoring",
+      "nav_label": "Service & repair",
+      "summary": "Underperforming arrays diagnosed and fixed — inverter faults, wiring issues, failed optimizers — with monitoring that catches problems early.",
+      "body": [
+        "Solar mostly just works — until an inverter faults or a string goes quiet and nobody notices for a season. Solar Topps diagnoses underperformance against what the system should produce, repairs the actual fault, and sets up monitoring alerts so silence never costs you a summer again.",
+        "We service systems we didn't install; orphaned arrays from departed installers are a specialty."
+      ],
+      "bullets": [
+        "Production diagnostics against expected output",
+        "Inverter and optimizer repair or replacement",
+        "Wiring, connector, and grounding faults",
+        "Monitoring setup and alerting",
+        "Orphaned-system takeover service"
+      ],
+      "faq": [
+        {
+          "q": "My bills crept back up — is the system failing?",
+          "a": "Maybe — or usage grew, rates changed, or one string quietly failed months ago. Production data separates the stories fast; that's where diagnosis starts, not with a sales pitch."
+        }
+      ]
+    },
+    {
+      "slug": "panel-upgrades-electrical",
+      "title": "Panel & electrical upgrades",
+      "nav_label": "Electrical",
+      "summary": "Service upgrades and electrical work that solar, batteries, and EVs often require — done by the same crew, under the same permit set.",
+      "body": [
+        "Solar projects regularly surface electrical prerequisites: a full panel, an aging service, grounding that predates the code. Solar Topps handles the electrical scope in-house — service upgrades, sub-panels, grounding — so the project doesn't stall between two contractors.",
+        "One crew, one schedule, one inspection sequence."
+      ],
+      "bullets": [
+        "Main panel and service upgrades",
+        "Sub-panels for batteries and chargers",
+        "Grounding and bonding corrections",
+        "Coordinated single permit sequence",
+        "Utility coordination handled"
+      ],
+      "faq": [
+        {
+          "q": "My panel is full — does that kill the solar project?",
+          "a": "Rarely. Options range from a protective device swap to a service upgrade, and the system design can adapt too. It's a line item to price, not a dealbreaker."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-solar",
+      "title": "Commercial solar",
+      "nav_label": "Commercial",
+      "summary": "Flat-roof and structure-mounted arrays for Phoenix businesses — engineered, financed clearly, and built around your operating hours.",
+      "body": [
+        "Commercial solar is a capital project with a production contract attached. Solar Topps engineers arrays for flat roofs and structures, models production against your actual load profile and rate schedule, and builds with your operations — not around them.",
+        "Documentation runs institution-grade: engineering, warranties, production guarantees, and the paper your accountant and insurer will ask for."
+      ],
+      "bullets": [
+        "Flat-roof ballasted and attached systems",
+        "Production modeling on your rate schedule",
+        "Structural engineering included",
+        "Installation around operating hours",
+        "Full documentation package"
+      ],
+      "faq": [
+        {
+          "q": "How disruptive is a commercial install?",
+          "a": "Mostly rooftop work; interior electrical and the interconnection outage window schedule around operations. The plan comes with the proposal, not after the contract."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we install",
+    "blurb": "Solar Topps is based in Phoenix and installs across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Phoenix and surrounding communities"
+  },
+  "about": {
+    "heading": "About Solar Topps",
+    "paragraphs": [
+      "Solar Topps is a Phoenix solar company serving the Phoenix area — design, installation, storage, and service for homes and businesses.",
+      "The approach is simple: size from real usage, quote production honestly, install to spec, and stand behind the output. Solar math works when it's done honestly — that's the whole pitch."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us about the property and your average electric bill — we'll come back with a time and an honest read on whether solar pencils.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; system-down service calls triaged first."
+  },
+  "cta_band": {
+    "heading": "Your electric bill isn't going down on its own.",
+    "sub": "Usage-based assessments across the Phoenix area."
+  },
+  "ui": {
+    "services_lede": "Design to permission-to-operate — one accountable crew for the whole system.",
+    "services_page": {
+      "headline": "Everything between sunlight and savings.",
+      "lede": "Solar, storage, EV charging, and the electrical work underneath — sized from real usage and quoted in writing."
+    },
+    "panel_caption": "Solar · storage · EV charging — Phoenix",
+    "form_message_label": "What are you looking at?",
+    "form_placeholder": "e.g. ~$240/mo electric bill, south-facing roof — curious if it's worth it"
+  },
+  "seo": {
+    "title": "Solar Topps — Solar Installation in Phoenix | Panels, Batteries & EV Charging",
+    "description": "Solar Topps: Phoenix solar company for home and commercial installation, battery storage, EV charging, and system service across the Phoenix area.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Solar installation, storage & service — Phoenix, Phoenix area."
+  }
+}

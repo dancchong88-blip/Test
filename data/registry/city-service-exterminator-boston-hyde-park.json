@@ -59,10 +59,10 @@
   "slug": "city-service-exterminator-boston-hyde-park",
   "id": "c46686449914",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sentinel",
     "updated_at": "2026-08-05"
   }
 }

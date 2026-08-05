@@ -59,10 +59,10 @@
   "slug": "armstrong-automotive-phoenix",
   "id": "2e6876035e69",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

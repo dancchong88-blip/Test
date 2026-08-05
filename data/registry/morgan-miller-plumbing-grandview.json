@@ -59,10 +59,10 @@
   "slug": "morgan-miller-plumbing-grandview",
   "id": "ed93b9e1fc26",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

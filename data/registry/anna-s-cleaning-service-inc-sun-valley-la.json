@@ -59,10 +59,10 @@
   "slug": "anna-s-cleaning-service-inc-sun-valley-la",
   "id": "74e780353ce0",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

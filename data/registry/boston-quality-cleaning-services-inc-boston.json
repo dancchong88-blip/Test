@@ -59,10 +59,10 @@
   "slug": "boston-quality-cleaning-services-inc-boston",
   "id": "5795acfddd61",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

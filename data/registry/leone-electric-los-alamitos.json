@@ -59,10 +59,10 @@
   "slug": "leone-electric-los-alamitos",
   "id": "904b1afce8cc",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "conduit",
     "updated_at": "2026-08-05"
   }
 }

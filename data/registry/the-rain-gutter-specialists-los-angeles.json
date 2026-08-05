@@ -59,10 +59,10 @@
   "slug": "the-rain-gutter-specialists-los-angeles",
   "id": "079515065291",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

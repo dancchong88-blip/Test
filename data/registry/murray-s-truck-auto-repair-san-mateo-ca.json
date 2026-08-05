@@ -59,10 +59,10 @@
   "slug": "murray-s-truck-auto-repair-san-mateo-ca",
   "id": "07e893b46186",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

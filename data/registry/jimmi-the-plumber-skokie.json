@@ -59,10 +59,10 @@
   "slug": "jimmi-the-plumber-skokie",
   "id": "276d13626f34",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

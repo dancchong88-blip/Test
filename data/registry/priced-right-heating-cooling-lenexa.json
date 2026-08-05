@@ -59,10 +59,10 @@
   "slug": "priced-right-heating-cooling-lenexa",
   "id": "e69d67a25b13",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "hearth",
     "updated_at": "2026-08-05"
   }
 }

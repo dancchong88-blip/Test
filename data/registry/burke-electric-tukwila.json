@@ -59,10 +59,10 @@
   "slug": "burke-electric-tukwila",
   "id": "54475057e918",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gridiron",
     "updated_at": "2026-08-05"
   }
 }

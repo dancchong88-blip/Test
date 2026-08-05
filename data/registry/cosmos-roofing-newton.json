@@ -59,10 +59,10 @@
   "slug": "cosmos-roofing-newton",
   "id": "69e47f7024a5",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

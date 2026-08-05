@@ -59,10 +59,10 @@
   "slug": "avenue-residential-leasing-management-st-louis",
   "id": "9a308add0bfb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "thompson-realty-medford",
   "id": "d58c83cdd206",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

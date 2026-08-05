@@ -59,10 +59,10 @@
   "slug": "ehm-construction-chelsea",
   "id": "52466eefc25a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

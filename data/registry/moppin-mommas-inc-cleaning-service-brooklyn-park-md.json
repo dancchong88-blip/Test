@@ -59,10 +59,10 @@
   "slug": "moppin-mommas-inc-cleaning-service-brooklyn-park-md",
   "id": "7f4f64c19577",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

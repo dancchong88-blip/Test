@@ -59,10 +59,10 @@
   "slug": "s-r-cleaning-services-mcdonough",
   "id": "ea4788def9d6",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

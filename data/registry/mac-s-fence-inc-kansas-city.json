@@ -59,10 +59,10 @@
   "slug": "mac-s-fence-inc-kansas-city",
   "id": "1f20380f2fce",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

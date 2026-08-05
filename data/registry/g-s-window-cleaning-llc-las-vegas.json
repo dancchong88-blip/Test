@@ -59,10 +59,10 @@
   "slug": "g-s-window-cleaning-llc-las-vegas",
   "id": "9aef2db2301b",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "lagoon",
     "updated_at": "2026-08-05"
   }
 }

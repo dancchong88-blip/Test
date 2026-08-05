@@ -59,10 +59,10 @@
   "slug": "pete-s-dependable-quality-service-independence-mo",
   "id": "0d88b957fa65",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "copperline",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "eli-s-air-conditioning-heating-rockville-md",
   "id": "84e29df5c605",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "thermostat",
     "updated_at": "2026-08-05"
   }
 }

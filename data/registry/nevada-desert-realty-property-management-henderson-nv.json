@@ -59,10 +59,10 @@
   "slug": "nevada-desert-realty-property-management-henderson-nv",
   "id": "17de757b94a1",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

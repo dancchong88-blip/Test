@@ -59,10 +59,10 @@
   "slug": "southwestern-electric-co-st-louis",
   "id": "d7d1eac813c8",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gridiron",
     "updated_at": "2026-08-05"
   }
 }

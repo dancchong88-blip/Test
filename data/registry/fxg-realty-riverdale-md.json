@@ -59,10 +59,10 @@
   "slug": "fxg-realty-riverdale-md",
   "id": "2326410a3274",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

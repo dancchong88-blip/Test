@@ -59,10 +59,10 @@
   "slug": "stampede-plumbing-chandler-llc-chandler",
   "id": "1b057b9a98fa",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

@@ -1,0 +1,267 @@
+{
+  "slug": "desert-oasis-pools-las-vegas",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Desert Oasis Pools",
+    "phone": "(702) 461-9465",
+    "phone_href": "tel:+17024619465",
+    "city": "Las Vegas",
+    "state": null,
+    "city_state": "Las Vegas",
+    "metro": "Las Vegas",
+    "owner": "John Stahl",
+    "owner_short": "John Stahl",
+    "years": 25,
+    "est_year": "2001",
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": null
+  },
+  "brand": {
+    "display_name": "Desert Oasis Pools",
+    "short_name": "Desert Oasis Pools",
+    "initials": "DO",
+    "tagline": "Pool service"
+  },
+  "theme": {
+    "id": "workbench",
+    "label": "Workbench",
+    "dark": false,
+    "fonts": {
+      "display": "'Bitter Variable', serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 700,
+      "display_tracking": "-0.01em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F9F5ED",
+      "surface": "#FFFFFF",
+      "ink": "#2D2A22",
+      "ink_soft": "#5E584A",
+      "primary": "#54402A",
+      "on_primary": "#FFFFFF",
+      "accent": "#17635A",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#135249",
+      "line": "#E3DCCB",
+      "line_strong": "#C2B9A1",
+      "wash": "#EFEADB"
+    },
+    "radius": "6px",
+    "hero_variant": "split",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Serving Las Vegas pools since 2001",
+    "headline": "Keeping Las Vegas's pools swimmable since 2001.",
+    "subhead": "25 years of seasons across Las Vegas — Desert Oasis Pools keeps its route because the water speaks for itself.",
+    "cta_primary": "Request service",
+    "cta_secondary": "Call (702) 461-9465",
+    "facts": [
+      {
+        "value": "25",
+        "label": "years on Las Vegas pools"
+      },
+      {
+        "value": "2001",
+        "label": "established"
+      },
+      {
+        "value": "6",
+        "label": "person team"
+      }
+    ]
+  },
+  "trust_points": [
+    "25 years on Las Vegas pools",
+    "Owner-run by John Stahl",
+    "6-person local team",
+    "Serving Las Vegas & nearby communities"
+  ],
+  "services": [
+    {
+      "slug": "weekly-service",
+      "title": "Weekly pool service",
+      "nav_label": "Weekly service",
+      "summary": "Chemistry, skimming, brushing, and baskets on a route you can set your calendar by — with the readings logged, not guessed.",
+      "body": [
+        "Pool care rewards boring consistency: balanced water every week costs a fraction of rescuing green water every summer. Desert Oasis Pools runs weekly routes that test and balance chemistry, skim and brush, empty baskets, and check the equipment pad with eyes that know what wrong looks like.",
+        "Every visit logs its readings, so 'how's the water been?' has an answer with numbers in it."
+      ],
+      "bullets": [
+        "Weekly testing and chemical balancing",
+        "Skimming, brushing, and basket service",
+        "Equipment pad visual check every visit",
+        "Logged readings and visit notes",
+        "Consistent route day"
+      ],
+      "faq": [
+        {
+          "q": "Do I still need service if I have a saltwater pool?",
+          "a": "Yes — salt systems generate chlorine, not balance. pH drift, stabilizer, and cell health still need managing, and the cell itself needs periodic cleaning to keep doing its job."
+        }
+      ]
+    },
+    {
+      "slug": "green-cleanups",
+      "title": "Green pool cleanups",
+      "nav_label": "Cleanups",
+      "summary": "From swamp back to swimmable — staged treatment, filtration marathon, and the honest word on what the recovery needs.",
+      "body": [
+        "Green pools recover in stages: kill the bloom, drop and vacuum the debris, then filter relentlessly while chemistry comes back into line. Desert Oasis Pools runs that sequence with the patience it actually takes, and tells you up front what shape the recovery is — days, not magic.",
+        "If the water's beyond economic rescue — rare, but real — you'll hear the drain-and-refill math honestly."
+      ],
+      "bullets": [
+        "Staged algae treatment",
+        "Debris vacuum and filtration cycles",
+        "Chemistry rebuild to balanced",
+        "Filter cleaning through the recovery",
+        "Honest timeline set up front"
+      ],
+      "faq": [
+        {
+          "q": "How long does a green-to-clean take?",
+          "a": "Light green, a few days; full swamp, a week or more of staged work. Anyone promising overnight is selling you the algae back next month."
+        }
+      ]
+    },
+    {
+      "slug": "equipment-repair",
+      "title": "Pump, filter & heater repair",
+      "nav_label": "Equipment",
+      "summary": "The machinery that runs the pool — diagnosed at the pad, repaired or replaced with straight talk about efficiency and age.",
+      "body": [
+        "The equipment pad is where pool problems usually start: a pump losing prime, a filter past cleaning, a heater that quits in the first cool week. Desert Oasis Pools diagnoses at the pad, repairs what's worth repairing, and quotes replacement honestly when it isn't.",
+        "Variable-speed pump upgrades get the real math — they routinely pay for themselves in energy, and we'll show the numbers, not just the brochure."
+      ],
+      "bullets": [
+        "Pump repair and replacement",
+        "Filter service: cartridge, DE, and sand",
+        "Heater diagnosis and repair",
+        "Variable-speed upgrade math, honestly",
+        "Timers, valves, and pad plumbing"
+      ],
+      "faq": [
+        {
+          "q": "My pump is loud — dying?",
+          "a": "Screeching usually means bearings; grinding can be debris; humming without pumping points elsewhere. Bearings caught early can be serviced — run to failure and it's a new pump. Call at the noise, not the silence."
+        }
+      ]
+    },
+    {
+      "slug": "openings-closings",
+      "title": "Openings & closings",
+      "nav_label": "Open & close",
+      "summary": "Seasonal transitions done in the right order — lines, equipment, chemistry, and cover — so spring starts clean and winter does no harm.",
+      "body": [
+        "How a pool closes decides how it opens. Desert Oasis Pools winterizes in the correct sequence — water level, lines cleared and plugged, equipment drained, chemistry set, cover secured — and opens in reverse with the startup balancing that gets you swimming instead of troubleshooting.",
+        "Book closings before the first freeze warning, not after; that week the whole Las Vegas calendar fills at once."
+      ],
+      "bullets": [
+        "Full winterization sequence",
+        "Line blowing and plugging",
+        "Equipment drain-down and protection",
+        "Spring opening and startup chemistry",
+        "Cover setting and removal"
+      ],
+      "faq": [
+        {
+          "q": "When should I close the pool?",
+          "a": "After sustained cool water but before hard freeze — cold water actually resists algae, so closing too early trades clarity for convenience. We'll slot you as the season turns."
+        }
+      ]
+    },
+    {
+      "slug": "liners-surfaces",
+      "title": "Liners & surface repair",
+      "nav_label": "Liners",
+      "summary": "Liner replacement, patching, and surface attention — the difference between a pool that holds water and one that quietly doesn't.",
+      "body": [
+        "Liners age on a schedule sun and chemistry set: fading, brittleness at the waterline, then the leak. Desert Oasis Pools patches honest patches, measures and replaces liners when it's time, and keeps the fit tight at every step and corner.",
+        "Mystery water loss gets assessed methodically — evaporation ruled out with a bucket test before anyone talks about digging."
+      ],
+      "bullets": [
+        "Liner measurement and replacement",
+        "Patch repairs where patches hold",
+        "Waterline and bead attention",
+        "Bucket-test leak assessment",
+        "Honest patch-vs-replace guidance"
+      ],
+      "faq": [
+        {
+          "q": "How long do liners last?",
+          "a": "Commonly ten to fifteen years, chemistry and sun depending. Waterline brittleness and spreading fade are the tells that patching season is ending."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-pools",
+      "title": "Commercial & HOA pools",
+      "nav_label": "Commercial",
+      "summary": "HOA, apartment, and facility pools kept compliant, logged, and swimmable — with documentation the inspector will ask for.",
+      "body": [
+        "Commercial water carries paperwork: health-code chemistry ranges, logged readings, and equipment that can't quietly limp through a season. Desert Oasis Pools services association and facility pools on documented schedules with the response time a posted-closure complaint demands.",
+        "One accountable contact for the board or the manager, and logs that make inspection day boring."
+      ],
+      "bullets": [
+        "Health-code chemistry management",
+        "Documented visit and reading logs",
+        "Multi-visit weekly schedules",
+        "Equipment maintenance programs",
+        "Rapid response for closures"
+      ],
+      "faq": [
+        {
+          "q": "Can you handle our inspection requirements?",
+          "a": "That's the core of commercial service — ranges kept, logs current, and equipment maintained so the inspection is a formality instead of a finding."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Desert Oasis Pools is based in Las Vegas and runs routes across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Las Vegas and surrounding communities"
+  },
+  "about": {
+    "heading": "About Desert Oasis Pools",
+    "paragraphs": [
+      "Desert Oasis Pools has kept Las Vegas pools swimmable since 2001 — 25 years of routes, rescues, and seasons across Las Vegas. Pool service is a trust business: we're in your backyard weekly, and the water shows the work.",
+      "The company is run by John Stahl, and the route runs that way: visits logged, chemistry explained when you want it, and equipment recommendations made like it's our own utility bill.",
+      "The approach is simple: show up on the day, balance to the numbers, log every visit, and flag small problems while they're still small. Clear water is just consistency wearing sunglasses."
+    ],
+    "owner_line": "John Stahl, Desert Oasis Pools"
+  },
+  "contact": {
+    "form_intro": "Tell us about the pool — size, surface, and what it needs — and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; green-water and equipment failures triaged first."
+  },
+  "cta_band": {
+    "heading": "Summer's short. Green water makes it shorter.",
+    "sub": "Route openings across the Las Vegas area."
+  },
+  "ui": {
+    "services_lede": "Weekly routes to full rescues — logged chemistry and equipment eyes on every visit.",
+    "services_page": {
+      "headline": "Everything between you and clear water.",
+      "lede": "Weekly service, cleanups, equipment, and seasonal work — logged, scheduled, and handled by one accountable team."
+    },
+    "panel_caption": "Weekly care · equipment · seasons — Las Vegas",
+    "form_message_label": "What's the pool doing?",
+    "form_placeholder": "e.g. water's cloudy despite the robot; pump sounds like gravel this week"
+  },
+  "seo": {
+    "title": "Desert Oasis Pools — Pool Service in Las Vegas | Weekly Care, Cleanups & Equipment",
+    "description": "Desert Oasis Pools: Las Vegas pool service — weekly maintenance, green pool cleanups, equipment repair, and openings/closings across the Las Vegas area.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Weekly pool care, equipment & seasonal service — Las Vegas, Las Vegas area."
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "sturdy-fence-co-san-jose",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Sturdy Fence Co.",
+    "phone": null,
+    "phone_href": null,
+    "city": "San Jose",
+    "state": null,
+    "city_state": "San Jose",
+    "metro": "San Francisco",
+    "owner": "Mike Hampel",
+    "owner_short": "Mike Hampel",
+    "years": 39,
+    "est_year": "1987",
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "sturdyfenceco.com (basic single-page site)"
+  },
+  "brand": {
+    "display_name": "Sturdy Fence Co.",
+    "short_name": "Sturdy Fence",
+    "initials": "SF",
+    "tagline": "Fencing"
+  },
+  "theme": {
+    "id": "graphite",
+    "label": "Graphite",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#15171A",
+      "surface": "#1E2126",
+      "ink": "#EBECEE",
+      "ink_soft": "#A4A7AC",
+      "primary": "#EBECEE",
+      "on_primary": "#15171A",
+      "accent": "#35B5C1",
+      "on_accent": "#0A1418",
+      "accent_ink": "#35B5C1",
+      "line": "#2A2D33",
+      "line_strong": "#43474F",
+      "wash": "#1F2227"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Fencing San Jose since 1987",
+    "headline": "Marking San Jose's lines since 1987.",
+    "subhead": "39 years of fence lines across San Francisco — Sturdy Fence Co. is still standing for the same reason its fences are: built right the first time.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "39",
+        "label": "years fencing San Francisco"
+      },
+      {
+        "value": "1987",
+        "label": "established"
+      },
+      {
+        "value": "6",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "39 years fencing San Francisco",
+    "Owner-run by Mike Hampel",
+    "6-person crew",
+    "Serving San Jose & the San Francisco area"
+  ],
+  "services": [
+    {
+      "slug": "wood-fencing",
+      "title": "Wood fencing",
+      "nav_label": "Wood",
+      "summary": "Cedar and pressure-treated privacy, picket, and ranch fences — posts set deep, boards run true, built to weather well.",
+      "body": [
+        "Wood fence quality is decided underground and at the fasteners: posts below frost depth in proper footings, rails square, boards fixed with hardware that won't streak or back out. Sturdy Fence Co. builds it that way because the fence is our sign in your yard for the next twenty years.",
+        "Privacy, shadowbox, picket, or ranch rail — styled to the property and quoted in writing by the foot and the gates."
+      ],
+      "bullets": [
+        "Cedar and pressure-treated construction",
+        "Posts set below frost in concrete",
+        "Privacy, shadowbox, picket, and ranch styles",
+        "Stainless or coated fasteners",
+        "Gates framed to stay square"
+      ],
+      "faq": [
+        {
+          "q": "Cedar or pressure-treated — which should I pick?",
+          "a": "Cedar looks better and resists decay naturally; treated costs less and takes stain once it dries out. Posts are treated either way — that's a durability decision, not a style one."
+        },
+        {
+          "q": "How long will a wood fence last?",
+          "a": "Well-built and maintained, fifteen to twenty-plus years. The failure point is almost always posts — which is why ours go deep, in concrete, every time."
+        }
+      ]
+    },
+    {
+      "slug": "vinyl-composite",
+      "title": "Vinyl & composite fencing",
+      "nav_label": "Vinyl",
+      "summary": "The no-staining, no-rotting option — installed with the post spacing and reinforcement that keeps it from being the wavy one.",
+      "body": [
+        "Vinyl earns its price by ignoring weather: no rot, no staining, a wash-down instead of a maintenance weekend. The catch is installation discipline — correct post spacing, reinforcement where spans and gates need it, and expansion accounted for.",
+        "Sturdy Fence Co. installs vinyl and composite systems that stay straight, because the material only performs as well as the line it's hung on."
+      ],
+      "bullets": [
+        "Privacy, semi-private, and picket styles",
+        "Proper post spacing and reinforcement",
+        "Gate posts reinforced for the swing",
+        "Expansion-aware installation",
+        "Manufacturer-spec assembly"
+      ],
+      "faq": [
+        {
+          "q": "Does vinyl get brittle in winter?",
+          "a": "Modern vinyl handles cold well; impacts in deep cold are its one caution. Quality panels and correct installation — not stretched spans — are what keep it looking new for decades."
+        }
+      ]
+    },
+    {
+      "slug": "chain-link",
+      "title": "Chain link fencing",
+      "nav_label": "Chain link",
+      "summary": "The workhorse — yards, dogs, and commercial lines fenced durably at the best cost per foot, stretched tight and framed right.",
+      "body": [
+        "Chain link is the honest fence: it does the job for decades at the lowest cost per foot, and it only looks cheap when it's hung loose on undersized posts. Sturdy Fence Co. sets proper framework, stretches fabric tight, and finishes with gates that latch like they mean it.",
+        "Vinyl-coated options in black or green disappear into landscaping better than most people expect."
+      ],
+      "bullets": [
+        "Galvanized and vinyl-coated fabric",
+        "Proper framework and tension",
+        "Residential and commercial heights",
+        "Walk and drive gates",
+        "Dog-run and enclosure builds"
+      ],
+      "faq": [
+        {
+          "q": "Is chain link strong enough for a big dog?",
+          "a": "Sized and stretched correctly, yes — height and bottom-edge detail are what matter for jumpers and diggers. We'll spec it to the actual dog, not a brochure."
+        }
+      ]
+    },
+    {
+      "slug": "aluminum-steel",
+      "title": "Aluminum & steel fencing",
+      "nav_label": "Aluminum & steel",
+      "summary": "Ornamental metal for fronts, pools, and boundaries that need to look good from both sides — rated panels, code-aware installs.",
+      "body": [
+        "Ornamental aluminum and steel give the estate look without the estate upkeep — powder-coated, rackable on grades, and identical from both sides. Sturdy Fence Co. installs it square and plumb, with pool-code compliant configurations where the fence is doing safety duty.",
+        "It's the fence for the front of the house: visible, durable, and done once."
+      ],
+      "bullets": [
+        "Powder-coated aluminum and steel panels",
+        "Pool-code compliant configurations",
+        "Grade-following rackable installation",
+        "Matching walk and drive gates",
+        "Decorative finials and options"
+      ],
+      "faq": [
+        {
+          "q": "Does an aluminum pool fence meet code?",
+          "a": "Configured correctly — height, gap spacing, and a self-closing, self-latching gate — yes. We install to your jurisdiction's pool barrier requirements and say so in the scope."
+        }
+      ]
+    },
+    {
+      "slug": "gates-repair",
+      "title": "Gates & fence repair",
+      "nav_label": "Gates & repair",
+      "summary": "Sagging gates, leaning posts, storm sections — repaired properly so the fix outlasts the rest of the fence.",
+      "body": [
+        "Most fences don't need replacing; they need the failed ten percent fixed right. Sturdy Fence Co. resets leaning posts in fresh footings, rebuilds sagging gates with square frames and real hinges, and matches storm-damaged sections into the existing line.",
+        "If the fence is genuinely done, you'll hear that too — with a straight comparison of repair-now versus replace-once."
+      ],
+      "bullets": [
+        "Post resetting in new footings",
+        "Gate rebuilds and hardware upgrades",
+        "Storm section replacement",
+        "Board, rail, and panel matching",
+        "Honest repair-vs-replace assessments"
+      ],
+      "faq": [
+        {
+          "q": "My gate drags — can it be fixed without replacing it?",
+          "a": "Usually. Sag comes from an unbraced frame or a tired hinge post; a diagonal brace, real hinges, and sometimes a reset post bring it back to a clean swing."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-fencing",
+      "title": "Commercial fencing",
+      "nav_label": "Commercial",
+      "summary": "Security, screening, and boundary fencing for San Francisco businesses — spec'd to the site, documented, and built around operations.",
+      "body": [
+        "Commercial fence is security infrastructure: heights, gauges, gate hardware, and access points chosen for what the line protects. Sturdy Fence Co. builds and repairs commercial runs with scheduling that respects your operating hours and documentation your property manager will ask for.",
+        "From dumpster enclosures to full perimeters — scoped in writing, built to spec."
+      ],
+      "bullets": [
+        "Security and perimeter fencing",
+        "Dumpster and equipment enclosures",
+        "Commercial gates and access hardware",
+        "Site-spec'd heights and materials",
+        "Scheduled around operations"
+      ],
+      "faq": [
+        {
+          "q": "Can you match our existing commercial fence?",
+          "a": "Almost always — commercial systems are standardized enough that repairs and extensions blend in. We'll match gauge, mesh, and framework so the addition doesn't announce itself."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we build",
+    "blurb": "Sturdy Fence Co. is based in San Jose and builds fence across the San Francisco area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "San Jose and surrounding San Francisco communities"
+  },
+  "about": {
+    "heading": "About Sturdy Fence Co.",
+    "paragraphs": [
+      "Sturdy Fence Co. has built fence in San Jose since 1987 — 39 years of property lines, gates, and weather across San Francisco. A fence company's history is standing in yards all over town; ours is holding up well.",
+      "The company is run by Mike Hampel, and it builds like it: utilities marked, lines walked with you before digging, posts set like they're permanent — because they are.",
+      "The approach is simple: walk the line together, quote it in writing, call in utility marking, set posts deep, and build straight. The fence should be the most boring thing you own — it just stands there, working."
+    ],
+    "owner_line": "Mike Hampel, Sturdy Fence Co."
+  },
+  "contact": {
+    "form_intro": "Tell us about the line — new fence, replacement, or a repair — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates walked within days."
+  },
+  "cta_band": {
+    "heading": "Good fences don't build themselves.",
+    "sub": "Free written estimates across the San Francisco area."
+  },
+  "ui": {
+    "services_lede": "Wood to ornamental steel — set deep, run true, quoted straight.",
+    "services_page": {
+      "headline": "Every line, every material.",
+      "lede": "Wood, vinyl, chain link, and metal — posts below frost, gates that swing true, and a written quote before the first hole."
+    },
+    "panel_caption": "Wood · vinyl · chain link · steel — San Francisco",
+    "form_message_label": "What's the project?",
+    "form_placeholder": "e.g. ~120 ft of privacy fence along the back line, one walk gate — old fence hauled away"
+  },
+  "seo": {
+    "title": "Sturdy Fence Co. — Fence Company in San Jose | Wood, Vinyl & Chain Link",
+    "description": "Sturdy Fence Co.: San Jose fence builders for wood, vinyl, chain link, and ornamental metal across the San Francisco area. Free written estimates.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Fence installation, gates & repair — San Jose, San Francisco area."
+  }
+}

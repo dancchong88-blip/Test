@@ -59,10 +59,10 @@
   "slug": "mr-plumber-inc-overland-park",
   "id": "36b01c09ce1f",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

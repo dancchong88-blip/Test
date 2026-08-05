@@ -59,10 +59,10 @@
   "slug": "maruffi-plumbing-and-heating-perry-hall",
   "id": "a4bcc5217f01",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

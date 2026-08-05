@@ -59,10 +59,10 @@
   "slug": "aqua-design-pools-spas-flowery-branch",
   "id": "e60f80de899e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "graphite",
     "updated_at": "2026-08-05"
   }
 }

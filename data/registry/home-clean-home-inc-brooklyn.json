@@ -59,10 +59,10 @@
   "slug": "home-clean-home-inc-brooklyn",
   "id": "01f64b27829e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "lagoon",
     "updated_at": "2026-08-05"
   }
 }

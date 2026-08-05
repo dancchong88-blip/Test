@@ -1,0 +1,271 @@
+{
+  "slug": "tonny-s-house-cleaning-services-llc-auburn",
+  "mode": "preview",
+  "family": "cleaning",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Tonny's House Cleaning Services LLC",
+    "phone": "206-397-7429",
+    "phone_href": "tel:+12063977429",
+    "city": "Auburn",
+    "state": null,
+    "city_state": "Auburn",
+    "metro": "Seattle",
+    "owner": "Tonny (owner)",
+    "owner_short": "Tonny",
+    "years": 16,
+    "est_year": "2010",
+    "employees": 10,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "tonnyshousecleaning.com"
+  },
+  "brand": {
+    "display_name": "Tonny's House Cleaning Services LLC",
+    "short_name": "Tonny's House Cleaning Services",
+    "initials": "TS",
+    "tagline": "Cleaning services"
+  },
+  "theme": {
+    "id": "lagoon",
+    "label": "Lagoon",
+    "dark": false,
+    "fonts": {
+      "display": "'Karla Variable', sans-serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.025em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F6FAFB",
+      "surface": "#FFFFFF",
+      "ink": "#1E3238",
+      "ink_soft": "#52646B",
+      "primary": "#175A73",
+      "on_primary": "#FFFFFF",
+      "accent": "#2762A8",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#22568F",
+      "line": "#DAE4E7",
+      "line_strong": "#B2C5CB",
+      "wash": "#E9F1F3"
+    },
+    "radius": "6px",
+    "hero_variant": "ledger",
+    "motif": "sheen"
+  },
+  "hero": {
+    "eyebrow": "Auburn cleaning, done properly",
+    "headline": "Walk in. Exhale.",
+    "subhead": "Tonny's House Cleaning Services LLC cleans Seattle homes and workplaces on a checklist, on a schedule, and to a standard — the same crew, the same result, every time.",
+    "cta_primary": "Get a free quote",
+    "cta_secondary": "Call 206-397-7429",
+    "facts": [
+      {
+        "value": "16",
+        "label": "years cleaning Seattle"
+      },
+      {
+        "value": "2010",
+        "label": "established"
+      },
+      {
+        "value": "10",
+        "label": "person team"
+      }
+    ]
+  },
+  "trust_points": [
+    "16 years serving Seattle",
+    "Owner-run by Tonny",
+    "10-person local team",
+    "Serving Auburn & the Seattle area"
+  ],
+  "services": [
+    {
+      "slug": "recurring-cleaning",
+      "title": "Recurring house cleaning",
+      "nav_label": "Recurring",
+      "summary": "Weekly, biweekly, or monthly visits on a room-by-room checklist — the same standard whether it's visit one or fifty.",
+      "body": [
+        "Recurring service lives or dies on consistency. Tonny's House Cleaning Services LLC works from a written room-by-room checklist, keeps the same crew on your home wherever possible, and checks the work before the door locks behind us.",
+        "Your preferences — products, priorities, the room that matters most — go on file, not in someone's memory."
+      ],
+      "bullets": [
+        "Weekly, biweekly, and monthly schedules",
+        "Room-by-room written checklist",
+        "Consistent crew assignment",
+        "Preferences kept on file",
+        "Flat visit pricing, quoted in writing"
+      ],
+      "faq": [
+        {
+          "q": "Do I need to be home during the cleaning?",
+          "a": "Most clients aren't. Entry arrangements go in your file and stay between you and us — key, code, or a neighbor, whatever you're comfortable with."
+        },
+        {
+          "q": "What if something gets missed?",
+          "a": "Tell us within a day and we come back and fix it, free. The checklist exists so that's rare; the policy exists so it's never your problem."
+        }
+      ]
+    },
+    {
+      "slug": "deep-cleaning",
+      "title": "Deep cleaning",
+      "nav_label": "Deep clean",
+      "summary": "The full reset — baseboards, vents, fixtures, behind and under — for first visits, seasons, and life's before-and-afters.",
+      "body": [
+        "A deep clean covers what routine visits maintain: baseboards and door frames, vents and fans, fixtures descaled, furniture moved and cleaned under, the kitchen and bath taken down to actually-clean.",
+        "It's the right first visit for a new recurring schedule and the right reset before guests, after renovation, or whenever the house has gotten away from you. No judgment — that's the job."
+      ],
+      "bullets": [
+        "Baseboards, trim, doors, and vents",
+        "Kitchen degrease and appliance exteriors",
+        "Bathroom descale and grout attention",
+        "Under and behind reachable furniture",
+        "Interior windows within reach"
+      ],
+      "faq": [
+        {
+          "q": "How long does a deep clean take?",
+          "a": "Most homes run three to six hours with a crew, depending on size and starting condition. You'll get a time and price estimate up front — and a call before anything would change it."
+        }
+      ]
+    },
+    {
+      "slug": "move-in-out",
+      "title": "Move-in / move-out cleaning",
+      "nav_label": "Move-out",
+      "summary": "Empty-home cleaning to deposit-and-walkthrough standard — cabinets, appliances, closets, everything the next set of eyes will check.",
+      "body": [
+        "Empty rooms hide nothing, which is exactly the point. Tonny's House Cleaning Services LLC cleans vacant homes to the standard a landlord's walkthrough or a buyer's first visit expects — inside cabinets, inside appliances, closet shelves, switch plates, all of it.",
+        "Renters get their best shot at the deposit; sellers and landlords get a home that shows like it was cared for."
+      ],
+      "bullets": [
+        "Inside cabinets, drawers, and closets",
+        "Inside oven and refrigerator",
+        "Baseboards, doors, and switch plates",
+        "Bathroom top-to-bottom sanitize",
+        "Scheduling aligned to your key dates"
+      ],
+      "faq": [
+        {
+          "q": "Can you clean the same day the movers finish?",
+          "a": "Usually, with notice — the empty window between movers and key handoff is exactly the slot we book around. Call as soon as you have dates."
+        }
+      ]
+    },
+    {
+      "slug": "office-cleaning",
+      "title": "Office & commercial cleaning",
+      "nav_label": "Commercial",
+      "summary": "Reliable after-hours cleaning for Seattle offices and storefronts — on contract, on checklist, with the same accountable crew.",
+      "body": [
+        "A workplace reads clean or it reads neglected — clients and staff both notice. Tonny's House Cleaning Services LLC services offices and commercial spaces after hours on a contracted checklist: floors, restrooms, kitchens, touchpoints, trash, and the details that keep a space presentable.",
+        "One accountable point of contact, visit logs you can check, and a standard that doesn't drift after month three."
+      ],
+      "bullets": [
+        "After-hours and weekend scheduling",
+        "Contracted scope and visit checklist",
+        "Restrooms, kitchens, and touchpoints",
+        "Floor care by surface type",
+        "Consistent, background-consistent crew"
+      ],
+      "faq": [
+        {
+          "q": "Do you handle small offices, or only large contracts?",
+          "a": "Both — a two-room office on a weekly visit is a fine contract. Scope and frequency get sized to the space, in writing."
+        }
+      ]
+    },
+    {
+      "slug": "windows-exterior",
+      "title": "Windows & exterior cleaning",
+      "nav_label": "Windows",
+      "summary": "Interior and exterior window cleaning, plus power washing for siding, walks, and drives — the outside of clean.",
+      "body": [
+        "Light is the first thing clean windows give back. Tonny's House Cleaning Services LLC cleans glass inside and out, screens included, and power-washes the surfaces that collect a year of weather — siding, walkways, driveways, patios.",
+        "Exterior work is quoted by the job after a look at the surfaces, because honest pricing beats a guess over the phone."
+      ],
+      "bullets": [
+        "Interior and exterior window cleaning",
+        "Screen and track cleaning",
+        "Siding and gutter-face washing",
+        "Driveway, walk, and patio power washing",
+        "Surface-appropriate pressure and detergents"
+      ],
+      "faq": [
+        {
+          "q": "Is power washing safe for my siding?",
+          "a": "At the right pressure with the right detergent, yes — that's the difference between washing a surface and scarring it. Delicate surfaces get soft-wash treatment."
+        }
+      ]
+    },
+    {
+      "slug": "one-time-events",
+      "title": "One-time & event cleaning",
+      "nav_label": "One-time",
+      "summary": "Before the party, after the party, before the in-laws — one visit, booked around your date, done to the standard.",
+      "body": [
+        "Some cleans have a deadline attached. Tonny's House Cleaning Services LLC books one-time visits around the date that matters — the gathering, the listing photos, the landlord walkthrough — and scopes the visit to what the day needs.",
+        "No subscription required, no upsell attached. If you only ever need us twice a year, that's a fine relationship."
+      ],
+      "bullets": [
+        "Pre- and post-event cleaning",
+        "Guest-ready refresh visits",
+        "Post-renovation dust removal",
+        "Scoped and priced to the occasion",
+        "Date-committed scheduling"
+      ],
+      "faq": [
+        {
+          "q": "How far ahead should I book?",
+          "a": "A week or two is comfortable; holidays book out further. For day-after-event cleans, book when you book the event — that slot is the one everyone wants."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Tonny's House Cleaning Services LLC is based in Auburn and cleans across the Seattle area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Auburn and surrounding Seattle communities"
+  },
+  "about": {
+    "heading": "About Tonny's House Cleaning Services LLC",
+    "paragraphs": [
+      "Tonny's House Cleaning Services LLC has cleaned Auburn homes and workplaces since 2010 — 16 years of standing appointments kept across Seattle. In this business, longevity means one thing: people trust you in their space.",
+      "The company is run by Tonny, and it shows in the details: checklists that get checked, crews that stay consistent, and a callback policy that means a miss is our problem, not yours.",
+      "The approach is simple: quote in writing, clean to the checklist, respect the home, and fix anything we miss at no charge. Trust is the entire product."
+    ],
+    "owner_line": "Tonny, Tonny's House Cleaning Services LLC"
+  },
+  "contact": {
+    "form_intro": "Tell us about the space and what kind of clean you're after — we'll come back with a time and a written quote.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; quotes returned same day."
+  },
+  "cta_band": {
+    "heading": "Come home to done.",
+    "sub": "Free written quotes across the Seattle area."
+  },
+  "ui": {
+    "services_lede": "Recurring visits to full resets — one accountable team, one written standard.",
+    "services_page": {
+      "headline": "Every kind of clean.",
+      "lede": "Recurring, deep, move-out, and commercial — checklist-driven and quoted in writing before we start."
+    },
+    "panel_caption": "Homes · offices · move-outs — Seattle",
+    "form_message_label": "What does the space need?",
+    "form_placeholder": "e.g. 3-bed house, biweekly — plus a deep clean to start"
+  },
+  "seo": {
+    "title": "Tonny's House Cleaning Services LLC — House & Office Cleaning in Auburn | Recurring, Deep & Move-Out",
+    "description": "Tonny's House Cleaning Services LLC: Auburn cleaning service for recurring, deep, move-in/out, and office cleaning across the Seattle area. Free written quotes.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Recurring, deep & move-out cleaning — Auburn, Seattle area."
+  }
+}

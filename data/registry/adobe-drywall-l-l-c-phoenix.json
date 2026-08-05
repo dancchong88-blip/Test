@@ -59,10 +59,10 @@
   "slug": "adobe-drywall-l-l-c-phoenix",
   "id": "76fdf5f9d04c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "primer",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "webers-tree-cutting-naperville",
   "id": "8b5cc5663010",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "arbor",
     "updated_at": "2026-08-05"
   }
 }

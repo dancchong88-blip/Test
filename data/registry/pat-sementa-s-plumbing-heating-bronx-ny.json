@@ -59,10 +59,10 @@
   "slug": "pat-sementa-s-plumbing-heating-bronx-ny",
   "id": "0b7b476d89a9",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

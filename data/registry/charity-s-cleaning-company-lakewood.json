@@ -59,10 +59,10 @@
   "slug": "charity-s-cleaning-company-lakewood",
   "id": "7076482b413c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

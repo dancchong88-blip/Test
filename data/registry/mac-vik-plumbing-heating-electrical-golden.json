@@ -59,10 +59,10 @@
   "slug": "mac-vik-plumbing-heating-electrical-golden",
   "id": "454a04fdf952",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

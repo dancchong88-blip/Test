@@ -59,10 +59,10 @@
   "slug": "county-tree-experts-baltimore-county",
   "id": "9615e3899b75",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "evergreen",
     "updated_at": "2026-08-05"
   }
 }

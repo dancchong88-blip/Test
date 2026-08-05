@@ -59,10 +59,10 @@
   "slug": "great-green-cleaning-maid-service-brooklyn-park-slope",
   "id": "f43f835c06d4",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

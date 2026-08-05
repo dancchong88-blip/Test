@@ -59,10 +59,10 @@
   "slug": "autoserv-complete-auto-repair-silver-spring-md-wheaton",
   "id": "10933292a2ef",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "evergreen-state-heat-ac-evergreen-eastside-heat-ac-everett-maltby",
   "id": "fb71343d412a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blueprint",
     "updated_at": "2026-08-05"
   }
 }

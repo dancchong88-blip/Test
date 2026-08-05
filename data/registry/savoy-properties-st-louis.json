@@ -59,10 +59,10 @@
   "slug": "savoy-properties-st-louis",
   "id": "fbd6158fc858",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "metropolitan",
     "updated_at": "2026-08-05"
   }
 }

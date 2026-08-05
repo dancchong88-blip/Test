@@ -59,10 +59,10 @@
   "slug": "ross-automotive-belleville-il",
   "id": "656da5e6f8a6",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

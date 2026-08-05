@@ -59,10 +59,10 @@
   "slug": "dial-appliance-service-brooklyn",
   "id": "7a53e55e4b83",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

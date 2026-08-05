@@ -207,6 +207,8 @@ SPECIALTY_FRAMEWORKS = [
     (("pool",), "pool-services"),
     (("masonry", "concrete", "foundation", "paving", "tuckpointing"), "masonry-concrete"),
     (("fenc",), "fencing"),
+    (("solar",), "solar"),
+    (("window", "door"), "windows-doors"),
 ]
 
 

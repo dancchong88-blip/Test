@@ -59,10 +59,10 @@
   "slug": "derryberry-s-l-p-mechanical-contractors-baytown",
   "id": "ecd34150976e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

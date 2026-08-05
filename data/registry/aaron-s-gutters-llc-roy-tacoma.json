@@ -59,10 +59,10 @@
   "slug": "aaron-s-gutters-llc-roy-tacoma",
   "id": "648a8cecc867",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

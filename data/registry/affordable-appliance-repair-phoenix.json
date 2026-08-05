@@ -59,10 +59,10 @@
   "slug": "affordable-appliance-repair-phoenix",
   "id": "1f8b0689f15c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workbench",
     "updated_at": "2026-08-05"
   }
 }

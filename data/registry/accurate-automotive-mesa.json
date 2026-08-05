@@ -59,10 +59,10 @@
   "slug": "accurate-automotive-mesa",
   "id": "d7f81480a869",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

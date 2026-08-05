@@ -59,10 +59,10 @@
   "slug": "discount-transmission-service-philadelphia-pa",
   "id": "4058cb1d553d",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "chandler-properties-san-francisco",
   "id": "e2136421ac4a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

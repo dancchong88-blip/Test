@@ -59,10 +59,10 @@
   "slug": "northern-brake-transmission-queens-long-island-city",
   "id": "5aef3e9f79be",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

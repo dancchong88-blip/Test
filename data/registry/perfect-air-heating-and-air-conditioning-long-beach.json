@@ -59,10 +59,10 @@
   "slug": "perfect-air-heating-and-air-conditioning-long-beach",
   "id": "98b73236b1ef",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "meridian",
     "updated_at": "2026-08-05"
   }
 }

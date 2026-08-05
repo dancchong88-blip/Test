@@ -59,10 +59,10 @@
   "slug": "team-roofing-nw-kent",
   "id": "b98798edff05",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "slate-ember",
     "updated_at": "2026-08-05"
   }
 }

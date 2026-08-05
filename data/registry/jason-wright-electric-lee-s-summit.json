@@ -59,10 +59,10 @@
   "slug": "jason-wright-electric-lee-s-summit",
   "id": "d3afd8ecb934",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ampere",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "hawkins-poe-real-estate-fircrest-tacoma-wa",
   "id": "340fba1efa50",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "advanced-cleaning-systems-east-dundee",
   "id": "5cd92c2036b5",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

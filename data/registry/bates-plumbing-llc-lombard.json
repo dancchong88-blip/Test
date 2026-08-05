@@ -59,10 +59,10 @@
   "slug": "bates-plumbing-llc-lombard",
   "id": "7cd8467fdd65",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

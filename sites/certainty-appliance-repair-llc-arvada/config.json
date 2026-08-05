@@ -1,0 +1,266 @@
+{
+  "slug": "certainty-appliance-repair-llc-arvada",
+  "mode": "preview",
+  "family": "specialty-install",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Certainty Appliance Repair LLC",
+    "phone": null,
+    "phone_href": null,
+    "city": "Arvada",
+    "state": null,
+    "city_state": "Arvada",
+    "metro": "Denver",
+    "owner": null,
+    "owner_short": null,
+    "years": 35,
+    "est_year": "1991",
+    "employees": 3,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "certaintyappliance.com"
+  },
+  "brand": {
+    "display_name": "Certainty Appliance Repair LLC",
+    "short_name": "Certainty Appliance Repair",
+    "initials": "CA",
+    "tagline": "Appliance repair"
+  },
+  "theme": {
+    "id": "brushed",
+    "label": "Brushed",
+    "dark": false,
+    "fonts": {
+      "display": "'Barlow Condensed', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.015em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#F6F6F4",
+      "surface": "#FFFFFF",
+      "ink": "#1E2022",
+      "ink_soft": "#525456",
+      "primary": "#24272A",
+      "on_primary": "#FFFFFF",
+      "accent": "#2762A8",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#22568F",
+      "line": "#DFDFDB",
+      "line_strong": "#BAB9B4",
+      "wash": "#EBEBE7"
+    },
+    "radius": "0px",
+    "hero_variant": "ledger",
+    "motif": "toolline"
+  },
+  "hero": {
+    "eyebrow": "Serving Arvada since 1991",
+    "headline": "Keeping Arvada's machines running since 1991.",
+    "subhead": "35 years of kitchens and laundry rooms across Denver — Certainty Appliance Repair LLC runs on repeat customers, which in this trade means repairs that held.",
+    "cta_primary": "Request service",
+    "cta_secondary": null,
+    "facts": [
+      {
+        "value": "35",
+        "label": "years fixing Denver's machines"
+      },
+      {
+        "value": "1991",
+        "label": "established"
+      },
+      {
+        "value": "3",
+        "label": "person team"
+      }
+    ]
+  },
+  "trust_points": [
+    "35 years serving Denver",
+    "3-person local team",
+    "Serving Arvada & the Denver area",
+    "Quote before repair, always"
+  ],
+  "services": [
+    {
+      "slug": "refrigerator-repair",
+      "title": "Refrigerator & freezer repair",
+      "nav_label": "Refrigerators",
+      "summary": "Warm fridges, iced-over freezers, water on the floor — diagnosed fast, because this is the appliance that can't wait.",
+      "body": [
+        "A failing refrigerator sets a timer on everything inside it, so these calls get triaged first. Certainty Appliance Repair LLC diagnoses the usual suspects — defrost failures, fans, sealed-system symptoms, door gaskets — and quotes the repair with an honest read on the machine's remaining life.",
+        "If the fault is the compressor on a fifteen-year-old unit, you'll hear the replace-it math straight, before parts money chases a dying box."
+      ],
+      "bullets": [
+        "Not-cooling and over-freezing diagnosis",
+        "Defrost system and fan repairs",
+        "Ice maker and water line service",
+        "Door gasket replacement",
+        "Honest repair-vs-replace guidance"
+      ],
+      "faq": [
+        {
+          "q": "Fridge is warm but the freezer works — what is that?",
+          "a": "Classically a defrost problem or a dead evaporator fan — air isn't moving between compartments. Both are routine repairs, and far cheaper than the panic-bought new fridge."
+        }
+      ]
+    },
+    {
+      "slug": "washer-repair",
+      "title": "Washer repair",
+      "nav_label": "Washers",
+      "summary": "Won't drain, won't spin, walks across the floor, leaves clothes soaked — the laundry pile is the deadline; we treat it that way.",
+      "body": [
+        "Washer faults mostly speak clearly: drain pumps clog, lid switches and latches fail, bearings announce themselves in spin, suspension gives out and the machine starts dancing. Certainty Appliance Repair LLC diagnoses which story yours is telling and quotes the fix up front.",
+        "Front-load or top-load, we service both — including the door-seal and drainage issues front-loaders are famous for."
+      ],
+      "bullets": [
+        "No-drain and no-spin repairs",
+        "Pump, belt, and coupling replacement",
+        "Bearing and suspension service",
+        "Door seal and latch replacement",
+        "Front- and top-load experience"
+      ],
+      "faq": [
+        {
+          "q": "Why does my washer stop mid-cycle with a full drum of water?",
+          "a": "Usually a drain problem — clogged pump filter or a failing pump — or a control fault reading it. Either way it's diagnosable in one visit, and you can bail the drum in the meantime without hurting anything."
+        }
+      ]
+    },
+    {
+      "slug": "dryer-repair",
+      "title": "Dryer repair & vent service",
+      "nav_label": "Dryers",
+      "summary": "No heat, long cycles, and the vent problems behind them — fixed for performance and, frankly, for fire safety.",
+      "body": [
+        "A dryer that takes two cycles isn't just slow — restricted airflow is the most common cause, and lint-choked venting is a genuine fire hazard. Certainty Appliance Repair LLC repairs heating elements, thermostats, belts, and drums, and services the vent path the machine breathes through.",
+        "The repair visit checks the whole airflow story, because a new element in a blocked vent fails again by spring."
+      ],
+      "bullets": [
+        "No-heat and low-heat repairs",
+        "Element, thermostat, and fuse replacement",
+        "Belt, roller, and drum service",
+        "Vent cleaning and airflow correction",
+        "Gas and electric dryers"
+      ],
+      "faq": [
+        {
+          "q": "Why does the dryer run but take forever?",
+          "a": "Nine times out of ten: airflow. A blocked vent keeps moisture in the drum no matter how well the heater works — and it's the same blockage that makes dryers a fire statistic. Worth fixing this week, not eventually."
+        }
+      ]
+    },
+    {
+      "slug": "oven-range-repair",
+      "title": "Oven, range & cooktop repair",
+      "nav_label": "Ovens",
+      "summary": "Uneven baking, dead burners, error codes, doors that won't unlock — gas and electric, diagnosed and repaired safely.",
+      "body": [
+        "Cooking appliances mix heat, gas, and electronics, which makes them exactly the repair to leave to someone with a meter and the right parts. Certainty Appliance Repair LLC services ovens, ranges, and cooktops — bake and broil elements, igniters, sensors, and the control boards behind mystery error codes.",
+        "Gas work is checked for safe operation before we leave; that's non-negotiable."
+      ],
+      "bullets": [
+        "Bake, broil, and igniter repairs",
+        "Burner and cooktop element service",
+        "Temperature sensor and calibration",
+        "Control board and error diagnosis",
+        "Gas and electric, safety-checked"
+      ],
+      "faq": [
+        {
+          "q": "My oven runs hot on one side — fixable?",
+          "a": "Often, yes — failing elements, a drifting sensor, or convection fan trouble skew heat before they fail outright. Diagnosis tells us which; calibration or the failing part brings baking back to even."
+        }
+      ]
+    },
+    {
+      "slug": "dishwasher-repair",
+      "title": "Dishwasher repair",
+      "nav_label": "Dishwashers",
+      "summary": "Not cleaning, not draining, leaking on the floor — usually a modest repair standing between you and hand-washing retirement.",
+      "body": [
+        "Dishwashers fail in polite, diagnosable ways: spray arms clog, drain paths block, inlet valves stick, door seals give. Certainty Appliance Repair LLC diagnoses the actual fault, quotes it, and leaves the machine washing like it's supposed to — quietly and completely.",
+        "Leaks get found at the source, not guessed at, because water under a kitchen floor is the expensive version of this problem."
+      ],
+      "bullets": [
+        "Poor-wash and no-drain diagnosis",
+        "Pump, valve, and spray arm service",
+        "Door seal and latch replacement",
+        "Leak tracing at the source",
+        "Install-adjacent hookup corrections"
+      ],
+      "faq": [
+        {
+          "q": "Dishes come out gritty — is the machine dying?",
+          "a": "More likely a clogged filter or blocked spray arms — maintenance-level fixes. If the wash pump is genuinely weak we'll say so, but don't replace a dishwasher over a dirty filter."
+        }
+      ]
+    },
+    {
+      "slug": "appliance-installation",
+      "title": "Appliance installation",
+      "nav_label": "Installation",
+      "summary": "New machines installed and hooked up correctly — water, gas, venting, and leveling — so the warranty starts on a clean slate.",
+      "body": [
+        "A new appliance deserves better than a kinked hose and a prayer. Certainty Appliance Repair LLC installs and connects washers, dryers, dishwashers, and kitchen appliances with new connection hardware, correct venting, leveling, and a full function test before we call it done.",
+        "Old machines hauled away; boxes gone; the first load running before we leave."
+      ],
+      "bullets": [
+        "Hookup with new hoses and hardware",
+        "Gas connections leak-checked",
+        "Dryer venting done right",
+        "Leveling and anti-vibration setup",
+        "Haul-away of the old unit"
+      ],
+      "faq": [
+        {
+          "q": "The store offers free installation — why pay for yours?",
+          "a": "Sometimes the free one is fine. It's the reused hoses, unchecked gas fittings, and crushed vent runs we get called to fix later that make the case for doing it properly once."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Certainty Appliance Repair LLC is based in Arvada and runs service calls across the Denver area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Arvada and surrounding Denver communities"
+  },
+  "about": {
+    "heading": "About Certainty Appliance Repair LLC",
+    "paragraphs": [
+      "Certainty Appliance Repair LLC has repaired Arvada's appliances since 1991 — 35 years of kitchens and laundry rooms across Denver. Repeat customers are the whole business model, and repairs that hold are how you get them.",
+      "The approach is simple: diagnose with procedure, quote before work, use parts worth installing, and tell you straight when a machine isn't worth saving. The service call should end the problem, not start a subscription."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us the machine, the brand, and what it's doing — we'll come back with a time and an upfront quote.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; refrigeration failures triaged first."
+  },
+  "cta_band": {
+    "heading": "The laundry pile isn't waiting. Neither should you.",
+    "sub": "Upfront quotes across the Denver area."
+  },
+  "ui": {
+    "services_lede": "Fridges to dishwashers — diagnosed honestly, quoted first, fixed to stay fixed.",
+    "services_page": {
+      "headline": "Every machine the house runs on.",
+      "lede": "Refrigerators, washers, dryers, ovens, and dishwashers — real diagnosis, upfront quotes, repairs that hold."
+    },
+    "panel_caption": "Kitchen · laundry · installation — Denver",
+    "form_message_label": "What's the machine doing?",
+    "form_placeholder": "e.g. fridge warm since last night, freezer still fine — it's a 2019 side-by-side"
+  },
+  "seo": {
+    "title": "Certainty Appliance Repair LLC — Appliance Repair in Arvada | Fridges, Washers, Dryers & Ovens",
+    "description": "Certainty Appliance Repair LLC: Arvada appliance repair for refrigerators, washers, dryers, ovens, and dishwashers across the Denver area. Upfront quotes.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Refrigerator, laundry & kitchen appliance repair — Arvada, Denver area."
+  }
+}

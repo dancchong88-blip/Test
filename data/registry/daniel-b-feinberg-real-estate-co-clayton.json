@@ -59,10 +59,10 @@
   "slug": "daniel-b-feinberg-real-estate-co-clayton",
   "id": "199727b3c251",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

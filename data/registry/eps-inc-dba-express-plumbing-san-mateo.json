@@ -59,10 +59,10 @@
   "slug": "eps-inc-dba-express-plumbing-san-mateo",
   "id": "22017c117324",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "porcelain",
     "updated_at": "2026-08-05"
   }
 }

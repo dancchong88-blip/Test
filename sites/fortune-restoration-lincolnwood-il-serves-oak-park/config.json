@@ -1,0 +1,255 @@
+{
+  "slug": "fortune-restoration-lincolnwood-il-serves-oak-park",
+  "mode": "preview",
+  "family": "painting-finishes",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Fortune Restoration",
+    "phone": "(847) 647-2500",
+    "phone_href": "tel:+18476472500",
+    "city": "Lincolnwood, IL (serves Oak Park)",
+    "state": null,
+    "city_state": "Lincolnwood, IL (serves Oak Park)",
+    "metro": "Chicago",
+    "owner": null,
+    "owner_short": null,
+    "years": null,
+    "est_year": null,
+    "employees": null,
+    "license_number": null,
+    "license_display": null,
+    "license_status": "ACTIVE / LICENSED (verified)",
+    "domain": "fortunerestoration.com"
+  },
+  "brand": {
+    "display_name": "Fortune Restoration",
+    "short_name": "Fortune Restoration",
+    "initials": "FR",
+    "tagline": "Painting & finishes"
+  },
+  "theme": {
+    "id": "primer",
+    "label": "Primer",
+    "dark": false,
+    "fonts": {
+      "display": "'Archivo Variable', sans-serif",
+      "body": "'Source Sans 3 Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.02em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F5F5F3",
+      "surface": "#FFFFFF",
+      "ink": "#202226",
+      "ink_soft": "#535660",
+      "primary": "#2B2E36",
+      "on_primary": "#FFFFFF",
+      "accent": "#1F5EC2",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#1F5EC2",
+      "line": "#DEDEDA",
+      "line_strong": "#B9B9B3",
+      "wash": "#EAEAE6"
+    },
+    "radius": "4px",
+    "hero_variant": "ledger",
+    "motif": "brushline"
+  },
+  "hero": {
+    "eyebrow": "Lincolnwood, IL (serves Oak Park) painting, done properly",
+    "headline": "Paint is the finish. Prep is the job.",
+    "subhead": "Fortune Restoration paints Chicago homes and businesses the slow-part-first way — surfaces prepped, edges cut clean, and a finish that still looks new when the neighbors repaint.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (847) 647-2500",
+    "facts": []
+  },
+  "trust_points": [
+    "Serving Lincolnwood, IL (serves Oak Park) & the Chicago area",
+    "Written quotes, tidy job sites"
+  ],
+  "services": [
+    {
+      "slug": "interior-painting",
+      "title": "Interior painting",
+      "nav_label": "Interior",
+      "summary": "Walls, ceilings, and trim painted with real prep and clean edges — your furniture protected and your evenings back on schedule.",
+      "body": [
+        "Interior work is mostly protection and prep: furniture moved and covered, floors masked, holes filled, surfaces sanded and primed where they need it. Then the paint goes on even, and the lines where wall meets trim look like they were drawn.",
+        "Fortune Restoration works room by room on a schedule you can live around, and leaves each day's work area clean enough to use."
+      ],
+      "bullets": [
+        "Walls, ceilings, trim, and doors",
+        "Patching, sanding, and spot-priming",
+        "Full masking and furniture protection",
+        "Clean cut lines at every edge",
+        "Low- and zero-VOC options"
+      ],
+      "faq": [
+        {
+          "q": "How long does an interior repaint take?",
+          "a": "A bedroom is a day; a main floor is typically two to four. The quote comes with a schedule, and occupied-home jobs are sequenced so you're never locked out of the rooms you need."
+        },
+        {
+          "q": "Do I need to pick colors before the quote?",
+          "a": "No — the quote is about surfaces and scope. Color can come later, and we'll do test patches so you decide on your own walls, not a paper chip."
+        }
+      ]
+    },
+    {
+      "slug": "exterior-painting",
+      "title": "Exterior painting",
+      "nav_label": "Exterior",
+      "summary": "Wash, scrape, prime, then paint — an exterior finish built to take Chicago weather, not just photograph well in June.",
+      "body": [
+        "Exterior paint fails where prep was skipped: unwashed chalk, loose paint painted over, bare wood left unprimed. Fortune Restoration washes, scrapes, sands, and primes first — then applies a system matched to your siding and the climate it lives in.",
+        "Caulked gaps and primed repairs mean the finish protects the house, which is the actual job; looking sharp is the bonus."
+      ],
+      "bullets": [
+        "Pressure wash and surface prep",
+        "Scraping, sanding, and priming",
+        "Caulking gaps and joints",
+        "Siding, trim, doors, and shutters",
+        "Weather-appropriate product systems"
+      ],
+      "faq": [
+        {
+          "q": "What time of year can you paint outside?",
+          "a": "Painting season follows temperature and dew, not the calendar — roughly the frost-free months here. We schedule around the forecast, and if a day isn't right for coating, we don't coat."
+        }
+      ]
+    },
+    {
+      "slug": "cabinet-refinishing",
+      "title": "Cabinet painting & refinishing",
+      "nav_label": "Cabinets",
+      "summary": "Kitchen cabinets taken to a factory-smooth finish — a fraction of replacement cost, done with the prep that makes it durable.",
+      "body": [
+        "Cabinet paint lives a hard life: grease, hands, heat, and slammed doors. The finish that survives is the one built right — degreased, scuffed, bonded with the correct primer, and sprayed or leveled to factory-smooth.",
+        "Doors and drawers come off for finishing; the kitchen keeps functioning while boxes are done in place. You get a new-looking kitchen without the demolition."
+      ],
+      "bullets": [
+        "Degrease, scuff, and bonding primer",
+        "Sprayed or leveled smooth finish",
+        "Doors and drawers finished off-site or masked",
+        "Durable cabinet-grade coatings",
+        "Hardware swap coordination"
+      ],
+      "faq": [
+        {
+          "q": "Will painted cabinets chip?",
+          "a": "Badly prepped ones, quickly. With proper degreasing, bonding primer, and cabinet-grade coating, the finish wears like factory — the prep steps are exactly what you're hiring."
+        }
+      ]
+    },
+    {
+      "slug": "drywall-repair",
+      "title": "Drywall repair & texture",
+      "nav_label": "Drywall",
+      "summary": "Holes, cracks, water stains, and texture matching — repaired flat and blended so you can't find where it was.",
+      "body": [
+        "Paint can't hide bad drywall, so the wall gets fixed first. Fortune Restoration patches holes and cracks, addresses stains at the surface (and tells you plainly if the cause needs a plumber first), and matches existing texture so the repair disappears.",
+        "Small-patch visits to full-room refinishing — flat, smooth, and ready for finish."
+      ],
+      "bullets": [
+        "Hole and crack repair",
+        "Water-stain surface remediation",
+        "Texture matching and blending",
+        "Skim coating and smoothing",
+        "Prime and paint to finish"
+      ],
+      "faq": [
+        {
+          "q": "Can you match my wall texture?",
+          "a": "Almost always — orange peel, knockdown, and most trowel textures blend well. The repair gets textured, primed, and painted so the wall reads as one surface again."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-painting",
+      "title": "Commercial painting",
+      "nav_label": "Commercial",
+      "summary": "Offices, storefronts, and commercial interiors painted around your operating hours — scoped, scheduled, and finished on the date promised.",
+      "body": [
+        "Commercial painting is a scheduling problem with a paint job attached. Fortune Restoration scopes the work in writing, then sequences it — nights, weekends, section by section — so your operation keeps running while the finish goes on.",
+        "Durable, scrubbable systems where traffic demands it; clean, punctual crews everywhere."
+      ],
+      "bullets": [
+        "After-hours and phased scheduling",
+        "Offices, retail, and common areas",
+        "Durable high-traffic coatings",
+        "Clean daily site handback",
+        "Firm written scope and date"
+      ],
+      "faq": [
+        {
+          "q": "Can you paint without closing the business?",
+          "a": "That's the normal case — sections mask off, work runs after hours, and the space hands back usable each morning. The schedule is part of the quote."
+        }
+      ]
+    },
+    {
+      "slug": "trim-carpentry-finish",
+      "title": "Trim & finish work",
+      "nav_label": "Trim & finish",
+      "summary": "Trim repair, caulking, and finish details — the last five percent that makes the whole paint job read as craftsmanship.",
+      "body": [
+        "The difference between a paint job and a finish is the detail pass: trim repaired or replaced where it's split, gaps caulked to clean lines, nail holes gone, doors and windows operating and looking right.",
+        "Fortune Restoration folds finish carpentry touch-ups into paint scopes so the job ends complete — not with a list of little things someone else has to come fix."
+      ],
+      "bullets": [
+        "Trim and baseboard repair",
+        "Caulk lines at trim and joints",
+        "Door and window touch-ups",
+        "Stain and clear-coat work",
+        "Detail pass before final walkthrough"
+      ],
+      "faq": [
+        {
+          "q": "Do you replace rotted exterior trim?",
+          "a": "Where rot is found, yes — painting over it just wraps the problem. Small replacements fold into the paint scope; bigger structural issues get flagged honestly."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Fortune Restoration is based in Lincolnwood, IL (serves Oak Park) and paints across the Chicago area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Lincolnwood, IL (serves Oak Park) and surrounding Chicago communities"
+  },
+  "about": {
+    "heading": "About Fortune Restoration",
+    "paragraphs": [
+      "Fortune Restoration is a Lincolnwood, IL (serves Oak Park) painting company serving the Chicago area — interior, exterior, cabinets, and drywall for homes and businesses.",
+      "The approach is simple: quote in writing, prep like the finish depends on it (it does), keep the site clean, and walk the job with you before we call it done."
+    ],
+    "owner_line": null
+  },
+  "contact": {
+    "form_intro": "Tell us what needs paint — rooms, exterior, cabinets — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates scheduled within days."
+  },
+  "cta_band": {
+    "heading": "The walls aren't going to paint themselves.",
+    "sub": "Free written estimates across the Chicago area."
+  },
+  "ui": {
+    "services_lede": "Interiors to exteriors — real prep, clean lines, and a finish that lasts.",
+    "services_page": {
+      "headline": "Every surface, properly finished.",
+      "lede": "Interior, exterior, cabinets, and drywall — prepped right, painted evenly, and quoted in writing before we start."
+    },
+    "panel_caption": "Interior · exterior · cabinets — Chicago",
+    "form_message_label": "What needs painting?",
+    "form_placeholder": "e.g. living room and hallway, plus peeling trim on the south side of the house"
+  },
+  "seo": {
+    "title": "Fortune Restoration — Painters in Lincolnwood, IL (serves Oak Park) | Interior, Exterior & Cabinets",
+    "description": "Fortune Restoration: Lincolnwood, IL (serves Oak Park) painting company for interior, exterior, cabinet, and drywall work across the Chicago area. Free written…",
+    "schema_type": "HousePainter"
+  },
+  "footer": {
+    "line": "Interior, exterior & cabinet painting — Lincolnwood, IL (serves Oak Park), Chicago area."
+  }
+}

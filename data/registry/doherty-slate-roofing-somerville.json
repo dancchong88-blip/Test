@@ -59,10 +59,10 @@
   "slug": "doherty-slate-roofing-somerville",
   "id": "f0639d6e8c2e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "terracina",
     "updated_at": "2026-08-05"
   }
 }

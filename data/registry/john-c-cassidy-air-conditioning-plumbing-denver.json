@@ -59,10 +59,10 @@
   "slug": "john-c-cassidy-air-conditioning-plumbing-denver",
   "id": "84789c911bf6",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

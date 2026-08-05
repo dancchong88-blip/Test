@@ -59,10 +59,10 @@
   "slug": "peter-flooring-skokie",
   "id": "3b65e6206264",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "sitework",
     "updated_at": "2026-08-05"
   }
 }

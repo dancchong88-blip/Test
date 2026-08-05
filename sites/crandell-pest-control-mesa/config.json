@@ -1,0 +1,267 @@
+{
+  "slug": "crandell-pest-control-mesa",
+  "mode": "preview",
+  "family": "pest-control",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Crandell Pest Control",
+    "phone": "(480) n/a",
+    "phone_href": null,
+    "city": "Mesa",
+    "state": null,
+    "city_state": "Mesa",
+    "metro": "Phoenix",
+    "owner": "Preston Crandell (owner)",
+    "owner_short": "Preston Crandell",
+    "years": 25,
+    "est_year": "2001",
+    "employees": 6,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "crandellpest.com"
+  },
+  "brand": {
+    "display_name": "Crandell Pest Control",
+    "short_name": "Crandell Pest Control",
+    "initials": "CP",
+    "tagline": "Pest control"
+  },
+  "theme": {
+    "id": "midnight",
+    "label": "Midnight",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#101613",
+      "surface": "#192019",
+      "ink": "#E8EEE8",
+      "ink_soft": "#9DAA9E",
+      "primary": "#E8EEE8",
+      "on_primary": "#101613",
+      "accent": "#7CC144",
+      "on_accent": "#0D140B",
+      "accent_ink": "#7CC144",
+      "line": "#243026",
+      "line_strong": "#3A4C3D",
+      "wash": "#1A231C"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "shield"
+  },
+  "hero": {
+    "eyebrow": "Protecting Mesa since 2001",
+    "headline": "Keeping Mesa pest-free since 2001.",
+    "subhead": "25 years of Phoenix homes and businesses protected — Crandell Pest Control lasts because the treatments work and the word gets around.",
+    "cta_primary": "Request an inspection",
+    "cta_secondary": "Call (480) n/a",
+    "facts": [
+      {
+        "value": "25",
+        "label": "years protecting Phoenix"
+      },
+      {
+        "value": "2001",
+        "label": "established"
+      }
+    ]
+  },
+  "trust_points": [
+    "25 years protecting Phoenix",
+    "Owner-run by Preston Crandell",
+    "6-person local team",
+    "Serving Mesa & the Phoenix area"
+  ],
+  "services": [
+    {
+      "slug": "general-pest",
+      "title": "General pest control",
+      "nav_label": "General pests",
+      "summary": "Ants, roaches, spiders, wasps — identified correctly, treated at the source, and kept out with barrier and habits that work.",
+      "body": [
+        "Effective pest control starts with which pest, exactly — species decides bait versus barrier versus exclusion. Crandell Pest Control identifies what you actually have, treats the colony or harborage rather than the sighting, and tells you what's inviting them so it stops.",
+        "Treatments are chosen with the household in mind: kids, pets, and food areas drive product and placement choices, and you'll know what was used and where."
+      ],
+      "bullets": [
+        "Species identification before treatment",
+        "Ant, roach, spider, and wasp programs",
+        "Interior and exterior barrier treatment",
+        "Entry-point and attractant guidance",
+        "Family- and pet-conscious product choices"
+      ],
+      "faq": [
+        {
+          "q": "The ants keep coming back — why?",
+          "a": "Spray-the-trail kills the visible one percent; the colony re-routes. Correct baiting works the colony itself, which is why species ID comes first and why re-treatments taper off instead of becoming a subscription."
+        },
+        {
+          "q": "Is the treatment safe for kids and pets?",
+          "a": "Placement and product are chosen exactly around that — targeted applications, dry times honored, and bait placed where hands and paws can't go. You'll get the specifics for your home in writing."
+        }
+      ]
+    },
+    {
+      "slug": "rodent-control",
+      "title": "Rodent control & exclusion",
+      "nav_label": "Rodents",
+      "summary": "Mice and rats removed — and their doors sealed shut, because trapping without exclusion is a subscription, not a solution.",
+      "body": [
+        "Rodents are a building problem wearing a pest costume. Crandell Pest Control inspects for the actual entry points — gaps at grade, utility penetrations, vent screens — removes the current population, and seals the routes so the next generation stays outside.",
+        "Attics, crawlspaces, and garages get checked, because that's where the evidence lives."
+      ],
+      "bullets": [
+        "Full-structure entry inspection",
+        "Trapping and removal programs",
+        "Exclusion sealing of entry points",
+        "Attic and crawlspace assessment",
+        "Sanitation and attractant guidance"
+      ],
+      "faq": [
+        {
+          "q": "I heard scratching in the ceiling — mice?",
+          "a": "Mice, rats, or something bigger — the droppings, gnaw marks, and entry size tell us which. Inspection first, then the right removal and sealing plan; guessing treats the wrong animal."
+        }
+      ]
+    },
+    {
+      "slug": "termite-control",
+      "title": "Termite inspection & treatment",
+      "nav_label": "Termites",
+      "summary": "The pest that eats the house — found early with real inspection, treated with proven systems, verified after.",
+      "body": [
+        "Termites do their damage where you don't look, which is why the inspection matters more than the spray. Crandell Pest Control inspects the structure's vulnerable points — grade lines, sill plates, moisture zones — and treats confirmed activity with proven barrier or bait systems.",
+        "If you don't have termites, that's the report. If you do, you'll see the evidence and get the treatment plan in writing."
+      ],
+      "bullets": [
+        "Structural termite inspections",
+        "Evidence shown, not just claimed",
+        "Barrier and bait treatment systems",
+        "Real-estate transaction inspections",
+        "Post-treatment verification"
+      ],
+      "faq": [
+        {
+          "q": "How do I know if I have termites and not ants?",
+          "a": "Winged swarmers, mud tubes, and hollow-sounding wood point to termites; the wing and waist shape settles it. Bring us a sample or a photo — the ID is quick and the answer changes everything."
+        }
+      ]
+    },
+    {
+      "slug": "bed-bugs",
+      "title": "Bed bug treatment",
+      "nav_label": "Bed bugs",
+      "summary": "Confirmed first, then treated thoroughly — with the follow-up verification that separates gone from quiet.",
+      "body": [
+        "Bed bugs are the pest people panic about, and panic buys bad treatments. Crandell Pest Control confirms the infestation first — live evidence, not anxiety — then treats thoroughly with the prep, application, and follow-up sequence that actually ends them.",
+        "Discretion is part of the service: unmarked, matter-of-fact, and judgment-free. It happens to clean homes and nice hotels alike."
+      ],
+      "bullets": [
+        "Confirmation inspection before treatment",
+        "Full treatment protocol with prep guidance",
+        "Follow-up verification visits",
+        "Discreet, unmarked service",
+        "Honest all-clear standards"
+      ],
+      "faq": [
+        {
+          "q": "Do I need to throw away my mattress?",
+          "a": "Usually not — encasement and treatment beat disposal, and hauling an infested mattress through the house spreads the problem. Hold that decision until the inspection."
+        }
+      ]
+    },
+    {
+      "slug": "mosquito-tick",
+      "title": "Mosquito & tick reduction",
+      "nav_label": "Mosquito & tick",
+      "summary": "Seasonal yard programs that knock down biting pests where they breed and wait — so the yard is yours in the evening again.",
+      "body": [
+        "Mosquitoes and ticks are habitat problems: standing water, shaded harborage, tall edges. Crandell Pest Control treats the yard where they actually develop and rest, on a seasonal schedule matched to Phoenix's biting months, and shows you the habitat fixes that make treatments work harder.",
+        "Event-timed applications are available when the backyard has a date to be pleasant."
+      ],
+      "bullets": [
+        "Seasonal treatment programs",
+        "Breeding and harborage targeting",
+        "Standing-water and habitat guidance",
+        "Event-timed applications",
+        "Pollinator-conscious application practices"
+      ],
+      "faq": [
+        {
+          "q": "How often does the yard need treatment?",
+          "a": "During the season, roughly monthly — the products break down by design. The program schedule covers the biting months and stops when the season does."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-pest",
+      "title": "Commercial pest programs",
+      "nav_label": "Commercial",
+      "summary": "Documented, scheduled pest programs for Phoenix restaurants, offices, and facilities — audit-ready and inspection-proof.",
+      "body": [
+        "Commercial pest control is documentation with treatments attached: health inspections, audits, and leases all want the paper trail. Crandell Pest Control runs scheduled programs with monitoring, service logs, and the responsiveness that keeps a sighting from becoming a citation.",
+        "Discreet service, off-hours scheduling, and one accountable contact."
+      ],
+      "bullets": [
+        "Scheduled monitoring and treatment",
+        "Service documentation for audits",
+        "Restaurant and food-service programs",
+        "Discreet, off-hours service",
+        "Rapid response between visits"
+      ],
+      "faq": [
+        {
+          "q": "Can you work around health inspections?",
+          "a": "That's the point of the program — documentation stays current, monitoring stations stay maintained, and when the inspector asks for the log, it's ready."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Crandell Pest Control is based in Mesa and runs routes across the Phoenix area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Mesa and surrounding Phoenix communities"
+  },
+  "about": {
+    "heading": "About Crandell Pest Control",
+    "paragraphs": [
+      "Crandell Pest Control has protected Mesa homes and businesses since 2001 — 25 years of Phoenix seasons, species, and solved problems. Pest control keeps its clients when the pests stay gone; that's the record.",
+      "The company is run by Preston Crandell, and it operates that way: honest inspections, treatments that match the evidence, and no invented urgency. If you don't have a problem, that's the report.",
+      "The approach is simple: identify before treating, treat the source not the sighting, seal the way in, and put it all in writing. Fear is a sales tactic; results are a business."
+    ],
+    "owner_line": "Preston Crandell, Crandell Pest Control"
+  },
+  "contact": {
+    "form_intro": "Tell us what you're seeing — or hearing — and where, and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; active infestations triaged first."
+  },
+  "cta_band": {
+    "heading": "They're not paying rent. Time to go.",
+    "sub": "Honest inspections across the Phoenix area."
+  },
+  "ui": {
+    "services_lede": "Ants to termites — identified correctly, treated at the source, kept out.",
+    "services_page": {
+      "headline": "Whatever it is, it's leaving.",
+      "lede": "General pests, rodents, termites, and seasonal biters — inspected honestly and treated with what works."
+    },
+    "panel_caption": "Homes · restaurants · facilities — Phoenix",
+    "form_message_label": "What are you seeing?",
+    "form_placeholder": "e.g. ants in the kitchen every morning; scratching in the attic at night"
+  },
+  "seo": {
+    "title": "Crandell Pest Control — Pest Control in Mesa | Ants, Rodents, Termites & More",
+    "description": "Crandell Pest Control: Mesa pest control for ants, roaches, rodents, termites, and bed bugs across the Phoenix area. Honest inspections.",
+    "schema_type": "LocalBusiness"
+  },
+  "footer": {
+    "line": "Pest inspection, treatment & exclusion — Mesa, Phoenix area."
+  }
+}

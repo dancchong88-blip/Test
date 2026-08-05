@@ -59,10 +59,10 @@
   "slug": "hellyer-transmission-automotive-pasadena",
   "id": "64d184b8297e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

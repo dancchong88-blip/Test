@@ -59,10 +59,10 @@
   "slug": "certainty-appliance-repair-llc-arvada",
   "id": "994b63354fe8",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }

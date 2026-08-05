@@ -59,10 +59,10 @@
   "slug": "irish-painting-llc-cambridge",
   "id": "f1b027732acd",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ochre",
     "updated_at": "2026-08-05"
   }
 }

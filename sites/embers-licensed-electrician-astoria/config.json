@@ -1,0 +1,271 @@
+{
+  "slug": "embers-licensed-electrician-astoria",
+  "mode": "preview",
+  "family": "electrical",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Embers Licensed Electrician",
+    "phone": "929-274-0087",
+    "phone_href": "tel:+19292740087",
+    "city": "Astoria",
+    "state": null,
+    "city_state": "Astoria",
+    "metro": "New York",
+    "owner": "Jessie Ingram",
+    "owner_short": "Jessie Ingram",
+    "years": 17,
+    "est_year": "2008",
+    "employees": 3,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "emberslicensedelectrician.com"
+  },
+  "brand": {
+    "display_name": "Embers Licensed Electrician",
+    "short_name": "Embers Licensed Electrician",
+    "initials": "EL",
+    "tagline": "Electrical"
+  },
+  "theme": {
+    "id": "voltage",
+    "label": "Voltage",
+    "dark": true,
+    "fonts": {
+      "display": "'Archivo Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.015em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#131519",
+      "surface": "#1C1F26",
+      "ink": "#EAECEF",
+      "ink_soft": "#A0A7B1",
+      "primary": "#EAECEF",
+      "on_primary": "#131519",
+      "accent": "#E9C222",
+      "on_accent": "#171303",
+      "accent_ink": "#E9C222",
+      "line": "#2A2E37",
+      "line_strong": "#414653",
+      "wash": "#1E222A"
+    },
+    "radius": "3px",
+    "hero_variant": "banner",
+    "motif": "circuit"
+  },
+  "hero": {
+    "eyebrow": "Licensed electricians — Astoria",
+    "headline": "Wired right. Every time.",
+    "subhead": "From a dead outlet to a full panel upgrade, Embers Licensed Electrician diagnoses it properly and fixes it to code — safety first, shortcuts never.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call 929-274-0087",
+    "facts": [
+      {
+        "value": "17",
+        "label": "years wiring New York"
+      },
+      {
+        "value": "2008",
+        "label": "established"
+      },
+      {
+        "value": "3",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "17 years serving New York",
+    "Owner-run by Jessie Ingram",
+    "3-person local crew",
+    "Serving Astoria & the New York area"
+  ],
+  "services": [
+    {
+      "slug": "panel-upgrades",
+      "title": "Panel upgrades & service changes",
+      "nav_label": "Panels",
+      "summary": "Modern panels sized for how houses actually draw power now — EVs, heat pumps, kitchens — installed and inspected to current code.",
+      "body": [
+        "A 100-amp panel from the eighties wasn't planned for an EV charger, a heat pump, and an induction range. Embers Licensed Electrician calculates your real load, sizes the service properly, and handles the utility coordination, permits, and inspection.",
+        "Fuse boxes, recalled panel brands, and double-tapped breakers get called out plainly — they're the failures insurance adjusters look for."
+      ],
+      "bullets": [
+        "100A to 200A+ service upgrades",
+        "Load calculation before sizing",
+        "Recalled and fuse-box panel replacement",
+        "Permits, utility coordination, and inspection",
+        "Clean labeling — every breaker identified"
+      ],
+      "faq": [
+        {
+          "q": "How do I know if my panel needs upgrading?",
+          "a": "Warm breakers, frequent trips, a fuse box, or brands like FPE and Zinsco are direct signals. So is planning an EV charger or heat pump on a 100-amp service. A load calculation settles it with numbers."
+        },
+        {
+          "q": "How long is the power off during a panel change?",
+          "a": "Typically most of one working day. We coordinate the utility disconnect and reconnect so the outage window is planned, not open-ended."
+        }
+      ]
+    },
+    {
+      "slug": "troubleshooting-repair",
+      "title": "Troubleshooting & repair",
+      "nav_label": "Repair",
+      "summary": "Dead outlets, flickering lights, tripping breakers — traced to the actual fault with proper test equipment, then repaired to code.",
+      "body": [
+        "Electrical faults hide well: a flicker in the kitchen can start at a loose neutral three rooms away. Embers Licensed Electrician traces circuits with test instruments, not guesswork, and repairs the fault where it lives.",
+        "Anything that smells hot, sparks, or trips repeatedly is worth a same-week look. Electrical problems rarely get better on their own — and the failure mode is fire."
+      ],
+      "bullets": [
+        "Dead outlet and circuit tracing",
+        "Flickering and dimming diagnosis",
+        "Breaker and GFCI trip investigation",
+        "Aluminum wiring assessment and remediation",
+        "Burnt connection and junction repair"
+      ],
+      "faq": [
+        {
+          "q": "A breaker keeps tripping — can I just swap it for a bigger one?",
+          "a": "No — the breaker is protecting undersized wire from overheating. A bigger breaker removes the protection, not the problem. The right fix is finding the overload or fault and correcting it."
+        }
+      ]
+    },
+    {
+      "slug": "ev-chargers",
+      "title": "EV charger installation",
+      "nav_label": "EV chargers",
+      "summary": "Level 2 charging installed properly — load-checked, permitted, and wired for the car you have and the one after it.",
+      "body": [
+        "A Level 2 charger is a long, heavy, nightly load — the kind of circuit worth doing right. Embers Licensed Electrician verifies the panel can carry it, runs the circuit to code, and configures the charger for the way you park and drive.",
+        "If the panel can't support charging yet, you'll get the honest sequencing: load management options versus a service upgrade, with numbers for both."
+      ],
+      "bullets": [
+        "Level 2 (240V) charger circuits",
+        "Load calculation and panel verification",
+        "Hardwired and plug-in installations",
+        "Load-management options for full panels",
+        "Permits and inspection included"
+      ],
+      "faq": [
+        {
+          "q": "Can my panel handle an EV charger?",
+          "a": "Many can — with a load calculation to prove it. Full panels have options: a load-management device, a smaller charging circuit, or a service upgrade. The calculation is the honest place to start."
+        }
+      ]
+    },
+    {
+      "slug": "lighting",
+      "title": "Lighting & fixtures",
+      "nav_label": "Lighting",
+      "summary": "Interior, exterior, and landscape lighting installed and wired cleanly — recessed, under-cabinet, security, and everything on a switch.",
+      "body": [
+        "Good lighting is wiring plus restraint: fixtures placed for the room's use, switched where your hand expects, dimmed where it matters. Embers Licensed Electrician installs and wires it cleanly — no orphaned switches, no junctions buried in walls.",
+        "Exterior and security lighting gets the same treatment, weather-rated and photocell- or motion-controlled the way the location calls for."
+      ],
+      "bullets": [
+        "Recessed and under-cabinet lighting",
+        "Fixture, fan, and dimmer installation",
+        "Exterior, security, and landscape lighting",
+        "Switch and control rewiring",
+        "LED retrofits that don't flicker"
+      ],
+      "faq": [
+        {
+          "q": "Why do my new LEDs flicker on the dimmer?",
+          "a": "Old dimmers were built for incandescent loads and mismatch LED drivers. A compatible dimmer — occasionally a neutral at the switch — fixes it. It's a quick, satisfying repair."
+        }
+      ]
+    },
+    {
+      "slug": "generators",
+      "title": "Generators & backup power",
+      "nav_label": "Generators",
+      "summary": "Standby generators and transfer switches sized to keep what matters running — installed, permitted, and exercised properly.",
+      "body": [
+        "Backup power planning starts with one list: what must stay on. Heat, refrigeration, medical equipment, the sump pump. Embers Licensed Electrician sizes the generator and transfer switch to that list — whole-home where it's worth it, essential-loads where it isn't.",
+        "Installation covers fuel, venting clearances, permits, and the automatic transfer testing that proves it will actually take over at 3 a.m."
+      ],
+      "bullets": [
+        "Standby generator sizing and installation",
+        "Automatic and manual transfer switches",
+        "Essential-loads and whole-home designs",
+        "Portable generator inlet connections",
+        "Permits, clearances, and commissioning"
+      ],
+      "faq": [
+        {
+          "q": "Whole-home generator or essential circuits only?",
+          "a": "Essential-loads systems cost meaningfully less and cover what most outages threaten — heat, refrigeration, water, a few circuits. Whole-home earns its price for long outages or medical needs. The load list decides."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-electrical",
+      "title": "Commercial electrical",
+      "nav_label": "Commercial",
+      "summary": "Service, build-outs, and maintenance for New York commercial spaces — code-compliant, documented, and scheduled around operations.",
+      "body": [
+        "Commercial electrical runs on documentation and uptime. Embers Licensed Electrician handles tenant build-outs, panel and lighting upgrades, and repair calls with work sequenced to keep your operation running and every change documented for the next inspection.",
+        "Recurring maintenance — panel scans, connection torque checks, exit and emergency lighting tests — keeps small faults from becoming closed-for-business days."
+      ],
+      "bullets": [
+        "Tenant improvements and build-outs",
+        "Panel and distribution upgrades",
+        "Commercial and warehouse lighting",
+        "Code corrections and inspection prep",
+        "After-hours scheduling available"
+      ],
+      "faq": [
+        {
+          "q": "Can you handle the permit and inspection process?",
+          "a": "Yes — permits, drawings where required, and inspection scheduling are part of the scope. Passing the first inspection is the plan, not a hope."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Embers Licensed Electrician is based in Astoria and runs calls across the New York area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Astoria and surrounding New York communities"
+  },
+  "about": {
+    "heading": "About Embers Licensed Electrician",
+    "paragraphs": [
+      "Embers Licensed Electrician has wired Astoria since 2008 — 17 years of panels, rewires, and troubleshooting across New York. In a licensed trade, the record that matters is inspections passed and callbacks that never happened.",
+      "The company is run by Jessie Ingram, and the standard is personal: circuits labeled, boxes accessible, work that the next electrician will recognize as done right.",
+      "The approach is simple: diagnose with instruments, quote in writing, wire to code, and clean up completely. No shortcuts behind drywall — ever."
+    ],
+    "owner_line": "Jessie Ingram, Embers Licensed Electrician"
+  },
+  "contact": {
+    "form_intro": "Tell us what's acting up — or what you're planning — and we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; sparking, burning-smell, and no-power calls triaged first."
+  },
+  "cta_band": {
+    "heading": "Electrical problems don't fix themselves.",
+    "sub": "Free written estimates across the New York area."
+  },
+  "ui": {
+    "services_lede": "Dead outlets to full panel upgrades — licensed work that passes inspection the first time.",
+    "services_page": {
+      "headline": "Everything on the circuit.",
+      "lede": "Panels, wiring, lighting, EV charging, and backup power — diagnosed with instruments and quoted in writing before work begins."
+    },
+    "panel_caption": "Panels · circuits · EV charging — New York",
+    "form_message_label": "What's the electrical doing?",
+    "form_placeholder": "e.g. kitchen lights dim when the microwave runs; one bedroom outlet went dead"
+  },
+  "seo": {
+    "title": "Embers Licensed Electrician — Electrician in Astoria | Panels, Repair & EV Chargers",
+    "description": "Embers Licensed Electrician: licensed Astoria electricians for panel upgrades, troubleshooting, lighting, EV chargers, and generators across the New York area. Free…",
+    "schema_type": "Electrician"
+  },
+  "footer": {
+    "line": "Panels, wiring & EV charging — Astoria, New York area."
+  }
+}

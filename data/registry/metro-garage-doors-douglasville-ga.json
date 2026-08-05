@@ -61,10 +61,10 @@
   "slug": "metro-garage-doors-douglasville-ga",
   "id": "b4853fc36381",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "anvil",
     "updated_at": "2026-08-05"
   }
 }

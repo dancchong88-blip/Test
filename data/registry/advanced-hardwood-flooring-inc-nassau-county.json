@@ -59,10 +59,10 @@
   "slug": "advanced-hardwood-flooring-inc-nassau-county",
   "id": "7a9ce147467a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

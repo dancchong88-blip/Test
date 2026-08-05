@@ -59,10 +59,10 @@
   "slug": "nu-coat-painting-san-gabriel",
   "id": "28b9247faf58",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "matte",
     "updated_at": "2026-08-05"
   }
 }

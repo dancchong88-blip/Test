@@ -59,10 +59,10 @@
   "slug": "broadway-motors-revere",
   "id": "9adb7b8e6db7",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

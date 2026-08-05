@@ -59,10 +59,10 @@
   "slug": "mcdaniel-furnace-sheet-metal-kansas-city",
   "id": "9ab44f08b30c",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "glacier",
     "updated_at": "2026-08-05"
   }
 }

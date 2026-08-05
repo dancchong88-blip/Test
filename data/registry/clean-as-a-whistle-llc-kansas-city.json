@@ -59,10 +59,10 @@
   "slug": "clean-as-a-whistle-llc-kansas-city",
   "id": "92c99cc05484",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "lagoon",
     "updated_at": "2026-08-05"
   }
 }

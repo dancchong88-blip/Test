@@ -59,10 +59,10 @@
   "slug": "arborgreen-tree-service-inc-evanston",
   "id": "3d92af7de927",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

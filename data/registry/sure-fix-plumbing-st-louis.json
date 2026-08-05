@@ -59,10 +59,10 @@
   "slug": "sure-fix-plumbing-st-louis",
   "id": "9997378b07dd",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "deepwater",
     "updated_at": "2026-08-05"
   }
 }

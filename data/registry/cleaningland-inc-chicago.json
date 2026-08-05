@@ -59,10 +59,10 @@
   "slug": "cleaningland-inc-chicago",
   "id": "e85b8c148991",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

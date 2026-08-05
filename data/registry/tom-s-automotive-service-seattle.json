@@ -59,10 +59,10 @@
   "slug": "tom-s-automotive-service-seattle",
   "id": "116660d2b116",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "property-services-of-atlanta-inc-marietta",
   "id": "26f408caf197",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "manor",
     "updated_at": "2026-08-05"
   }
 }

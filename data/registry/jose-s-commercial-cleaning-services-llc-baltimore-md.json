@@ -59,10 +59,10 @@
   "slug": "jose-s-commercial-cleaning-services-llc-baltimore-md",
   "id": "70b61feb0464",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "lagoon",
     "updated_at": "2026-08-05"
   }
 }

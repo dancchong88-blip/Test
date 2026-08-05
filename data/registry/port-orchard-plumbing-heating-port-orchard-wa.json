@@ -59,10 +59,10 @@
   "slug": "port-orchard-plumbing-heating-port-orchard-wa",
   "id": "8689a2f232db",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brasswork",
     "updated_at": "2026-08-05"
   }
 }

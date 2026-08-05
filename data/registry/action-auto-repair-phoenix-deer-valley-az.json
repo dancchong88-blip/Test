@@ -59,10 +59,10 @@
   "slug": "action-auto-repair-phoenix-deer-valley-az",
   "id": "2f5812495939",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "workshop",
     "updated_at": "2026-08-05"
   }
 }

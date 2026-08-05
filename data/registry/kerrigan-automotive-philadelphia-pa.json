@@ -59,10 +59,10 @@
   "slug": "kerrigan-automotive-philadelphia-pa",
   "id": "7dc99a2ec84f",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "blacktop",
     "updated_at": "2026-08-05"
   }
 }

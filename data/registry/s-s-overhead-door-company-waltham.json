@@ -59,10 +59,10 @@
   "slug": "s-s-overhead-door-company-waltham",
   "id": "d9ce3ee655fd",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "drafting",
     "updated_at": "2026-08-05"
   }
 }

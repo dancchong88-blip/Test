@@ -59,10 +59,10 @@
   "slug": "bastin-roofing-o-fallon",
   "id": "fd5ca8e51626",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "stormwatch",
     "updated_at": "2026-08-05"
   }
 }

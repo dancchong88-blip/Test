@@ -59,10 +59,10 @@
   "slug": "next-door-inc-south-elgin",
   "id": "254cafe7604a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "timber",
     "updated_at": "2026-08-05"
   }
 }

@@ -59,10 +59,10 @@
   "slug": "carol-kings-cleaning-llc-las-vegas",
   "id": "8030bf02eecb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

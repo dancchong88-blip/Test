@@ -59,10 +59,10 @@
   "slug": "campo-s-corporation-baltimore-md",
   "id": "e432b3dd978b",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

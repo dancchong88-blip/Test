@@ -59,10 +59,10 @@
   "slug": "david-n-schultz-inc-glendale",
   "id": "61b44a4030fa",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "veranda",
     "updated_at": "2026-08-05"
   }
 }

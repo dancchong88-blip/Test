@@ -59,10 +59,10 @@
   "slug": "medrano-pest-control-las-vegas",
   "id": "0503213194b3",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "meadowsafe",
     "updated_at": "2026-08-05"
   }
 }

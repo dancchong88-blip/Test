@@ -59,10 +59,10 @@
   "slug": "windows-plus-gutters-inc-gurnee-waukegan",
   "id": "c763a559b9b6",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

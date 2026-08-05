@@ -59,10 +59,10 @@
   "slug": "cecilia-mendoza-cleaning-service-catonsville-md",
   "id": "9e022cd020a9",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "cotton",
     "updated_at": "2026-08-05"
   }
 }

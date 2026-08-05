@@ -59,10 +59,10 @@
   "slug": "dan-s-lawn-and-landscaping-maryland-montgomery-co",
   "id": "30680c305d51",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

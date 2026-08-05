@@ -59,10 +59,10 @@
   "slug": "halvatzis-realty-astoria",
   "id": "07376eb8418e",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "atlas",
     "updated_at": "2026-08-05"
   }
 }

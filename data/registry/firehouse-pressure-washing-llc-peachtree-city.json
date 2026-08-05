@@ -59,10 +59,10 @@
   "slug": "firehouse-pressure-washing-llc-peachtree-city",
   "id": "72ee742a3fa7",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

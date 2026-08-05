@@ -59,10 +59,10 @@
   "slug": "four-corners-roofing-olathe",
   "id": "4cf1431c815a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "ironline",
     "updated_at": "2026-08-05"
   }
 }

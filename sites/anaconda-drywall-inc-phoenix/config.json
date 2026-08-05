@@ -1,0 +1,271 @@
+{
+  "slug": "anaconda-drywall-inc-phoenix",
+  "mode": "preview",
+  "family": "painting-finishes",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "Anaconda Drywall, Inc.",
+    "phone": "(602) 287-9766",
+    "phone_href": "tel:+16022879766",
+    "city": "Phoenix",
+    "state": null,
+    "city_state": "Phoenix",
+    "metro": "Phoenix",
+    "owner": "Donald K. Robbins (owner)",
+    "owner_short": "Donald K. Robbins",
+    "years": 36,
+    "est_year": "1990",
+    "employees": 10,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "anacondadrywall.com (dated, 2008-2011 copyright)"
+  },
+  "brand": {
+    "display_name": "Anaconda Drywall, Inc.",
+    "short_name": "Anaconda Drywall",
+    "initials": "AD",
+    "tagline": "Painting & finishes"
+  },
+  "theme": {
+    "id": "matte",
+    "label": "Matte",
+    "dark": true,
+    "fonts": {
+      "display": "'Oswald Variable', sans-serif",
+      "body": "'Public Sans Variable', sans-serif",
+      "display_weight": 600,
+      "display_tracking": "0.01em",
+      "display_transform": "uppercase"
+    },
+    "palette": {
+      "bg": "#17181A",
+      "surface": "#212226",
+      "ink": "#ECECED",
+      "ink_soft": "#A5A6AA",
+      "primary": "#ECECED",
+      "on_primary": "#17181A",
+      "accent": "#E4572E",
+      "on_accent": "#191008",
+      "accent_ink": "#E4572E",
+      "line": "#2B2C30",
+      "line_strong": "#45464C",
+      "wash": "#1E1F23"
+    },
+    "radius": "2px",
+    "hero_variant": "banner",
+    "motif": "brushline"
+  },
+  "hero": {
+    "eyebrow": "Painting Phoenix since 1990",
+    "headline": "Putting color on Phoenix since 1990.",
+    "subhead": "36 years of interiors, exteriors, and repaints across Phoenix — Anaconda Drywall, Inc. runs on referrals, which is the only advertising a paint job can't fake.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (602) 287-9766",
+    "facts": [
+      {
+        "value": "36",
+        "label": "years painting Phoenix"
+      },
+      {
+        "value": "1990",
+        "label": "established"
+      },
+      {
+        "value": "10",
+        "label": "person crew"
+      }
+    ]
+  },
+  "trust_points": [
+    "36 years painting Phoenix",
+    "Owner-run by Donald K. Robbins",
+    "10-person crew",
+    "Serving Phoenix & nearby communities"
+  ],
+  "services": [
+    {
+      "slug": "interior-painting",
+      "title": "Interior painting",
+      "nav_label": "Interior",
+      "summary": "Walls, ceilings, and trim painted with real prep and clean edges — your furniture protected and your evenings back on schedule.",
+      "body": [
+        "Interior work is mostly protection and prep: furniture moved and covered, floors masked, holes filled, surfaces sanded and primed where they need it. Then the paint goes on even, and the lines where wall meets trim look like they were drawn.",
+        "Anaconda Drywall, Inc. works room by room on a schedule you can live around, and leaves each day's work area clean enough to use."
+      ],
+      "bullets": [
+        "Walls, ceilings, trim, and doors",
+        "Patching, sanding, and spot-priming",
+        "Full masking and furniture protection",
+        "Clean cut lines at every edge",
+        "Low- and zero-VOC options"
+      ],
+      "faq": [
+        {
+          "q": "How long does an interior repaint take?",
+          "a": "A bedroom is a day; a main floor is typically two to four. The quote comes with a schedule, and occupied-home jobs are sequenced so you're never locked out of the rooms you need."
+        },
+        {
+          "q": "Do I need to pick colors before the quote?",
+          "a": "No — the quote is about surfaces and scope. Color can come later, and we'll do test patches so you decide on your own walls, not a paper chip."
+        }
+      ]
+    },
+    {
+      "slug": "exterior-painting",
+      "title": "Exterior painting",
+      "nav_label": "Exterior",
+      "summary": "Wash, scrape, prime, then paint — an exterior finish built to take Phoenix weather, not just photograph well in June.",
+      "body": [
+        "Exterior paint fails where prep was skipped: unwashed chalk, loose paint painted over, bare wood left unprimed. Anaconda Drywall, Inc. washes, scrapes, sands, and primes first — then applies a system matched to your siding and the climate it lives in.",
+        "Caulked gaps and primed repairs mean the finish protects the house, which is the actual job; looking sharp is the bonus."
+      ],
+      "bullets": [
+        "Pressure wash and surface prep",
+        "Scraping, sanding, and priming",
+        "Caulking gaps and joints",
+        "Siding, trim, doors, and shutters",
+        "Weather-appropriate product systems"
+      ],
+      "faq": [
+        {
+          "q": "What time of year can you paint outside?",
+          "a": "Painting season follows temperature and dew, not the calendar — roughly the frost-free months here. We schedule around the forecast, and if a day isn't right for coating, we don't coat."
+        }
+      ]
+    },
+    {
+      "slug": "cabinet-refinishing",
+      "title": "Cabinet painting & refinishing",
+      "nav_label": "Cabinets",
+      "summary": "Kitchen cabinets taken to a factory-smooth finish — a fraction of replacement cost, done with the prep that makes it durable.",
+      "body": [
+        "Cabinet paint lives a hard life: grease, hands, heat, and slammed doors. The finish that survives is the one built right — degreased, scuffed, bonded with the correct primer, and sprayed or leveled to factory-smooth.",
+        "Doors and drawers come off for finishing; the kitchen keeps functioning while boxes are done in place. You get a new-looking kitchen without the demolition."
+      ],
+      "bullets": [
+        "Degrease, scuff, and bonding primer",
+        "Sprayed or leveled smooth finish",
+        "Doors and drawers finished off-site or masked",
+        "Durable cabinet-grade coatings",
+        "Hardware swap coordination"
+      ],
+      "faq": [
+        {
+          "q": "Will painted cabinets chip?",
+          "a": "Badly prepped ones, quickly. With proper degreasing, bonding primer, and cabinet-grade coating, the finish wears like factory — the prep steps are exactly what you're hiring."
+        }
+      ]
+    },
+    {
+      "slug": "drywall-repair",
+      "title": "Drywall repair & texture",
+      "nav_label": "Drywall",
+      "summary": "Holes, cracks, water stains, and texture matching — repaired flat and blended so you can't find where it was.",
+      "body": [
+        "Paint can't hide bad drywall, so the wall gets fixed first. Anaconda Drywall, Inc. patches holes and cracks, addresses stains at the surface (and tells you plainly if the cause needs a plumber first), and matches existing texture so the repair disappears.",
+        "Small-patch visits to full-room refinishing — flat, smooth, and ready for finish."
+      ],
+      "bullets": [
+        "Hole and crack repair",
+        "Water-stain surface remediation",
+        "Texture matching and blending",
+        "Skim coating and smoothing",
+        "Prime and paint to finish"
+      ],
+      "faq": [
+        {
+          "q": "Can you match my wall texture?",
+          "a": "Almost always — orange peel, knockdown, and most trowel textures blend well. The repair gets textured, primed, and painted so the wall reads as one surface again."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-painting",
+      "title": "Commercial painting",
+      "nav_label": "Commercial",
+      "summary": "Offices, storefronts, and commercial interiors painted around your operating hours — scoped, scheduled, and finished on the date promised.",
+      "body": [
+        "Commercial painting is a scheduling problem with a paint job attached. Anaconda Drywall, Inc. scopes the work in writing, then sequences it — nights, weekends, section by section — so your operation keeps running while the finish goes on.",
+        "Durable, scrubbable systems where traffic demands it; clean, punctual crews everywhere."
+      ],
+      "bullets": [
+        "After-hours and phased scheduling",
+        "Offices, retail, and common areas",
+        "Durable high-traffic coatings",
+        "Clean daily site handback",
+        "Firm written scope and date"
+      ],
+      "faq": [
+        {
+          "q": "Can you paint without closing the business?",
+          "a": "That's the normal case — sections mask off, work runs after hours, and the space hands back usable each morning. The schedule is part of the quote."
+        }
+      ]
+    },
+    {
+      "slug": "trim-carpentry-finish",
+      "title": "Trim & finish work",
+      "nav_label": "Trim & finish",
+      "summary": "Trim repair, caulking, and finish details — the last five percent that makes the whole paint job read as craftsmanship.",
+      "body": [
+        "The difference between a paint job and a finish is the detail pass: trim repaired or replaced where it's split, gaps caulked to clean lines, nail holes gone, doors and windows operating and looking right.",
+        "Anaconda Drywall, Inc. folds finish carpentry touch-ups into paint scopes so the job ends complete — not with a list of little things someone else has to come fix."
+      ],
+      "bullets": [
+        "Trim and baseboard repair",
+        "Caulk lines at trim and joints",
+        "Door and window touch-ups",
+        "Stain and clear-coat work",
+        "Detail pass before final walkthrough"
+      ],
+      "faq": [
+        {
+          "q": "Do you replace rotted exterior trim?",
+          "a": "Where rot is found, yes — painting over it just wraps the problem. Small replacements fold into the paint scope; bigger structural issues get flagged honestly."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "Anaconda Drywall, Inc. is based in Phoenix and paints across the city and its surrounding communities. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Phoenix and surrounding communities"
+  },
+  "about": {
+    "heading": "About Anaconda Drywall, Inc.",
+    "paragraphs": [
+      "Anaconda Drywall, Inc. has painted Phoenix since 1990 — 36 years of interiors, exteriors, and repaints across Phoenix. Paint work is judged twice: at handoff, and three winters later. Ours passes both.",
+      "The company is run by Donald K. Robbins, which shows in the parts you don't see: the prep hours, the masking, the crew that treats your home like the owner is watching. Because they are.",
+      "The approach is simple: quote in writing, prep like the finish depends on it (it does), keep the site clean, and walk the job with you before we call it done."
+    ],
+    "owner_line": "Donald K. Robbins, Anaconda Drywall, Inc."
+  },
+  "contact": {
+    "form_intro": "Tell us what needs paint — rooms, exterior, cabinets — and we'll come back with a time and a written estimate.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; estimates scheduled within days."
+  },
+  "cta_band": {
+    "heading": "The walls aren't going to paint themselves.",
+    "sub": "Free written estimates across the Phoenix area."
+  },
+  "ui": {
+    "services_lede": "Interiors to exteriors — real prep, clean lines, and a finish that lasts.",
+    "services_page": {
+      "headline": "Every surface, properly finished.",
+      "lede": "Interior, exterior, cabinets, and drywall — prepped right, painted evenly, and quoted in writing before we start."
+    },
+    "panel_caption": "Interior · exterior · cabinets — Phoenix",
+    "form_message_label": "What needs painting?",
+    "form_placeholder": "e.g. living room and hallway, plus peeling trim on the south side of the house"
+  },
+  "seo": {
+    "title": "Anaconda Drywall, Inc. — Painters in Phoenix | Interior, Exterior & Cabinets",
+    "description": "Anaconda Drywall, Inc.: Phoenix painting company for interior, exterior, cabinet, and drywall work across the Phoenix area. Free written estimates.",
+    "schema_type": "HousePainter"
+  },
+  "footer": {
+    "line": "Interior, exterior & cabinet painting — Phoenix, Phoenix area."
+  }
+}

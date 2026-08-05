@@ -59,10 +59,10 @@
   "slug": "jams-janitorial-services-inc-san-francisco-bay-area",
   "id": "87ef12e624a9",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

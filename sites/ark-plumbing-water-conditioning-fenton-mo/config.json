@@ -1,0 +1,265 @@
+{
+  "slug": "ark-plumbing-water-conditioning-fenton-mo",
+  "mode": "preview",
+  "family": "plumbing",
+  "generated": "2026-08-05",
+  "entity": {
+    "name": "ARK Plumbing & Water Conditioning",
+    "phone": "(636) 343-6086",
+    "phone_href": "tel:+16363436086",
+    "city": "Fenton",
+    "state": "MO",
+    "city_state": "Fenton, MO",
+    "metro": "St. Louis",
+    "owner": "Rick (per site)",
+    "owner_short": "Rick",
+    "years": null,
+    "est_year": "1988",
+    "employees": null,
+    "license_number": null,
+    "license_display": null,
+    "license_status": null,
+    "domain": "arkplumbing.wixsite.com"
+  },
+  "brand": {
+    "display_name": "ARK Plumbing & Water Conditioning",
+    "short_name": "ARK Plumbing & Water Conditioning",
+    "initials": "AP",
+    "tagline": "Plumbing"
+  },
+  "theme": {
+    "id": "porcelain",
+    "label": "Porcelain",
+    "dark": false,
+    "fonts": {
+      "display": "'Karla Variable', sans-serif",
+      "body": "'Karla Variable', sans-serif",
+      "display_weight": 800,
+      "display_tracking": "-0.025em",
+      "display_transform": "none"
+    },
+    "palette": {
+      "bg": "#F8FAFB",
+      "surface": "#FFFFFF",
+      "ink": "#223038",
+      "ink_soft": "#52626C",
+      "primary": "#135E6B",
+      "on_primary": "#FFFFFF",
+      "accent": "#B84E14",
+      "on_accent": "#FFFFFF",
+      "accent_ink": "#9C4210",
+      "line": "#DDE4E8",
+      "line_strong": "#B6C3CB",
+      "wash": "#EBF0F3"
+    },
+    "radius": "8px",
+    "hero_variant": "split",
+    "motif": "pipe"
+  },
+  "hero": {
+    "eyebrow": "Fenton plumbing, done right",
+    "headline": "Water where it belongs. Nowhere else.",
+    "subhead": "ARK Plumbing & Water Conditioning handles drains, leaks, water heaters, and sewer lines across St. Louis — diagnosed honestly, quoted in writing, fixed properly.",
+    "cta_primary": "Request a free estimate",
+    "cta_secondary": "Call (636) 343-6086",
+    "facts": [
+      {
+        "value": "1988",
+        "label": "established"
+      }
+    ]
+  },
+  "trust_points": [
+    "Owner-run by Rick",
+    "Serving Fenton & the St. Louis area",
+    "Upfront, written quotes"
+  ],
+  "services": [
+    {
+      "slug": "drain-cleaning",
+      "title": "Drain cleaning & clogs",
+      "nav_label": "Drains",
+      "summary": "Slow drains and hard blockages cleared at the cause — cabled, jetted, or camera-diagnosed, not just plunged past the symptom.",
+      "body": [
+        "A drain that keeps re-clogging is telling you something: grease buildup, root intrusion, a bellied line. ARK Plumbing & Water Conditioning clears the blockage and, when the pattern says there's more to it, runs a camera so you can see exactly what the pipe sees.",
+        "You'll know whether this was a one-off clog or the early chapter of a sewer repair — and what each path costs."
+      ],
+      "bullets": [
+        "Kitchen, bath, and floor drain clearing",
+        "Main line cabling and hydro-jetting",
+        "Camera inspection when clogs recur",
+        "Root intrusion clearing",
+        "Honest read: one-off clog vs. failing line"
+      ],
+      "faq": [
+        {
+          "q": "Why does the same drain keep clogging?",
+          "a": "Recurring clogs usually mean buildup along the pipe wall, roots at a joint, or a sag holding waste. Clearing fixes the day; a camera inspection tells you whether the pipe itself needs attention."
+        },
+        {
+          "q": "Are chemical drain cleaners okay to use?",
+          "a": "Occasionally, on a slow bathroom sink, maybe. On serious or repeated clogs they mostly damage pipes and make the eventual service call messier. Mechanical clearing is safer and actually removes the blockage."
+        }
+      ]
+    },
+    {
+      "slug": "water-heaters",
+      "title": "Water heaters",
+      "nav_label": "Water heaters",
+      "summary": "Repair and replacement for tank and tankless systems — sized to the household, installed to code, and honest about repair-or-replace.",
+      "body": [
+        "No hot water gets diagnosed fast: element, thermostat, gas valve, or a tank that's done. ARK Plumbing & Water Conditioning repairs what's worth repairing and quotes replacement plainly when it isn't — including the tank-vs-tankless tradeoffs for how your household actually uses hot water.",
+        "Every install is to current code: pan, expansion control, venting, and seismic strapping where required. The cheap install skips those; the water damage later isn't cheap."
+      ],
+      "bullets": [
+        "Tank and tankless repair and replacement",
+        "Gas and electric systems",
+        "Code-complete installs: pan, expansion, venting",
+        "Right-sizing for the household's real usage",
+        "Old unit haul-away and disposal"
+      ],
+      "faq": [
+        {
+          "q": "How long should a water heater last?",
+          "a": "Tanks: 8-12 years typically, longer with soft water and maintenance. Tankless: 15-20 with descaling. Age plus rusty water or tank leaks means replace; most other faults are repairable."
+        },
+        {
+          "q": "Is tankless worth the switch?",
+          "a": "For high hot-water usage and long-term ownership, often yes — endless hot water and lower standby cost. The install runs more, especially if gas or venting needs upsizing. We'll quote both honestly."
+        }
+      ]
+    },
+    {
+      "slug": "leak-repair",
+      "title": "Leak detection & repair",
+      "nav_label": "Leaks",
+      "summary": "Hidden and visible leaks found at the source and repaired properly — before the water bill or the drywall tells you first.",
+      "body": [
+        "Water travels. The stain, the warm spot on the floor, the spinning meter — none of them sit directly over the leak. ARK Plumbing & Water Conditioning traces leaks to their actual source and repairs the failure, not the evidence.",
+        "Small leaks are the cheapest plumbing work you'll ever buy. The same leak six months later involves a flooring contractor."
+      ],
+      "bullets": [
+        "Slab, wall, and under-floor leak location",
+        "Supply and drain line repair",
+        "Fixture and valve leak repair",
+        "Pressure testing to confirm the fix",
+        "Water meter and bill-spike diagnosis"
+      ],
+      "faq": [
+        {
+          "q": "My water bill jumped — how do I know if it's a leak?",
+          "a": "Shut every fixture off and watch the meter. If it still moves, water is going somewhere. Toilets flappers are the common culprit; a silent slab leak is the expensive one. Either way it's a fast diagnosis."
+        }
+      ]
+    },
+    {
+      "slug": "fixtures-repipes",
+      "title": "Fixtures & repipes",
+      "nav_label": "Fixtures",
+      "summary": "Faucets, toilets, and shut-offs installed right — and whole-house repipes when aging galvanized or polybutylene lines are done.",
+      "body": [
+        "Fixture work rewards precision: clean mounting, correct seals, valves that shut off when you need them to. ARK Plumbing & Water Conditioning installs what you've picked or helps you pick what will hold up.",
+        "For houses with corroding galvanized or failing polybutylene, we repipe in copper or PEX — planned room by room to minimize wall damage and downtime, quoted as a fixed written scope."
+      ],
+      "bullets": [
+        "Faucet, toilet, and disposal installation",
+        "Shut-off valve and supply line replacement",
+        "Copper and PEX whole-house repipes",
+        "Pressure regulator service",
+        "Fixed written scope before work starts"
+      ],
+      "faq": [
+        {
+          "q": "How disruptive is a whole-house repipe?",
+          "a": "Typically two to four days with water on each evening. Walls get small planned openings rather than demolition, and patching is part of the scope discussion up front."
+        }
+      ]
+    },
+    {
+      "slug": "sewer-service",
+      "title": "Sewer line service",
+      "nav_label": "Sewer",
+      "summary": "Camera-diagnosed sewer repair and replacement — trenchless where the line allows it, honest about when it doesn't.",
+      "body": [
+        "Sewer decisions deserve evidence. ARK Plumbing & Water Conditioning scopes the line on camera, shows you the footage, and locates problems to the foot — roots, bellies, breaks, or offsets — before anyone talks about digging.",
+        "Where the line qualifies, trenchless methods repair without destroying the yard. Where it doesn't, you'll know why and see the comparison in writing."
+      ],
+      "bullets": [
+        "Camera inspection with located, recorded findings",
+        "Spot repair, lining, and full replacement",
+        "Trenchless options where conditions allow",
+        "Root intrusion and belly correction",
+        "Permits and inspections handled"
+      ],
+      "faq": [
+        {
+          "q": "Do I really need a camera inspection?",
+          "a": "Before spending sewer-repair money, yes. It replaces guesswork with located evidence — and rules out the cheap fix being enough. We show you the footage, not just a verdict."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-plumbing",
+      "title": "Commercial plumbing",
+      "nav_label": "Commercial",
+      "summary": "Service and maintenance for St. Louis restaurants, retail, and commercial buildings — scheduled around your operating hours.",
+      "body": [
+        "Commercial plumbing failures interrupt revenue. ARK Plumbing & Water Conditioning handles grease lines, commercial water heaters, backflow, and fixture banks with response triaged by operational impact and work scheduled for closed hours where the building allows.",
+        "Maintenance programs keep drains flowing and inspections documented — the difference between a planned service and a Saturday-night shutdown."
+      ],
+      "bullets": [
+        "Restaurant and grease line service",
+        "Commercial water heater systems",
+        "Backflow testing and repair",
+        "Fixture bank and restroom service",
+        "After-hours scheduling available"
+      ],
+      "faq": [
+        {
+          "q": "Can you service us without closing the business?",
+          "a": "Usually — most commercial work sections off cleanly, and the disruptive parts schedule for closed hours. Emergency triage runs on operational impact."
+        }
+      ]
+    }
+  ],
+  "service_area": {
+    "heading": "Where we work",
+    "blurb": "ARK Plumbing & Water Conditioning is based in Fenton and runs calls across the St. Louis area. If you're nearby but unsure, call — if it's not our territory, we'll say so.",
+    "localities_line": "Fenton and surrounding St. Louis communities"
+  },
+  "about": {
+    "heading": "About ARK Plumbing & Water Conditioning",
+    "paragraphs": [
+      "The company is run by Rick, and it shows: diagnostics you can watch, quotes that hold, and workmanship the owner answers for personally.",
+      "The approach is simple: find the real problem, quote it in writing, fix it to code, and leave the place clean. No fear-selling, no mystery line items."
+    ],
+    "owner_line": "Rick, ARK Plumbing & Water Conditioning"
+  },
+  "contact": {
+    "form_intro": "Tell us what the water is doing and where you are — we'll come back with a time and a straight answer.",
+    "endpoint": null,
+    "hours_note": "Calls answered during business hours; active-leak emergencies triaged first."
+  },
+  "cta_band": {
+    "heading": "Plumbing problems don't wait politely.",
+    "sub": "Free written estimates across the St. Louis area."
+  },
+  "ui": {
+    "services_lede": "Drips to full repipes — one licensed crew accountable for the whole system.",
+    "services_page": {
+      "headline": "Everything the water touches.",
+      "lede": "Drains, leaks, water heaters, and sewer lines — diagnosed with evidence and quoted in writing before work begins."
+    },
+    "panel_caption": "Copper · PEX · cast iron — St. Louis",
+    "form_message_label": "What's the water doing?",
+    "form_placeholder": "e.g. kitchen drain backs up every few weeks, gurgles when the dishwasher runs"
+  },
+  "seo": {
+    "title": "ARK Plumbing & Water Conditioning — Plumber in Fenton | Drains, Water Heaters & Leak Repair",
+    "description": "ARK Plumbing & Water Conditioning: Fenton plumbing company for drain cleaning, water heaters, leak repair, and sewer service across the St. Louis area. Free…",
+    "schema_type": "Plumber"
+  },
+  "footer": {
+    "line": "Drains, water heaters & leak repair — Fenton, St. Louis area."
+  }
+}

@@ -59,10 +59,10 @@
   "slug": "madrona-brothers-landscaping-framingham",
   "id": "78fa1793fb2a",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "fern",
     "updated_at": "2026-08-05"
   }
 }

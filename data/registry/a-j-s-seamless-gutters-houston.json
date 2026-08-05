@@ -59,10 +59,10 @@
   "slug": "a-j-s-seamless-gutters-houston",
   "id": "f18401c26fea",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "nightshift",
     "updated_at": "2026-08-05"
   }
 }

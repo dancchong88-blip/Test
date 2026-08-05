@@ -59,10 +59,10 @@
   "slug": "pest-services-company-washington-dc",
   "id": "1ea28925a1bb",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "midnight",
     "updated_at": "2026-08-05"
   }
 }

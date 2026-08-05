@@ -59,10 +59,10 @@
   "slug": "in-the-gutter-houston",
   "id": "2970f8f139cd",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "springline",
     "updated_at": "2026-08-05"
   }
 }

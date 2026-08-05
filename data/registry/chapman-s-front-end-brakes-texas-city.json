@@ -59,10 +59,10 @@
   "slug": "chapman-s-front-end-brakes-texas-city",
   "id": "a95c2cc78dc3",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "chrome",
     "updated_at": "2026-08-05"
   }
 }

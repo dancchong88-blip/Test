@@ -59,10 +59,10 @@
   "slug": "bradford-auto-body-littleton",
   "id": "b1a577a267a2",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "gauge",
     "updated_at": "2026-08-05"
   }
 }

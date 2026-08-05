@@ -59,10 +59,10 @@
   "slug": "chicago-brick-co-chicago",
   "id": "54171991ab33",
   "pipeline": {
-    "status": "queued",
+    "status": "generated",
     "preview_url": null,
     "production_url": null,
-    "theme": null,
+    "theme": "brushed",
     "updated_at": "2026-08-05"
   }
 }
